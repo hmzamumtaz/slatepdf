@@ -777,7 +777,7 @@
       "name": "TIFF till PDF",
       "description": "Konvertera TIFF-bilder till PDF-dokument",
       "seoTitle": "TIFF till PDF – konvertera TIFF-bilder till PDF gratis",
-      "metaDescription": "Konvertera TIFF- och TIF-bilder till PDF-dokument. Stöder TIFF med flera sidor. Gratis, bearbetas i webbläsaren utan att filen laddas upp.",
+      "metaDescription": "Konvertera TIFF- och TIF-bilder från skannrar och faxar till PDF-dokument. TIFF med flera sidor blir PDF med flera sidor. Gratis, ingen uppladdning.",
       "faqs": [
         {
           "q": "Stöds TIFF-filer med flera sidor?",
@@ -790,14 +790,23 @@
         {
           "q": "Kan jag konvertera flera TIFF-filer samtidigt?",
           "a": "Ja. Välj flera TIFF-filer så blir var och en en egen PDF med alla sina sidor. Ladda ner dem en och en eller som ZIP, och använd sedan Slå ihop PDF om du vill ha en enda fil."
+        },
+        {
+          "q": "Kan jag konvertera en TIF-fil till PDF?",
+          "a": "Ja. TIF och TIFF är samma format med olika filändelser – verktyget läser båda, även filer med flera sidor."
+        },
+        {
+          "q": "Förblir min inskannade TIFF sökbar efter konverteringen?",
+          "a": "Nej – en TIFF är en bild av text, och det gäller även PDF:en som skapas av den. Kör den konverterade PDF:en genom OCR PDF för att lägga till ett sökbart textlager."
         }
       ],
       "howTo": {
         "title": "Så konverterar du TIFF till PDF",
-        "intro": "TIFF till PDF konverterar TIFF-bilder, vanliga från skannrar och faxprogram, till PDF, en PDF per fil.",
+        "intro": "TIFF till PDF konverterar TIFF- och TIF-bilder – formatet som skannrar och faxar producerar – till PDF, en PDF per fil. En TIFF med flera sidor blir en PDF med flera sidor, där alla sidor är i ordning och sparas utan förlust; en TIFF med en sida blir en PDF med en sida.",
         "steps": [
           "Välj en eller flera TIFF-filer",
           "Klicka på Konvertera till PDF",
+          "För en TIFF med flera sidor blir varje sida en sida i PDF:en – ingenting plattas till eller går förlorat",
           "Ladda ner varje PDF, eller använd Ladda ner alla för en ZIP-fil"
         ],
         "benefits": [
@@ -812,7 +821,7 @@
       "name": "SVG till PDF",
       "description": "Konvertera SVG-vektorbilder till PDF",
       "seoTitle": "SVG till PDF – konvertera SVG-vektorbilder till PDF gratis",
-      "metaDescription": "Konvertera SVG-filer till PDF i webbläsaren. Gratis, ingen uppladdning, inget konto – filerna lämnar aldrig enheten. Skarpt resultat, en eller flera filer.",
+      "metaDescription": "Konvertera SVG-vektorbilder till PDF i webbläsaren – logotyper, ikoner och diagram förblir skarpa i alla storlekar. Gratis, ingen uppladdning, ingen registrering.",
       "faqs": [
         {
           "q": "Behålls vektorkvaliteten när man konverterar SVG till PDF?",
@@ -825,11 +834,15 @@
         {
           "q": "Är det gratis att använda?",
           "a": "Ja. Att konvertera SVG till PDF är helt gratis, utan daglig gräns, utan vattenstämpel och utan registrering."
+        },
+        {
+          "q": "Kan jag konvertera en SVG-logotyp till PDF?",
+          "a": "Ja – det är den vanligaste användningen. Logotypen renderas i upp till tre gånger sin egen storlek som en skarp högupplöst bild på en sida i originalets storlek, så att den skrivs ut rent."
         }
       ],
       "howTo": {
         "title": "Så konverterar du SVG till PDF",
-        "intro": "SVG till PDF gör om SVG-grafik till PDF, en PDF per fil – praktiskt när du ska skicka logotyper och diagram till personer som inte kan öppna SVG.",
+        "intro": "SVG till PDF gör om SVG-grafik – logotyper, ikoner, diagram och illustrationer – till PDF, en PDF per fil. Varje grafik renderas i upp till tre gånger sin egen storlek, så den förblir skarp på skärmen och i tryck; praktiskt när du ska skicka en logotyp till någon som inte kan öppna SVG.",
         "steps": [
           "Välj en eller flera SVG-filer",
           "Klicka på Konvertera till PDF",
@@ -1345,7 +1358,7 @@
       "name": "Maskera PDF",
       "description": "Svärta permanent över text, bilder eller sidor",
       "seoTitle": "Maskera PDF gratis – svärta över text, ingen uppladdning",
-      "metaDescription": "Maskera en PDF gratis i webbläsaren: rita rutor över namn, nummer eller signaturer så tas de bort permanent. Ingen uppladdning, inget konto.",
+      "metaDescription": "Maskera en PDF gratis i webbläsaren: svärta över eller censurera namn, nummer och signaturer så att de tas bort permanent. Ingen uppladdning, inget konto, ingen vattenstämpel.",
       "faqs": [
         {
           "q": "Är maskeringen permanent?",
@@ -1366,21 +1379,27 @@
         {
           "q": "Kan jag svärta över en hel sida?",
           "a": "Ja. Byt till ”Hela sidor” och klicka på varje sida som ska bort. Den finns kvar i dokumentet som en helt svart sida, så sidantal och numrering ändras inte."
+        },
+        {
+          "q": "Vad ska jag maskera innan jag delar en PDF?",
+          "a": "Namn, adresser, telefonnummer, konto- och ID-nummer, signaturer och allt som identifierar en person — på varje sida, inklusive sidhuvuden, sidfötter och inskannade bildsidor. Kontrollera hela dokumentet innan du laddar ner det, eftersom maskering är permanent."
         }
       ],
       "howTo": {
         "title": "Så maskerar du en PDF",
-        "intro": "Maskera PDF svärtar permanent över det du markerar. Varje markerad sida byggs om som en bild, så den dolda texten är borta ur filen – inte bara täckt av en ruta.",
+        "intro": "Maskera PDF svärtar permanent över det du markerar. Varje markerad sida byggs om som en bild, så den dolda texten är borta ur filen – inte bara täckt av en ruta. Använd det för att svärta text i ett avtal, censurera personuppgifter på en ID-handling eller ett kontoutdrag, eller ta bort en signatur från en delad fil – det markerade innehållet är borta ur den nedladdade filen, inte gömt under en svart ruta.",
         "steps": [
           "Välj din PDF",
           "Rita rutor över texten eller bilderna som ska döljas, eller välj hela sidor",
           "Klicka på Maskera",
-          "Ladda ner den maskerade PDF:en och kontrollera den innan du delar den"
+          "Ladda ner den maskerade PDF:en och kontrollera den innan du delar den",
+          "Kontrollera resultatet med kopiera-klistra in-testet: försök markera text från ett svärtat område – ingenting borde komma tillbaka"
         ],
         "benefits": [
           "Privat – filen bearbetas i din webbläsare och laddas aldrig upp",
           "Gratis, utan konto, utan vattenstämpel och utan daglig gräns",
-          "Äkta maskering: det dolda innehållet går inte att kopiera ut igen"
+          "Äkta maskering: det dolda innehållet går inte att kopiera ut igen",
+          "Fungerar på alla sidor, även inskannade bildsidor – markera det du behöver så är det borta"
         ]
       }
     },

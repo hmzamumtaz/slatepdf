@@ -777,7 +777,7 @@
       "name": "TIFF til PDF",
       "description": "Konverter TIFF-billeder til PDF-dokumenter",
       "seoTitle": "TIFF til PDF – konverter TIFF-billeder til PDF gratis",
-      "metaDescription": "Konverter TIFF- og TIF-billeder til PDF-dokumenter. Understøtter TIFF-filer med flere sider. Gratis behandling i browseren uden upload af filer.",
+      "metaDescription": "Konverter TIFF- og TIF-billeder fra scannere og faxmaskiner til PDF-dokumenter. TIFF-filer med flere sider bliver til PDF'er med flere sider. Gratis, ingen upload.",
       "faqs": [
         {
           "q": "Understøttes TIFF-filer med flere sider?",
@@ -790,14 +790,23 @@
         {
           "q": "Kan jeg konvertere flere TIFF-filer på én gang?",
           "a": "Ja. Vælg flere TIFF-filer, og hver bliver sin egen PDF med alle sine sider. Hent dem enkeltvis eller som ZIP, og brug derefter Flet PDF, hvis du vil have én samlet fil."
+        },
+        {
+          "q": "Kan jeg konvertere en TIF-fil til PDF?",
+          "a": "Ja. TIF og TIFF er samme format med forskellige filendelser – værktøjet læser begge, også filer med flere sider."
+        },
+        {
+          "q": "Forbliver min scannede TIFF søgbar efter konvertering?",
+          "a": "Nej – en TIFF er et billede af tekst, og det samme gælder den PDF, der laves ud fra den. Kør den konverterede PDF gennem OCR PDF for at tilføje et søgbart tekstlag."
         }
       ],
       "howTo": {
         "title": "Sådan konverterer du TIFF til PDF",
-        "intro": "TIFF til PDF konverterer TIFF-billeder, som ofte kommer fra scannere og faxprogrammer, til PDF'er med én PDF pr. fil.",
+        "intro": "TIFF til PDF konverterer TIFF- og TIF-billeder – det format, scannere og faxmaskiner producerer – til PDF'er, én PDF pr. fil. En TIFF med flere sider bliver til en PDF med flere sider, hvor alle sider er i rækkefølge og gemt uden tab; en TIFF med én side bliver til en PDF med én side.",
         "steps": [
           "Vælg en eller flere TIFF-filer",
           "Klik på Konverter til PDF",
+          "For en TIFF med flere sider bliver hver side en side i PDF'en – intet flades ud eller går tabt",
           "Download hver PDF, eller brug Download alle for at få en ZIP-fil"
         ],
         "benefits": [
@@ -812,7 +821,7 @@
       "name": "SVG til PDF",
       "description": "Konverter SVG-vektorbilleder til PDF",
       "seoTitle": "SVG til PDF – konverter SVG-vektorgrafik til PDF gratis",
-      "metaDescription": "Konverter SVG-filer til PDF i din browser. Gratis, uden upload og tilmelding – dine SVG-filer forlader aldrig din enhed. Skarpt resultat, én eller flere filer",
+      "metaDescription": "Konverter SVG-vektorbilleder til PDF i din browser – logoer, ikoner og diagrammer forbliver skarpe i enhver størrelse. Gratis, ingen upload, ingen tilmelding.",
       "faqs": [
         {
           "q": "Bevares vektorkvaliteten, når man konverterer SVG til PDF?",
@@ -825,11 +834,15 @@
         {
           "q": "Er det gratis at bruge?",
           "a": "Ja. Konvertering fra SVG til PDF er helt gratis, uden daglig grænse, uden vandmærke og uden tilmelding."
+        },
+        {
+          "q": "Kan jeg konvertere et SVG-logo til PDF?",
+          "a": "Ja – det er den mest almindelige brug. Logoet gengives med op til tre gange sin egen størrelse som et skarpt billede i høj opløsning på en side i originalens størrelse, så det udskrives rent."
         }
       ],
       "howTo": {
         "title": "Sådan konverterer du SVG til PDF",
-        "intro": "SVG til PDF laver SVG-grafik om til PDF'er med én PDF pr. fil – praktisk, når du sender logoer og diagrammer til folk, der ikke kan åbne SVG.",
+        "intro": "SVG til PDF laver SVG-grafik – logoer, ikoner, diagrammer og illustrationer – om til PDF'er, én PDF pr. fil. Hver grafik gengives med op til tre gange sin egen størrelse, så den forbliver skarp på skærmen og på tryk; praktisk, når du sender et logo til nogen, der ikke kan åbne SVG.",
         "steps": [
           "Vælg en eller flere SVG-filer",
           "Klik på Konverter til PDF",
@@ -1345,7 +1358,7 @@
       "name": "Anonymiser PDF",
       "description": "Overstreg tekst, billeder eller sider permanent med sort",
       "seoTitle": "Anonymiser PDF gratis – overstreg tekst uden upload",
-      "metaDescription": "Anonymiser en PDF gratis i din browser: tegn felter over navne, numre eller underskrifter, så fjernes de permanent. Ingen upload, konto eller vandmærke.",
+      "metaDescription": "Anonymiser en PDF gratis i din browser: svært navne, numre og underskrifter, så de fjernes permanent. Ingen upload, ingen konto, intet vandmærke.",
       "faqs": [
         {
           "q": "Er anonymiseringen permanent?",
@@ -1366,21 +1379,27 @@
         {
           "q": "Kan jeg sværte en hel side?",
           "a": "Ja. Skift til »Hele sider«, og klik på hver side, der skal væk. Den bliver i dokumentet som en helt sort side, så sideantal og nummerering ikke ændres."
+        },
+        {
+          "q": "Hvad skal jeg anonymisere, før jeg deler en PDF?",
+          "a": "Navne, adresser, telefonnumre, konto- og ID-numre, underskrifter og alt andet, der identificerer en person — på hver side, også i sidehoveder, sidefødder og scannede billedsider. Tjek hele dokumentet, før du downloader det, for anonymisering er permanent."
         }
       ],
       "howTo": {
         "title": "Sådan anonymiserer du en PDF",
-        "intro": "Anonymiser PDF overstreger permanent det, du markerer, med sort. Hver markeret side genopbygges som et billede, så den skjulte tekst er væk fra filen – ikke bare dækket af et felt.",
+        "intro": "Anonymiser PDF overstreger permanent det, du markerer, med sort. Hver markeret side genopbygges som et billede, så den skjulte tekst er væk fra filen – ikke bare dækket af et felt. Brug det til at sværte tekst i en kontrakt, censurere personlige oplysninger på et ID eller en bankudskrift eller fjerne en underskrift fra en delt fil – det markerede indhold er væk fra den downloadede fil, ikke gemt under et sort felt.",
         "steps": [
           "Vælg din PDF",
           "Tegn felter over den tekst eller de billeder, der skal skjules, eller vælg hele sider",
           "Klik på Anonymiser",
-          "Download den anonymiserede PDF, og tjek den, før du deler den"
+          "Download den anonymiserede PDF, og tjek den, før du deler den",
+          "Tjek resultatet med kopier-indsæt-testen: prøv at markere tekst fra et sværtet område – der skulle ikke komme noget tilbage"
         ],
         "benefits": [
           "Privat – filen behandles i din browser og uploades aldrig",
           "Gratis, uden konto, uden vandmærke og uden daglig grænse",
-          "Ægte anonymisering: det skjulte indhold kan ikke kopieres ud igen"
+          "Ægte anonymisering: det skjulte indhold kan ikke kopieres ud igen",
+          "Virker på alle sider, også scannede billedsider – marker det, du skal bruge, og det er væk"
         ]
       }
     },

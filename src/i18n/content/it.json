@@ -777,7 +777,7 @@
       "name": "TIFF in PDF",
       "description": "Converti immagini TIFF in documenti PDF",
       "seoTitle": "TIFF in PDF: converti immagini TIFF in PDF gratis online",
-      "metaDescription": "Converti immagini TIFF e TIF in documenti PDF. Supporta i TIFF multipagina. Elaborazione gratuita nel browser, senza caricare alcun file.",
+      "metaDescription": "Converti immagini TIFF e TIF da scanner e fax in documenti PDF. I TIFF multipagina diventano PDF multipagina. Gratis, senza upload.",
       "faqs": [
         {
           "q": "Sono supportati i file TIFF multipagina?",
@@ -790,14 +790,23 @@
         {
           "q": "Posso convertire più file TIFF alla volta?",
           "a": "Sì. Seleziona più file TIFF e ognuno diventa un PDF a sé con tutte le sue pagine. Scaricali uno alla volta o in un ZIP, poi usa Unire PDF se vuoi un unico file."
+        },
+        {
+          "q": "Posso convertire un file TIF in PDF?",
+          "a": "Sì. TIF e TIFF sono lo stesso formato con estensioni diverse — lo strumento legge entrambi, compresi i file multipagina."
+        },
+        {
+          "q": "Il mio TIFF scansionato resterà ricercabile dopo la conversione?",
+          "a": "No — un TIFF è un'immagine di testo, e lo è anche il PDF che ne deriva. Fai passare il PDF convertito in OCR PDF per aggiungere un livello di testo ricercabile."
         }
       ],
       "howTo": {
         "title": "Come convertire TIFF in PDF",
-        "intro": "TIFF in PDF converte le immagini TIFF, comuni negli scanner e nei software per fax, in PDF, un PDF per file.",
+        "intro": "TIFF in PDF converte le immagini TIFF e TIF — il formato prodotto da scanner e fax — in PDF, un PDF per file. Un TIFF multipagina diventa un PDF multipagina con tutte le pagine in ordine, salvato senza perdita di qualità; un TIFF di una pagina diventa un PDF di una pagina.",
         "steps": [
           "Seleziona uno o più file TIFF",
           "Fai clic su Converti in PDF",
+          "Per un TIFF multipagina, ogni pagina diventa una pagina del PDF — nulla viene appiattito o perso",
           "Scarica ogni PDF, oppure usa Scarica tutto per ottenere uno ZIP"
         ],
         "benefits": [
@@ -812,7 +821,7 @@
       "name": "SVG in PDF",
       "description": "Converti immagini vettoriali SVG in PDF",
       "seoTitle": "SVG in PDF: converti immagini vettoriali SVG in PDF gratis",
-      "metaDescription": "Converti file SVG in PDF nel browser. Gratis, senza upload né registrazione: i file SVG non lasciano il dispositivo. Risultato nitido ad alta risoluzione.",
+      "metaDescription": "Converti immagini vettoriali SVG in PDF nel browser — loghi, icone e diagrammi restano nitidi a qualsiasi dimensione. Gratis, senza upload, senza registrazione.",
       "faqs": [
         {
           "q": "Convertire SVG in PDF mantiene la qualità vettoriale?",
@@ -825,11 +834,15 @@
         {
           "q": "È gratuito?",
           "a": "Sì. La conversione da SVG a PDF è completamente gratuita, senza limiti giornalieri, senza filigrane e senza registrazione."
+        },
+        {
+          "q": "Posso convertire un logo SVG in PDF?",
+          "a": "Sì — è l'uso più comune. Il logo viene reso fino a tre volte la sua dimensione in un'immagine nitida ad alta risoluzione su una pagina delle dimensioni dell'originale, così si stampa in modo pulito."
         }
       ],
       "howTo": {
         "title": "Come convertire SVG in PDF",
-        "intro": "SVG in PDF trasforma la grafica SVG in PDF, un PDF per file: comodo per inviare loghi e diagrammi a chi non riesce ad aprire gli SVG.",
+        "intro": "SVG in PDF trasforma la grafica SVG — loghi, icone, diagrammi e illustrazioni — in PDF, un PDF per file. Ogni grafica viene resa fino a tre volte la sua dimensione, così resta nitida sullo schermo e in stampa; comodo per inviare un logo a chi non riesce ad aprire gli SVG.",
         "steps": [
           "Seleziona uno o più file SVG",
           "Fai clic su Converti in PDF",
@@ -1345,7 +1358,7 @@
       "name": "Oscurare PDF",
       "description": "Oscura in modo permanente testo, immagini o pagine",
       "seoTitle": "Oscurare PDF gratis: copri testo in nero, senza upload",
-      "metaDescription": "Oscura un PDF gratis nel browser: traccia riquadri su nomi, numeri o firme e verranno rimossi in modo permanente. Senza upload, account né filigrana.",
+      "metaDescription": "Oscura un PDF gratis nel browser: annerisci o censura nomi, numeri e firme per rimuoverli in modo permanente. Senza upload, senza account, senza filigrana.",
       "faqs": [
         {
           "q": "L'oscuramento è permanente?",
@@ -1366,21 +1379,27 @@
         {
           "q": "Posso oscurare un'intera pagina?",
           "a": "Sì. Passa a \"Pagine intere\" e fai clic su ogni pagina da eliminare. Resta nel documento come pagina completamente nera, quindi il numero di pagine e la numerazione non cambiano."
+        },
+        {
+          "q": "Cosa devo oscurare prima di condividere un PDF?",
+          "a": "Nomi, indirizzi, numeri di telefono, numeri di conto e di documento, firme e tutto ciò che identifica una persona — in ogni pagina, inclusi intestazioni, piè di pagina e pagine di immagini scansionate. Controlla l'intero documento prima di scaricarlo, perché l'oscuramento è permanente."
         }
       ],
       "howTo": {
         "title": "Come oscurare un PDF",
-        "intro": "Oscurare PDF annerisce in modo permanente ciò che contrassegni. Ogni pagina contrassegnata viene ricostruita come immagine, quindi il testo nascosto sparisce dal file, non viene solo coperto da un riquadro.",
+        "intro": "Oscurare PDF annerisce in modo permanente ciò che contrassegni. Ogni pagina contrassegnata viene ricostruita come immagine, quindi il testo nascosto sparisce dal file, non viene solo coperto da un riquadro. Usalo per annerire il testo in un contratto, censurare i dati personali su un documento d'identità o un estratto conto, o rimuovere una firma da un file condiviso — il contenuto contrassegnato sparisce dal file scaricato, non resta nascosto sotto un riquadro nero.",
         "steps": [
           "Scegli il tuo PDF",
           "Traccia riquadri sul testo o sulle immagini da nascondere, oppure seleziona pagine intere",
           "Fai clic su Oscura",
-          "Scarica il PDF oscurato e controllalo prima di condividerlo"
+          "Scarica il PDF oscurato e controllalo prima di condividerlo",
+          "Verifica il risultato con la prova del copia-incolla: prova a selezionare il testo da un'area oscurata — non dovrebbe tornare nulla"
         ],
         "benefits": [
           "Privato: il file viene elaborato nel browser e non viene mai caricato",
           "Gratis, senza account, senza filigrana e senza limiti giornalieri",
-          "Vero oscuramento: il contenuto nascosto non può essere copiato e recuperato"
+          "Vero oscuramento: il contenuto nascosto non può essere copiato e recuperato",
+          "Funziona su qualsiasi pagina, comprese le pagine di immagini scansionate — contrassegna ciò che ti serve e sparisce"
         ]
       }
     },

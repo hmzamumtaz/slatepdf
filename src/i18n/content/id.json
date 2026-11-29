@@ -777,7 +777,7 @@
       "name": "TIFF ke PDF",
       "description": "Ubah gambar TIFF menjadi dokumen PDF",
       "seoTitle": "TIFF ke PDF — Ubah Gambar TIFF ke PDF Online Gratis",
-      "metaDescription": "Ubah gambar TIFF dan TIF menjadi dokumen PDF. Mendukung TIFF multi-halaman. Gratis, diproses di browser tanpa perlu mengunggah file.",
+      "metaDescription": "Ubah gambar TIFF dan TIF dari scanner dan mesin faks menjadi dokumen PDF. TIFF multi-halaman menjadi PDF multi-halaman. Gratis, tanpa unggah.",
       "faqs": [
         {
           "q": "Apakah alat ini mendukung file TIFF multi-halaman?",
@@ -790,14 +790,23 @@
         {
           "q": "Bisakah saya mengonversi banyak file TIFF sekaligus?",
           "a": "Ya. Pilih beberapa file TIFF dan masing-masing menjadi PDF tersendiri berisi semua halamannya. Unduh satu per satu atau sebagai ZIP, lalu gunakan Gabungkan PDF jika Anda ingin satu file saja."
+        },
+        {
+          "q": "Bisakah saya mengubah file TIF menjadi PDF?",
+          "a": "Ya. TIF dan TIFF adalah format yang sama dengan ekstensi berbeda — alat ini membaca keduanya, termasuk file multi-halaman."
+        },
+        {
+          "q": "Apakah TIFF hasil pindaian saya tetap bisa dicari setelah dikonversi?",
+          "a": "Tidak — TIFF adalah gambar dari teks, begitu pula PDF yang dibuat darinya. Jalankan PDF hasil konversi melalui OCR PDF untuk menambahkan lapisan teks yang bisa dicari."
         }
       ],
       "howTo": {
         "title": "Cara mengubah TIFF ke PDF",
-        "intro": "TIFF ke PDF mengubah gambar TIFF, yang umum dihasilkan oleh scanner dan perangkat lunak faks, menjadi PDF, satu PDF per file.",
+        "intro": "TIFF ke PDF mengubah gambar TIFF dan TIF — format yang dihasilkan scanner dan mesin faks — menjadi PDF, satu PDF per file. TIFF multi-halaman menjadi PDF multi-halaman dengan setiap halaman berurutan, disimpan tanpa kehilangan kualitas; TIFF satu halaman menjadi PDF satu halaman.",
         "steps": [
           "Pilih satu file TIFF atau lebih",
           "Klik Ubah ke PDF",
+          "Untuk TIFF multi-halaman, setiap halaman menjadi satu halaman dalam PDF — tidak ada yang diratakan atau hilang",
           "Unduh setiap PDF, atau gunakan Unduh Semua untuk mendapatkan ZIP"
         ],
         "benefits": [
@@ -812,7 +821,7 @@
       "name": "SVG ke PDF",
       "description": "Ubah gambar vektor SVG menjadi PDF",
       "seoTitle": "SVG ke PDF — Ubah Gambar Vektor SVG ke PDF Gratis",
-      "metaDescription": "Ubah SVG ke PDF di browser. Gratis, tanpa unggah, tanpa daftar — file SVG tidak keluar dari perangkat. Hasil tajam beresolusi tinggi, satu atau banyak file.",
+      "metaDescription": "Ubah gambar vektor SVG menjadi PDF di browser — logo, ikon, dan diagram tetap tajam di ukuran apa pun. Gratis, tanpa unggah, tanpa daftar.",
       "faqs": [
         {
           "q": "Apakah mengubah SVG ke PDF mempertahankan kualitas vektor?",
@@ -825,11 +834,15 @@
         {
           "q": "Apakah alat ini gratis?",
           "a": "Ya. Konversi SVG ke PDF sepenuhnya gratis, tanpa batas harian, tanpa watermark, dan tanpa perlu daftar."
+        },
+        {
+          "q": "Bisakah saya mengubah logo SVG menjadi PDF?",
+          "a": "Ya — itu penggunaan yang paling umum. Logo dirender hingga tiga kali ukurannya sendiri menjadi gambar tajam beresolusi tinggi pada halaman seukuran aslinya, sehingga tercetak dengan bersih."
         }
       ],
       "howTo": {
         "title": "Cara mengubah SVG ke PDF",
-        "intro": "SVG ke PDF mengubah grafik SVG menjadi PDF, satu PDF per file — praktis untuk mengirim logo dan diagram kepada orang yang tidak bisa membuka SVG.",
+        "intro": "SVG ke PDF mengubah grafik SVG — logo, ikon, diagram, dan ilustrasi — menjadi PDF, satu PDF per file. Setiap grafik dirender hingga tiga kali ukurannya sendiri, sehingga tetap tajam di layar dan saat dicetak; praktis untuk mengirim logo kepada orang yang tidak bisa membuka SVG.",
         "steps": [
           "Pilih satu file SVG atau lebih",
           "Klik Ubah ke PDF",
@@ -1345,7 +1358,7 @@
       "name": "Sensor PDF",
       "description": "Hitamkan teks, gambar, atau halaman secara permanen",
       "seoTitle": "Sensor PDF Gratis — Hitamkan Teks, Tanpa Unggah",
-      "metaDescription": "Sensor PDF gratis di browser: gambar kotak di atas nama, nomor, atau tanda tangan dan semuanya terhapus permanen. Tanpa unggah, tanpa akun, tanpa tanda air.",
+      "metaDescription": "Sensor PDF gratis di browser: hitamkan atau sensor nama, nomor, dan tanda tangan agar terhapus permanen. Tanpa unggah, tanpa akun, tanpa tanda air.",
       "faqs": [
         {
           "q": "Apakah penyensoran bersifat permanen?",
@@ -1366,21 +1379,27 @@
         {
           "q": "Bisakah saya menghitamkan satu halaman penuh?",
           "a": "Ya. Beralihlah ke \"Seluruh halaman\" dan klik setiap halaman yang harus dihilangkan. Halaman tersebut tetap ada di dokumen sebagai halaman hitam pekat, sehingga jumlah dan penomoran halaman tidak berubah."
+        },
+        {
+          "q": "Apa yang harus saya sensor sebelum membagikan PDF?",
+          "a": "Nama, alamat, nomor telepon, nomor akun dan ID, tanda tangan, dan apa pun yang mengidentifikasi seseorang — di setiap halaman, termasuk header, footer, dan halaman gambar hasil pindaian. Periksa seluruh dokumen sebelum mengunduh, karena penyensoran bersifat permanen."
         }
       ],
       "howTo": {
         "title": "Cara menyensor PDF",
-        "intro": "Sensor PDF menghitamkan secara permanen apa pun yang Anda tandai. Setiap halaman yang ditandai dibangun ulang sebagai gambar, sehingga teks yang disembunyikan benar-benar hilang dari file — bukan sekadar ditutupi kotak.",
+        "intro": "Sensor PDF menghitamkan secara permanen apa pun yang Anda tandai. Setiap halaman yang ditandai dibangun ulang sebagai gambar, sehingga teks yang disembunyikan benar-benar hilang dari file — bukan sekadar ditutupi kotak. Gunakan untuk menghitamkan teks dalam kontrak, menyensor detail pribadi di KTP atau rekening koran, atau menghapus tanda tangan dari file yang dibagikan — konten yang ditandai hilang dari file yang diunduh, bukan tersembunyi di bawah kotak hitam.",
         "steps": [
           "Pilih PDF Anda",
           "Gambar kotak di atas teks atau gambar yang ingin disembunyikan, atau pilih seluruh halaman",
           "Klik Sensor",
-          "Unduh PDF yang sudah disensor dan periksa sebelum dibagikan"
+          "Unduh PDF yang sudah disensor dan periksa sebelum dibagikan",
+          "Periksa hasilnya dengan tes salin-tempel: coba pilih teks dari area yang dihitamkan — seharusnya tidak ada yang muncul"
         ],
         "benefits": [
           "Privat — file diproses di browser Anda dan tidak pernah diunggah",
           "Gratis, tanpa akun, tanpa tanda air, dan tanpa batas harian",
-          "Penyensoran sungguhan: konten yang disembunyikan tidak bisa disalin kembali"
+          "Penyensoran sungguhan: konten yang disembunyikan tidak bisa disalin kembali",
+          "Berfungsi di halaman mana pun, termasuk halaman gambar hasil pindaian — tandai yang Anda perlukan, dan itu hilang"
         ]
       }
     },

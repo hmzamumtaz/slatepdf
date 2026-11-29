@@ -777,7 +777,7 @@
       "name": "TIFF para PDF",
       "description": "Converta imagens TIFF em documentos PDF",
       "seoTitle": "TIFF para PDF — Converter imagens TIFF em PDF grátis",
-      "metaDescription": "Converta imagens TIFF e TIF em documentos PDF. Aceita TIFF de várias páginas. Grátis, processado no navegador, sem enviar nenhum arquivo.",
+      "metaDescription": "Converta imagens TIFF e TIF de scanners e aparelhos de fax em documentos PDF. TIFFs de várias páginas viram PDFs de várias páginas. Grátis, sem upload.",
       "faqs": [
         {
           "q": "Funciona com arquivos TIFF de várias páginas?",
@@ -790,14 +790,23 @@
         {
           "q": "Posso converter vários arquivos TIFF de uma vez?",
           "a": "Sim. Selecione vários arquivos TIFF e cada um vira um PDF próprio com todas as suas páginas. Baixe um a um ou num ZIP e use Juntar PDF se quiser um único arquivo."
+        },
+        {
+          "q": "Posso converter um arquivo TIF para PDF?",
+          "a": "Sim. TIF e TIFF são o mesmo formato com extensões diferentes — a ferramenta lê os dois, incluindo arquivos de várias páginas."
+        },
+        {
+          "q": "Meu TIFF digitalizado continuará pesquisável depois da conversão?",
+          "a": "Não — um TIFF é uma imagem de texto, e o PDF feito a partir dele também é. Passe o PDF convertido pelo OCR PDF para adicionar uma camada de texto pesquisável."
         }
       ],
       "howTo": {
         "title": "Como converter TIFF para PDF",
-        "intro": "TIFF para PDF converte imagens TIFF, comuns em scanners e programas de fax, em PDFs, um PDF por arquivo.",
+        "intro": "TIFF para PDF converte imagens TIFF e TIF — o formato que scanners e aparelhos de fax produzem — em PDFs, um PDF por arquivo. Um TIFF de várias páginas vira um PDF de várias páginas com todas as páginas em ordem, salvo sem perdas; um TIFF de uma página vira um PDF de uma página.",
         "steps": [
           "Selecione um ou mais arquivos TIFF",
           "Clique em Converter para PDF",
+          "Em um TIFF de várias páginas, cada página vira uma página do PDF — nada é achatado nem perdido",
           "Baixe cada PDF ou use Baixar tudo para receber um ZIP"
         ],
         "benefits": [
@@ -812,7 +821,7 @@
       "name": "SVG para PDF",
       "description": "Converta imagens vetoriais SVG em PDF",
       "seoTitle": "SVG para PDF — Converter imagens SVG em PDF grátis",
-      "metaDescription": "Converta arquivos SVG em PDF no navegador. Grátis, sem upload e sem cadastro — seus SVGs nunca saem do dispositivo. Resultado nítido em alta resolução.",
+      "metaDescription": "Converta imagens vetoriais SVG em PDF no navegador — logotipos, ícones e diagramas ficam nítidos em qualquer tamanho. Grátis, sem upload, sem cadastro.",
       "faqs": [
         {
           "q": "Converter SVG para PDF mantém a qualidade vetorial?",
@@ -825,11 +834,15 @@
         {
           "q": "É grátis?",
           "a": "Sim. A conversão de SVG para PDF é totalmente grátis, sem limite diário, sem marca d'água e sem cadastro."
+        },
+        {
+          "q": "Posso converter um logotipo SVG para PDF?",
+          "a": "Sim — esse é o uso mais comum. O logotipo é renderizado em até três vezes o próprio tamanho, como uma imagem nítida de alta resolução em uma página do tamanho do original, para imprimir com qualidade."
         }
       ],
       "howTo": {
         "title": "Como converter SVG para PDF",
-        "intro": "SVG para PDF transforma gráficos SVG em PDFs, um PDF por arquivo — prático para enviar logotipos e diagramas a quem não consegue abrir SVG.",
+        "intro": "SVG para PDF transforma gráficos SVG — logotipos, ícones, diagramas e ilustrações — em PDFs, um PDF por arquivo. Cada gráfico é renderizado em até três vezes o próprio tamanho, então fica nítido na tela e na impressão; prático para enviar um logotipo a alguém que não consegue abrir SVG.",
         "steps": [
           "Selecione um ou mais arquivos SVG",
           "Clique em Converter para PDF",
@@ -1345,7 +1358,7 @@
       "name": "Tarjar PDF",
       "description": "Oculte texto, imagens ou páginas de forma permanente",
       "seoTitle": "Tarjar PDF grátis — Ocultar texto com tarja, sem upload",
-      "metaDescription": "Tarje um PDF grátis no navegador: desenhe caixas sobre nomes, números ou assinaturas e eles são removidos de vez. Sem upload, sem conta, sem marca d'água.",
+      "metaDescription": "Tarje um PDF grátis no navegador: cubra de preto ou censure nomes, números e assinaturas para removê-los permanentemente. Sem upload, sem conta, sem marca d'água.",
       "faqs": [
         {
           "q": "A tarja é permanente?",
@@ -1366,21 +1379,27 @@
         {
           "q": "Posso tarjar uma página inteira?",
           "a": "Sim. Mude para \"Páginas inteiras\" e clique em cada página que precisa sumir. Ela continua no documento como uma página toda preta, então a quantidade e a numeração das páginas não mudam."
+        },
+        {
+          "q": "O que devo tarjar antes de compartilhar um PDF?",
+          "a": "Nomes, endereços, números de telefone, números de conta e de identidade, assinaturas e qualquer coisa que identifique uma pessoa — em todas as páginas, incluindo cabeçalhos, rodapés e páginas de imagens digitalizadas. Confira o documento inteiro antes de baixar, porque a tarja é permanente."
         }
       ],
       "howTo": {
         "title": "Como tarjar um PDF",
-        "intro": "Tarjar PDF cobre de preto, de forma permanente, o que você marcar. Cada página marcada é reconstruída como imagem, então o texto oculto some do arquivo — não fica só coberto por uma caixa.",
+        "intro": "Tarjar PDF cobre de preto, de forma permanente, o que você marcar. Cada página marcada é reconstruída como imagem, então o texto oculto some do arquivo — não fica só coberto por uma caixa. Use para tarjar texto em um contrato, censurar dados pessoais em um documento de identidade ou extrato bancário, ou remover uma assinatura de um arquivo compartilhado — o conteúdo marcado some do arquivo baixado, não fica escondido sob uma caixa preta.",
         "steps": [
           "Escolha seu PDF",
           "Desenhe caixas sobre o texto ou as imagens que quer ocultar, ou selecione páginas inteiras",
           "Clique em Tarjar",
-          "Baixe o PDF tarjado e confira antes de compartilhar"
+          "Baixe o PDF tarjado e confira antes de compartilhar",
+          "Confira o resultado com o teste de copiar e colar: tente selecionar texto de uma área tarjada — nada deve aparecer"
         ],
         "benefits": [
           "Privado — o arquivo é processado no seu navegador e nunca é enviado",
           "Grátis, sem conta, sem marca d'água e sem limite diário",
-          "Tarja de verdade: o conteúdo oculto não pode ser copiado de volta"
+          "Tarja de verdade: o conteúdo oculto não pode ser copiado de volta",
+          "Funciona em qualquer página, incluindo páginas de imagens digitalizadas — marque o que precisa e pronto, some"
         ]
       }
     },

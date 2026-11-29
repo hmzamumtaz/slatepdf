@@ -777,7 +777,7 @@
       "name": "TIFF do PDF",
       "description": "Převeďte obrázky TIFF na dokumenty PDF",
       "seoTitle": "TIFF do PDF – převod obrázků TIFF do PDF zdarma online",
-      "metaDescription": "Převeďte obrázky TIFF a TIF na dokumenty PDF. Podporuje vícestránkové TIFF. Zpracování zdarma v prohlížeči, bez nahrávání souborů.",
+      "metaDescription": "Převeďte obrázky TIFF a TIF ze skenerů a faxů na dokumenty PDF. Z vícestránkových TIFF vzniknou vícestránková PDF. Zdarma, bez nahrávání.",
       "faqs": [
         {
           "q": "Podporuje nástroj vícestránkové soubory TIFF?",
@@ -790,14 +790,23 @@
         {
           "q": "Mohu převést více souborů TIFF najednou?",
           "a": "Ano. Vyberte několik souborů TIFF a z každého vznikne samostatné PDF se všemi jeho stránkami. Stáhněte je jednotlivě nebo jako ZIP a pak použijte Spojit PDF, pokud chcete jediný soubor."
+        },
+        {
+          "q": "Mohu převést soubor TIF do PDF?",
+          "a": "Ano. TIF a TIFF jsou stejný formát s různými příponami — nástroj čte oba, včetně vícestránkových souborů."
+        },
+        {
+          "q": "Zůstane můj naskenovaný TIFF po převodu prohledávatelný?",
+          "a": "Ne — TIFF je obrázek textu a PDF z něj vytvořené je také. Převedené PDF spusťte přes OCR PDF, aby se přidala prohledávatelná textová vrstva."
         }
       ],
       "howTo": {
         "title": "Jak převést TIFF do PDF",
-        "intro": "TIFF do PDF převádí obrázky TIFF, běžné u skenerů a faxového softwaru, na PDF, jedno PDF na každý soubor.",
+        "intro": "TIFF do PDF převádí obrázky TIFF a TIF — formát, který vytvářejí skenery a faxy — na PDF, jedno PDF na každý soubor. Z vícestránkového TIFF vznikne vícestránkové PDF se všemi stránkami v pořadí, uložené bezeztrátově; z jednostránkového TIFF vznikne jednostránkové PDF.",
         "steps": [
           "Vyberte jeden nebo více souborů TIFF",
           "Klikněte na Převést do PDF",
+          "U vícestránkového TIFF se každá stránka stane stránkou v PDF — nic se nesloučí ani neztratí",
           "Stáhněte jednotlivá PDF, nebo použijte Stáhnout vše a získejte ZIP"
         ],
         "benefits": [
@@ -812,7 +821,7 @@
       "name": "SVG do PDF",
       "description": "Převeďte vektorové obrázky SVG do PDF",
       "seoTitle": "SVG do PDF – převod vektorových obrázků SVG zdarma",
-      "metaDescription": "Převeďte soubory SVG do PDF v prohlížeči. Zdarma, bez nahrávání a registrace – SVG neopustí vaše zařízení. Ostrý výstup ve vysokém rozlišení.",
+      "metaDescription": "Převeďte vektorové obrázky SVG do PDF v prohlížeči — loga, ikony a diagramy zůstanou ostré v jakékoli velikosti. Zdarma, bez nahrávání, bez registrace.",
       "faqs": [
         {
           "q": "Zachová převod SVG do PDF vektorovou kvalitu?",
@@ -825,11 +834,15 @@
         {
           "q": "Je používání zdarma?",
           "a": "Ano. Převod SVG do PDF je zcela zdarma, bez denního limitu, bez vodoznaku a bez registrace."
+        },
+        {
+          "q": "Mohu převést logo SVG do PDF?",
+          "a": "Ano — to je nejčastější použití. Logo se vykreslí až na trojnásobek své velikosti do ostrého obrázku ve vysokém rozlišení na stránce o velikosti originálu, takže se vytiskne čistě."
         }
       ],
       "howTo": {
         "title": "Jak převést SVG do PDF",
-        "intro": "SVG do PDF převádí grafiku SVG na PDF, jedno PDF na každý soubor – praktické pro posílání log a diagramů lidem, kteří SVG neotevřou.",
+        "intro": "SVG do PDF převádí grafiku SVG — loga, ikony, diagramy a ilustrace — na PDF, jedno PDF na každý soubor. Každá grafika se vykreslí až na trojnásobek své velikosti, takže zůstane ostrá na obrazovce i v tisku; hodí se pro poslání loga někomu, kdo neumí otevřít SVG.",
         "steps": [
           "Vyberte jeden nebo více souborů SVG",
           "Klikněte na Převést do PDF",
@@ -1345,7 +1358,7 @@
       "name": "Začernit PDF",
       "description": "Trvale začerněte text, obrázky nebo stránky",
       "seoTitle": "Začernit PDF zdarma – anonymizace textu bez nahrávání",
-      "metaDescription": "Začerněte PDF zdarma v prohlížeči: označte jména, čísla nebo podpisy a ty se trvale odstraní. Bez nahrávání, bez účtu a bez vodoznaku.",
+      "metaDescription": "Začerněte PDF zdarma v prohlížeči: začerněte nebo cenzurujte jména, čísla a podpisy, aby byly trvale odstraněny. Bez nahrávání, bez účtu, bez vodoznaku.",
       "faqs": [
         {
           "q": "Je začernění trvalé?",
@@ -1366,21 +1379,27 @@
         {
           "q": "Mohu začernit celou stránku?",
           "a": "Ano. Přepněte na „Celé stránky“ a klikněte na každou stránku, která musí zmizet. V dokumentu zůstane jako plně černá stránka, takže se počet stránek ani číslování nezmění."
+        },
+        {
+          "q": "Co bych měl začernit před sdílením PDF?",
+          "a": "Jména, adresy, telefonní čísla, čísla účtů a dokladů, podpisy a cokoli, co identifikuje osobu — na každé stránce, včetně záhlaví, zápatí a naskenovaných stránek s obrázky. Před stažením zkontrolujte celý dokument, protože začernění je trvalé."
         }
       ],
       "howTo": {
         "title": "Jak začernit text v PDF",
-        "intro": "Začernit PDF trvale začerní, co označíte. Každá označená stránka se znovu sestaví jako obrázek, takže skrytý text ze souboru zmizí – není jen zakrytý obdélníkem.",
+        "intro": "Začernit PDF trvale začerní, co označíte. Každá označená stránka se znovu sestaví jako obrázek, takže skrytý text je ze souboru pryč — není jen zakrytý rámečkem. Použijte ho k začernění textu ve smlouvě, k cenzuře osobních údajů na dokladu totožnosti nebo bankovním výpisu nebo k odstranění podpisu ze sdíleného souboru — označený obsah je ze staženého souboru pryč, ne schovaný pod černým rámečkem.",
         "steps": [
           "Vyberte své PDF",
           "Nakreslete obdélníky přes text nebo obrázky, které chcete skrýt, nebo vyberte celé stránky",
           "Klikněte na Začernit",
-          "Stáhněte začerněné PDF a před sdílením ho zkontrolujte"
+          "Stáhněte začerněné PDF a před sdílením ho zkontrolujte",
+          "Výsledek zkontrolujte testem kopírování: zkuste vybrat text ze začerněné oblasti — nemělo by se vrátit nic"
         ],
         "benefits": [
           "Soukromé – soubor se zpracuje ve vašem prohlížeči a nikdy se nenahrává",
           "Zdarma, bez účtu, bez vodoznaku a bez denního limitu",
-          "Skutečné začernění: skrytý obsah nelze zpětně zkopírovat"
+          "Skutečné začernění: skrytý obsah nelze zpětně zkopírovat",
+          "Funguje na každé stránce, včetně naskenovaných stránek s obrázky — označte, co potřebujete, a je to pryč"
         ]
       }
     },

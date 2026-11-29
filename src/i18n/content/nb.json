@@ -777,7 +777,7 @@
       "name": "TIFF til PDF",
       "description": "Konverter TIFF-bilder til PDF-dokumenter",
       "seoTitle": "TIFF til PDF – konverter TIFF-bilder til PDF gratis",
-      "metaDescription": "Konverter TIFF- og TIF-bilder til PDF-dokumenter. Støtter TIFF-filer med flere sider. Gratis behandling i nettleseren, uten opplasting av filer.",
+      "metaDescription": "Konverter TIFF- og TIF-bilder fra skannere og faksmaskiner til PDF-dokumenter. TIFF-filer med flere sider blir til PDF-er med flere sider. Gratis, uten opplasting.",
       "faqs": [
         {
           "q": "Støttes TIFF-filer med flere sider?",
@@ -790,14 +790,23 @@
         {
           "q": "Kan jeg konvertere flere TIFF-filer samtidig?",
           "a": "Ja. Velg flere TIFF-filer, så blir hver av dem sin egen PDF med alle sine sider. Last dem ned én og én eller som ZIP, og bruk deretter Slå sammen PDF hvis du vil ha én fil."
+        },
+        {
+          "q": "Kan jeg konvertere en TIF-fil til PDF?",
+          "a": "Ja. TIF og TIFF er samme format med forskjellige filendelser – verktøyet leser begge, også filer med flere sider."
+        },
+        {
+          "q": "Blir den skannede TIFF-en min søkbar etter konvertering?",
+          "a": "Nei – en TIFF er et bilde av tekst, og det samme er PDF-en som lages av den. Kjør den konverterte PDF-en gjennom OCR PDF for å legge til et søkbart tekstlag."
         }
       ],
       "howTo": {
         "title": "Slik konverterer du TIFF til PDF",
-        "intro": "TIFF til PDF konverterer TIFF-bilder, som ofte kommer fra skannere og faksprogrammer, til PDF-er, én PDF per fil.",
+        "intro": "TIFF til PDF konverterer TIFF- og TIF-bilder – formatet som skannere og faksmaskiner lager – til PDF-er, én PDF per fil. En TIFF med flere sider blir til en PDF med flere sider, med alle sidene i rekkefølge og lagret uten tap; en TIFF med én side blir til en PDF med én side.",
         "steps": [
           "Velg én eller flere TIFF-filer",
           "Klikk Konverter til PDF",
+          "For en TIFF med flere sider blir hver side en side i PDF-en – ingenting flates ut eller går tapt",
           "Last ned hver PDF, eller bruk Last ned alle for å få en ZIP-fil"
         ],
         "benefits": [
@@ -812,7 +821,7 @@
       "name": "SVG til PDF",
       "description": "Konverter SVG-vektorbilder til PDF",
       "seoTitle": "SVG til PDF – konverter SVG-vektorbilder til PDF gratis",
-      "metaDescription": "Konverter SVG-filer til PDF i nettleseren. Gratis, uten opplasting eller registrering – SVG-filene forlater aldri enheten. Skarpt resultat.",
+      "metaDescription": "Konverter SVG-vektorbilder til PDF i nettleseren – logoer, ikoner og diagrammer forblir skarpe i alle størrelser. Gratis, uten opplasting, uten registrering.",
       "faqs": [
         {
           "q": "Bevares vektorkvaliteten når jeg konverterer SVG til PDF?",
@@ -825,11 +834,15 @@
         {
           "q": "Er dette gratis å bruke?",
           "a": "Ja. Konvertering fra SVG til PDF er helt gratis, uten daglig grense, uten vannmerke og uten registrering."
+        },
+        {
+          "q": "Kan jeg konvertere en SVG-logo til PDF?",
+          "a": "Ja – det er den vanligste bruken. Logoen gjengis med opptil tre ganger sin egen størrelse som et skarpt bilde med høy oppløsning på en side i originalens størrelse, så den skrives ut rent."
         }
       ],
       "howTo": {
         "title": "Slik konverterer du SVG til PDF",
-        "intro": "SVG til PDF gjør SVG-grafikk om til PDF-er, én PDF per fil – praktisk når du skal sende logoer og diagrammer til noen som ikke kan åpne SVG.",
+        "intro": "SVG til PDF gjør SVG-grafikk – logoer, ikoner, diagrammer og illustrasjoner – om til PDF-er, én PDF per fil. Hver grafikk gjengis med opptil tre ganger sin egen størrelse, så den forblir skarp på skjerm og på papir; praktisk når du skal sende en logo til noen som ikke kan åpne SVG.",
         "steps": [
           "Velg én eller flere SVG-filer",
           "Klikk Konverter til PDF",
@@ -1345,7 +1358,7 @@
       "name": "Sladd PDF",
       "description": "Sladd tekst, bilder eller sider permanent",
       "seoTitle": "Sladd PDF gratis – sverte ut tekst uten opplasting",
-      "metaDescription": "Sladd en PDF gratis i nettleseren: tegn bokser over navn, tall eller signaturer, så fjernes de permanent. Uten opplasting, konto eller vannmerke.",
+      "metaDescription": "Sladd en PDF gratis i nettleseren: svert ut eller sladd navn, numre og signaturer, så fjernes de permanent. Uten opplasting, uten konto, uten vannmerke.",
       "faqs": [
         {
           "q": "Er sladdingen permanent?",
@@ -1366,21 +1379,27 @@
         {
           "q": "Kan jeg sverte ut en hel side?",
           "a": "Ja. Bytt til «Hele sider» og klikk på hver side som skal bort. Den blir værende i dokumentet som en helt svart side, så sideantall og nummerering endres ikke."
+        },
+        {
+          "q": "Hva bør jeg sladde før jeg deler en PDF?",
+          "a": "Navn, adresser, telefonnumre, konto- og ID-numre, signaturer og alt annet som identifiserer en person – på hver side, inkludert topptekster, bunntekster og skannede bildesider. Sjekk hele dokumentet før du laster det ned, for sladding er permanent."
         }
       ],
       "howTo": {
         "title": "Slik sladder du en PDF",
-        "intro": "Sladd PDF sverter permanent ut det du markerer. Hver markert side bygges opp på nytt som et bilde, så den skjulte teksten er borte fra filen – ikke bare dekket av en boks.",
+        "intro": "Sladd PDF sverter permanent ut det du markerer. Hver markert side bygges opp på nytt som et bilde, så den skjulte teksten er borte fra filen – ikke bare dekket av en boks. Bruk det til å sverte tekst i en kontrakt, sladde personopplysninger på en ID eller en bankutskrift, eller fjerne en signatur fra en delt fil – det markerte innholdet er borte fra den nedlastede filen, ikke gjemt under en svart boks.",
         "steps": [
           "Velg PDF-en din",
           "Tegn bokser over teksten eller bildene som skal skjules, eller velg hele sider",
           "Klikk Sladd",
-          "Last ned den sladdede PDF-en og sjekk den før du deler den"
+          "Last ned den sladdede PDF-en og sjekk den før du deler den",
+          "Sjekk resultatet med kopier-lim-inn-testen: prøv å markere tekst fra et svertet område – ingenting skal komme tilbake"
         ],
         "benefits": [
           "Privat – filen behandles i nettleseren og lastes aldri opp",
           "Gratis, uten konto, uten vannmerke og uten daglig grense",
-          "Ekte sladding: det skjulte innholdet kan ikke kopieres ut igjen"
+          "Ekte sladding: det skjulte innholdet kan ikke kopieres ut igjen",
+          "Fungerer på alle sider, også skannede bildesider – marker det du trenger, så er det borte"
         ]
       }
     },

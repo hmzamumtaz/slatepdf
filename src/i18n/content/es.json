@@ -777,7 +777,7 @@
       "name": "TIFF a PDF",
       "description": "Convierte imágenes TIFF en documentos PDF",
       "seoTitle": "TIFF a PDF: convierte imágenes TIFF a PDF gratis",
-      "metaDescription": "Convierte imágenes TIFF y TIF en documentos PDF. Admite TIFF de varias páginas. Gratis, se procesa en tu navegador y no hace falta subir archivos.",
+      "metaDescription": "Convierte imágenes TIFF y TIF de escáneres y faxes en documentos PDF. Los TIFF de varias páginas se convierten en PDF de varias páginas. Gratis, sin subir nada.",
       "faqs": [
         {
           "q": "¿Admite archivos TIFF de varias páginas?",
@@ -790,14 +790,23 @@
         {
           "q": "¿Puedo convertir varios archivos TIFF a la vez?",
           "a": "Sí. Selecciona varios archivos TIFF y cada uno se convierte en su propio PDF con todas sus páginas. Descárgalos uno a uno o en un ZIP, y usa Unir PDF si quieres un solo archivo."
+        },
+        {
+          "q": "¿Puedo convertir un archivo TIF a PDF?",
+          "a": "Sí. TIF y TIFF son el mismo formato con extensiones distintas — la herramienta lee ambos, incluidos los archivos de varias páginas."
+        },
+        {
+          "q": "¿Mi TIFF escaneado seguirá siendo buscable tras la conversión?",
+          "a": "No — un TIFF es una imagen de texto, y el PDF que se crea a partir de él también lo es. Pasa el PDF convertido por OCR PDF para añadir una capa de texto buscable."
         }
       ],
       "howTo": {
         "title": "Cómo convertir TIFF a PDF",
-        "intro": "TIFF a PDF convierte en PDF las imágenes TIFF, habituales en escáneres y programas de fax, con un PDF por archivo.",
+        "intro": "TIFF a PDF convierte imágenes TIFF y TIF — el formato que producen los escáneres y los faxes — en PDF, un PDF por archivo. Un TIFF de varias páginas se convierte en un PDF de varias páginas con todas las páginas en orden, guardado sin pérdidas; un TIFF de una página se convierte en un PDF de una página.",
         "steps": [
           "Selecciona uno o varios archivos TIFF",
           "Haz clic en Convertir a PDF",
+          "En un TIFF de varias páginas, cada página se convierte en una página del PDF — nada se aplana ni se pierde",
           "Descarga cada PDF, o usa Descargar todo para obtener un ZIP"
         ],
         "benefits": [
@@ -812,7 +821,7 @@
       "name": "SVG a PDF",
       "description": "Convierte imágenes vectoriales SVG en PDF",
       "seoTitle": "SVG a PDF: convierte imágenes vectoriales SVG gratis",
-      "metaDescription": "Convierte SVG a PDF en tu navegador. Gratis, sin subir nada y sin registro: tus SVG nunca salen de tu dispositivo. Alta resolución, uno o varios archivos.",
+      "metaDescription": "Convierte imágenes vectoriales SVG a PDF en tu navegador — los logotipos, iconos y diagramas se mantienen nítidos a cualquier tamaño. Gratis, sin subir nada y sin registro.",
       "faqs": [
         {
           "q": "¿Convertir SVG a PDF conserva la calidad vectorial?",
@@ -825,11 +834,15 @@
         {
           "q": "¿Es gratis?",
           "a": "Sí. La conversión de SVG a PDF es totalmente gratuita, sin límite diario, sin marcas de agua y sin registro."
+        },
+        {
+          "q": "¿Puedo convertir un logotipo SVG a PDF?",
+          "a": "Sí — es el uso más común. El logotipo se renderiza hasta tres veces su propio tamaño en una imagen nítida de alta resolución, en una página del tamaño del original, para que se imprima limpio."
         }
       ],
       "howTo": {
         "title": "Cómo convertir SVG a PDF",
-        "intro": "SVG a PDF convierte gráficos SVG en PDF, un PDF por archivo; es práctico para enviar logotipos y diagramas a personas que no pueden abrir SVG.",
+        "intro": "SVG a PDF convierte gráficos SVG — logotipos, iconos, diagramas e ilustraciones — en PDF, un PDF por archivo. Cada gráfico se renderiza hasta tres veces su propio tamaño, así que se mantiene nítido en pantalla y al imprimir; práctico para enviar un logotipo a alguien que no puede abrir SVG.",
         "steps": [
           "Selecciona uno o varios archivos SVG",
           "Haz clic en Convertir a PDF",
@@ -1345,7 +1358,7 @@
       "name": "Censurar PDF",
       "description": "Tacha texto, imágenes o páginas de forma permanente",
       "seoTitle": "Censurar PDF gratis: tacha texto sin subir archivos",
-      "metaDescription": "Censura un PDF gratis en tu navegador: tapa con recuadros nombres, números o firmas y se borran para siempre. Sin subidas, sin cuenta y sin marca de agua.",
+      "metaDescription": "Censura un PDF gratis en tu navegador: tapa o censura nombres, números y firmas para borrarlos para siempre. Sin subidas, sin cuenta y sin marca de agua.",
       "faqs": [
         {
           "q": "¿La censura es permanente?",
@@ -1366,21 +1379,27 @@
         {
           "q": "¿Puedo tachar una página entera?",
           "a": "Sí. Cambia a \"Páginas completas\" y haz clic en cada página que deba desaparecer. Se queda en el documento como una página completamente negra, así que el número de páginas y la numeración no cambian."
+        },
+        {
+          "q": "¿Qué debo censurar antes de compartir un PDF?",
+          "a": "Nombres, direcciones, números de teléfono, números de cuenta y de identificación, firmas y cualquier cosa que identifique a una persona — en todas las páginas, incluidos encabezados, pies de página y páginas de imágenes escaneadas. Revisa todo el documento antes de descargarlo, porque la censura es permanente."
         }
       ],
       "howTo": {
         "title": "Cómo censurar un PDF",
-        "intro": "Censurar PDF tacha de forma permanente lo que marcas. Cada página marcada se reconstruye como imagen, así que el texto oculto desaparece del archivo, no solo queda tapado por un recuadro.",
+        "intro": "Censurar PDF tacha de forma permanente lo que marcas. Cada página marcada se reconstruye como imagen, así que el texto oculto desaparece del archivo, no solo queda tapado por un recuadro. Úsalo para tachar texto en un contrato, censurar datos personales en un documento de identidad o un extracto bancario, o quitar una firma de un archivo compartido — el contenido marcado desaparece del archivo descargado, no queda escondido bajo un recuadro negro.",
         "steps": [
           "Elige tu PDF",
           "Dibuja recuadros sobre el texto o las imágenes que quieres ocultar, o selecciona páginas completas",
           "Haz clic en Censurar",
-          "Descarga el PDF censurado y revísalo antes de compartirlo"
+          "Descarga el PDF censurado y revísalo antes de compartirlo",
+          "Comprueba el resultado con la prueba de copiar y pegar: intenta seleccionar texto de una zona tachada — no debería salir nada"
         ],
         "benefits": [
           "Privado: el archivo se procesa en tu navegador y nunca se sube",
           "Gratis, sin cuenta, sin marca de agua y sin límite diario",
-          "Censura real: el contenido oculto no se puede volver a copiar"
+          "Censura real: el contenido oculto no se puede volver a copiar",
+          "Funciona en cualquier página, incluidas las páginas de imágenes escaneadas — marca lo que necesites y desaparece"
         ]
       }
     },
