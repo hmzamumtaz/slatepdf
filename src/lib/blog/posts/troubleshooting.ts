@@ -155,7 +155,7 @@ export const troubleshootingPosts: BlogPost[] = [
     updated: '2026-10-13',
     tool: 'pdf-to-jpg',
     blocks: [
-      { type: 'p', text: 'The first thing to establish is whether the blur is in the file or in how you are looking at it. That takes one test, and it decides whether the fix takes seconds or is impossible.' },
+      { type: 'p', text: 'The first thing to establish is whether the blur is in the file or in how you are looking at it. That takes one test, and it decides whether the fix takes seconds or is impossible. If the problem is not softness but pictures missing entirely, [why PDF images are not showing](/blog/why-are-my-pdf-images-not-showing) covers that separately.' },
       { type: 'h2', text: 'Why is my PDF blurry?' },
       { type: 'p', text: 'A PDF is blurry because its pages are images rather than text — a low-resolution scan, an over-compressed file or a flattened export — or because your viewer is rendering it softly. Try selecting a line of text: if it highlights, the file is sharp and the viewer is the problem; if not, the blur is in the file.' },
       { type: 'table', head: ['Result', 'Meaning'], rows: [
@@ -207,7 +207,7 @@ export const troubleshootingPosts: BlogPost[] = [
     updated: '2026-10-13',
     tool: 'ocr-pdf',
     blocks: [
-      { type: 'p', text: 'A PDF can either carry its fonts inside it or simply name them and hope the reader has them. Almost every PDF font problem you will ever see comes from the second case.' },
+      { type: 'p', text: 'A PDF can either carry its fonts inside it or simply name them and hope the reader has them. Almost every PDF font problem you will ever see comes from the second case. If the missing pieces are pictures rather than letters, [why PDF images are not showing](/blog/why-are-my-pdf-images-not-showing) covers that separately — the causes are different.' },
       { type: 'h2', text: 'Why are fonts not displaying correctly in my PDF?' },
       { type: 'p', text: 'Fonts display wrongly in a PDF when the file names a font instead of embedding it, so each reader substitutes something else — producing boxes, a different typeface or shifted text. The real fix is re-exporting from the source with font embedding on; with only the PDF, you can freeze its appearance instead.' },
       { type: 'list', items: [

@@ -36,6 +36,7 @@ export interface NavData {
     footerTagline: string;
     footerPrivate: string;
     footerAllTools: string;
+    footerLanguages: string;
     listedOn: string;
     noSignup: string;
     noWatermark: string;
@@ -74,6 +75,7 @@ export async function getNav(locale: AnyLocale): Promise<NavData> {
       footerTagline: s.footerTagline,
       footerPrivate: s.footerPrivate,
       footerAllTools: fill(s.footerAllTools, { count: tools.length }),
+      footerLanguages: s.footerLanguages,
       listedOn: s.listedOn,
       noSignup: s.footerNoSignup,
       noWatermark: s.footerNoWatermark,

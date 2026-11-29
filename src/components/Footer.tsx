@@ -4,6 +4,8 @@ import { SITE_NAME } from '@/lib/site';
 import { categoryAnchor } from '@/lib/tools-data';
 import LanguageSwitcher from './LanguageSwitcher';
 import type { NavData } from '@/i18n/nav';
+import { ALL_LOCALES, LOCALE_NAMES } from '@/i18n/config';
+import { homeHref } from '@/i18n/paths';
 
 export default function Footer({ nav }: { nav: NavData }) {
   const english = nav.locale === 'en';
@@ -64,6 +66,22 @@ export default function Footer({ nav }: { nav: NavData }) {
             </ul>
           </div>
           )}
+        </div>
+
+        {/* Languages — static cross-locale links so crawlers can reach every locale homepage from any page */}
+        <div className="border-t border-gray-800 pt-6 mb-8">
+          <p className="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-3">
+            {nav.labels.footerLanguages}
+          </p>
+          <ul className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
+            {ALL_LOCALES.map((locale) => (
+              <li key={locale}>
+                <Link href={homeHref(locale)} className="hover:text-white transition-colors">
+                  {LOCALE_NAMES[locale]}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
 
         {/* Listed on — directory badges (reciprocal links) */}
