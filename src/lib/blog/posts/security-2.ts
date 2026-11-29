@@ -245,7 +245,7 @@ export const securityPosts2: BlogPost[] = [
     keyword: 'protect pdf from copying',
     category: 'Security & Privacy',
     published: '2026-08-13',
-    updated: '2026-10-13',
+    updated: '2026-11-29',
     tool: 'protect-pdf',
     blocks: [
       { type: 'p', text: 'PDF has a permission flag that says "copying not allowed". It is worth understanding exactly what that flag is before deciding how much to rely on it — and what to add when you need to protect a PDF from copying for real.' },
@@ -285,6 +285,10 @@ export const securityPosts2: BlogPost[] = [
       { type: 'p', text: 'Converting pages to images does prevent text selection. It also makes the document unsearchable, inaccessible to screen readers, several times larger, and blurry when zoomed — and OCR reverses it in about a minute. You lose a great deal to buy a delay.' },
       { type: 'h2', text: 'A proportionate approach' },
       { type: 'p', text: 'Set the permission flags, because they cost nothing and stop the casual case. Watermark each recipient\'s copy, because accountability changes behaviour. Put the terms in writing. And accept that a determined reader will copy the text — plan for what happens then rather than pretending it cannot.' },
+      { type: 'h2', text: 'Protecting a PDF from copying and printing together' },
+      { type: 'p', text: 'Most people who ask how to protect a PDF from copying also want printing stopped, and the two permissions travel together. The Maximum security preset in the Protect PDF tool blocks both at once, along with editing and annotations. The Trade-off preset blocks copying and editing but leaves printing open, which suits documents that need to reach a printer but not a clipboard. Pick the preset by what the recipient is allowed to do with the file, not by how locked-down it sounds — a document nobody can print is a document that gets screenshotted.' },
+      { type: 'h2', text: 'Can you protect a PDF from copying without a password?' },
+      { type: 'p', text: 'Not reliably. The copy restriction is part of the file\'s encryption settings, so switching it on always involves a password of some kind, even if the reader never has to type one. A file with no password and a "do not copy" flag is protected only by readers choosing to obey it, and most tools that extract text ignore the flag entirely. What you can do without a password is make copying traceable rather than blocked: watermark each copy with the recipient\'s name, so any copy that leaks carries its source with it. If the document must not leave a trusted group at all, do not send the file — send a link to a viewer that controls access, or accept that a determined reader will copy it.' },
       { type: 'callout', title: 'Test it the way a recipient would', text: 'Open the protected file in two different readers — a browser\'s built-in viewer and a desktop app. If one lets you copy and the other does not, that is the flags working as designed, and exactly the gap described above. Better to see it yourself than hear it from the recipient.' },
     ],
     faqs: [
@@ -292,6 +296,7 @@ export const securityPosts2: BlogPost[] = [
       { q: 'Can I block copying but let people open the PDF without a password?', a: 'The PDF format allows it, but Slate PDF always sets an open password alongside the restrictions. A no-password file with a copy flag is protected only by readers choosing to obey it.' },
       { q: 'What about DRM?', a: 'Proper DRM requires a licence server and specific reader software, and works only within that ecosystem. It is a different product from a PDF password.' },
       { q: 'Does blocking copying also block printing?', a: 'No, they are separate permissions. The Read-only preset blocks copying but still allows printing; the Maximum security preset blocks both.' },
+      { q: 'Can I make a PDF completely uncopyable?', a: 'No. Anything a person can read can be copied — by screenshot and OCR if nothing else. Permissions, watermarks and passwords raise the effort and make leaks traceable, but only a DRM system with a licence server comes close to prevention, and that only works inside its own reader.' },
     ],
     related: ['how-to-add-a-watermark-to-a-pdf', 'how-to-password-protect-a-pdf', 'how-to-restrict-editing-in-a-pdf'],
   },

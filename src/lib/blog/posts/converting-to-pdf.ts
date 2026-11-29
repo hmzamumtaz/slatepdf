@@ -273,7 +273,7 @@ export const convertingToPdfPosts: BlogPost[] = [
     keyword: 'how to convert powerpoint to pdf',
     category: 'Converting',
     published: '2026-04-15',
-    updated: '2026-10-13',
+    updated: '2026-11-29',
     tool: 'powerpoint-to-pdf',
     blocks: [
       { type: 'p', text: 'Knowing how to convert PowerPoint to PDF is worth it because sending a deck as PDF is usually the right call. It opens everywhere, nobody can edit it by accident, the slide order is fixed, and it prints as handouts without a fight.' },
@@ -315,7 +315,7 @@ export const convertingToPdfPosts: BlogPost[] = [
       ] },
       { type: 'callout', title: 'Test the slide that will embarrass you', text: 'Before sending, find the slide with the longest title, the densest table and the most animation, and look at those three pages. If they are right, the rest almost certainly are. Never send a deck to a client on the strength of the title slide alone.' },
       { type: 'h2', text: 'Going the other way' },
-      { type: 'p', text: 'If you have a PDF and need editable slides, that is the opposite job — see [converting PDF to PowerPoint](/blog/how-to-convert-pdf-to-powerpoint). Picking the wrong tool produces a file in the format you already had.' },
+      { type: 'p', text: 'If you have a PDF and need editable slides, that is the opposite job — see [converting PDF to PowerPoint](/blog/how-to-convert-pdf-to-powerpoint). Picking the wrong tool produces a file in the format you already had. And if you need the words out of a PDF as text you can edit rather than as slides, see [how to convert a PDF into editable text](/blog/how-to-convert-a-pdf-into-editable-text).' },
     ],
     faqs: [
       { q: 'Does converting PowerPoint to PDF keep the animations?', a: 'No. A PDF is static, and every animated object is drawn at once. Slides that depend on a build sequence should be split first.' },

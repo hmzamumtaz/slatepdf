@@ -9,7 +9,7 @@ export const newPosts: BlogPost[] = [
     keyword: 'compress pdf without losing quality',
     category: 'Compressing',
     published: '2026-08-25',
-    updated: '2026-11-25',
+    updated: '2026-11-29',
     tool: 'compress-pdf',
     blocks: [
       { type: 'p', text: 'A PDF that is too large to email, upload to a portal, or store efficiently is a problem everyone hits eventually. The good news: modern compression can shrink a ten-megabyte document to under two megabytes without any visible change in quality.' },
@@ -62,10 +62,13 @@ export const newPosts: BlogPost[] = [
       { type: 'h2', text: 'Why browser compression is better than upload-based tools' },
       { type: 'p', text: 'Traditional online compressors send your file to a server, compress it there, and return a download link. For a recipe PDF that is fine. For a financial statement, a medical record or a signed contract, it means someone else has a copy of your document for however long their servers retain it.' },
       { type: 'p', text: 'A browser-based tool never transmits your file. The compression code runs in your tab, the compressed file appears in your downloads, and nothing crosses the network. You can verify this by opening your browser developer tools and watching for upload requests — there will be none.' },
+      { type: 'h2', text: 'How much can you compress a PDF without losing quality?' },
+      { type: 'p', text: 'For a photo-heavy PDF, 60–80% smaller with no visible change is the normal result at the Recommended level, and that is where most files should stop. Pushing further — 85–90% — is possible, but the cost shows up first in photographs at full zoom and then in fine text. Text-only PDFs have less to give: 10–30% is typical, because the text was already compact. The practical rule is to compress to the largest size your destination accepts, not the smallest the tool can produce. A file that must fit under 5 MB should be compressed to 4.5 MB, not 1 MB — the extra squeeze buys nothing the recipient can see and costs quality they might.' },
     ],
     faqs: [
       { q: 'Can I compress a PDF online for free without uploading it?', a: 'Yes. Slate PDF compresses in your browser with no account, so the file never leaves your device. Open Compress PDF, drop the file in, pick a level and download the smaller file.' },
       { q: 'Will compressing a PDF reduce its quality?', a: 'Visibly, no — at the Recommended compression level. Images are technically re-encoded, but the result is indistinguishable from the original for screen viewing and standard printing.' },
+      { q: 'What is the best compression level for emailing a PDF?', a: 'Recommended, with an exact target size if your mail service states one. It shrinks photo-heavy files 60–80% with no visible loss, which is enough for the usual 10–25 MB attachment limits. Only use High if the file still will not fit.' },
       { q: 'How much smaller will my PDF get?', a: 'It depends on content. Photo-heavy PDFs shrink 60-80%. Text-only PDFs shrink 10-30%. Scanned documents can shrink up to 90%.' },
       { q: 'Can I compress a password-protected PDF?', a: 'You need to unlock it first. Password-protected PDFs cannot be read by compression tools until the password is removed.' },
       { q: 'Is compressed PDF quality good enough for printing?', a: 'At the Low compression level, yes — images stay at original resolution. At Recommended, printing is fine for everyday documents. For professional print shops, use Low or skip compression entirely.' },

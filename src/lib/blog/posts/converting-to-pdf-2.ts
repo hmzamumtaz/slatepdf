@@ -272,7 +272,7 @@ export const convertingToPdfPosts2: BlogPost[] = [
     keyword: 'create pdf from multiple file types',
     category: 'Converting',
     published: '2026-07-21',
-    updated: '2026-10-13',
+    updated: '2026-11-29',
     tool: 'merge-pdf',
     blocks: [
       { type: 'p', text: 'Application packs, tender submissions and case files are always a mix: a Word cover letter, a spreadsheet of figures, a scanned certificate, a few photos, a deck. The recipient wants one PDF. Here is how to create a PDF from multiple file types without redoing work halfway through.' },
@@ -294,7 +294,8 @@ export const convertingToPdfPosts2: BlogPost[] = [
         ['.pptx', 'PowerPoint to PDF', 'One page per slide; check long titles after conversion'],
         ['.jpg, .png, .webp', 'JPG to PDF', 'Each image is placed on an A4 portrait page'],
         ['.heic from an iPhone', 'HEIC to PDF', 'One PDF per photo, so merge them afterwards'],
-        ['.tiff from an office scanner', 'TIFF to PDF', 'Then OCR, if the text must be searchable'],
+        ['.tiff from an office scanner', '[TIFF to PDF](/tools/tiff-to-pdf)', 'Then OCR, if the text must be searchable'],
+        ['.svg (logo or diagram)', '[SVG to PDF](/tools/svg-to-pdf)', 'Rendered as a high-resolution image, not editable vectors'],
         ['Paper', 'Scan PDF with your phone camera', 'Sideways pages and blank backs'],
         ['A web page', 'Print to PDF from the browser', 'Cookie banners printing with the content'],
       ] },

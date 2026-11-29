@@ -311,7 +311,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
     keyword: 'convert pdf to editable text',
     category: 'Converting',
     published: '2026-05-22',
-    updated: '2026-10-13',
+    updated: '2026-11-29',
     tool: 'pdf-to-markdown',
     blocks: [
       { type: 'p', text: '"Make this PDF editable" means three quite different things depending on what is inside the file. Before you convert a PDF to editable text, work out which situation you are in. It takes about five seconds and saves a lot of wasted effort.' },
@@ -320,7 +320,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
       { type: 'steps', items: [
         'Open the PDF and drag across a sentence.',
         'Scanned? Run [OCR PDF](/tools/ocr-pdf) first.',
-        'Export the text to Word, or to Markdown with [PDF to Markdown](/tools/pdf-to-markdown).',
+        'Export the text to Word, to plain text with [PDF to Text](/tools/pdf-to-text), or to Markdown with [PDF to Markdown](/tools/pdf-to-markdown).',
         'Proofread names, numbers and dates before you reuse anything.',
       ] },
       { type: 'h2', text: 'Work out what you have' },
@@ -351,9 +351,12 @@ export const convertingFromPdfPosts: BlogPost[] = [
         'Odd characters appear: ligatures such as "fi" or special symbols in the original font. Search for them and retype.',
       ] },
       { type: 'callout', title: 'Proofread these three things, always', text: 'After any OCR, check every number, every name and every date against the original page. Those are the characters OCR confuses most — 0 and O, 1 and l, rn and m — and they are exactly the ones that do damage if they are wrong in a contract, a CV or an invoice.' },
+      { type: 'h2', text: 'How to convert a PDF to editable text without Adobe' },
+      { type: 'p', text: 'You do not need Acrobat. A browser tool reads the text out of the file the same way Acrobat does, and for a scanned PDF it runs OCR first — the same recognition Acrobat uses, on your own device. The difference is workflow, not capability: Acrobat also rebuilds layout and tables, while a browser converter hands you clean text and leaves the layout to you. For reusing the words — quoting a report, feeding a document to an AI tool, rebuilding a document in Word — the browser route is enough, and it costs nothing.' },
     ],
     faqs: [
       { q: 'How can I tell if my PDF is scanned?', a: 'Try to select a line of text. If your cursor draws a box instead of highlighting words, it is a scan.' },
+      { q: 'Can I convert a scanned PDF to editable text?', a: 'Yes, but OCR has to run first — a scan is a picture of text, not text. Run OCR PDF on the scan to add a text layer, then convert the searchable result to Word, Markdown or plain text. Proofread names, numbers and dates afterwards.' },
       { q: 'Which format keeps the most formatting?', a: 'Word keeps headings and paragraphs as editable text. Markdown keeps plain text with a heading per page. Neither recreates the page layout.' },
       { q: 'Why is my extracted text jumbled?', a: 'The drawing order differs from the reading order, which is common in design-tool layouts.' },
       { q: 'Can I edit a PDF without converting it?', a: 'Yes. For typos, dates, signatures and page changes, edit the PDF directly. Conversion is for reusing the text elsewhere.' },

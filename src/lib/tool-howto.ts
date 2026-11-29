@@ -203,16 +203,17 @@ const howTos: Record<string, Omit<ToolHowTo, 'benefits'> & { benefits?: string[]
   },
   'tiff-to-pdf': {
     title: 'How to convert TIFF to PDF',
-    intro: 'TIFF to PDF converts TIFF images, common from scanners and fax software, into PDFs, one PDF per file.',
+    intro: 'TIFF to PDF converts TIFF and TIF images — the format scanners and fax machines produce — into PDFs, one PDF per file. A multi-page TIFF becomes a multi-page PDF with every page in order, stored losslessly; a single-page TIFF becomes a one-page PDF.',
     steps: [
       'Select one or more TIFF files',
       'Click Convert to PDF',
+      'For a multi-page TIFF, every page becomes a page in the PDF — nothing is flattened or lost',
       'Download each PDF, or use Download All for a ZIP',
     ],
   },
   'svg-to-pdf': {
     title: 'How to convert SVG to PDF',
-    intro: 'SVG to PDF turns SVG graphics into PDFs, one PDF per file — handy for sending logos and diagrams to people who cannot open SVG.',
+    intro: 'SVG to PDF turns SVG graphics — logos, icons, diagrams and illustrations — into PDFs, one PDF per file. Each graphic is rendered at up to three times its own size, so it stays sharp on screen and in print; handy for sending a logo to someone who cannot open SVG.',
     steps: [
       'Select one or more SVG files',
       'Click Convert to PDF',
@@ -346,14 +347,15 @@ const howTos: Record<string, Omit<ToolHowTo, 'benefits'> & { benefits?: string[]
   },
   'redact-pdf': {
     title: 'How to redact a PDF',
-    intro: 'Redact PDF permanently blacks out what you mark. Each marked page is rebuilt as an image, so the hidden text is gone from the file — not just covered by a box.',
+    intro: 'Redact PDF permanently blacks out what you mark. Each marked page is rebuilt as an image, so the hidden text is gone from the file — not just covered by a box. Use it to black out text in a contract, censor personal details on an ID or a bank statement, or remove a signature from a shared file — the marked content is gone from the downloaded file, not hidden under a black box.',
     steps: [
       'Choose your PDF',
       'Draw boxes over the text or images to hide, or select whole pages',
       'Click Redact',
       'Download the redacted PDF and check it before sharing',
+      'Check the result with the copy-paste test: try to select text from a blacked-out area — nothing should come back',
     ],
-    benefits: [PRIVATE, FREE, 'True redaction: the hidden content cannot be copied back out'],
+    benefits: [PRIVATE, FREE, 'True redaction: the hidden content cannot be copied back out', 'Works on any page, including scanned image pages — mark what you need and it is gone'],
   },
   'unlock-pdf': {
     title: 'How to remove a password from a PDF',

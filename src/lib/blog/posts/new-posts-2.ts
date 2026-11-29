@@ -107,7 +107,7 @@ export const newPosts2: BlogPost[] = [
         ['PNG', 'Yes', 'Best for screenshots and images with transparency'],
         ['GIF', 'Yes', 'Static frames are embedded; animation is lost'],
         ['BMP', 'Yes', 'Large file size — consider converting to JPG first'],
-        ['TIFF', 'Yes', 'Common in professional scanning'],
+        ['[TIFF](/tools/tiff-to-pdf)', 'Yes', 'Common in professional scanning'],
         ['HEIC', 'Yes', 'iPhone photo format — converted automatically'],
       ] },
       { type: 'h2', text: 'How to order the images correctly' },
@@ -135,7 +135,7 @@ export const newPosts2: BlogPost[] = [
         'When emailing — one attachment is cleaner than twenty',
       ] },
       { type: 'h2', text: 'PDF file size after combining images' },
-      { type: 'p', text: 'The resulting PDF is approximately the sum of all the individual image files, plus a small amount of PDF overhead. If the combined file is too large, compress it after combining to reduce size without losing visible quality.' },
+      { type: 'p', text: 'The resulting PDF is approximately the sum of all the individual image files, plus a small amount of PDF overhead. If the combined file is too large, [compress it after combining](/blog/how-to-compress-a-pdf-without-losing-quality) to reduce size without losing visible quality.' },
     ],
     faqs: [
       { q: 'Can I combine JPG and PNG images in the same PDF?', a: 'Yes. The tool handles mixed formats — each image is converted and embedded regardless of its original format.' },

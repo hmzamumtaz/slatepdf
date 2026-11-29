@@ -297,7 +297,7 @@ const toolSeo: Record<string, {
   },
   'redact-pdf': {
     title: 'Redact PDF Free — Black Out Text, No Upload',
-    description: 'Redact a PDF free in your browser: draw boxes over names, numbers or signatures and they are permanently removed. No upload, no account, no watermark.',
+    description: 'Redact a PDF free in your browser: black out or censor names, numbers and signatures so they are permanently removed. No upload, no account, no watermark.',
     keywords: ['redact pdf', 'redact pdf free', 'black out pdf', 'censor pdf', 'pdf redaction tool', 'redact pdf without uploading'],
     faqs: [
       { q: 'Is redaction permanent?', a: 'Yes. Every page you mark is re-drawn as a flat image with your black boxes burned in, so the text, images and hidden layers underneath are not carried into the new file. Pages you do not mark are copied across untouched.' },
@@ -305,6 +305,7 @@ const toolSeo: Record<string, {
       { q: 'Is my document uploaded anywhere?', a: 'No. The redaction runs entirely in your browser tab, so the file never leaves your device. That matters most for exactly the documents people redact: IDs, medical records, contracts and bank statements.' },
       { q: 'Will the rest of a redacted page still be selectable text?', a: 'No. A page you mark becomes an image as a whole, so its remaining text can no longer be selected or searched. Run OCR afterwards if you need it searchable again; unmarked pages keep their text.' },
       { q: 'Can I black out an entire page?', a: 'Yes. Switch to "Whole pages" and click each page that must go. It stays in the document as a solid black page, so page count and numbering do not change.' },
+      { q: 'What should I redact before sharing a PDF?', a: 'Names, addresses, phone numbers, account and ID numbers, signatures, and anything that identifies a person — on every page, including headers, footers and scanned image pages. Check the whole document before downloading, because redaction is permanent.' },
     ],
   },
   'unlock-pdf': {
@@ -379,22 +380,25 @@ const toolSeo: Record<string, {
   },
   'tiff-to-pdf': {
     title: 'TIFF to PDF — Convert TIFF Images to PDF Free Online',
-    description: 'Convert TIFF and TIF images to PDF documents. Supports multi-page TIFFs. Free, browser-based processing with no file upload required.',
+    description: 'Convert TIFF and TIF images from scanners and fax machines to PDF documents. Multi-page TIFFs become multi-page PDFs. Free, no upload.',
     keywords: ['tiff to pdf', 'convert tiff to pdf', 'tif to pdf', 'tiff to pdf converter', 'multi-page tiff to pdf'],
     faqs: [
       { q: 'Does this support multi-page TIFF files?', a: 'Yes. Multi-page TIFF files are split into individual pages, each becoming a separate page in the resulting PDF.' },
       { q: 'What TIFF compression types are supported?', a: 'The tool handles uncompressed, LZW, and PackBits TIFF files. JPEG-compressed TIFFs are also supported.' },
       { q: 'Can I convert multiple TIFF files at once?', a: 'Yes. Select several TIFF files and each becomes its own PDF containing all of its pages. Download them one by one or as a ZIP, then use Merge PDF if you want a single file.' },
+      { q: 'Can I convert a TIF file to PDF?', a: 'Yes. TIF and TIFF are the same format with different extensions — the tool reads both, including multi-page files.' },
+      { q: 'Will my scanned TIFF stay searchable after converting?', a: 'No — a TIFF is a picture of text, and so is the PDF made from it. Run the converted PDF through OCR PDF to add a searchable text layer.' },
     ],
   },
   'svg-to-pdf': {
     title: 'SVG to PDF — Convert SVG Vector Images to PDF Free',
-    description: 'Convert SVG files to PDF in your browser. Free, no upload, no sign-up — your SVG files never leave your device. Sharp high-res output, one or many files.',
+    description: 'Convert SVG vector images to PDF in your browser — logos, icons and diagrams stay sharp at any size. Free, no upload, no sign-up.',
     keywords: ['svg to pdf', 'convert svg to pdf', 'svg to pdf converter', 'svg image to pdf', 'vector to pdf'],
     faqs: [
       { q: 'Does converting SVG to PDF preserve vector quality?', a: 'No — the SVG is rendered to a high-resolution image (up to 3x its own size) and placed on a page of the original dimensions, so it stays sharp on screen and in print but is no longer editable vector art. For true vector output, export to PDF from a vector editor such as Inkscape or Illustrator.' },
       { q: 'Can I convert SVG files with external resources?', a: 'SVGs that reference external images or fonts may not render completely. Self-contained SVGs with embedded resources work best.' },
       { q: 'Is this free to use?', a: 'Yes. SVG to PDF conversion is completely free with no daily limit, no watermarks, and no sign-up required.' },
+      { q: 'Can I convert an SVG logo to PDF?', a: 'Yes — that is the most common use. The logo is rendered at up to three times its own size into a sharp, high-resolution image on a page the size of the original, so it prints cleanly.' },
     ],
   },
   'epub-to-pdf': {
