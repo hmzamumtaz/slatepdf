@@ -777,7 +777,7 @@
       "name": "TIFF PDF konvertálás",
       "description": "TIFF képek átalakítása PDF dokumentummá",
       "seoTitle": "TIFF PDF konvertálás – TIFF képek PDF-be ingyen",
-      "metaDescription": "Alakítsd TIFF és TIF képeidet PDF dokumentummá, a többoldalas TIFF fájlokat is. Ingyenes, böngészőben futó feldolgozás, fájlfeltöltés nélkül.",
+      "metaDescription": "Alakítsd a szkennerekből és faxgépekből származó TIFF és TIF képeket PDF dokumentumokká. A többoldalas TIFF-ekből többoldalas PDF-ek lesznek. Ingyenes, feltöltés nélkül.",
       "faqs": [
         {
           "q": "Támogatja a többoldalas TIFF fájlokat?",
@@ -790,14 +790,23 @@
         {
           "q": "Átalakíthatok egyszerre több TIFF fájlt?",
           "a": "Igen. Válasszon ki több TIFF-fájlt, és mindegyikből külön PDF lesz az összes oldalával. Töltse le őket egyenként vagy ZIP-ben, majd használja a PDF egyesítés eszközt, ha egyetlen fájlt szeretne."
+        },
+        {
+          "q": "Átalakíthatok egy TIF fájlt PDF-dé?",
+          "a": "Igen. A TIF és a TIFF ugyanaz a formátum, csak más a kiterjesztésük — az eszköz mindkettőt olvassa, a többoldalas fájlokat is."
+        },
+        {
+          "q": "A beszkennelt TIFF-em átalakítás után is kereshető marad?",
+          "a": "Nem — a TIFF egy szöveg képe, és a belőle készülő PDF is az. Futtasd át az átalakított PDF-et a PDF szövegfelismerés (OCR) eszközön, hogy kereshető szövegréteg kerüljön bele."
         }
       ],
       "howTo": {
         "title": "Hogyan lehet TIFF-et PDF-be konvertálni",
-        "intro": "A TIFF PDF konvertálás PDF-fé alakítja a szkennerekből és faxprogramokból gyakran származó TIFF képeket, fájlonként egy PDF-fel.",
+        "intro": "A TIFF PDF konvertálás a TIFF és TIF képeket — azt a formátumot, amelyet a szkennerek és faxgépek készítenek — PDF-fé alakítja, fájlonként egy PDF-fel. A többoldalas TIFF-ből többoldalas PDF lesz, minden oldal sorrendben, veszteség nélkül mentve; az egyoldalas TIFF-ből egyoldalas PDF lesz.",
         "steps": [
           "Válassz ki egy vagy több TIFF fájlt",
           "Kattints a Konvertálás PDF-be gombra",
+          "Többoldalas TIFF esetén minden oldalból egy oldal lesz a PDF-ben — semmi sem lapul össze és nem vész el",
           "Töltsd le egyenként a PDF-eket, vagy az Összes letöltése gombbal egy ZIP-ben"
         ],
         "benefits": [
@@ -812,7 +821,7 @@
       "name": "SVG PDF konvertálás",
       "description": "SVG vektorgrafikák átalakítása PDF-fé",
       "seoTitle": "SVG PDF konvertálás – SVG vektorképek PDF-be ingyen",
-      "metaDescription": "Alakítsd SVG fájljaidat PDF-fé a böngésződben. Ingyenes, feltöltés és regisztráció nélkül – az SVG fájlok el sem hagyják az eszközödet. Éles, nagy felbontás.",
+      "metaDescription": "Alakítsd az SVG vektorgrafikákat PDF-fé a böngésződben — a logók, ikonok és diagramok bármilyen méretben élesek maradnak. Ingyenes, feltöltés és regisztráció nélkül.",
       "faqs": [
         {
           "q": "Megmarad a vektoros minőség az SVG PDF konvertálás során?",
@@ -825,11 +834,15 @@
         {
           "q": "Ingyenesen használható?",
           "a": "Igen. Az SVG–PDF átalakítás teljesen ingyenes, napi korlát, vízjel és regisztráció nélkül."
+        },
+        {
+          "q": "Átalakíthatok egy SVG logót PDF-dé?",
+          "a": "Igen — ez a leggyakoribb használat. A logó a saját méretének legfeljebb háromszorosára renderelődik, éles, nagy felbontású képként az eredeti méretű oldalon, így tisztán nyomtatható."
         }
       ],
       "howTo": {
         "title": "Hogyan lehet SVG-t PDF-be konvertálni",
-        "intro": "Az SVG PDF konvertálás PDF-fé alakítja az SVG grafikákat, fájlonként egy PDF-fel – praktikus, ha logókat és ábrákat küldesz olyanoknak, akik nem tudják megnyitni az SVG-t.",
+        "intro": "Az SVG PDF konvertálás az SVG grafikákat — logókat, ikonokat, diagramokat és illusztrációkat — PDF-fé alakítja, fájlonként egy PDF-fel. Minden grafika a saját méretének legfeljebb háromszorosára renderelődik, így képernyőn és nyomtatásban is éles marad; praktikus, ha logót küldesz valakinek, aki nem tudja megnyitni az SVG-t.",
         "steps": [
           "Válassz ki egy vagy több SVG fájlt",
           "Kattints a Konvertálás PDF-be gombra",
@@ -1345,7 +1358,7 @@
       "name": "PDF kitakarás",
       "description": "Szöveg, képek vagy oldalak végleges kitakarása",
       "seoTitle": "PDF kitakarás ingyen – szöveg feketítése feltöltés nélkül",
-      "metaDescription": "Takarj ki egy PDF-et ingyen a böngésződben: rajzolj téglalapot a nevek, számok vagy aláírások fölé, és véglegesen eltűnnek. Feltöltés és fiók nélkül.",
+      "metaDescription": "Takarj ki egy PDF-et ingyen a böngésződben: feketítsd ki vagy cenzúrázd a neveket, számokat és aláírásokat, hogy véglegesen eltűnjenek. Feltöltés, fiók és vízjel nélkül.",
       "faqs": [
         {
           "q": "Végleges a kitakarás?",
@@ -1366,21 +1379,27 @@
         {
           "q": "Kitakarhatok egy teljes oldalt?",
           "a": "Igen. Válts a „Teljes oldalak” módra, és kattints minden eltávolítandó oldalra. Az oldal tömör fekete oldalként a dokumentumban marad, így az oldalszám és a számozás nem változik."
+        },
+        {
+          "q": "Mit takarjak ki, mielőtt megosztok egy PDF-et?",
+          "a": "Neveket, címeket, telefonszámokat, számla- és igazolványszámokat, aláírásokat és mindent, ami azonosít egy személyt — minden oldalon, beleértve a fejléceket, lábléceket és a beszkennelt képes oldalakat is. Letöltés előtt ellenőrizd az egész dokumentumot, mert a kitakarás végleges."
         }
       ],
       "howTo": {
         "title": "Hogyan lehet kitakarni egy PDF-et",
-        "intro": "A PDF kitakarás véglegesen kifeketíti, amit megjelölsz. Minden megjelölt oldal képként épül újra, így a rejtett szöveg eltűnik a fájlból – nem csak egy téglalap takarja.",
+        "intro": "A PDF kitakarás véglegesen kifeketíti, amit megjelölsz. Minden megjelölt oldal képként épül újra, így a rejtett szöveg eltűnik a fájlból – nem csak egy téglalap takarja. Használd arra, hogy szöveget feketíts ki egy szerződésben, személyes adatokat cenzúrázz egy igazolványon vagy bankszámlakivonaton, vagy aláírást távolíts el egy megosztott fájlból — a megjelölt tartalom eltűnik a letöltött fájlból, nem marad elrejtve egy fekete téglalap alatt.",
         "steps": [
           "Válaszd ki a PDF-et",
           "Rajzolj téglalapokat az elrejtendő szöveg vagy képek fölé, vagy jelölj ki teljes oldalakat",
           "Kattints a Kitakarás gombra",
-          "Töltsd le a kitakart PDF-et, és megosztás előtt ellenőrizd"
+          "Töltsd le a kitakart PDF-et, és megosztás előtt ellenőrizd",
+          "Ellenőrizd az eredményt a másolás-beillesztés teszttel: próbálj szöveget kijelölni egy kitakart területről — semminek sem szabad visszajönnie"
         ],
         "benefits": [
           "Privát – a fájlt a böngésződ dolgozza fel, és sosem töltődik fel",
           "Ingyenes, fiók, vízjel és napi korlát nélkül",
-          "Valódi kitakarás: a rejtett tartalom nem másolható vissza"
+          "Valódi kitakarás: a rejtett tartalom nem másolható vissza",
+          "Bármely oldalon működik, a beszkennelt képes oldalakon is — jelöld meg, amire szükséged van, és eltűnik"
         ]
       }
     },

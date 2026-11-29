@@ -777,7 +777,7 @@
       "name": "TIFF ke PDF",
       "description": "Tukar imej TIFF kepada dokumen PDF",
       "seoTitle": "TIFF ke PDF — Tukar Imej TIFF ke PDF Percuma",
-      "metaDescription": "Tukar imej TIFF dan TIF kepada dokumen PDF. Menyokong TIFF berbilang halaman. Pemprosesan percuma dalam pelayar tanpa perlu memuat naik fail.",
+      "metaDescription": "Tukar imej TIFF dan TIF daripada pengimbas dan mesin faks kepada dokumen PDF. TIFF berbilang halaman menjadi PDF berbilang halaman. Percuma, tanpa muat naik.",
       "faqs": [
         {
           "q": "Adakah ini menyokong fail TIFF berbilang halaman?",
@@ -790,14 +790,23 @@
         {
           "q": "Bolehkah saya menukar beberapa fail TIFF sekaligus?",
           "a": "Ya. Pilih beberapa fail TIFF dan setiap satu menjadi PDF tersendiri yang mengandungi semua halamannya. Muat turun satu demi satu atau sebagai ZIP, kemudian gunakan Gabung PDF jika anda mahu satu fail sahaja."
+        },
+        {
+          "q": "Bolehkah saya menukar fail TIF kepada PDF?",
+          "a": "Ya. TIF dan TIFF adalah format yang sama dengan sambungan berbeza — alat ini membaca kedua-duanya, termasuk fail berbilang halaman."
+        },
+        {
+          "q": "Adakah TIFF yang saya imbas kekal boleh dicari selepas ditukar?",
+          "a": "Tidak — TIFF ialah gambar teks, begitu juga PDF yang dibuat daripadanya. Jalankan PDF yang ditukar melalui OCR PDF untuk menambah lapisan teks yang boleh dicari."
         }
       ],
       "howTo": {
         "title": "Cara tukar TIFF ke PDF",
-        "intro": "TIFF ke PDF menukar imej TIFF, yang biasa dihasilkan oleh pengimbas dan perisian faks, kepada PDF, satu PDF bagi setiap fail.",
+        "intro": "TIFF ke PDF menukar imej TIFF dan TIF — format yang dihasilkan oleh pengimbas dan mesin faks — kepada PDF, satu PDF bagi setiap fail. TIFF berbilang halaman menjadi PDF berbilang halaman dengan setiap halaman mengikut susunan, disimpan tanpa kehilangan kualiti; TIFF satu halaman menjadi PDF satu halaman.",
         "steps": [
           "Pilih satu atau lebih fail TIFF",
           "Klik Tukar ke PDF",
+          "Untuk TIFF berbilang halaman, setiap halaman menjadi satu halaman dalam PDF — tiada yang diratakan atau hilang",
           "Muat turun setiap PDF, atau gunakan Muat Turun Semua untuk mendapatkan ZIP"
         ],
         "benefits": [
@@ -812,7 +821,7 @@
       "name": "SVG ke PDF",
       "description": "Tukar imej vektor SVG kepada PDF",
       "seoTitle": "SVG ke PDF — Tukar Imej Vektor SVG ke PDF Percuma",
-      "metaDescription": "Tukar fail SVG ke PDF dalam pelayar anda. Percuma, tanpa muat naik, tanpa daftar — fail SVG kekal pada peranti anda. Hasil tajam beresolusi tinggi.",
+      "metaDescription": "Tukar imej vektor SVG kepada PDF dalam pelayar anda — logo, ikon dan rajah kekal tajam pada sebarang saiz. Percuma, tanpa muat naik, tanpa daftar.",
       "faqs": [
         {
           "q": "Adakah menukar SVG ke PDF mengekalkan kualiti vektor?",
@@ -825,11 +834,15 @@
         {
           "q": "Adakah ini percuma digunakan?",
           "a": "Ya. Penukaran SVG ke PDF adalah percuma sepenuhnya, tanpa had harian, tanpa tera air dan tanpa pendaftaran."
+        },
+        {
+          "q": "Bolehkah saya menukar logo SVG kepada PDF?",
+          "a": "Ya — itu kegunaan yang paling biasa. Logo dilukis sehingga tiga kali ganda saiznya sendiri menjadi imej tajam beresolusi tinggi pada halaman bersaiz asal, supaya ia dicetak dengan bersih."
         }
       ],
       "howTo": {
         "title": "Cara tukar SVG ke PDF",
-        "intro": "SVG ke PDF menukar grafik SVG kepada PDF, satu PDF bagi setiap fail — berguna untuk menghantar logo dan rajah kepada orang yang tidak dapat membuka SVG.",
+        "intro": "SVG ke PDF menukar grafik SVG — logo, ikon, rajah dan ilustrasi — kepada PDF, satu PDF bagi setiap fail. Setiap grafik dilukis sehingga tiga kali ganda saiznya sendiri, jadi ia kekal tajam pada skrin dan semasa dicetak; berguna untuk menghantar logo kepada seseorang yang tidak dapat membuka SVG.",
         "steps": [
           "Pilih satu atau lebih fail SVG",
           "Klik Tukar ke PDF",
@@ -1345,7 +1358,7 @@
       "name": "Hitamkan PDF",
       "description": "Hitamkan teks, imej atau halaman secara kekal",
       "seoTitle": "Hitamkan PDF Percuma — Sembunyikan Teks, Tanpa Muat Naik",
-      "metaDescription": "Hitamkan PDF secara percuma dalam pelayar: lukis kotak pada nama, nombor atau tandatangan dan ia dibuang secara kekal. Tanpa muat naik, akaun atau tera air.",
+      "metaDescription": "Hitamkan PDF secara percuma dalam pelayar: hitamkan atau tapis nama, nombor dan tandatangan supaya dibuang secara kekal. Tanpa muat naik, tanpa akaun, tanpa tera air.",
       "faqs": [
         {
           "q": "Adakah penghitaman ini kekal?",
@@ -1366,21 +1379,27 @@
         {
           "q": "Bolehkah saya menghitamkan keseluruhan halaman?",
           "a": "Boleh. Tukar kepada \"Keseluruhan halaman\" dan klik setiap halaman yang perlu dibuang. Ia kekal dalam dokumen sebagai halaman hitam penuh, jadi bilangan dan penomboran halaman tidak berubah."
+        },
+        {
+          "q": "Apakah yang perlu saya hitamkan sebelum berkongsi PDF?",
+          "a": "Nama, alamat, nombor telefon, nombor akaun dan ID, tandatangan, dan apa sahaja yang mengenal pasti seseorang — pada setiap halaman, termasuk pengepala, pengaki dan halaman imej yang diimbas. Semak seluruh dokumen sebelum memuat turun, kerana penghitaman adalah kekal."
         }
       ],
       "howTo": {
         "title": "Cara hitamkan maklumat dalam PDF",
-        "intro": "Hitamkan PDF menghitamkan apa yang anda tandakan secara kekal. Setiap halaman yang ditandakan dibina semula sebagai imej, jadi teks tersembunyi itu hilang daripada fail — bukan sekadar ditutup dengan kotak.",
+        "intro": "Hitamkan PDF menghitamkan apa yang anda tandakan secara kekal. Setiap halaman yang ditandakan dibina semula sebagai imej, jadi teks tersembunyi itu hilang daripada fail — bukan sekadar ditutup dengan kotak. Gunakannya untuk menghitamkan teks dalam kontrak, menapis butiran peribadi pada ID atau penyata bank, atau membuang tandatangan daripada fail yang dikongsi — kandungan yang ditandakan hilang daripada fail yang dimuat turun, bukan tersembunyi di bawah kotak hitam.",
         "steps": [
           "Pilih PDF anda",
           "Lukis kotak pada teks atau imej yang ingin disembunyikan, atau pilih keseluruhan halaman",
           "Klik Hitamkan",
-          "Muat turun PDF yang telah dihitamkan dan semak sebelum berkongsi"
+          "Muat turun PDF yang telah dihitamkan dan semak sebelum berkongsi",
+          "Semak hasilnya dengan ujian salin-tampal: cuba pilih teks dari kawasan yang dihitamkan — tiada apa-apa yang sepatutnya keluar"
         ],
         "benefits": [
           "Peribadi — fail diproses dalam pelayar anda dan tidak pernah dimuat naik",
           "Percuma, tanpa akaun, tanpa tera air dan tanpa had harian",
-          "Penghitaman sebenar: kandungan tersembunyi tidak boleh disalin keluar semula"
+          "Penghitaman sebenar: kandungan tersembunyi tidak boleh disalin keluar semula",
+          "Berfungsi pada mana-mana halaman, termasuk halaman imej yang diimbas — tandakan apa yang anda perlukan dan ia hilang"
         ]
       }
     },

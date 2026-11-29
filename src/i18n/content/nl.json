@@ -777,7 +777,7 @@
       "name": "TIFF naar PDF",
       "description": "TIFF-afbeeldingen omzetten naar PDF-documenten",
       "seoTitle": "TIFF naar PDF — TIFF-afbeeldingen gratis online omzetten",
-      "metaDescription": "Zet TIFF- en TIF-afbeeldingen om naar PDF. Ondersteunt TIFF's met meerdere pagina's. Gratis verwerking in je browser, zonder bestandsupload.",
+      "metaDescription": "Zet TIFF- en TIF-afbeeldingen van scanners en faxapparaten om naar PDF-documenten. TIFF's met meerdere pagina's worden PDF's met meerdere pagina's. Gratis, geen upload.",
       "faqs": [
         {
           "q": "Worden TIFF-bestanden met meerdere pagina's ondersteund?",
@@ -790,14 +790,23 @@
         {
           "q": "Kan ik meerdere TIFF-bestanden tegelijk omzetten?",
           "a": "Ja. Selecteer meerdere TIFF-bestanden en elk bestand wordt een eigen PDF met al zijn pagina's. Download ze los of als ZIP en gebruik PDF samenvoegen als je één bestand wilt."
+        },
+        {
+          "q": "Kan ik een TIF-bestand omzetten naar PDF?",
+          "a": "Ja. TIF en TIFF zijn hetzelfde formaat met verschillende extensies — de tool leest beide, ook bestanden met meerdere pagina's."
+        },
+        {
+          "q": "Blijft mijn gescande TIFF doorzoekbaar na het omzetten?",
+          "a": "Nee — een TIFF is een afbeelding van tekst, en de PDF die ervan wordt gemaakt ook. Laat de omgezette PDF door OCR PDF lopen om een doorzoekbare tekstlaag toe te voegen."
         }
       ],
       "howTo": {
         "title": "Zo zet je TIFF om naar PDF",
-        "intro": "TIFF naar PDF zet TIFF-afbeeldingen, veelgebruikt door scanners en faxsoftware, om naar PDF's, één PDF per bestand.",
+        "intro": "TIFF naar PDF zet TIFF- en TIF-afbeeldingen — het formaat dat scanners en faxapparaten produceren — om naar PDF's, één PDF per bestand. Een TIFF met meerdere pagina's wordt een PDF met meerdere pagina's, met elke pagina op volgorde en zonder kwaliteitsverlies opgeslagen; een TIFF met één pagina wordt een PDF met één pagina.",
         "steps": [
           "Kies een of meer TIFF-bestanden",
           "Klik op Omzetten naar PDF",
+          "Bij een TIFF met meerdere pagina's wordt elke pagina een pagina in de PDF — niets wordt samengevoegd of gaat verloren",
           "Download elke PDF, of gebruik Alles downloaden voor een ZIP"
         ],
         "benefits": [
@@ -812,7 +821,7 @@
       "name": "SVG naar PDF",
       "description": "SVG-vectorafbeeldingen omzetten naar PDF",
       "seoTitle": "SVG naar PDF — SVG-bestanden gratis omzetten naar PDF",
-      "metaDescription": "Zet SVG-bestanden om naar PDF in je browser. Gratis, zonder upload en account — je SVG's verlaten nooit je apparaat. Scherp resultaat, één of meer bestanden.",
+      "metaDescription": "Zet SVG-vectorafbeeldingen om naar PDF in je browser — logo's, pictogrammen en diagrammen blijven scherp op elk formaat. Gratis, geen upload, geen aanmelding.",
       "faqs": [
         {
           "q": "Blijft de vectorkwaliteit behouden als ik SVG naar PDF omzet?",
@@ -825,11 +834,15 @@
         {
           "q": "Is dit gratis?",
           "a": "Ja. SVG naar PDF omzetten is volledig gratis, zonder daglimiet, zonder watermerk en zonder account."
+        },
+        {
+          "q": "Kan ik een SVG-logo omzetten naar PDF?",
+          "a": "Ja — dat is het meest voorkomende gebruik. Het logo wordt tot drie keer de eigen grootte weergegeven als een scherpe afbeelding met hoge resolutie op een pagina van het originele formaat, zodat het schoon wordt afgedrukt."
         }
       ],
       "howTo": {
         "title": "Zo zet je SVG om naar PDF",
-        "intro": "SVG naar PDF zet SVG-afbeeldingen om naar PDF's, één PDF per bestand — handig om logo's en diagrammen te sturen naar mensen die geen SVG kunnen openen.",
+        "intro": "SVG naar PDF zet SVG-afbeeldingen — logo's, pictogrammen, diagrammen en illustraties — om naar PDF's, één PDF per bestand. Elke afbeelding wordt tot drie keer de eigen grootte weergegeven, zodat hij scherp blijft op het scherm en bij het afdrukken; handig om een logo te sturen naar iemand die geen SVG kan openen.",
         "steps": [
           "Kies een of meer SVG-bestanden",
           "Klik op Omzetten naar PDF",
@@ -1345,7 +1358,7 @@
       "name": "PDF zwartlakken",
       "description": "Tekst, afbeeldingen of pagina's permanent zwart maken",
       "seoTitle": "PDF zwartlakken gratis — tekst onleesbaar maken, geen upload",
-      "metaDescription": "Lak een PDF gratis zwart in je browser: teken vakken over namen, nummers of handtekeningen en ze worden permanent verwijderd. Geen upload, geen account.",
+      "metaDescription": "Lak een PDF gratis zwart in je browser: lak namen, nummers en handtekeningen zwart of censureer ze, zodat ze permanent worden verwijderd. Geen upload, geen account, geen watermerk.",
       "faqs": [
         {
           "q": "Is zwartlakken permanent?",
@@ -1366,21 +1379,27 @@
         {
           "q": "Kan ik een hele pagina zwartlakken?",
           "a": "Ja. Schakel over naar ‘Hele pagina's’ en klik op elke pagina die weg moet. Die blijft als volledig zwarte pagina in het document staan, dus het aantal pagina's en de nummering veranderen niet."
+        },
+        {
+          "q": "Wat moet ik zwartlakken voordat ik een PDF deel?",
+          "a": "Namen, adressen, telefoonnummers, rekening- en ID-nummers, handtekeningen en alles wat een persoon identificeert — op elke pagina, inclusief kopteksten, voetteksten en gescande afbeeldingspagina's. Controleer het hele document voordat je het downloadt, want zwartlakken is permanent."
         }
       ],
       "howTo": {
         "title": "Zo lak je een PDF zwart",
-        "intro": "PDF zwartlakken maakt wat je markeert permanent zwart. Elke gemarkeerde pagina wordt opnieuw opgebouwd als afbeelding, dus de verborgen tekst is echt uit het bestand verdwenen — niet alleen afgedekt met een vak.",
+        "intro": "PDF zwartlakken maakt wat je markeert permanent zwart. Elke gemarkeerde pagina wordt opnieuw opgebouwd als afbeelding, dus de verborgen tekst is echt uit het bestand verdwenen — niet alleen afgedekt met een vak. Gebruik het om tekst in een contract zwart te lakken, persoonlijke gegevens op een ID of bankafschrift te censureren, of een handtekening uit een gedeeld bestand te verwijderen — de gemarkeerde inhoud is uit het gedownloade bestand verdwenen, niet verborgen onder een zwart vak.",
         "steps": [
           "Kies je PDF",
           "Teken vakken over de tekst of afbeeldingen die weg moeten, of kies hele pagina's",
           "Klik op Zwartlakken",
-          "Download de zwartgelakte PDF en controleer hem voordat je hem deelt"
+          "Download de zwartgelakte PDF en controleer hem voordat je hem deelt",
+          "Controleer het resultaat met de kopieer-plaktest: probeer tekst te selecteren uit een zwartgelakt gebied — er zou niets terug moeten komen"
         ],
         "benefits": [
           "Privé — het bestand wordt in je browser verwerkt en nooit geüpload",
           "Gratis, zonder account, zonder watermerk en zonder daglimiet",
-          "Echt zwartlakken: de verborgen inhoud kan er niet meer uit worden gekopieerd"
+          "Echt zwartlakken: de verborgen inhoud kan er niet meer uit worden gekopieerd",
+          "Werkt op elke pagina, ook op gescande afbeeldingspagina's — markeer wat je nodig hebt en het is weg"
         ]
       }
     },

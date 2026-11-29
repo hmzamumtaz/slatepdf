@@ -777,7 +777,7 @@
       "name": "TIFF na PDF",
       "description": "Zamień obrazy TIFF na dokumenty PDF",
       "seoTitle": "TIFF na PDF — zamień obrazy TIFF na PDF za darmo",
-      "metaDescription": "Zamień obrazy TIFF i TIF na dokumenty PDF. Obsługuje wielostronicowe pliki TIFF. Za darmo, przetwarzanie w przeglądarce, bez przesyłania plików.",
+      "metaDescription": "Zamień obrazy TIFF i TIF ze skanerów i faksów na dokumenty PDF. Wielostronicowe TIFF stają się wielostronicowymi PDF. Za darmo, bez przesyłania.",
       "faqs": [
         {
           "q": "Czy obsługiwane są wielostronicowe pliki TIFF?",
@@ -790,14 +790,23 @@
         {
           "q": "Czy mogę przekonwertować wiele plików TIFF naraz?",
           "a": "Tak. Wybierz kilka plików TIFF, a każdy stanie się osobnym PDF ze wszystkimi swoimi stronami. Pobierz je pojedynczo lub jako ZIP, a potem użyj Połącz PDF, jeśli chcesz mieć jeden plik."
+        },
+        {
+          "q": "Czy mogę przekonwertować plik TIF na PDF?",
+          "a": "Tak. TIF i TIFF to ten sam format o różnych rozszerzeniach — narzędzie odczytuje oba, także pliki wielostronicowe."
+        },
+        {
+          "q": "Czy mój zeskanowany TIFF pozostanie przeszukiwalny po konwersji?",
+          "a": "Nie — TIFF to obraz tekstu, podobnie jak utworzony z niego PDF. Przepuść przekonwertowany PDF przez OCR PDF, aby dodać przeszukiwalną warstwę tekstu."
         }
       ],
       "howTo": {
         "title": "Jak zamienić TIFF na PDF",
-        "intro": "TIFF na PDF konwertuje obrazy TIFF, typowe dla skanerów i programów do faksów, na pliki PDF — jeden PDF na plik.",
+        "intro": "TIFF na PDF konwertuje obrazy TIFF i TIF — format tworzony przez skanery i faksy — na pliki PDF, jeden PDF na plik. Wielostronicowy TIFF staje się wielostronicowym PDF ze wszystkimi stronami w kolejności, zapisanym bezstratnie; jednostronicowy TIFF staje się jednostronicowym PDF.",
         "steps": [
           "Wybierz jeden lub więcej plików TIFF",
           "Kliknij Konwertuj na PDF",
+          "W wielostronicowym TIFF każda strona staje się stroną w PDF — nic nie jest spłaszczane ani tracone",
           "Pobierz każdy PDF osobno lub użyj Pobierz wszystko, aby otrzymać plik ZIP"
         ],
         "benefits": [
@@ -812,7 +821,7 @@
       "name": "SVG na PDF",
       "description": "Zamień grafiki wektorowe SVG na PDF",
       "seoTitle": "SVG na PDF — zamień grafikę SVG na PDF za darmo",
-      "metaDescription": "Zamień pliki SVG na PDF w przeglądarce. Za darmo, bez przesyłania i rejestracji — pliki SVG nie opuszczają urządzenia. Ostry wynik, jeden lub wiele plików.",
+      "metaDescription": "Zamień obrazy wektorowe SVG na PDF w przeglądarce — logotypy, ikony i diagramy pozostają ostre w każdym rozmiarze. Za darmo, bez przesyłania, bez rejestracji.",
       "faqs": [
         {
           "q": "Czy konwersja SVG na PDF zachowuje jakość wektorową?",
@@ -825,11 +834,15 @@
         {
           "q": "Czy to jest darmowe?",
           "a": "Tak. Konwersja SVG na PDF jest całkowicie darmowa, bez dziennego limitu, bez znaków wodnych i bez rejestracji."
+        },
+        {
+          "q": "Czy mogę przekonwertować logo SVG na PDF?",
+          "a": "Tak — to najczęstsze zastosowanie. Logo jest renderowane do trzykrotności własnego rozmiaru jako ostry obraz w wysokiej rozdzielczości na stronie o rozmiarze oryginału, dzięki czemu drukuje się czysto."
         }
       ],
       "howTo": {
         "title": "Jak zamienić SVG na PDF",
-        "intro": "SVG na PDF zamienia grafiki SVG na pliki PDF, jeden PDF na plik — przydatne, gdy wysyłasz logo i diagramy osobom, które nie mogą otworzyć SVG.",
+        "intro": "SVG na PDF zamienia grafiki SVG — logotypy, ikony, diagramy i ilustracje — na pliki PDF, jeden PDF na plik. Każda grafika jest renderowana do trzykrotności własnego rozmiaru, więc pozostaje ostra na ekranie i w druku; przydatne, gdy wysyłasz logo komuś, kto nie może otworzyć SVG.",
         "steps": [
           "Wybierz jeden lub więcej plików SVG",
           "Kliknij Konwertuj na PDF",
@@ -1345,7 +1358,7 @@
       "name": "Zaczernij PDF",
       "description": "Trwale zaczerniaj tekst, obrazy lub strony",
       "seoTitle": "Zaczernij PDF za darmo — ukryj dane bez przesyłania",
-      "metaDescription": "Zaczernij dane w PDF za darmo w przeglądarce: zaznacz nazwiska, numery lub podpisy, a zostaną trwale usunięte. Bez przesyłania, konta i znaku wodnego.",
+      "metaDescription": "Zaczernij dane w PDF za darmo w przeglądarce: zaczernij lub ocenzuruj nazwiska, numery i podpisy, aby zostały trwale usunięte. Bez przesyłania, bez konta, bez znaku wodnego.",
       "faqs": [
         {
           "q": "Czy zaczernienie jest trwałe?",
@@ -1366,21 +1379,27 @@
         {
           "q": "Czy mogę zaczernić całą stronę?",
           "a": "Tak. Przełącz na „Całe strony” i kliknij każdą stronę do usunięcia. Pozostaje ona w dokumencie jako całkowicie czarna strona, więc liczba stron i numeracja się nie zmieniają."
+        },
+        {
+          "q": "Co powinienem zaczerniać przed udostępnieniem PDF?",
+          "a": "Nazwiska, adresy, numery telefonów, numery kont i dokumentów, podpisy i wszystko, co identyfikuje osobę — na każdej stronie, w tym w nagłówkach, stopkach i zeskanowanych stronach z obrazami. Sprawdź cały dokument przed pobraniem, ponieważ zaczernienie jest trwałe."
         }
       ],
       "howTo": {
         "title": "Jak zaczernić dane w PDF",
-        "intro": "Zaczernij PDF trwale zaczernia to, co zaznaczysz. Każda zaznaczona strona jest odbudowywana jako obraz, więc ukryty tekst znika z pliku — a nie jest tylko zasłonięty prostokątem.",
+        "intro": "Zaczernij PDF trwale zaczernia to, co zaznaczysz. Każda zaznaczona strona jest odbudowywana jako obraz, więc ukryty tekst znika z pliku — a nie jest tylko zasłonięty prostokątem. Użyj go, aby zaczerniać tekst w umowie, ocenzurować dane osobowe w dokumencie tożsamości lub na wyciągu bankowym albo usunąć podpis z udostępnionego pliku — zaznaczona treść znika z pobranego pliku, nie jest ukryta pod czarnym prostokątem.",
         "steps": [
           "Wybierz plik PDF",
           "Narysuj prostokąty na tekście lub obrazach do ukrycia albo wybierz całe strony",
           "Kliknij Zaczernij",
-          "Pobierz zaczerniony PDF i sprawdź go przed udostępnieniem"
+          "Pobierz zaczerniony PDF i sprawdź go przed udostępnieniem",
+          "Sprawdź wynik testem kopiuj-wklej: spróbuj zaznaczyć tekst w zaczernionym obszarze — nic nie powinno się skopiować"
         ],
         "benefits": [
           "Prywatnie — plik jest przetwarzany w przeglądarce i nigdy nie jest przesyłany na serwer",
           "Za darmo, bez konta, bez znaku wodnego i bez dziennego limitu",
-          "Prawdziwe zaczernienie: ukrytej treści nie da się z powrotem skopiować"
+          "Prawdziwe zaczernienie: ukrytej treści nie da się z powrotem skopiować",
+          "Działa na każdej stronie, także na zeskanowanych stronach z obrazami — zaznacz, co potrzebujesz, i to znika"
         ]
       }
     },

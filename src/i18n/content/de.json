@@ -777,7 +777,7 @@
       "name": "TIFF in PDF",
       "description": "TIFF-Bilder in PDF-Dokumente umwandeln",
       "seoTitle": "TIFF in PDF umwandeln – kostenlos online",
-      "metaDescription": "TIFF- und TIF-Bilder in PDF-Dokumente umwandeln, auch mehrseitige TIFFs. Kostenlos, Verarbeitung im Browser, ohne Datei-Upload.",
+      "metaDescription": "TIFF- und TIF-Bilder von Scannern und Faxgeräten in PDF-Dokumente umwandeln. Mehrseitige TIFFs werden zu mehrseitigen PDFs. Kostenlos, ohne Upload.",
       "faqs": [
         {
           "q": "Werden mehrseitige TIFF-Dateien unterstützt?",
@@ -790,14 +790,23 @@
         {
           "q": "Kann ich mehrere TIFF-Dateien auf einmal umwandeln?",
           "a": "Ja. Wählen Sie mehrere TIFF-Dateien aus – jede wird zu einem eigenen PDF mit all ihren Seiten. Laden Sie sie einzeln oder als ZIP herunter und nutzen Sie „PDF zusammenfügen“, wenn Sie eine einzige Datei möchten."
+        },
+        {
+          "q": "Kann ich eine TIF-Datei in PDF umwandeln?",
+          "a": "Ja. TIF und TIFF sind dasselbe Format mit unterschiedlichen Dateiendungen – das Tool liest beide, auch mehrseitige Dateien."
+        },
+        {
+          "q": "Bleibt mein gescanntes TIFF nach der Umwandlung durchsuchbar?",
+          "a": "Nein – ein TIFF ist ein Bild von Text, und das daraus erstellte PDF ebenso. Lassen Sie das umgewandelte PDF durch OCR PDF laufen, um eine durchsuchbare Textebene hinzuzufügen."
         }
       ],
       "howTo": {
         "title": "TIFF in PDF umwandeln – so geht's",
-        "intro": "„TIFF in PDF“ wandelt TIFF-Bilder, wie sie häufig von Scannern und Faxprogrammen stammen, in PDFs um, ein PDF pro Datei.",
+        "intro": "„TIFF in PDF“ wandelt TIFF- und TIF-Bilder – das Format, das Scanner und Faxgeräte erzeugen – in PDFs um, ein PDF pro Datei. Aus einem mehrseitigen TIFF wird ein mehrseitiges PDF mit allen Seiten in der richtigen Reihenfolge, verlustfrei gespeichert; aus einem einseitigen TIFF wird ein einseitiges PDF.",
         "steps": [
           "Wählen Sie eine oder mehrere TIFF-Dateien aus",
           "Klicken Sie auf In PDF umwandeln",
+          "Bei einem mehrseitigen TIFF wird jede Seite zu einer Seite im PDF – nichts wird zusammengeführt oder geht verloren",
           "Laden Sie jedes PDF herunter oder mit „Alle herunterladen“ als ZIP-Datei"
         ],
         "benefits": [
@@ -812,7 +821,7 @@
       "name": "SVG in PDF",
       "description": "SVG-Vektorgrafiken in PDF umwandeln",
       "seoTitle": "SVG in PDF umwandeln – kostenlos, ohne Upload",
-      "metaDescription": "SVG-Dateien im Browser in PDF umwandeln. Kostenlos, ohne Upload und Anmeldung – Ihre SVGs verlassen nie Ihr Gerät. Scharfe Ausgabe, eine oder viele Dateien.",
+      "metaDescription": "SVG-Vektorbilder im Browser in PDF umwandeln – Logos, Symbole und Diagramme bleiben in jeder Größe scharf. Kostenlos, ohne Upload, ohne Anmeldung.",
       "faqs": [
         {
           "q": "Bleibt beim Umwandeln von SVG in PDF die Vektorqualität erhalten?",
@@ -825,11 +834,15 @@
         {
           "q": "Ist die Nutzung kostenlos?",
           "a": "Ja. Die Umwandlung von SVG in PDF ist völlig kostenlos, ohne Tageslimit, ohne Wasserzeichen und ohne Anmeldung."
+        },
+        {
+          "q": "Kann ich ein SVG-Logo in PDF umwandeln?",
+          "a": "Ja – das ist die häufigste Verwendung. Das Logo wird mit bis zum Dreifachen seiner eigenen Größe als scharfes, hochauflösendes Bild auf einer Seite in Originalgröße gerendert, sodass es sauber gedruckt wird."
         }
       ],
       "howTo": {
         "title": "SVG in PDF umwandeln – so geht's",
-        "intro": "„SVG in PDF“ wandelt SVG-Grafiken in PDFs um, ein PDF pro Datei – praktisch, um Logos und Diagramme an Personen zu senden, die keine SVG-Dateien öffnen können.",
+        "intro": "„SVG in PDF“ verwandelt SVG-Grafiken – Logos, Symbole, Diagramme und Illustrationen – in PDFs, ein PDF pro Datei. Jede Grafik wird mit bis zum Dreifachen ihrer eigenen Größe gerendert, sodass sie auf dem Bildschirm und im Druck scharf bleibt; praktisch, um ein Logo an jemanden zu senden, der kein SVG öffnen kann.",
         "steps": [
           "Wählen Sie eine oder mehrere SVG-Dateien aus",
           "Klicken Sie auf In PDF umwandeln",
@@ -1345,7 +1358,7 @@
       "name": "PDF schwärzen",
       "description": "Text, Bilder oder Seiten dauerhaft schwärzen",
       "seoTitle": "PDF schwärzen – Text dauerhaft schwärzen, ohne Upload",
-      "metaDescription": "PDF kostenlos im Browser schwärzen: Kästen über Namen, Nummern oder Unterschriften ziehen – sie werden dauerhaft entfernt. Ohne Upload, Konto, Wasserzeichen.",
+      "metaDescription": "Schwärzen Sie ein PDF kostenlos im Browser: Namen, Nummern und Unterschriften ausblenden oder zensieren, damit sie dauerhaft entfernt werden. Ohne Upload, ohne Konto, ohne Wasserzeichen.",
       "faqs": [
         {
           "q": "Ist die Schwärzung dauerhaft?",
@@ -1366,21 +1379,27 @@
         {
           "q": "Kann ich eine ganze Seite schwärzen?",
           "a": "Ja. Wechseln Sie zu „Ganze Seiten“ und klicken Sie auf jede Seite, die verschwinden soll. Sie bleibt als komplett schwarze Seite im Dokument, Seitenzahl und Nummerierung ändern sich also nicht."
+        },
+        {
+          "q": "Was sollte ich schwärzen, bevor ich ein PDF teile?",
+          "a": "Namen, Adressen, Telefonnummern, Konto- und Ausweisnummern, Unterschriften und alles, was eine Person identifiziert – auf jeder Seite, auch in Kopf- und Fußzeilen und auf gescannten Bildseiten. Prüfen Sie das gesamte Dokument vor dem Herunterladen, denn Schwärzung ist dauerhaft."
         }
       ],
       "howTo": {
         "title": "PDF schwärzen – so geht's",
-        "intro": "„PDF schwärzen“ macht alles, was Sie markieren, dauerhaft unkenntlich. Jede markierte Seite wird als Bild neu aufgebaut, der verborgene Text ist also aus der Datei verschwunden – nicht nur von einem Kasten verdeckt.",
+        "intro": "„PDF schwärzen“ macht alles, was Sie markieren, dauerhaft unkenntlich. Jede markierte Seite wird als Bild neu aufgebaut, der verborgene Text ist also aus der Datei verschwunden – nicht nur von einem Kasten verdeckt. Nutzen Sie es, um Text in einem Vertrag zu schwärzen, persönliche Angaben auf einem Ausweis oder Kontoauszug zu zensieren oder eine Unterschrift aus einer geteilten Datei zu entfernen – der markierte Inhalt ist aus der heruntergeladenen Datei verschwunden, nicht unter einem schwarzen Kasten versteckt.",
         "steps": [
           "Wählen Sie Ihr PDF aus",
           "Ziehen Sie Kästen über den Text oder die Bilder, die verborgen werden sollen, oder wählen Sie ganze Seiten aus",
           "Klicken Sie auf Schwärzen",
-          "Laden Sie das geschwärzte PDF herunter und prüfen Sie es, bevor Sie es weitergeben"
+          "Laden Sie das geschwärzte PDF herunter und prüfen Sie es, bevor Sie es weitergeben",
+          "Prüfen Sie das Ergebnis mit dem Kopieren-Einfügen-Test: Versuchen Sie, Text aus einem geschwärzten Bereich zu markieren – es sollte nichts zurückkommen"
         ],
         "benefits": [
           "Privat – die Datei wird in Ihrem Browser verarbeitet und nie hochgeladen",
           "Kostenlos, ohne Konto, ohne Wasserzeichen und ohne Tageslimit",
-          "Echte Schwärzung: Der verborgene Inhalt lässt sich nicht wieder herauskopieren"
+          "Echte Schwärzung: Der verborgene Inhalt lässt sich nicht wieder herauskopieren",
+          "Funktioniert auf jeder Seite, auch auf gescannten Bildseiten – markieren Sie, was weg muss, und es ist verschwunden"
         ]
       }
     },

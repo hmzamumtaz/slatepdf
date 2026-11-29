@@ -777,7 +777,7 @@
       "name": "TIFF sang PDF",
       "description": "Chuyển ảnh TIFF thành tài liệu PDF",
       "seoTitle": "Chuyển TIFF sang PDF — Đổi ảnh TIFF sang PDF miễn phí",
-      "metaDescription": "Chuyển ảnh TIFF và TIF sang tài liệu PDF. Hỗ trợ TIFF nhiều trang. Miễn phí, xử lý trên trình duyệt, không cần tải tệp lên.",
+      "metaDescription": "Chuyển ảnh TIFF và TIF từ máy scan và máy fax sang tài liệu PDF. TIFF nhiều trang thành PDF nhiều trang. Miễn phí, không tải lên.",
       "faqs": [
         {
           "q": "Công cụ có hỗ trợ tệp TIFF nhiều trang không?",
@@ -790,14 +790,23 @@
         {
           "q": "Tôi có thể chuyển nhiều tệp TIFF cùng lúc không?",
           "a": "Có. Chọn nhiều file TIFF và mỗi file thành một PDF riêng chứa tất cả các trang của nó. Tải từng file hoặc dạng ZIP, rồi dùng Ghép PDF nếu bạn muốn một file duy nhất."
+        },
+        {
+          "q": "Tôi có thể chuyển file TIF sang PDF không?",
+          "a": "Có. TIF và TIFF là cùng một định dạng với phần mở rộng khác nhau — công cụ đọc cả hai, kể cả file nhiều trang."
+        },
+        {
+          "q": "File TIFF quét của tôi có còn tìm kiếm được sau khi chuyển đổi không?",
+          "a": "Không — TIFF là ảnh chụp chữ, và PDF tạo từ nó cũng vậy. Chạy PDF đã chuyển đổi qua OCR PDF để thêm lớp chữ có thể tìm kiếm."
         }
       ],
       "howTo": {
         "title": "Cách chuyển TIFF sang PDF",
-        "intro": "TIFF sang PDF chuyển ảnh TIFF, định dạng phổ biến từ máy scan và phần mềm fax, thành PDF, mỗi tệp một PDF.",
+        "intro": "TIFF sang PDF chuyển ảnh TIFF và TIF — định dạng mà máy scan và máy fax tạo ra — thành PDF, mỗi tệp một PDF. TIFF nhiều trang thành PDF nhiều trang với mọi trang theo đúng thứ tự, được lưu không mất dữ liệu; TIFF một trang thành PDF một trang.",
         "steps": [
           "Chọn một hoặc nhiều tệp TIFF",
           "Bấm Chuyển sang PDF",
+          "Với TIFF nhiều trang, mỗi trang trở thành một trang trong PDF — không trang nào bị gộp hay mất đi",
           "Tải xuống từng tệp PDF, hoặc dùng Tải tất cả để nhận tệp ZIP"
         ],
         "benefits": [
@@ -812,7 +821,7 @@
       "name": "SVG sang PDF",
       "description": "Chuyển ảnh vector SVG sang PDF",
       "seoTitle": "Chuyển SVG sang PDF — Đổi ảnh vector SVG sang PDF",
-      "metaDescription": "Chuyển file SVG sang PDF ngay trên trình duyệt. Miễn phí, không tải lên, không đăng ký — tệp SVG không rời thiết bị. Kết quả nét, độ phân giải cao.",
+      "metaDescription": "Chuyển ảnh vector SVG sang PDF ngay trên trình duyệt — logo, biểu tượng và sơ đồ vẫn sắc nét ở mọi kích cỡ. Miễn phí, không tải lên, không đăng ký.",
       "faqs": [
         {
           "q": "Chuyển SVG sang PDF có giữ chất lượng vector không?",
@@ -825,11 +834,15 @@
         {
           "q": "Công cụ này có miễn phí không?",
           "a": "Có. Chuyển SVG sang PDF hoàn toàn miễn phí, không giới hạn hằng ngày, không watermark và không cần đăng ký."
+        },
+        {
+          "q": "Tôi có thể chuyển logo SVG sang PDF không?",
+          "a": "Có — đó là cách dùng phổ biến nhất. Logo được dựng ở kích thước gấp tối đa ba lần kích thước gốc thành ảnh sắc nét độ phân giải cao trên trang có kích thước bằng bản gốc, nên in ra rất rõ."
         }
       ],
       "howTo": {
         "title": "Cách chuyển SVG sang PDF",
-        "intro": "SVG sang PDF chuyển đồ họa SVG thành PDF, mỗi tệp một PDF — tiện khi gửi logo và sơ đồ cho người không mở được SVG.",
+        "intro": "SVG sang PDF chuyển đồ họa SVG — logo, biểu tượng, sơ đồ và hình minh họa — thành PDF, mỗi tệp một PDF. Mỗi hình được dựng ở kích thước gấp tối đa ba lần kích thước gốc, nên vẫn sắc nét trên màn hình và khi in; tiện khi gửi logo cho người không mở được SVG.",
         "steps": [
           "Chọn một hoặc nhiều tệp SVG",
           "Bấm Chuyển sang PDF",
@@ -1345,7 +1358,7 @@
       "name": "Che thông tin PDF",
       "description": "Bôi đen vĩnh viễn chữ, hình ảnh hoặc trang",
       "seoTitle": "Che thông tin PDF miễn phí — Bôi đen chữ, không tải lên",
-      "metaDescription": "Che thông tin PDF miễn phí trên trình duyệt: vẽ khung lên tên, số hoặc chữ ký và chúng bị xóa vĩnh viễn. Không tải lên, không tài khoản, không watermark.",
+      "metaDescription": "Che thông tin PDF miễn phí trên trình duyệt: bôi đen hoặc kiểm duyệt tên, số và chữ ký để xóa vĩnh viễn. Không tải lên, không tài khoản, không watermark.",
       "faqs": [
         {
           "q": "Việc che thông tin có vĩnh viễn không?",
@@ -1366,21 +1379,27 @@
         {
           "q": "Tôi có thể bôi đen cả một trang không?",
           "a": "Có. Chuyển sang “Cả trang” và bấm vào từng trang cần che. Trang đó vẫn nằm trong tài liệu dưới dạng một trang đen hoàn toàn, nên số trang và cách đánh số không thay đổi."
+        },
+        {
+          "q": "Tôi nên che thông tin gì trước khi chia sẻ PDF?",
+          "a": "Tên, địa chỉ, số điện thoại, số tài khoản và số ID, chữ ký, và bất cứ thứ gì nhận dạng một người — trên mọi trang, kể cả tiêu đề đầu trang, chân trang và trang ảnh quét. Kiểm tra toàn bộ tài liệu trước khi tải xuống, vì che thông tin là vĩnh viễn."
         }
       ],
       "howTo": {
         "title": "Cách che thông tin trong file PDF",
-        "intro": "Che thông tin PDF bôi đen vĩnh viễn những gì bạn đánh dấu. Mỗi trang được đánh dấu sẽ được dựng lại thành ảnh, nên phần chữ bị che biến mất khỏi tệp — không chỉ bị một khung đè lên.",
+        "intro": "Che thông tin PDF bôi đen vĩnh viễn những gì bạn đánh dấu. Mỗi trang được đánh dấu sẽ được dựng lại thành ảnh, nên phần chữ bị che biến mất khỏi tệp — không chỉ bị một khung đè lên. Dùng để bôi đen chữ trong hợp đồng, kiểm duyệt thông tin cá nhân trên giấy tờ tùy thân hoặc sao kê ngân hàng, hay xóa chữ ký khỏi tệp chia sẻ — nội dung được đánh dấu sẽ biến mất khỏi tệp đã tải xuống, chứ không ẩn dưới một khung đen.",
         "steps": [
           "Chọn tệp PDF của bạn",
           "Vẽ khung lên chữ hoặc hình ảnh cần che, hoặc chọn cả trang",
           "Bấm Che thông tin",
-          "Tải xuống tệp PDF đã che và kiểm tra lại trước khi chia sẻ"
+          "Tải xuống tệp PDF đã che và kiểm tra lại trước khi chia sẻ",
+          "Kiểm tra kết quả bằng bài kiểm tra sao chép-dán: thử chọn chữ từ vùng đã bôi đen — sẽ không lấy ra được gì"
         ],
         "benefits": [
           "Riêng tư — tệp được xử lý trong trình duyệt của bạn và không bao giờ bị tải lên",
           "Miễn phí, không cần tài khoản, không watermark và không giới hạn mỗi ngày",
-          "Che thông tin thật sự: nội dung bị che không thể sao chép ra lại"
+          "Che thông tin thật sự: nội dung bị che không thể sao chép ra lại",
+          "Hoạt động trên mọi trang, kể cả trang ảnh quét — đánh dấu những gì bạn cần và nó sẽ biến mất"
         ]
       }
     },

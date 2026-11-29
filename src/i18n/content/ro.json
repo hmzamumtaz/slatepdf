@@ -777,7 +777,7 @@
       "name": "TIFF în PDF",
       "description": "Convertește imagini TIFF în documente PDF",
       "seoTitle": "TIFF în PDF — convertește imagini TIFF în PDF gratuit",
-      "metaDescription": "Convertește imagini TIFF și TIF în documente PDF. Acceptă fișiere TIFF cu mai multe pagini. Gratuit, procesare în browser, fără încărcarea fișierelor.",
+      "metaDescription": "Convertește imagini TIFF și TIF de la scanere și faxuri în documente PDF. Fișierele TIFF cu mai multe pagini devin PDF-uri cu mai multe pagini. Gratuit, fără încărcare.",
       "faqs": [
         {
           "q": "Sunt acceptate fișierele TIFF cu mai multe pagini?",
@@ -790,14 +790,23 @@
         {
           "q": "Pot converti mai multe fișiere TIFF deodată?",
           "a": "Da. Selectează mai multe fișiere TIFF și fiecare devine un PDF separat cu toate paginile lui. Descarcă-le pe rând sau ca ZIP, apoi folosește Unire PDF dacă vrei un singur fișier."
+        },
+        {
+          "q": "Pot converti un fișier TIF în PDF?",
+          "a": "Da. TIF și TIFF sunt același format cu extensii diferite — instrumentul le citește pe ambele, inclusiv fișierele cu mai multe pagini."
+        },
+        {
+          "q": "TIFF-ul meu scanat va rămâne căutabil după conversie?",
+          "a": "Nu — un TIFF este o imagine a textului, la fel și PDF-ul creat din el. Treci PDF-ul convertit prin OCR PDF pentru a adăuga un strat de text căutabil."
         }
       ],
       "howTo": {
         "title": "Cum convertești TIFF în PDF",
-        "intro": "TIFF în PDF convertește imaginile TIFF, frecvente la scanere și programele de fax, în PDF-uri, câte un PDF pentru fiecare fișier.",
+        "intro": "TIFF în PDF convertește imaginile TIFF și TIF — formatul produs de scanere și faxuri — în PDF-uri, câte un PDF pentru fiecare fișier. Un TIFF cu mai multe pagini devine un PDF cu mai multe pagini, cu toate paginile în ordine, salvat fără pierderi; un TIFF de o pagină devine un PDF de o pagină.",
         "steps": [
           "Selectează unul sau mai multe fișiere TIFF",
           "Apasă Convertește în PDF",
+          "Pentru un TIFF cu mai multe pagini, fiecare pagină devine o pagină în PDF — nimic nu este aplatizat sau pierdut",
           "Descarcă fiecare PDF sau folosește Descarcă tot pentru o arhivă ZIP"
         ],
         "benefits": [
@@ -812,7 +821,7 @@
       "name": "SVG în PDF",
       "description": "Convertește imagini vectoriale SVG în PDF",
       "seoTitle": "SVG în PDF — convertește imagini SVG în PDF gratuit",
-      "metaDescription": "Convertește fișiere SVG în PDF în browser. Gratuit, fără încărcare și fără cont — SVG-urile rămân pe dispozitiv. Rezultat clar, unul sau mai multe fișiere.",
+      "metaDescription": "Convertește imagini vectoriale SVG în PDF în browser — logourile, pictogramele și diagramele rămân clare la orice dimensiune. Gratuit, fără încărcare, fără cont.",
       "faqs": [
         {
           "q": "Conversia SVG în PDF păstrează calitatea vectorială?",
@@ -825,11 +834,15 @@
         {
           "q": "Este gratuit?",
           "a": "Da. Conversia SVG în PDF este complet gratuită, fără limită zilnică, fără filigran și fără cont."
+        },
+        {
+          "q": "Pot converti un logo SVG în PDF?",
+          "a": "Da — aceasta este cea mai frecventă utilizare. Logo-ul este redat la până la trei ori dimensiunea sa într-o imagine clară, de înaltă rezoluție, pe o pagină de dimensiunea originalului, astfel încât să se imprime curat."
         }
       ],
       "howTo": {
         "title": "Cum convertești SVG în PDF",
-        "intro": "SVG în PDF transformă grafica SVG în PDF-uri, câte un PDF pentru fiecare fișier — util când trimiți logouri și diagrame cuiva care nu poate deschide SVG.",
+        "intro": "SVG în PDF transformă grafica SVG — logouri, pictograme, diagrame și ilustrații — în PDF-uri, câte un PDF pentru fiecare fișier. Fiecare grafică este redată la până la trei ori dimensiunea sa, astfel încât rămâne clară pe ecran și la tipărire; util pentru a trimite un logo cuiva care nu poate deschide SVG.",
         "steps": [
           "Selectează unul sau mai multe fișiere SVG",
           "Apasă Convertește în PDF",
@@ -1345,7 +1358,7 @@
       "name": "Cenzurare PDF",
       "description": "Acoperă definitiv cu negru text, imagini sau pagini",
       "seoTitle": "Cenzurare PDF gratuit — acoperă textul, fără încărcare",
-      "metaDescription": "Cenzurează un PDF gratuit în browser: desenează casete peste nume, numere sau semnături și sunt eliminate definitiv. Fără încărcare, cont sau filigran.",
+      "metaDescription": "Cenzurează un PDF gratuit în browser: acoperă cu negru sau cenzurează nume, numere și semnături pentru a le elimina definitiv. Fără încărcare, fără cont, fără filigran.",
       "faqs": [
         {
           "q": "Cenzurarea este definitivă?",
@@ -1366,21 +1379,27 @@
         {
           "q": "Pot acoperi cu negru o pagină întreagă?",
           "a": "Da. Treci la „Pagini întregi” și dă clic pe fiecare pagină care trebuie ascunsă. Rămâne în document ca pagină complet neagră, așa că numărul de pagini și numerotarea nu se schimbă."
+        },
+        {
+          "q": "Ce ar trebui să cenzurez înainte de a partaja un PDF?",
+          "a": "Nume, adrese, numere de telefon, numere de cont și de acte de identitate, semnături și orice identifică o persoană — pe fiecare pagină, inclusiv în anteturi, subsoluri și pagini cu imagini scanate. Verifică întregul document înainte de descărcare, pentru că cenzurarea este permanentă."
         }
       ],
       "howTo": {
         "title": "Cum cenzurezi un PDF",
-        "intro": "Cenzurare PDF acoperă definitiv cu negru ce marchezi. Fiecare pagină marcată este reconstruită ca imagine, așa că textul ascuns dispare din fișier — nu este doar acoperit de o casetă.",
+        "intro": "Cenzurare PDF acoperă definitiv cu negru ce marchezi. Fiecare pagină marcată este reconstruită ca imagine, așa că textul ascuns dispare din fișier — nu este doar acoperit de o casetă. Folosește-o pentru a acoperi text într-un contract, a cenzura datele personale dintr-un act de identitate sau un extras bancar, sau a elimina o semnătură dintr-un fișier partajat — conținutul marcat dispare din fișierul descărcat, nu rămâne ascuns sub o casetă neagră.",
         "steps": [
           "Alege PDF-ul",
           "Desenează casete peste textul sau imaginile de ascuns ori selectează pagini întregi",
           "Apasă Cenzurează",
-          "Descarcă PDF-ul cenzurat și verifică-l înainte să îl trimiți"
+          "Descarcă PDF-ul cenzurat și verifică-l înainte să îl trimiți",
+          "Verifică rezultatul cu testul copiere-lipire: încearcă să selectezi text dintr-o zonă acoperită cu negru — nu ar trebui să se întoarcă nimic"
         ],
         "benefits": [
           "Privat — fișierul este procesat în browser și nu este încărcat niciodată",
           "Gratuit, fără cont, fără filigran și fără limită zilnică",
-          "Cenzurare reală: conținutul ascuns nu mai poate fi copiat înapoi"
+          "Cenzurare reală: conținutul ascuns nu mai poate fi copiat înapoi",
+          "Funcționează pe orice pagină, inclusiv pe paginile cu imagini scanate — marchează ce ai nevoie și dispare"
         ]
       }
     },

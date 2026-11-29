@@ -777,7 +777,7 @@
       "name": "TIFF en PDF",
       "description": "Convertissez des images TIFF en documents PDF",
       "seoTitle": "TIFF en PDF — Convertir des images TIFF en PDF (Gratuit)",
-      "metaDescription": "Convertissez des images TIFF et TIF en PDF. Prend en charge les TIFF multipages. Traitement gratuit dans le navigateur, sans envoi de fichier.",
+      "metaDescription": "Convertissez les images TIFF et TIF des scanners et des télécopieurs en documents PDF. Les TIFF multipages deviennent des PDF multipages. Gratuit, sans envoi.",
       "faqs": [
         {
           "q": "Les fichiers TIFF multipages sont-ils pris en charge ?",
@@ -790,14 +790,23 @@
         {
           "q": "Puis-je convertir plusieurs fichiers TIFF à la fois ?",
           "a": "Oui. Sélectionnez plusieurs fichiers TIFF : chacun devient son propre PDF avec toutes ses pages. Téléchargez-les un par un ou dans un ZIP, puis utilisez Fusionner PDF si vous voulez un seul fichier."
+        },
+        {
+          "q": "Puis-je convertir un fichier TIF en PDF ?",
+          "a": "Oui. TIF et TIFF sont le même format avec des extensions différentes — l’outil lit les deux, y compris les fichiers multipages."
+        },
+        {
+          "q": "Mon TIFF numérisé restera-t-il consultable après la conversion ?",
+          "a": "Non — un TIFF est une image de texte, et le PDF qui en est tiré aussi. Passez le PDF converti dans OCR PDF pour ajouter une couche de texte consultable."
         }
       ],
       "howTo": {
         "title": "Comment convertir un TIFF en PDF",
-        "intro": "TIFF en PDF convertit les images TIFF, courantes avec les scanners et les logiciels de fax, en PDF, un PDF par fichier.",
+        "intro": "TIFF en PDF convertit les images TIFF et TIF — le format produit par les scanners et les télécopieurs — en PDF, un PDF par fichier. Un TIFF multipage devient un PDF multipage avec chaque page dans l’ordre, enregistré sans perte ; un TIFF d’une page devient un PDF d’une page.",
         "steps": [
           "Sélectionnez un ou plusieurs fichiers TIFF",
           "Cliquez sur Convertir en PDF",
+          "Pour un TIFF multipage, chaque page devient une page du PDF — rien n’est aplati ni perdu",
           "Téléchargez chaque PDF, ou utilisez Tout télécharger pour obtenir un ZIP"
         ],
         "benefits": [
@@ -812,7 +821,7 @@
       "name": "SVG en PDF",
       "description": "Convertissez des images vectorielles SVG en PDF",
       "seoTitle": "SVG en PDF — Convertir des images SVG en PDF (Gratuit)",
-      "metaDescription": "Convertissez des SVG en PDF dans votre navigateur. Gratuit, sans envoi ni inscription — vos SVG restent sur votre appareil. Rendu net en haute résolution.",
+      "metaDescription": "Convertissez des images vectorielles SVG en PDF dans votre navigateur — logos, icônes et schémas restent nets à toutes les tailles. Gratuit, sans envoi, sans inscription.",
       "faqs": [
         {
           "q": "Convertir un SVG en PDF préserve-t-il la qualité vectorielle ?",
@@ -825,11 +834,15 @@
         {
           "q": "Est-ce gratuit ?",
           "a": "Oui. La conversion SVG en PDF est entièrement gratuite, sans limite quotidienne, sans filigrane et sans inscription."
+        },
+        {
+          "q": "Puis-je convertir un logo SVG en PDF ?",
+          "a": "Oui — c’est l’usage le plus courant. Le logo est rendu jusqu’à trois fois sa propre taille en une image nette haute résolution sur une page de la taille de l’original, pour une impression propre."
         }
       ],
       "howTo": {
         "title": "Comment convertir un SVG en PDF",
-        "intro": "SVG en PDF transforme des graphiques SVG en PDF, un PDF par fichier — pratique pour envoyer des logos et des schémas à des personnes qui ne peuvent pas ouvrir de SVG.",
+        "intro": "SVG en PDF transforme des graphiques SVG — logos, icônes, schémas et illustrations — en PDF, un PDF par fichier. Chaque graphique est rendu jusqu’à trois fois sa propre taille, pour rester net à l’écran et à l’impression ; pratique pour envoyer un logo à quelqu’un qui ne peut pas ouvrir de SVG.",
         "steps": [
           "Sélectionnez un ou plusieurs fichiers SVG",
           "Cliquez sur Convertir en PDF",
@@ -1345,7 +1358,7 @@
       "name": "Caviarder PDF",
       "description": "Masquez définitivement du texte, des images ou des pages",
       "seoTitle": "Caviarder PDF gratuitement — Masquer du texte, sans envoi",
-      "metaDescription": "Caviardez un PDF gratuitement : tracez des cadres sur des noms, numéros ou signatures, supprimés définitivement. Sans envoi, sans compte, sans filigrane.",
+      "metaDescription": "Caviardez un PDF gratuitement dans votre navigateur : noircissez ou censurez noms, numéros et signatures pour les supprimer définitivement. Sans envoi, sans compte, sans filigrane.",
       "faqs": [
         {
           "q": "Le caviardage est-il définitif ?",
@@ -1366,21 +1379,27 @@
         {
           "q": "Puis-je noircir une page entière ?",
           "a": "Oui. Passez en mode « Pages entières » et cliquez sur chaque page à masquer. Elle reste dans le document sous forme de page entièrement noire : le nombre de pages et la numérotation ne changent pas."
+        },
+        {
+          "q": "Que dois-je caviarder avant de partager un PDF ?",
+          "a": "Les noms, adresses, numéros de téléphone, numéros de compte et d’identité, signatures et tout ce qui identifie une personne — sur chaque page, y compris les en-têtes, pieds de page et pages d’images numérisées. Vérifiez tout le document avant de le télécharger, car le caviardage est définitif."
         }
       ],
       "howTo": {
         "title": "Comment caviarder un PDF",
-        "intro": "Caviarder PDF noircit définitivement ce que vous marquez. Chaque page marquée est reconstruite sous forme d’image : le texte masqué disparaît du fichier — il n’est pas simplement recouvert d’un cadre.",
+        "intro": "Caviarder PDF noircit définitivement ce que vous marquez. Chaque page marquée est reconstruite sous forme d’image : le texte masqué disparaît du fichier — il n’est pas simplement recouvert d’un cadre. Utilisez-le pour noircir du texte dans un contrat, censurer des données personnelles sur une pièce d’identité ou un relevé bancaire, ou retirer une signature d’un fichier partagé — le contenu marqué a disparu du fichier téléchargé, il n’est pas caché sous un cadre noir.",
         "steps": [
           "Choisissez votre PDF",
           "Tracez des cadres sur le texte ou les images à masquer, ou sélectionnez des pages entières",
           "Cliquez sur Caviarder",
-          "Téléchargez le PDF caviardé et vérifiez-le avant de le partager"
+          "Téléchargez le PDF caviardé et vérifiez-le avant de le partager",
+          "Vérifiez le résultat avec le test copier-coller : essayez de sélectionner du texte dans une zone noircie — rien ne devrait ressortir"
         ],
         "benefits": [
           "Confidentiel — le fichier est traité dans votre navigateur et n’est jamais envoyé",
           "Gratuit, sans compte, sans filigrane et sans limite quotidienne",
-          "Un vrai caviardage : le contenu masqué ne peut pas être recopié"
+          "Un vrai caviardage : le contenu masqué ne peut pas être recopié",
+          "Fonctionne sur toutes les pages, y compris les pages d’images numérisées — marquez ce qu’il faut et c’est parti"
         ]
       }
     },

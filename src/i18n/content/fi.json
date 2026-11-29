@@ -777,7 +777,7 @@
       "name": "TIFF PDF:ksi",
       "description": "Muunna TIFF-kuvat PDF-asiakirjoiksi",
       "seoTitle": "TIFF PDF:ksi – muunna TIFF-kuvat PDF:ksi ilmaiseksi",
-      "metaDescription": "Muunna TIFF- ja TIF-kuvat PDF-asiakirjoiksi. Tukee monisivuisia TIFF-tiedostoja. Ilmainen käsittely selaimessa, tiedostoja ei lähetetä.",
+      "metaDescription": "Muunna skannerien ja faksilaitteiden TIFF- ja TIF-kuvat PDF-asiakirjoiksi. Monisivuisista TIFF-tiedostoista tulee monisivuisia PDF-tiedostoja. Ilmainen, ei lähetystä.",
       "faqs": [
         {
           "q": "Tukeeko tämä monisivuisia TIFF-tiedostoja?",
@@ -790,14 +790,23 @@
         {
           "q": "Voinko muuntaa useita TIFF-tiedostoja kerralla?",
           "a": "Kyllä. Valitse useita TIFF-tiedostoja, niin jokaisesta tulee oma PDF kaikkine sivuineen. Lataa ne yksitellen tai ZIP-tiedostona ja käytä sitten Yhdistä PDF -työkalua, jos haluat yhden tiedoston."
+        },
+        {
+          "q": "Voinko muuntaa TIF-tiedoston PDF:ksi?",
+          "a": "Kyllä. TIF ja TIFF ovat sama muoto eri tiedostopäätteillä – työkalu lukee molemmat, myös monisivuiset tiedostot."
+        },
+        {
+          "q": "Pysyykö skannattu TIFF-tiedostoni haettavana muuntamisen jälkeen?",
+          "a": "Ei – TIFF on kuva tekstistä, ja siitä tehty PDF on myös. Aja muunnettu PDF OCR PDF -työkalun läpi, niin siihen lisätään haettava tekstikerros."
         }
       ],
       "howTo": {
         "title": "Näin muunnat TIFF:n PDF:ksi",
-        "intro": "TIFF PDF:ksi muuntaa TIFF-kuvat, joita skannerit ja faksiohjelmat usein tuottavat, PDF:iksi, yksi PDF tiedostoa kohden.",
+        "intro": "TIFF PDF:ksi muuntaa TIFF- ja TIF-kuvat – muodon, jonka skannerit ja faksilaitteet tuottavat – PDF:iksi, yksi PDF tiedostoa kohden. Monisivuisesta TIFF-tiedostosta tulee monisivuinen PDF, jossa kaikki sivut ovat järjestyksessä ja tallennettu häviöttömästi; yksisivuisesta TIFF-tiedostosta tulee yksisivuinen PDF.",
         "steps": [
           "Valitse yksi tai useampi TIFF-tiedosto",
           "Napsauta Muunna PDF:ksi",
+          "Monisivuisessa TIFF-tiedostossa jokaisesta sivusta tulee sivu PDF:ään – mitään ei litistetä eikä kadoteta",
           "Lataa jokainen PDF tai kaikki ZIP-tiedostona painikkeella Lataa kaikki"
         ],
         "benefits": [
@@ -812,7 +821,7 @@
       "name": "SVG PDF:ksi",
       "description": "Muunna SVG-vektorikuvat PDF:ksi",
       "seoTitle": "SVG PDF:ksi – muunna SVG-vektorikuvat PDF:ksi ilmaiseksi",
-      "metaDescription": "Muunna SVG-tiedostot PDF:ksi selaimessasi. Ilmainen, ei lähetystä eikä tiliä – SVG-tiedostot eivät poistu laitteeltasi. Terävä tulos, yksi tai monta.",
+      "metaDescription": "Muunna SVG-vektorikuvat PDF:ksi selaimessasi – logot, kuvakkeet ja kaaviot pysyvät terävinä missä tahansa koossa. Ilmainen, ei lähetystä, ei rekisteröitymistä.",
       "faqs": [
         {
           "q": "Säilyykö vektorilaatu, kun SVG muunnetaan PDF:ksi?",
@@ -825,11 +834,15 @@
         {
           "q": "Onko tämä ilmainen?",
           "a": "Kyllä. SVG:n muuntaminen PDF:ksi on täysin ilmaista, ilman päivärajaa, vesileimaa tai rekisteröitymistä."
+        },
+        {
+          "q": "Voinko muuntaa SVG-logon PDF:ksi?",
+          "a": "Kyllä – se on yleisin käyttötapa. Logo piirretään enintään kolme kertaa omaan kokoonsa teräväksi korkearesoluutioiseksi kuvaksi alkuperäisen kokoiselle sivulle, joten se tulostuu siististi."
         }
       ],
       "howTo": {
         "title": "Näin muunnat SVG:n PDF:ksi",
-        "intro": "SVG PDF:ksi muuntaa SVG-grafiikan PDF:iksi, yksi PDF tiedostoa kohden – kätevää, kun lähetät logoja ja kaavioita ihmisille, jotka eivät pysty avaamaan SVG-tiedostoja.",
+        "intro": "SVG PDF:ksi muuntaa SVG-grafiikan – logot, kuvakkeet, kaaviot ja kuvitukset – PDF:iksi, yksi PDF tiedostoa kohden. Jokainen grafiikka piirretään enintään kolme kertaa omaan kokoonsa, joten se pysyy terävänä näytöllä ja tulosteessa; kätevää, kun lähetät logon henkilölle, joka ei pysty avaamaan SVG-tiedostoja.",
         "steps": [
           "Valitse yksi tai useampi SVG-tiedosto",
           "Napsauta Muunna PDF:ksi",
@@ -1345,7 +1358,7 @@
       "name": "Sensuroi PDF",
       "description": "Peitä tekstiä, kuvia tai sivuja pysyvästi",
       "seoTitle": "Sensuroi PDF ilmaiseksi – peitä tekstiä, ei lähetystä",
-      "metaDescription": "Sensuroi PDF ilmaiseksi selaimessa: piirrä laatikot nimien, numeroiden tai allekirjoitusten päälle, ja ne poistetaan pysyvästi. Ei lähetystä, ei tiliä.",
+      "metaDescription": "Sensuroi PDF ilmaiseksi selaimessa: peitä nimet, numerot ja allekirjoitukset mustalla, niin ne poistetaan pysyvästi. Ei lähetystä, ei tiliä, ei vesileimaa.",
       "faqs": [
         {
           "q": "Onko sensurointi pysyvää?",
@@ -1366,21 +1379,27 @@
         {
           "q": "Voinko peittää kokonaisen sivun?",
           "a": "Voit. Vaihda tilaan ”Kokonaiset sivut” ja napsauta jokaista poistettavaa sivua. Sivu jää asiakirjaan täysin mustana, joten sivumäärä ja numerointi eivät muutu."
+        },
+        {
+          "q": "Mitä minun pitäisi sensuroida ennen PDF:n jakamista?",
+          "a": "Nimet, osoitteet, puhelinnumerot, tili- ja henkilötunnukset, allekirjoitukset ja kaikki, mikä tunnistaa henkilön — jokaisella sivulla, mukaan lukien ylätunnisteet, alatunnisteet ja skannatut kuvasivut. Tarkista koko asiakirja ennen lataamista, sillä sensurointi on pysyvää."
         }
       ],
       "howTo": {
         "title": "Näin sensuroit PDF:n",
-        "intro": "Sensuroi PDF peittää merkitsemäsi kohdat pysyvästi mustalla. Jokainen merkitty sivu rakennetaan uudelleen kuvaksi, joten piilotettu teksti katoaa tiedostosta – sitä ei vain peitetä laatikolla.",
+        "intro": "Sensuroi PDF peittää merkitsemäsi kohdat pysyvästi mustalla. Jokainen merkitty sivu rakennetaan uudelleen kuvaksi, joten piilotettu teksti katoaa tiedostosta – sitä ei vain peitetä laatikolla. Käytä sitä tekstin peittämiseen sopimuksessa, henkilötietojen sensurointiin henkilöllisyystodistuksessa tai tiliotteessa, tai allekirjoituksen poistamiseen jaetusta tiedostosta – merkitty sisältö on poissa ladatusta tiedostosta, ei piilossa mustan laatikon alla.",
         "steps": [
           "Valitse PDF",
           "Piirrä laatikot piilotettavan tekstin tai kuvien päälle tai valitse kokonaisia sivuja",
           "Napsauta Sensuroi",
-          "Lataa sensuroitu PDF ja tarkista se ennen jakamista"
+          "Lataa sensuroitu PDF ja tarkista se ennen jakamista",
+          "Tarkista tulos kopioi-liitä-testillä: yritä valita tekstiä mustatulta alueelta – mitään ei pitäisi tulla mukaan"
         ],
         "benefits": [
           "Yksityinen – tiedosto käsitellään selaimessasi, eikä sitä koskaan lähetetä palvelimelle",
           "Ilmainen: ei tiliä, ei vesileimaa eikä päivittäistä käyttörajaa",
-          "Aito sensurointi: piilotettua sisältöä ei voi kopioida takaisin"
+          "Aito sensurointi: piilotettua sisältöä ei voi kopioida takaisin",
+          "Toimii kaikilla sivuilla, myös skannatuilla kuvasivuilla – merkitse mitä tarvitset, niin se on poissa"
         ]
       }
     },

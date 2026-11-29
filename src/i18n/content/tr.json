@@ -777,7 +777,7 @@
       "name": "TIFF'ten PDF'ye",
       "description": "TIFF görsellerini PDF belgelerine dönüştürün",
       "seoTitle": "TIFF'i PDF'ye Dönüştürme — Ücretsiz ve Çevrimiçi",
-      "metaDescription": "TIFF ve TIF görsellerini PDF belgelerine dönüştürün. Çok sayfalı TIFF'leri destekler. Ücretsiz, tarayıcıda işlenir, dosya yüklemesi gerekmez.",
+      "metaDescription": "Tarayıcı ve faks makinelerinden gelen TIFF ve TIF görsellerini PDF belgelerine dönüştürün. Çok sayfalı TIFF'ler çok sayfalı PDF olur. Ücretsiz, yükleme yok.",
       "faqs": [
         {
           "q": "Çok sayfalı TIFF dosyaları destekleniyor mu?",
@@ -790,14 +790,23 @@
         {
           "q": "Birden fazla TIFF dosyasını aynı anda dönüştürebilir miyim?",
           "a": "Evet. Birden çok TIFF dosyası seçin; her biri tüm sayfalarını içeren ayrı bir PDF olur. Tek tek ya da ZIP olarak indirin, tek dosya istiyorsanız ardından PDF Birleştir'i kullanın."
+        },
+        {
+          "q": "TIF dosyasını PDF'ye dönüştürebilir miyim?",
+          "a": "Evet. TIF ve TIFF, uzantıları farklı olan aynı formattır — araç çok sayfalı dosyalar dahil ikisini de okur."
+        },
+        {
+          "q": "Taranmış TIFF'im dönüştürdükten sonra aranabilir kalacak mı?",
+          "a": "Hayır — TIFF bir metin resmidir ve ondan oluşturulan PDF de öyledir. Aranabilir bir metin katmanı eklemek için dönüştürülen PDF'yi OCR PDF'den geçirin."
         }
       ],
       "howTo": {
         "title": "TIFF PDF'ye nasıl dönüştürülür",
-        "intro": "TIFF'ten PDF'ye, tarayıcı cihazlarından ve faks yazılımlarından sıkça çıkan TIFF görsellerini her dosya için bir PDF olacak şekilde dönüştürür.",
+        "intro": "TIFF'ten PDF'ye, tarayıcı cihazlarının ve faks makinelerinin ürettiği format olan TIFF ve TIF görsellerini her dosya için bir PDF olacak şekilde dönüştürür. Çok sayfalı bir TIFF, tüm sayfaları sırasıyla içeren, kayıpsız kaydedilmiş çok sayfalı bir PDF olur; tek sayfalı bir TIFF ise tek sayfalı bir PDF olur.",
         "steps": [
           "Bir veya daha fazla TIFF dosyası seçin",
           "PDF'ye Dönüştür'e tıklayın",
+          "Çok sayfalı bir TIFF'te her sayfa PDF'de bir sayfa olur — hiçbir şey düzleştirilmez ya da kaybolmaz",
           "Her PDF'yi indirin veya ZIP için Tümünü İndir'i kullanın"
         ],
         "benefits": [
@@ -812,7 +821,7 @@
       "name": "SVG'den PDF'ye",
       "description": "SVG vektör görsellerini PDF'ye dönüştürün",
       "seoTitle": "SVG'yi PDF'ye Dönüştürme — Ücretsiz, Yükleme Yok",
-      "metaDescription": "SVG dosyalarını tarayıcınızda PDF'ye dönüştürün. Ücretsiz, yükleme ve kayıt yok; SVG'leriniz cihazınızdan çıkmaz. Net, yüksek çözünürlüklü çıktı.",
+      "metaDescription": "SVG vektör görsellerini tarayıcınızda PDF'ye dönüştürün — logolar, simgeler ve diyagramlar her boyutta keskin kalır. Ücretsiz, yükleme ve kayıt yok.",
       "faqs": [
         {
           "q": "SVG'yi PDF'ye dönüştürmek vektör kalitesini korur mu?",
@@ -825,11 +834,15 @@
         {
           "q": "Kullanımı ücretsiz mi?",
           "a": "Evet. SVG'den PDF'ye dönüştürme tamamen ücretsizdir; günlük sınır, filigran ve kayıt yoktur."
+        },
+        {
+          "q": "SVG logoyu PDF'ye dönüştürebilir miyim?",
+          "a": "Evet — en yaygın kullanım budur. Logo, kendi boyutunun üç katına kadar büyütülerek orijinal boyutundaki bir sayfada keskin, yüksek çözünürlüklü bir görsel olarak oluşturulur, böylece temiz basılır."
         }
       ],
       "howTo": {
         "title": "SVG PDF'ye nasıl dönüştürülür",
-        "intro": "SVG'den PDF'ye, SVG grafiklerini her dosya için bir PDF olacak şekilde dönüştürür — logoları ve diyagramları SVG açamayan kişilere göndermek için kullanışlıdır.",
+        "intro": "SVG'den PDF'ye, SVG grafiklerini — logolar, simgeler, diyagramlar ve çizimler — her dosya için bir PDF olacak şekilde dönüştürür. Her grafik kendi boyutunun üç katına kadar büyütülerek oluşturulur, böylece ekranda ve baskıda keskin kalır; SVG açamayan birine logo göndermek için kullanışlıdır.",
         "steps": [
           "Bir veya daha fazla SVG dosyası seçin",
           "PDF'ye Dönüştür'e tıklayın",
@@ -1345,7 +1358,7 @@
       "name": "PDF Karart",
       "description": "Metni, görselleri veya sayfaları kalıcı olarak karartın",
       "seoTitle": "PDF Karartma (Ücretsiz) — Metni Gizleyin, Yükleme Yok",
-      "metaDescription": "PDF'yi tarayıcınızda ücretsiz karartın: adların, numaraların veya imzaların üzerine kutu çizin, kalıcı olarak kaldırılsın. Yükleme, hesap ve filigran yok.",
+      "metaDescription": "PDF'yi tarayıcınızda ücretsiz karartın: adları, numaraları ve imzaları kalıcı olarak kaldırmak için karartın veya sansürleyin. Yükleme, hesap ve filigran yok.",
       "faqs": [
         {
           "q": "Karartma kalıcı mı?",
@@ -1366,21 +1379,27 @@
         {
           "q": "Bir sayfanın tamamını karartabilir miyim?",
           "a": "Evet. “Tüm sayfalar” moduna geçin ve kaldırılması gereken her sayfaya tıklayın. Sayfa belgede tamamen siyah bir sayfa olarak kalır; böylece sayfa sayısı ve numaralandırma değişmez."
+        },
+        {
+          "q": "PDF paylaşmadan önce neleri karartmalıyım?",
+          "a": "Adları, adresleri, telefon numaralarını, hesap ve kimlik numaralarını, imzaları ve bir kişiyi tanımlayan her şeyi — üst bilgi, alt bilgi ve taranmış görüntü sayfaları dahil her sayfada. İndirmeden önce belgenin tamamını kontrol edin, çünkü karartma kalıcıdır."
         }
       ],
       "howTo": {
         "title": "PDF nasıl karartılır",
-        "intro": "PDF Karart, işaretlediğiniz yerleri kalıcı olarak karartır. İşaretlenen her sayfa bir görsel olarak yeniden oluşturulur; böylece gizlenen metin yalnızca bir kutuyla örtülmekle kalmaz, dosyadan tamamen silinir.",
+        "intro": "PDF Karart, işaretlediğiniz yerleri kalıcı olarak karartır. İşaretlenen her sayfa bir görsel olarak yeniden oluşturulur; böylece gizlenen metin yalnızca bir kutuyla örtülmekle kalmaz, dosyadan tamamen silinir. Bir sözleşmedeki metni karartmak, kimlik veya banka ekstresindeki kişisel bilgileri sansürlemek ya da paylaşılan bir dosyadan imza kaldırmak için kullanın — işaretlenen içerik indirilen dosyadan silinir, siyah kutunun altında gizlenmez.",
         "steps": [
           "PDF'nizi seçin",
           "Gizlenecek metin veya görsellerin üzerine kutu çizin ya da sayfaların tamamını seçin",
           "Karart'a tıklayın",
-          "Karartılmış PDF'yi indirin ve paylaşmadan önce kontrol edin"
+          "Karartılmış PDF'yi indirin ve paylaşmadan önce kontrol edin",
+          "Sonucu kopyala-yapıştır testiyle kontrol edin: karartılmış bir alandan metin seçmeyi deneyin — hiçbir şey gelmemeli"
         ],
         "benefits": [
           "Gizli — dosya tarayıcınızda işlenir ve asla yüklenmez",
           "Ücretsiz; hesap, filigran ve günlük sınır yok",
-          "Gerçek karartma: gizlenen içerik geri kopyalanamaz"
+          "Gerçek karartma: gizlenen içerik geri kopyalanamaz",
+          "Taranmış görüntü sayfaları dahil her sayfada çalışır — ihtiyacınız olanı işaretleyin, kaybolsun"
         ]
       }
     },
