@@ -41,7 +41,7 @@
   "This PDF is password protected. Remove the password with Unlock PDF first, then bring it back here.": "Bu PDF parola korumalı. Önce PDF Şifre Kaldır ile parolayı kaldırın, ardından buraya geri getirin.",
   "This document is encrypted — step back to keep editing.": "Bu belge şifrelenmiş — düzenlemeye devam etmek için bir adım geri gidin.",
   "This document is locked": "Bu belge kilitli",
-  "Watermark and page numbers": "Filigran ve sayfa numaraları",
+  "Watermark, page numbers or an image": "Filigran, sayfa numaraları veya bir görsel",
   "Working": "Çalışıyor",
   "{count} page": "{count} sayfa",
   "{count} pages": "{count} sayfa",

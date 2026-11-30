@@ -41,7 +41,7 @@
   "This PDF is password protected. Remove the password with Unlock PDF first, then bring it back here.": "Toto PDF je chráněné heslem. Nejprve heslo odstraňte nástrojem Odemknout PDF a pak soubor otevřete znovu zde.",
   "This document is encrypted — step back to keep editing.": "Tento dokument je zašifrovaný – pro další úpravy se vraťte o krok zpět.",
   "This document is locked": "Tento dokument je zamčený",
-  "Watermark and page numbers": "Vodoznak a čísla stránek",
+  "Watermark, page numbers or an image": "Vodoznak, čísla stránek nebo obrázek",
   "Working": "Pracuji",
   "{count} page": "{count} stránka",
   "{count} pages": "Stránky: {count}",

@@ -41,7 +41,7 @@
   "This PDF is password protected. Remove the password with Unlock PDF first, then bring it back here.": "Αυτό το PDF προστατεύεται με κωδικό. Αφαιρέστε πρώτα τον κωδικό με το Ξεκλείδωμα PDF και μετά φέρτε το ξανά εδώ.",
   "This document is encrypted — step back to keep editing.": "Αυτό το έγγραφο είναι κρυπτογραφημένο — πηγαίνετε ένα βήμα πίσω για να συνεχίσετε την επεξεργασία.",
   "This document is locked": "Αυτό το έγγραφο είναι κλειδωμένο",
-  "Watermark and page numbers": "Υδατογράφημα και αριθμοί σελίδων",
+  "Watermark, page numbers or an image": "Υδατογράφημα, αριθμοί σελίδων ή μια εικόνα",
   "Working": "Επεξεργασία",
   "{count} page": "{count} σελίδα",
   "{count} pages": "{count} σελίδες",

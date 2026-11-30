@@ -41,7 +41,7 @@
   "This PDF is password protected. Remove the password with Unlock PDF first, then bring it back here.": "Tämä PDF on suojattu salasanalla. Poista salasana ensin Avaa PDF:n lukitus -työkalulla ja tuo se sitten takaisin tänne.",
   "This document is encrypted — step back to keep editing.": "Tämä asiakirja on salattu – siirry askel taaksepäin jatkaaksesi muokkausta.",
   "This document is locked": "Tämä asiakirja on lukittu",
-  "Watermark and page numbers": "Vesileima ja sivunumerot",
+  "Watermark, page numbers or an image": "Vesileima, sivunumerot tai kuva",
   "Working": "Käsitellään",
   "{count} page": "{count} sivu",
   "{count} pages": "{count} sivua",

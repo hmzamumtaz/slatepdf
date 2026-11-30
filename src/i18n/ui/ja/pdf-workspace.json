@@ -41,7 +41,7 @@
   "This PDF is password protected. Remove the password with Unlock PDF first, then bring it back here.": "このPDFはパスワードで保護されています。先に「PDFパスワード解除」でパスワードを外してから、ここに戻ってきてください。",
   "This document is encrypted — step back to keep editing.": "このドキュメントは暗号化されています。編集を続けるには1つ前に戻ってください。",
   "This document is locked": "このドキュメントはロックされています",
-  "Watermark and page numbers": "透かしとページ番号",
+  "Watermark, page numbers or an image": "透かし、ページ番号、または画像",
   "Working": "処理中",
   "{count} page": "{count}ページ",
   "{count} pages": "{count}ページ",

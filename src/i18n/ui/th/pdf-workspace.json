@@ -41,7 +41,7 @@
   "This PDF is password protected. Remove the password with Unlock PDF first, then bring it back here.": "PDF นี้มีรหัสผ่าน ให้ลบรหัสผ่านด้วยปลดล็อก PDF ก่อน แล้วนำกลับมาที่นี่",
   "This document is encrypted — step back to keep editing.": "เอกสารนี้ถูกเข้ารหัสแล้ว — ย้อนกลับเพื่อแก้ไขต่อ",
   "This document is locked": "เอกสารนี้ถูกล็อก",
-  "Watermark and page numbers": "ลายน้ำและเลขหน้า",
+  "Watermark, page numbers or an image": "ลายน้ำ เลขหน้า หรือรูปภาพ",
   "Working": "กำลังทำงาน",
   "{count} page": "{count} หน้า",
   "{count} pages": "{count} หน้า",

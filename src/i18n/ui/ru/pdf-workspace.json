@@ -41,7 +41,7 @@
   "This PDF is password protected. Remove the password with Unlock PDF first, then bring it back here.": "Этот PDF защищён паролем. Сначала снимите пароль с помощью «Снять пароль с PDF», затем откройте файл здесь снова.",
   "This document is encrypted — step back to keep editing.": "Документ зашифрован — вернитесь на шаг назад, чтобы продолжить редактирование.",
   "This document is locked": "Документ заблокирован",
-  "Watermark and page numbers": "Водяной знак и номера страниц",
+  "Watermark, page numbers or an image": "Водяной знак, номера страниц или изображение",
   "Working": "Обработка",
   "{count} page": "{count} страница",
   "{count} pages": "Страниц: {count}",

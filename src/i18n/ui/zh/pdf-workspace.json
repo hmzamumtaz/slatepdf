@@ -41,7 +41,7 @@
   "This PDF is password protected. Remove the password with Unlock PDF first, then bring it back here.": "此PDF有密码保护。请先用“PDF解密”移除密码，再回到这里。",
   "This document is encrypted — step back to keep editing.": "此文档已加密，后退一步即可继续编辑。",
   "This document is locked": "此文档已锁定",
-  "Watermark and page numbers": "水印和页码",
+  "Watermark, page numbers or an image": "水印、页码或图片",
   "Working": "处理中",
   "{count} page": "{count}页",
   "{count} pages": "{count}页",

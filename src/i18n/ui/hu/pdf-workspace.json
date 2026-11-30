@@ -41,7 +41,7 @@
   "This PDF is password protected. Remove the password with Unlock PDF first, then bring it back here.": "Ez a PDF jelszóval védett. Előbb távolítsd el a jelszót a PDF feloldás eszközzel, majd hozd vissza ide.",
   "This document is encrypted — step back to keep editing.": "Ez a dokumentum titkosított – lépj vissza a szerkesztés folytatásához.",
   "This document is locked": "Ez a dokumentum zárolva van",
-  "Watermark and page numbers": "Vízjel és oldalszámok",
+  "Watermark, page numbers or an image": "Vízjel, oldalszámok vagy egy kép",
   "Working": "Feldolgozás",
   "{count} page": "{count} oldal",
   "{count} pages": "{count} oldal",

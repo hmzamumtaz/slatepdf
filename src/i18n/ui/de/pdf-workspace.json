@@ -41,7 +41,7 @@
   "This PDF is password protected. Remove the password with Unlock PDF first, then bring it back here.": "Dieses PDF ist passwortgeschützt. Entfernen Sie das Passwort zuerst mit „PDF entsperren“ und öffnen Sie es dann wieder hier.",
   "This document is encrypted — step back to keep editing.": "Dieses Dokument ist verschlüsselt – gehen Sie einen Schritt zurück, um weiter zu bearbeiten.",
   "This document is locked": "Dieses Dokument ist gesperrt",
-  "Watermark and page numbers": "Wasserzeichen und Seitenzahlen",
+  "Watermark, page numbers or an image": "Wasserzeichen, Seitenzahlen oder ein Bild",
   "Working": "Wird bearbeitet",
   "{count} page": "{count} Seite",
   "{count} pages": "{count} Seiten",

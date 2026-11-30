@@ -41,7 +41,7 @@
   "This PDF is password protected. Remove the password with Unlock PDF first, then bring it back here.": "এই PDF পাসওয়ার্ড-সুরক্ষিত। আগে PDF আনলক টুল দিয়ে পাসওয়ার্ড সরান, তারপর এখানে ফিরিয়ে আনুন।",
   "This document is encrypted — step back to keep editing.": "এই ডকুমেন্টটি এনক্রিপ্ট করা — এডিট চালিয়ে যেতে এক ধাপ পিছিয়ে যান।",
   "This document is locked": "এই ডকুমেন্টটি লক করা",
-  "Watermark and page numbers": "ওয়াটারমার্ক ও পেজ নম্বর",
+  "Watermark, page numbers or an image": "ওয়াটারমার্ক, পৃষ্ঠা নম্বর বা একটি ছবি",
   "Working": "কাজ চলছে",
   "{count} page": "{count}টি পেজ",
   "{count} pages": "{count}টি পেজ",
