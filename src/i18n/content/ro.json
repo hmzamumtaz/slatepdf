@@ -1320,7 +1320,7 @@
     "sign-pdf": {
       "slug": "semnare-pdf",
       "name": "Semnare PDF",
-      "description": "Pune pe un PDF semnătura desenată, tastată sau încărcată",
+      "description": "Pune pe un PDF semnătura desenată, tastată sau încărcată — fără cont, fără încărcare",
       "seoTitle": "Semnare PDF — adaugă semnătură electronică gratuit",
       "metaDescription": "Semnează un PDF online: desenează, tastează sau încarcă semnătura și plaseaz-o pe orice pagină. Gratuit, fără cont, iar semnătura nu este încărcată niciodată.",
       "faqs": [

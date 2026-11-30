@@ -20,7 +20,7 @@
   "Redacting…": "正在涂黑……",
   "Rendering page {page} of {total}…": "正在渲染第{page}页，共{total}页……",
   "Rendering pages…": "正在渲染页面……",
-  "This is true redaction, not a black box drawn on top: every page you mark is rebuilt as an image with the boxes burned in, so the hidden text cannot be selected, copied or recovered. The rest of a marked page also becomes an image (not selectable text); unmarked pages are left untouched. Only redact documents you own or have permission to modify.": "这是真正的涂黑，而不是在上面盖一个黑框：每个被标记的页面都会重建为图片，黑框直接烧录其中，因此被隐藏的文字无法被选中、复制或恢复。被标记页面的其余部分也会变成图片（文字不可选中）；未标记的页面保持不变。请只涂黑你拥有或有权修改的文档。",
+  "This is true redaction, not a black box drawn on top: every page you mark is rebuilt as an image with the boxes burned in, so the hidden text cannot be selected, copied or recovered. The rest of a marked page also becomes an image (not selectable text); unmarked pages are left untouched. Only redact documents you own or have permission to modify.": "这是真正的涂黑，而不是在上面盖一个黑框：每个被标记的页面都会重建为图片，黑框直接烧录其中，因此被隐藏的文字无法被选中、复制或恢复。被标记页面的其余部分也会变成图片（文字不可选中）；未标记的页面保持不变。请只涂黑你拥有或有权修改的文档。 当您需要涂黑姓名、号码或签名时，就该用这个工具。",
   "Undo box": "撤销选框",
   "Whole pages": "整页",
   "{areas} area removed on {pages} page": "已在{pages}页上去除{areas}个区域",

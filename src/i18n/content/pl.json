@@ -1320,7 +1320,7 @@
     "sign-pdf": {
       "slug": "podpisz-pdf",
       "name": "Podpisz PDF",
-      "description": "Umieść w PDF podpis narysowany, wpisany lub wgrany jako obraz",
+      "description": "Umieść w PDF podpis narysowany, wpisany lub wgrany jako obraz — bez konta, bez przesyłania",
       "seoTitle": "Podpisz PDF — dodaj podpis elektroniczny za darmo",
       "metaDescription": "Podpisz PDF online: narysuj, wpisz lub wgraj podpis i umieść go na dowolnej stronie. Za darmo, bez rejestracji, a podpis nigdy nie trafia na serwer.",
       "faqs": [

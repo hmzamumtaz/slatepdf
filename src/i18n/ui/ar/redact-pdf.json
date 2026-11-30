@@ -20,7 +20,7 @@
   "Redacting…": "جارٍ الحجب…",
   "Rendering page {page} of {total}…": "جارٍ عرض الصفحة {page} من {total}…",
   "Rendering pages…": "جارٍ عرض الصفحات…",
-  "This is true redaction, not a black box drawn on top: every page you mark is rebuilt as an image with the boxes burned in, so the hidden text cannot be selected, copied or recovered. The rest of a marked page also becomes an image (not selectable text); unmarked pages are left untouched. Only redact documents you own or have permission to modify.": "هذا حجب حقيقي، وليس مربعًا أسود يُرسم فوق النص: تُعاد بناء كل صفحة تحددها كصورة مع دمج المربعات فيها، فلا يمكن تحديد النص المخفي أو نسخه أو استعادته. يتحول باقي الصفحة المحددة أيضًا إلى صورة (لا نص قابل للتحديد)، وتبقى الصفحات غير المحددة دون تغيير. لا تحجب إلا المستندات التي تملكها أو لديك إذن بتعديلها.",
+  "This is true redaction, not a black box drawn on top: every page you mark is rebuilt as an image with the boxes burned in, so the hidden text cannot be selected, copied or recovered. The rest of a marked page also becomes an image (not selectable text); unmarked pages are left untouched. Only redact documents you own or have permission to modify.": "هذا حجب حقيقي، وليس مربعًا أسود يُرسم فوق النص: تُعاد بناء كل صفحة تحددها كصورة مع دمج المربعات فيها، فلا يمكن تحديد النص المخفي أو نسخه أو استعادته. يتحول باقي الصفحة المحددة أيضًا إلى صورة (لا نص قابل للتحديد)، وتبقى الصفحات غير المحددة دون تغيير. لا تحجب إلا المستندات التي تملكها أو لديك إذن بتعديلها. هذه هي الأداة المناسبة عندما تحتاج إلى حجب اسم أو رقم أو توقيع.",
   "Undo box": "التراجع عن المربع",
   "Whole pages": "صفحات كاملة",
   "{areas} area removed on {pages} page": "أُزيلت {areas} منطقة من {pages} صفحة",

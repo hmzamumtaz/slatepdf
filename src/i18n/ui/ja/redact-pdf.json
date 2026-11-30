@@ -20,7 +20,7 @@
   "Redacting…": "墨消し中…",
   "Rendering page {page} of {total}…": "ページを描画中（{page} / {total}）…",
   "Rendering pages…": "ページを描画中…",
-  "This is true redaction, not a black box drawn on top: every page you mark is rebuilt as an image with the boxes burned in, so the hidden text cannot be selected, copied or recovered. The rest of a marked page also becomes an image (not selectable text); unmarked pages are left untouched. Only redact documents you own or have permission to modify.": "これは上から黒い四角を描くだけのものではなく、本物の墨消しです。指定したページは黒塗りを焼き込んだ画像として作り直されるため、隠したテキストを選択・コピー・復元することはできません。指定したページのそれ以外の部分も画像になります（テキストは選択できません）。指定していないページはそのままです。墨消しは、ご自身が所有するドキュメント、または変更の許可を得たドキュメントに対してのみ行ってください。",
+  "This is true redaction, not a black box drawn on top: every page you mark is rebuilt as an image with the boxes burned in, so the hidden text cannot be selected, copied or recovered. The rest of a marked page also becomes an image (not selectable text); unmarked pages are left untouched. Only redact documents you own or have permission to modify.": "これは上から黒い四角を描くだけのものではなく、本物の墨消しです。指定したページは黒塗りを焼き込んだ画像として作り直されるため、隠したテキストを選択・コピー・復元することはできません。指定したページのそれ以外の部分も画像になります（テキストは選択できません）。指定していないページはそのままです。墨消しは、ご自身が所有するドキュメント、または変更の許可を得たドキュメントに対してのみ行ってください。 名前、番号、署名を伏せたいときに使うツールです。",
   "Undo box": "範囲を取り消す",
   "Whole pages": "ページ全体",
   "{areas} area removed on {pages} page": "{pages}ページで{areas}か所を削除しました",

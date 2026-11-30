@@ -1320,7 +1320,7 @@
     "sign-pdf": {
       "slug": "sign-pdf",
       "name": "Sign PDF",
-      "description": "Place your drawn, typed or uploaded signature on a PDF",
+      "description": "Place your drawn, typed or uploaded signature on a PDF — no account, no upload",
       "seoTitle": "Sign PDF — Add Electronic Signatures Free Online",
       "metaDescription": "Sign a PDF online: draw, type or upload your signature and place it on any page. Free, no sign-up, and your signature is never uploaded.",
       "faqs": [

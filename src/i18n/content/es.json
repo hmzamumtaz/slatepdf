@@ -1320,7 +1320,7 @@
     "sign-pdf": {
       "slug": "firmar-pdf",
       "name": "Firmar PDF",
-      "description": "Coloca en un PDF tu firma dibujada, escrita o subida",
+      "description": "Coloca en un PDF tu firma dibujada, escrita o subida — sin cuenta, sin subidas",
       "seoTitle": "Firmar PDF: añade firmas electrónicas gratis en línea",
       "metaDescription": "Firma un PDF online: dibuja, escribe o sube tu firma y colócala en cualquier página. Gratis, sin registro, y tu firma nunca se sube a ningún servidor.",
       "faqs": [

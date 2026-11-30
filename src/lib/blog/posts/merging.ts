@@ -8,14 +8,14 @@ export const mergingPosts: BlogPost[] = [
     keyword: 'how to merge pdf files',
     category: 'Merging & Organizing',
     published: '2026-02-04',
-    updated: '2026-11-25',
+    updated: '2026-11-30',
     tool: 'merge-pdf',
     blocks: [
-      { type: 'p', text: 'Merging PDFs means taking two or more separate files and producing one document whose pages run in the order you choose. It is the most common thing people need to do with a PDF, and it should take about fifteen seconds.' },
+      { type: 'p', text: 'To merge PDF files, open [Merge PDF](/tools/merge-pdf), add the files in the order you want them to appear, and download the combined document — free, in your browser, with nothing uploaded. It takes about fifteen seconds, and the pages run in the order you choose.' },
       { type: 'p', text: 'This guide covers the fastest way to do it, how to control the order the pages end up in, and what to check before you send the merged file to anyone.' },
       { type: 'h2', text: 'Merge PDF files in four steps' },
       { type: 'steps', items: [
-        'Open the Merge PDF tool. Nothing is uploaded — the page does the work on your own machine.',
+        'Open the [Merge PDF tool](/tools/merge-pdf). Nothing is uploaded — the page does the work on your own machine.',
         'Add the PDFs in the order you want them to appear — drop them in or click to browse. You can add them all at once or a few at a time, up to 20 files per merge.',
         'Check the file list. The first file in the list becomes page one of the result, and each file you add later goes to the end of the list.',
         'Press Merge PDFs and download the combined file.',

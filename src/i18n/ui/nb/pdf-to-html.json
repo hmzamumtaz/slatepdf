@@ -3,5 +3,5 @@
   "Convert to HTML": "Konverter til HTML",
   "Copy to clipboard": "Kopier til utklippstavlen",
   "Preview": "Forhåndsvisning",
-  "The PDF text becomes a plain HTML page, one section per PDF page. It moves the words, not the layout — images and exact formatting are not carried over.": "PDF-teksten blir en enkel HTML-side, ett avsnitt per PDF-side. Den flytter ordene, ikke oppsettet – bilder og nøyaktig formatering følger ikke med."
+  "The PDF text becomes a plain HTML page, one section per PDF page. It moves the words, not the layout — images and exact formatting are not carried over.": "PDF-teksten blir en enkel HTML-side, ett avsnitt per PDF-side. Den flytter ordene, ikke oppsettet – bilder og nøyaktig formatering følger ikke med. Hvis bilder mangler på den konverterte siden, forklarer veiledningen om bilder som ikke vises hvorfor: de ble aldri bygget inn, eller visningsprogrammet kan ikke vise dem."
 }
