@@ -73,6 +73,7 @@ export const newPosts: BlogPost[] = [
       { q: 'Can I compress a password-protected PDF?', a: 'You need to unlock it first. Password-protected PDFs cannot be read by compression tools until the password is removed.' },
       { q: 'Is compressed PDF quality good enough for printing?', a: 'At the Low compression level, yes — images stay at original resolution. At Recommended, printing is fine for everyday documents. For professional print shops, use Low or skip compression entirely.' },
       { q: 'Does compression remove text or links?', a: 'It depends on the route. Lossless compression preserves everything — text, links, bookmarks and form fields. But if the file needs real shrinking, the compressor rebuilds each page as an image, which flattens form fields into pictures and drops links and bookmarks. Check the compressed file before sending it, and keep the original.' },
+      { q: 'Can I compress many PDFs at once?', a: 'Not in the browser tool — it compresses one file at a time, in a few seconds each. For a hundred files, work through them one by one, or use a desktop batch tool such as Ghostscript, which can process a whole folder from the command line.' },
     ],
     related: ['how-to-compress-pdf-for-email-attachment', 'how-to-reduce-pdf-file-size-to-100kb', 'combine-pdf-files-without-losing-quality'],
   },

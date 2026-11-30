@@ -63,6 +63,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
       { q: 'Do images come across?', a: 'Not with this converter — it rebuilds the text. If you need the pictures too, extract the images from the PDF separately and place them in the Word file.' },
       { q: 'Is the PDF to Word converter really free?', a: 'Yes. There is no account, no trial and no watermark, and the conversion runs on your own device rather than on a remote server.' },
       { q: 'Does it work on my phone?', a: 'Yes, in any modern mobile browser on iPhone or Android. Add the PDF, download the .docx and open it in the Word or Google Docs app.' },
+      { q: 'Why does Word only show Word documents when I try to open a PDF?', a: 'The file-type dropdown in Word\'s Open dialog filters to Word documents by default. Change it to All Files or PDF, then pick your PDF — Word will open it directly. For a cleaner editable copy, convert it to .docx first and open that instead.' },
     ],
     related: ['how-to-convert-word-to-pdf-without-losing-formatting', 'how-to-convert-a-scanned-pdf-to-a-word-document', 'how-to-convert-a-pdf-into-editable-text', 'why-does-my-pdf-open-in-word', 'how-to-make-a-scanned-pdf-searchable'],
   },

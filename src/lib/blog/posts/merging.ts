@@ -89,6 +89,7 @@ export const mergingPosts: BlogPost[] = [
       { q: 'Does merging remove a password?', a: 'No. You need to unlock a password-protected PDF before it can be merged, because the merge has to read the page content. Remove the password first, merge, then re-protect the combined file if it needs it.' },
       { q: 'Will merging break my digital signature?', a: 'Yes, always. A digital signature is a cryptographic seal over one exact file. Producing a new file breaks the seal by definition. Merge first, then sign the result.' },
       { q: 'Is merging PDFs free?', a: 'It is here, with no account, no watermark on the output and no page cap. The work runs on your own computer, so there is no server cost to pass on.' },
+      { q: 'How do I merge PDFs in filename order?', a: 'Add them in the order you want — the tool keeps the order you add them in, so name the files Part 1, Part 2, Part 3 first if the names are what decides the order. The list cannot be dragged, so a file in the wrong place has to be removed and added again.' },
     ],
     related: ['combine-pdf-files-without-losing-quality', 'how-to-reorder-pages-in-a-pdf', 'how-to-split-a-pdf-into-separate-pages', 'how-to-combine-images-into-one-pdf', 'how-to-add-a-cover-page-to-a-pdf'],
   },
