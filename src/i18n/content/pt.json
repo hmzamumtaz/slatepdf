@@ -1320,7 +1320,7 @@
     "sign-pdf": {
       "slug": "assinar-pdf",
       "name": "Assinar PDF",
-      "description": "Coloque num PDF sua assinatura desenhada, digitada ou enviada",
+      "description": "Coloque num PDF sua assinatura desenhada, digitada ou enviada — sem conta, sem envios",
       "seoTitle": "Assinar PDF — Assinatura eletrônica grátis online",
       "metaDescription": "Assine um PDF online: desenhe, digite ou envie sua assinatura e coloque-a em qualquer página. Grátis, sem cadastro, e sua assinatura nunca é enviada a um servidor.",
       "faqs": [

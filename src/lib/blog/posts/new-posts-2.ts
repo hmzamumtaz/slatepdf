@@ -89,6 +89,7 @@ export const newPosts2: BlogPost[] = [
     keyword: 'how to combine images into one pdf',
     category: 'Merging & Organizing',
     published: '2026-08-26',
+    updated: '2026-11-30',
     tool: 'jpg-to-pdf',
     blocks: [
       { type: 'p', text: 'You have ten photos of receipts, five scanned pages, or a set of screenshots that need to become a single document. Sending them as individual image files is messy — some get lost, the order gets scrambled, and the recipient has to open each one separately.' },
@@ -123,6 +124,8 @@ export const newPosts2: BlogPost[] = [
         'Very small images may appear centered with large white margins',
       ] },
       { type: 'p', text: 'If you need the PDF page to exactly match the pixel dimensions of your image — for example, when printing a photograph at its native aspect ratio — check for an option to use image dimensions as the page size.' },
+      { type: 'h2', text: 'Combining images on your phone' },
+      { type: 'p', text: 'Combining images into one PDF on your phone works the same way as on a computer: open the JPG to PDF tool in the phone browser, pick the images from Photos or Files, and drag them into order. iPhone photos arrive as HEIC and are converted automatically, so there is nothing to convert first. The finished PDF downloads to the phone, ready to share or email.' },
       { type: 'h2', text: 'Combining images on iPhone or Android' },
       { type: 'p', text: 'The browser-based tool works on mobile devices. Open it in Safari or Chrome, select images from your camera roll or file manager, arrange them, and download the PDF. The process is identical to desktop.' },
       { type: 'p', text: 'On iPhone, you can select multiple photos directly from the Photos app. On Android, select multiple images from your gallery or file manager.' },
@@ -155,7 +158,7 @@ export const newPosts2: BlogPost[] = [
     keyword: 'how to extract text from scanned pdf without software',
     category: 'Converting',
     published: '2026-08-26',
-    updated: '2026-10-13',
+    updated: '2026-11-30',
     tool: 'ocr-pdf',
     blocks: [
       { type: 'p', text: 'You have a scanned document — a contract, a receipt, a page from a book — and you need the text out of it. You select the text, nothing happens. You try to copy it, and you get an image instead. That is because scanned PDFs contain pictures of text, not actual text characters. Here is how to extract text from a scanned PDF without installing any software.' },
@@ -176,6 +179,8 @@ export const newPosts2: BlogPost[] = [
         'Run it through PDF to Markdown, which shows the text on the page so you can copy all of it at once, or download it as a .md file.',
       ] },
       { type: 'p', text: 'For editing a scan as a document, [converting a scanned PDF to Word](/blog/how-to-convert-a-scanned-pdf-to-a-word-document) covers the whole route.' },
+      { type: 'h2', text: 'Extract text from a scanned PDF on your phone' },
+      { type: 'p', text: 'Extracting text from a scanned PDF on your phone uses the same browser OCR: open the OCR PDF tool in the phone browser, add the scanned PDF from Files or Drive, pick the language and start recognition. The recognition model downloads once and is cached, so the second scan is faster. Long documents are the one limit — a 50-page scan is heavy work for a phone browser, so for those, use a computer and the same tool.' },
       { type: 'h2', text: 'What OCR does and does not do' },
       { type: 'table', head: ['OCR does', 'OCR does not'], rows: [
         ['Turn images of printed text into real, selectable characters', 'Rebuild the layout as editable paragraphs, columns or tables'],

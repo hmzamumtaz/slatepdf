@@ -273,7 +273,7 @@ export const convertingToPdfPosts: BlogPost[] = [
     keyword: 'how to convert powerpoint to pdf',
     category: 'Converting',
     published: '2026-04-15',
-    updated: '2026-11-29',
+    updated: '2026-11-30',
     tool: 'powerpoint-to-pdf',
     blocks: [
       { type: 'p', text: 'Knowing how to convert PowerPoint to PDF is worth it because sending a deck as PDF is usually the right call. It opens everywhere, nobody can edit it by accident, the slide order is fixed, and it prints as handouts without a fight.' },
@@ -305,6 +305,8 @@ export const convertingToPdfPosts: BlogPost[] = [
       { type: 'h2', text: 'Fonts, again' },
       { type: 'p', text: 'Slate PDF draws all slide text in a standard sans-serif font, so a brand font is replaced. A substitute with different widths means a heading that fitted on one line may wrap onto two and crowd the content beneath it. Decks are more vulnerable to this than documents, because slide text sits in fixed boxes rather than reflowing.' },
       { type: 'p', text: 'Check every slide with a long title. That is where it shows. More fixes are in [keeping slides from getting cut off](/blog/how-to-keep-slides-from-getting-cut-off-when-converting-to-pdf).' },
+      { type: 'h2', text: 'Converting from Google Slides or Keynote' },
+      { type: 'p', text: 'If the deck lives in Google Slides, use File → Download → PDF — the export is clean and keeps backgrounds and charts, which the browser converter drops. Keynote exports the same way, File → Export To → PDF, and keeps the theme artwork. The browser converter is the right choice when you have only the .pptx file and no PowerPoint, Slides or Keynote to open it in; when you do have the original app, its own export is always the more faithful copy.' },
       { type: 'h2', text: 'Troubleshooting' },
       { type: 'table', head: ['Problem', 'Cause and fix'], rows: [
         ['A slide is blank or half-empty', 'Its content is a chart, SmartArt or a background image. Paste the chart in as a picture, or export from PowerPoint.'],

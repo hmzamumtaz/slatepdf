@@ -1320,7 +1320,7 @@
     "sign-pdf": {
       "slug": "pdf-alairasa",
       "name": "PDF aláírás",
-      "description": "Rajzolt, gépelt vagy feltöltött aláírás elhelyezése a PDF-en",
+      "description": "Rajzolt, gépelt vagy feltöltött aláírás elhelyezése a PDF-en — fiók nélkül, feltöltés nélkül",
       "seoTitle": "PDF aláírás – elektronikus aláírás online ingyen",
       "metaDescription": "Írjon alá PDF-et online: rajzolja meg, gépelje be vagy töltse fel az aláírását, és helyezze bármelyik oldalra. Ingyenes, regisztráció nélkül, az aláírás sosem kerül feltöltésre.",
       "faqs": [

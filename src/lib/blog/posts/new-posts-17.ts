@@ -147,12 +147,13 @@ export const newPosts17: BlogPost[] = [
     keyword: 'how to change the font of a pdf',
     category: 'Editing & Signing',
     published: '2026-09-24',
+    updated: '2026-11-30',
     tool: 'edit-pdf',
     experience: 'When a template I use was exported with headings in a dated font, I re-purposed it by selecting each heading and switching families rather than rebuilding the whole document in a word processor. The editor re-measures the text as you go, so the layout holds its place — which is exactly what I needed to keep the rest of the page untouched.',
     blocks: [
       { type: 'p', text: 'A PDF lets you change the font of its text afterwards, and it does not require the original file. How to change the font of a PDF is a matter of selecting the text that is wrong and applying a new typeface, size, weight or colour, while the surrounding layout stays in place. There are real limits — scanned pages have no text to re-embed, and the available families are the ones the tool carries — and both are explained here honestly.' },
       { type: 'h2', text: 'How to change the font of a PDF' },
-      { type: 'p', text: 'Open the document in the Edit PDF tool, click a line of text so it registers as a block, and pick a new font from the family dropdown in the toolbar. The change applies to that block immediately, the text is measured again so the block resizes cleanly, and you save the finished file. Everything runs in the browser — no upload, no account.' },
+      { type: 'p', text: 'Open the document in the [Edit PDF](/tools/edit-pdf) tool, click a line of text so it registers as a block, and pick a new font from the family dropdown in the toolbar. The change applies to that block immediately, the text is measured again so the block resizes cleanly, and you save the finished file. Everything runs in the browser — no upload, no account.' },
       { type: 'steps', items: [
         'Open the Edit PDF tool and add your PDF.',
         'Click the text whose font you want to change — a block toolbar appears.',
@@ -170,7 +171,7 @@ export const newPosts17: BlogPost[] = [
         ['Alignment', 'Left, centre or right within the block'],
       ] },
       { type: 'h2', text: 'When the font will not change — scanned pages' },
-      { type: 'p', text: 'A scanned or photographed PDF has no text at all, only pixels. Clicking the page does nothing because there is nothing to select, and no font exists to change. The honest fix is to rebuild the page from a source file that has text, or run OCR so the scanned page becomes searchable — but OCR does not turn the image into editable font-changing text either. If the typeface matters, correct it where the document was made and export again.' },
+      { type: 'p', text: 'A scanned or photographed PDF has no text at all, only pixels. Clicking the page does nothing because there is nothing to select, and no font exists to change. The honest fix is to rebuild the page from a source file that has text, or [run OCR](/tools/ocr-pdf) so the scanned page becomes searchable — but OCR does not turn the image into editable font-changing text either. If the typeface matters, correct it where the document was made and export again.' },
       { type: 'h2', text: 'Does changing the font break the layout?' },
       { type: 'p', text: 'A different font has different widths, so each affected line is re-measured on the spot. Text blocks size themselves to the new characters, which keeps the page in order — but check paragraphs with several lines, since a wider font can re-wrap lines that were tight against an image or a margin. Review once before you download, and change the font of a block before repositioning it, not after.' },
       { type: 'h2', text: 'Why the font still looks wrong in some readers' },

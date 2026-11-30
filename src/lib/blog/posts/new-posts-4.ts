@@ -9,11 +9,13 @@ export const newPosts4: BlogPost[] = [
     keyword: 'how to reorder pages in a pdf',
     category: 'Merging & Organizing',
     published: '2026-08-28',
-    updated: '2026-10-04',
+    updated: '2026-11-30',
     tool: 'organize-pdf',
     blocks: [
       { type: 'p', text: 'It happens to almost everyone. You scan ten pages in the wrong order, export a report with a section out of place, or merge two PDFs and realise the pages came out jumbled. Reordering pages sounds like it should be simple — but many PDF tools hide the option, and desktop editors charge money for what should be a one-click fix.' },
       { type: 'p', text: 'The good news is that you can reorder pages in a PDF for free, right in your browser, without installing anything. Here is how.' },
+      { type: 'h2', text: 'How to reorder pages in a PDF' },
+      { type: 'p', text: 'To reorder pages in a PDF, open [Organize PDF](/tools/organize-pdf), add the file, type the page order you want — the page numbers in the sequence they should appear — check the preview and download. Pages are copied, not re-rendered, so quality and file size stay the same.' },
       { type: 'h2', text: 'Why PDF page order goes wrong' },
       { type: 'list', items: [
         'Scanners and multi-function printers often output pages in the opposite order they were fed',

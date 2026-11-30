@@ -8,7 +8,7 @@ import { categoryAnchor, getNextTools, getToolBySlug, tools } from '@/lib/tools-
 import { getToolFaqs } from '@/lib/tool-seo';
 import { getToolHowTo } from '@/lib/tool-howto';
 import { posts } from '@/lib/blog';
-import { generateBreadcrumbSchema, generateHowToSchema, generateToolRatingSchema } from '@/lib/schema';
+import { generateBreadcrumbSchema, generateHowToSchema, generateToolRatingSchema, generateWebApplicationSchema } from '@/lib/schema';
 import { getPageRating, MIN_PUBLIC_VOTES } from '@/lib/ratings';
 import { SITE_URL } from '@/lib/site';
 import { DEFAULT_LOCALE, type AnyLocale } from '@/i18n/config';
@@ -69,6 +69,9 @@ export default async function ToolPageSEO({ slug, guide, locale = DEFAULT_LOCALE
       )}
       {rating.count >= MIN_PUBLIC_VOTES && (
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...generateToolRatingSchema({ ...tool, name, description: local.description }, rating), url: pageUrl }) }} />
+      )}
+      {rating.count < MIN_PUBLIC_VOTES && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateWebApplicationSchema({ name, description: local.description, url: pageUrl })) }} />
       )}
       <RateTool slug={slug} toolName={name} initial={rating} />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pt-4">

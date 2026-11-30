@@ -1320,7 +1320,7 @@
     "sign-pdf": {
       "slug": "sign-pdf",
       "name": "PDF签名",
-      "description": "把手绘、输入或上传的签名放到 PDF 上",
+      "description": "把手绘、输入或上传的签名放到 PDF 上 — 无需帐户，无需上传",
       "seoTitle": "PDF签名：免费在线添加电子签名",
       "metaDescription": "在线签署 PDF：手绘、输入或上传你的签名，并放到任意页面上。免费，无需注册，你的签名绝不会被上传。",
       "faqs": [

@@ -1320,7 +1320,7 @@
     "sign-pdf": {
       "slug": "pdf-imzala",
       "name": "PDF İmzala",
-      "description": "Çizdiğiniz, yazdığınız veya yüklediğiniz imzayı PDF'ye yerleştirin",
+      "description": "Çizdiğiniz, yazdığınız veya yüklediğiniz imzayı PDF'ye yerleştirin — hesap yok, yükleme yok",
       "seoTitle": "PDF İmzalama — Ücretsiz Elektronik İmza Ekleyin",
       "metaDescription": "PDF'yi çevrimiçi imzalayın: imzanızı çizin, yazın veya yükleyin ve istediğiniz sayfaya yerleştirin. Ücretsiz, kayıt yok ve imzanız hiçbir sunucuya yüklenmez.",
       "faqs": [

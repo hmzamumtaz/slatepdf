@@ -3,5 +3,5 @@
   "Convert to HTML": "Μετατροπή σε HTML",
   "Copy to clipboard": "Αντιγραφή στο πρόχειρο",
   "Preview": "Προεπισκόπηση",
-  "The PDF text becomes a plain HTML page, one section per PDF page. It moves the words, not the layout — images and exact formatting are not carried over.": "Το κείμενο του PDF γίνεται μια απλή σελίδα HTML, μία ενότητα ανά σελίδα PDF. Μεταφέρει τις λέξεις, όχι τη διάταξη — οι εικόνες και η ακριβής μορφοποίηση δεν μεταφέρονται."
+  "The PDF text becomes a plain HTML page, one section per PDF page. It moves the words, not the layout — images and exact formatting are not carried over.": "Το κείμενο του PDF γίνεται μια απλή σελίδα HTML, μία ενότητα ανά σελίδα PDF. Μεταφέρει τις λέξεις, όχι τη διάταξη — οι εικόνες και η ακριβής μορφοποίηση δεν μεταφέρονται. Αν λείπουν εικόνες από τη σελίδα που μετατράπηκε, ο οδηγός για τις εικόνες που δεν εμφανίζονται εξηγεί γιατί: δεν ενσωματώθηκαν ποτέ, ή το πρόγραμμα προβολής δεν μπορεί να τις εμφανίσει."
 }

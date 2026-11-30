@@ -8,7 +8,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
     keyword: 'convert pdf to word without losing formatting',
     category: 'Converting',
     published: '2026-03-04',
-    updated: '2026-11-25',
+    updated: '2026-11-30',
     tool: 'pdf-to-word',
     blocks: [
       { type: 'p', text: 'Converting PDF to Word is not really a conversion — it is a reconstruction. Understanding why explains everything about what you get back, and stops you expecting something no tool can deliver.' },
@@ -40,6 +40,8 @@ export const convertingFromPdfPosts: BlogPost[] = [
         ['Scanned pages', 'Nothing at all without OCR first'],
       ] },
       { type: 'callout', title: 'Scanned PDFs need OCR first', text: 'If the pages are images, there is no text to extract and you will get a document of pictures. Run OCR before converting, and the recognised text becomes editable.' },
+      { type: 'h2', text: 'How to convert PDF to Word without losing formatting' },
+      { type: 'p', text: 'To convert a PDF to Word without losing formatting, start with the cleanest source you have and convert it once: open the PDF to Word tool, convert, then open the result in Word and check headings, lists and tables before editing anything. Headings and body text usually survive well; images are not carried across, and complex tables come back as lines of text, so a designed brochure will need rebuilding. The single biggest factor is the source PDF — a file exported from Word converts far more cleanly than a scan, which needs OCR first.' },
       { type: 'h2', text: 'Getting a better result' },
       { type: 'list', items: [
         'Convert the whole document rather than page ranges, so structure detection has full context.',
@@ -136,13 +138,13 @@ export const convertingFromPdfPosts: BlogPost[] = [
     keyword: 'how to convert pdf to powerpoint',
     category: 'Converting',
     published: '2026-04-10',
-    updated: '2026-10-04',
+    updated: '2026-11-30',
     tool: 'pdf-to-powerpoint',
     blocks: [
       { type: 'p', text: 'This comes up when the deck is gone and only the PDF remains: someone sent a printout, the original is on a laptop nobody has, and you need to change one number before a meeting. It also comes up when a report would work better as slides, or when someone else\'s deck arrived as a PDF and you want to restyle it.' },
       { type: 'h2', text: 'Convert a PDF into slides' },
       { type: 'steps', items: [
-        'Open the PDF to PowerPoint tool and add your file.',
+        'Open the [PDF to PowerPoint](/tools/pdf-to-powerpoint) tool and add your file.',
         'Convert. The text on each page is read and rebuilt as editable slide content.',
         'Download the .pptx and open it in PowerPoint, Google Slides or Keynote.',
         'Check the slides against the PDF before presenting from it.',
@@ -185,13 +187,13 @@ export const convertingFromPdfPosts: BlogPost[] = [
     keyword: 'convert pdf to jpg high quality',
     category: 'Converting',
     published: '2026-04-24',
-    updated: '2026-10-04',
+    updated: '2026-11-30',
     tool: 'pdf-to-jpg',
     blocks: [
       { type: 'p', text: 'Turning a PDF page into an image means choosing a resolution, because a PDF page has no pixels — it is a set of drawing instructions that can be rendered at any size. Get the resolution wrong and you have either a blurry image or a 40 MB one.' },
       { type: 'h2', text: 'Convert pages to images' },
       { type: 'steps', items: [
-        'Open the PDF to JPG tool and add your file. It is rendered in your browser and never uploaded.',
+        'Open the [PDF to JPG](/tools/pdf-to-jpg) tool and add your file. It is rendered in your browser and never uploaded.',
         'Choose JPEG or PNG, then the resolution: Standard (144 DPI) or High (216 DPI, the default). This is the decision that matters.',
         'Convert. Every page becomes its own image, numbered in page order — page 1 is image 1.',
         'Download. A single page comes back as one image; several come back together as one ZIP.',

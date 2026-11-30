@@ -1320,7 +1320,7 @@
     "sign-pdf": {
       "slug": "signer-pdf",
       "name": "Signer PDF",
-      "description": "Placez sur un PDF votre signature dessinée, tapée ou importée",
+      "description": "Placez sur un PDF votre signature dessinée, tapée ou importée — sans compte, sans envoi",
       "seoTitle": "Signer PDF — Signature électronique gratuite en ligne",
       "metaDescription": "Signez un PDF en ligne : dessinez, tapez ou importez votre signature et placez-la sur n'importe quelle page. Gratuit, sans inscription, et votre signature n'est jamais envoyée.",
       "faqs": [

@@ -134,6 +134,32 @@ export function generateToolRatingSchema(
   };
 }
 
+/**
+ * WebApplication schema for tool pages. No aggregateRating here: Google
+ * requires the figure to be genuine user-sourced, and we have no public
+ * votes yet. Once a tool reaches MIN_PUBLIC_VOTES, ToolPageSEO emits
+ * generateToolRatingSchema (SoftwareApplication + genuine rating) instead,
+ * so each tool page carries exactly one application node.
+ */
+export function generateWebApplicationSchema(tool: {
+  name: string;
+  description: string;
+  url: string;
+}) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebApplication',
+    name: tool.name,
+    description: tool.description,
+    url: tool.url,
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Any (runs in a web browser)',
+    browserRequirements: 'Requires JavaScript',
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    publisher: { '@id': ORG_ID },
+  };
+}
+
 /** FAQPage schema for tool pages. */
 export function generateFAQSchema(faqs: { q: string; a: string }[]) {
   if (!faqs.length) return null;
