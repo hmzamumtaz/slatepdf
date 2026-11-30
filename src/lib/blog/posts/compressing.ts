@@ -144,7 +144,7 @@ export const compressingPosts: BlogPost[] = [
 
   {
     slug: 'how-to-compress-pdf-for-email-attachment',
-    title: 'How to Share Large PDFs via Email (Compress to Fit)',
+    title: 'How to Share Large PDFs via Email (4 Ways, 2026)',
     description: 'Share large PDFs via email: compress them under Gmail and Outlook limits, the safe target size, and what to do when compression is not enough. Free.',
     keyword: 'compress pdf for email',
     category: 'Compressing',
@@ -153,6 +153,14 @@ export const compressingPosts: BlogPost[] = [
     tool: 'compress-pdf',
     blocks: [
       { type: 'p', text: 'The bounce message arrives a minute after you thought the email had gone. Attachment limits are the most common reason anyone needs to compress a PDF for email at all — and the limit that bites is often not the one you checked.' },
+      { type: 'callout', title: 'The short version', text: 'Under about 10 MB, compress the file and attach it. Over that, send a link instead of forcing the file through email — a cloud link or a transfer-service link has no attachment cap, and encoding inflates every attachment by roughly a third.' },
+      { type: 'h2', text: 'Four ways to share a large PDF' },
+      { type: 'table', head: ['Method', 'Best when', 'Free limit'], rows: [
+        ['Compress and attach', 'File under about 10 MB', 'No limit — the tool is free'],
+        ['Cloud link (Drive or OneDrive)', 'Recipient can open a link', 'Drive 15 GB free storage; OneDrive 5 GB'],
+        ['Transfer service link', 'One-off large file, no account wanted', 'WeTransfer 2 GB free'],
+        ['Apple Mail Drop', 'Sending from iCloud Mail', '5 GB, link expires after 30 days'],
+      ] },
       { type: 'h2', text: 'How to compress a PDF for email' },
       { type: 'p', text: 'To compress a PDF for email, aim for under 10 MB — safe for almost every mail server — and compress to that size before attaching. In Slate PDF\'s Compress PDF tool you type the target, the file is reduced in your browser without being uploaded, and you attach the download. If it still will not fit, send fewer pages.' },
       { type: 'steps', items: [
@@ -167,7 +175,11 @@ export const compressingPosts: BlogPost[] = [
         ['Outlook.com', '20–25 MB'],
         ['Yahoo Mail', '25 MB'],
         ['Corporate Exchange servers', 'Often 10 MB, sometimes less'],
+        ['Microsoft Exchange Online', '35 MB'],
         ['Government and legal portals', 'Frequently 5–10 MB'],
+        ['Apple Mail Drop (via iCloud Mail)', '5 GB, link expires after 30 days'],
+        ['Proton Mail', '25 MB'],
+        ['iCloud Mail (attachment)', '20 MB'],
       ] },
       { type: 'callout', title: 'Aim for 60% of the stated limit', text: 'Attachments are encoded for transmission, which inflates them by roughly a third. A 24 MB file can be rejected by a 25 MB limit. And the binding limit is the receiving server\'s, which you cannot see — target 10 MB unless you know better.' },
       { type: 'h2', text: 'Why is my PDF too big to email?' },
@@ -185,6 +197,7 @@ export const compressingPosts: BlogPost[] = [
       { type: 'h2', text: 'When compression is not enough' },
       { type: 'list', items: [
         'Share a cloud link — no attachment limit, and the recipient always has the current version.',
+        'Use a transfer service for a one-off large file — WeTransfer sends up to 2 GB free without an account, and the link expires on its own.',
         'Split into numbered parts, clearly labelled, and say how many there are — see [splitting a PDF by file size](/blog/how-to-split-a-pdf-by-file-size).',
         'Send the section that was asked for rather than the whole pack.',
         'Ask whether they can accept a link; most people can, and many prefer it.',
