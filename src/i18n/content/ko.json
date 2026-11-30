@@ -1320,7 +1320,7 @@
     "sign-pdf": {
       "slug": "sign-pdf",
       "name": "PDF 서명",
-      "description": "그리거나 입력하거나 업로드한 서명을 PDF에 넣기",
+      "description": "그리거나 입력하거나 업로드한 서명을 PDF에 넣기 — 계정 불필요, 업로드 불필요",
       "seoTitle": "PDF 서명 — PDF에 전자 서명 무료로 넣기",
       "metaDescription": "PDF에 온라인으로 서명하세요: 서명을 그리거나 입력하거나 업로드해 원하는 페이지에 놓으면 됩니다. 무료, 가입 없음, 서명은 업로드되지 않습니다.",
       "faqs": [

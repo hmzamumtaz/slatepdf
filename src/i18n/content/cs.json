@@ -1320,7 +1320,7 @@
     "sign-pdf": {
       "slug": "podepsat-pdf",
       "name": "Podepsat PDF",
-      "description": "Vložte do PDF nakreslený, napsaný nebo nahraný podpis",
+      "description": "Vložte do PDF nakreslený, napsaný nebo nahraný podpis — bez účtu, bez nahrávání",
       "seoTitle": "Podepsat PDF – elektronický podpis zdarma online",
       "metaDescription": "Podepište PDF online: nakreslete, napište nebo nahrajte podpis a umístěte ho na libovolnou stránku. Zdarma, bez registrace a podpis se nikdy nenahrává.",
       "faqs": [

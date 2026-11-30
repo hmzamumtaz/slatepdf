@@ -3,5 +3,5 @@
   "Convert to HTML": "Convert to HTML",
   "Copy to clipboard": "Copy to clipboard",
   "Preview": "Preview",
-  "The PDF text becomes a plain HTML page, one section per PDF page. It moves the words, not the layout — images and exact formatting are not carried over.": "The PDF text becomes a plain HTML page, one section per PDF page. It moves the words, not the layout — images and exact formatting are not carried over."
+  "The PDF text becomes a plain HTML page, one section per PDF page. It moves the words, not the layout — images and exact formatting are not carried over.": "The PDF text becomes a plain HTML page, one section per PDF page. It moves the words, not the layout — images and exact formatting are not carried over. If images are missing from the converted page, the images-not-showing guide explains why: they were never embedded, or the viewer cannot render them."
 }

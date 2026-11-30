@@ -1320,7 +1320,7 @@
     "sign-pdf": {
       "slug": "allekirjoita-pdf",
       "name": "Allekirjoita PDF",
-      "description": "Sijoita piirretty, kirjoitettu tai ladattu allekirjoituksesi PDF:ään",
+      "description": "Sijoita piirretty, kirjoitettu tai ladattu allekirjoituksesi PDF:ään — ei tiliä, ei latausta",
       "seoTitle": "Allekirjoita PDF – sähköinen allekirjoitus ilmaiseksi",
       "metaDescription": "Allekirjoita PDF verkossa: piirrä, kirjoita tai lataa allekirjoituksesi ja sijoita se mille tahansa sivulle. Ilmainen, ei rekisteröitymistä, eikä allekirjoitusta ladata palvelimelle.",
       "faqs": [

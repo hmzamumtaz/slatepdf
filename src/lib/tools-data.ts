@@ -71,7 +71,7 @@ export const tools: ToolInfo[] = [
   { slug: 'add-page-numbers', name: 'Add Page Numbers', description: 'Insert page numbers into your PDF', icon: 'Hash', category: 'Modify PDF', color: '#3b82f6' },
   { slug: 'add-watermark', name: 'Add Watermark', description: 'Stamp a text watermark on every page', icon: 'Droplets', category: 'Modify PDF', color: '#0891b2' },
   { slug: 'crop-pdf', name: 'Crop PDF', description: 'Crop and resize PDF pages', icon: 'Crop', category: 'Modify PDF', color: '#65a30d' },
-  { slug: 'sign-pdf', name: 'Sign PDF', description: 'Place your drawn, typed or uploaded signature on a PDF', icon: 'PenTool', category: 'Modify PDF', color: '#1d4ed8' },
+  { slug: 'sign-pdf', name: 'Sign PDF', description: 'Place your drawn, typed or uploaded signature on a PDF — no account, no upload', icon: 'PenTool', category: 'Modify PDF', color: '#1d4ed8' },
   { slug: 'redact-pdf', name: 'Redact PDF', description: 'Black out text, images or pages permanently', icon: 'Eraser', category: 'Modify PDF', color: '#991b1b' },
   { slug: 'edit-metadata', name: 'Edit Metadata', description: 'Change a PDF title, author, subject and keywords', icon: 'Info', category: 'Modify PDF', color: '#0891b2' },
   { slug: 'flatten-pdf', name: 'Flatten PDF', description: 'Make form fields permanent and strip annotations', icon: 'Layers', category: 'Modify PDF', color: '#7c3aed' },

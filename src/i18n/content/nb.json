@@ -1320,7 +1320,7 @@
     "sign-pdf": {
       "slug": "signer-pdf",
       "name": "Signer PDF",
-      "description": "Plasser den tegnede, skrevne eller opplastede signaturen din på en PDF",
+      "description": "Plasser den tegnede, skrevne eller opplastede signaturen din på en PDF — ingen konto, ingen opplasting",
       "seoTitle": "Signer PDF – legg til elektronisk signatur gratis på nett",
       "metaDescription": "Signer en PDF på nett: tegn, skriv eller last opp signaturen din og plasser den på hvilken som helst side. Gratis, uten registrering, og signaturen lastes aldri opp.",
       "faqs": [

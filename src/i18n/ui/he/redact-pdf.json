@@ -20,7 +20,7 @@
   "Redacting…": "משחיר…",
   "Rendering page {page} of {total}…": "מציג עמוד {page} מתוך {total}…",
   "Rendering pages…": "מציג עמודים…",
-  "This is true redaction, not a black box drawn on top: every page you mark is rebuilt as an image with the boxes burned in, so the hidden text cannot be selected, copied or recovered. The rest of a marked page also becomes an image (not selectable text); unmarked pages are left untouched. Only redact documents you own or have permission to modify.": "זו השחרה אמיתית, לא תיבה שחורה שמצוירת מעל: כל עמוד שמסמנים נבנה מחדש כתמונה שהתיבות צרובות בה, כך שאי אפשר לסמן, להעתיק או לשחזר את הטקסט המוסתר. גם שאר העמוד המסומן הופך לתמונה (לא טקסט שאפשר לסמן); עמודים שלא סומנו נשארים ללא שינוי. יש להשחיר רק מסמכים שבבעלותכם או שיש לכם הרשאה לשנות.",
+  "This is true redaction, not a black box drawn on top: every page you mark is rebuilt as an image with the boxes burned in, so the hidden text cannot be selected, copied or recovered. The rest of a marked page also becomes an image (not selectable text); unmarked pages are left untouched. Only redact documents you own or have permission to modify.": "זו השחרה אמיתית, לא תיבה שחורה שמצוירת מעל: כל עמוד שמסמנים נבנה מחדש כתמונה שהתיבות צרובות בה, כך שאי אפשר לסמן, להעתיק או לשחזר את הטקסט המוסתר. גם שאר העמוד המסומן הופך לתמונה (לא טקסט שאפשר לסמן); עמודים שלא סומנו נשארים ללא שינוי. יש להשחיר רק מסמכים שבבעלותכם או שיש לכם הרשאה לשנות. זהו הכלי לשימוש כאשר צריך לצנזר שם, מספר או חתימה.",
   "Undo box": "ביטול תיבה",
   "Whole pages": "עמודים שלמים",
   "{areas} area removed on {pages} page": "{areas} אזור הוסר ב-{pages} עמוד",

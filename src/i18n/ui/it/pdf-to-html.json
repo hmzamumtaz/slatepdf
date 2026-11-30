@@ -3,5 +3,5 @@
   "Convert to HTML": "Converti in HTML",
   "Copy to clipboard": "Copia negli appunti",
   "Preview": "Anteprima",
-  "The PDF text becomes a plain HTML page, one section per PDF page. It moves the words, not the layout — images and exact formatting are not carried over.": "Il testo del PDF diventa una semplice pagina HTML, una sezione per pagina. Trasferisce le parole, non il layout: immagini e formattazione esatta non vengono conservati."
+  "The PDF text becomes a plain HTML page, one section per PDF page. It moves the words, not the layout — images and exact formatting are not carried over.": "Il testo del PDF diventa una semplice pagina HTML, una sezione per pagina. Trasferisce le parole, non il layout: immagini e formattazione esatta non vengono conservati. Se mancano immagini nella pagina convertita, la guida sulle immagini che non vengono visualizzate spiega perché: non sono mai state incorporate, oppure il visualizzatore non riesce a mostrarle."
 }

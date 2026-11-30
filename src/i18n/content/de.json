@@ -1320,7 +1320,7 @@
     "sign-pdf": {
       "slug": "pdf-unterschreiben",
       "name": "PDF unterschreiben",
-      "description": "Ihre gezeichnete, getippte oder hochgeladene Unterschrift auf ein PDF setzen",
+      "description": "Ihre gezeichnete, getippte oder hochgeladene Unterschrift auf ein PDF setzen — kein Konto, kein Upload",
       "seoTitle": "PDF unterschreiben – elektronisch signieren (kostenlos)",
       "metaDescription": "PDF online unterschreiben: Unterschrift zeichnen, tippen oder als Bild laden und auf eine beliebige Seite setzen. Kostenlos, ohne Anmeldung, die Unterschrift wird nie hochgeladen.",
       "faqs": [

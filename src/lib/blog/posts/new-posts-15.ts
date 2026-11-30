@@ -8,13 +8,13 @@ export const newPosts15: BlogPost[] = [
     keyword: 'how to scan a document without a scanner',
     category: 'Converting',
     published: '2026-09-19',
-    updated: '2026-10-04',
+    updated: '2026-11-30',
     tool: 'scan-pdf',
     experience: 'I sign and send paper documents often enough that I stopped owning a scanner years ago. My phone camera plus an in-browser document scanner that auto-detects the page edges and straightens the shot is the whole answer — no device, no app, no account.',
     blocks: [
       { type: 'p', text: 'You do not need a scanner to scan a document. The camera in your pocket already captures more detail than a document needs. What a scanner adds is a flat, evenly lit, square image, and software can now do that part: edge detection, perspective correction and a cleanup filter. All of it runs free in your browser, so you can scan a document without a scanner and end up with a proper PDF.' },
       { type: 'h2', text: 'How can I scan a document without a scanner?' },
-      { type: 'p', text: 'Use your phone camera with a browser-based document scanner. Open the Scan PDF tool, allow camera access and hold the phone over the page. It detects the page edges, captures when you hold steady, straightens the perspective and cleans up the lighting. Save the pages as one PDF on your phone.' },
+      { type: 'p', text: 'Use your phone camera with a browser-based document scanner. Open the [Scan PDF](/tools/scan-pdf) tool, allow camera access and hold the phone over the page. It detects the page edges, captures when you hold steady, straightens the perspective and cleans up the lighting. Save the pages as one PDF on your phone.' },
       { type: 'steps', items: [
         'Open Scan PDF in your phone’s browser.',
         'Tap Open camera and allow access.',
@@ -34,7 +34,7 @@ export const newPosts15: BlogPost[] = [
       ] },
       { type: 'callout', title: 'Nothing is uploaded', text: 'The camera feed and every page are processed inside the browser on your device. Your document never crosses the network, so sensitive pages such as contracts, ID or bank statements stay private. There is no account and no watermark.' },
       { type: 'h2', text: 'Scanning from a laptop or desktop instead' },
-      { type: 'p', text: 'The tool is built for phones, but a computer works too. On a desktop the Scan PDF page offers three routes: Import photos (pictures you already took, including iPhone HEIC files), Use webcam (hold the page up to the laptop camera), and Copy link for your phone, which is the fastest way to move to a better camera. Imported photos get the same automatic edge detection and straightening as live captures, so a slanted photo from your camera roll still comes out square.' },
+      { type: 'p', text: 'The tool is built for phones, but a computer works too. On a desktop the [Scan PDF](/tools/scan-pdf) page offers three routes: Import photos (pictures you already took, including iPhone HEIC files), Use webcam (hold the page up to the laptop camera), and Copy link for your phone, which is the fastest way to move to a better camera. Imported photos get the same automatic edge detection and straightening as live captures, so a slanted photo from your camera roll still comes out square.' },
       { type: 'h2', text: 'Making the scan look like a flat document' },
       { type: 'list', items: [
         'Place the page on a desk instead of holding it. Steadier frames are detected faster and come out straighter.',

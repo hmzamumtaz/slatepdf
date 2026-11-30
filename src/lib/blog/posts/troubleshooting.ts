@@ -85,7 +85,7 @@ export const troubleshootingPosts: BlogPost[] = [
     keyword: 'pdf wont open',
     category: 'Troubleshooting',
     published: '2026-03-28',
-    updated: '2026-11-29',
+    updated: '2026-11-30',
     tool: 'repair-pdf',
     blocks: [
       { type: 'p', text: 'A PDF that won\'t open has half a dozen possible causes, and they are quick to eliminate in the right order. Start with the cheapest checks and only reach for repair tools once the simple explanations are ruled out.' },
@@ -121,6 +121,8 @@ export const troubleshootingPosts: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Reader problems' },
       { type: 'p', text: 'If the file opens in a browser but not your usual reader, the reader is at fault. Update it, restart it, and clear its cache if it has one. Corporate installations with security plugins are a frequent source of this — a file that opens everywhere else and not on your work laptop is usually policy rather than corruption.' },
+      { type: 'h2', text: 'PDF won\'t open in Chrome or Edge' },
+      { type: 'p', text: 'Chrome and Edge open PDFs with their own built-in viewer, so a file that will not open there is usually a browser problem, not a file problem. Download the file instead of opening it in the tab, then open the download — if that works, the viewer or a PDF extension is at fault. Otherwise clear the browser cache, turn off PDF-related extensions one at a time, and check the browser setting that downloads PDFs instead of opening them automatically; a stuck setting there makes every PDF look broken.' },
       { type: 'h2', text: 'Password-protected files' },
       { type: 'p', text: 'A password prompt means the file is encrypted, not broken. If you know the password and want a copy that opens without it, [Unlock PDF](/tools/unlock-pdf) saves one in your browser — you need the right to unlock it and the password itself; no tool can honestly recover a password you do not have. Ask the sender instead. If you are sending the file rather than opening it, and want to stop copying without locking the recipient out, [protecting a PDF from copying](/blog/how-to-protect-a-pdf-from-copying) sets permissions instead of an open password.' },
       { type: 'h2', text: 'When the file really is damaged' },

@@ -77,7 +77,7 @@ export const compressingPosts2: BlogPost[] = [
     keyword: 'reduce pdf size without adobe',
     category: 'Compressing',
     published: '2026-06-27',
-    updated: '2026-11-29',
+    updated: '2026-11-30',
     tool: 'compress-pdf',
     blocks: [
       { type: 'p', text: 'Acrobat is not required to compress a PDF, and for a one-off job it is the slowest option available — you have to install it and sign in before it will do anything. Below are four free ways to reduce PDF size without Adobe, starting with the quickest: compressing the PDF to a smaller size in your browser.' },
@@ -111,6 +111,8 @@ export const compressingPosts2: BlogPost[] = [
       { type: 'p', text: 'Free and built in, but the filter is aggressive and offers no settings — it frequently produces something noticeably worse than you wanted, with no way to ask for less.' },
       { type: 'h2', text: 'On Windows' },
       { type: 'p', text: 'There is no built-in compressor. Printing to the Microsoft Print to PDF driver re-renders the document and sometimes produces a smaller file, but it also flattens everything, drops links and can rasterise text. It is a last resort rather than a method.' },
+      { type: 'h2', text: 'On a phone' },
+      { type: 'p', text: 'Reducing PDF size on a phone needs no app: open the Compress PDF tool in the phone browser, pick the file from Files or Drive, type the target size and download the result. It works the same as on a computer, with one practical limit — a very large scan is processed in the phone browser\'s memory, so a 300 MB file may be slow or may fail where a laptop would cope. For ordinary documents, the phone is the quickest route.' },
       { type: 'h2', text: 'From the command line' },
       { type: 'p', text: 'Ghostscript gives you complete control and is the right answer for repeated or scripted work:' },
       { type: 'list', items: [

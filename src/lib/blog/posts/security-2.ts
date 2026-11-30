@@ -245,10 +245,10 @@ export const securityPosts2: BlogPost[] = [
     keyword: 'protect pdf from copying',
     category: 'Security & Privacy',
     published: '2026-08-13',
-    updated: '2026-11-29',
+    updated: '2026-11-30',
     tool: 'protect-pdf',
     blocks: [
-      { type: 'p', text: 'PDF has a permission flag that says "copying not allowed". It is worth understanding exactly what that flag is before deciding how much to rely on it — and what to add when you need to protect a PDF from copying for real.' },
+      { type: 'p', text: 'To protect a PDF from copying, encrypt it with a password and switch off the copy-text and content-extraction permissions; compliant readers then block selecting and copying. That stops casual copying only. It does not stop a determined reader: anyone who can open the file can still extract the text with a tool that ignores the flag, screenshot the pages, or photograph the screen. For leaks that matter, add a per-recipient watermark so any copy is traceable, and send only the pages the recipient needs.' },
       { type: 'h2', text: 'How to protect a PDF from copying' },
       { type: 'p', text: 'To protect a PDF from copying, encrypt it with a password and switch off the copy-text and content-extraction permissions; compliant readers then block selecting and copying. That stops casual copying only. For leaks that matter, add a per-recipient watermark so any copy is traceable, and send only the pages the recipient needs.' },
       { type: 'steps', items: [

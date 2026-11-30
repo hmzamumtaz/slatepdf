@@ -204,13 +204,13 @@ export const newPosts18: BlogPost[] = [
     keyword: 'how to change a pdf from portrait to landscape',
     category: 'Editing & Signing',
     published: '2026-09-24',
-    updated: '2026-10-12',
+    updated: '2026-11-30',
     tool: 'rotate-pdf',
     experience: 'A presentation deck I inherited had wide slides forced onto portrait pages, cutting off the chart margins when anyone printed. The clean fix was a quarter-turn rotation so every page matched the wide layout it was made for. The distinction that trips people up is "landscape page" versus "text upright on a wider sheet" — one is a rotation, the other is a re-layout, and they are different operations.',
     blocks: [
       { type: 'p', text: 'Changing a PDF from portrait to landscape means turning the pages a quarter turn so they stand on their long edge — a 90-degree rotation written permanently into the file, not a temporary viewing tweak. This article covers the honest yes and no of it: rotation genuinely flips orientation, while "landscape without rotating the text" is a re-layout, not a rotation, and needs a different step. Both are explained so you use the right one.' },
       { type: 'h2', text: 'How do I change a PDF from portrait to landscape?' },
-      { type: 'p', text: 'To change a PDF from portrait to landscape, rotate its pages 90 degrees and save the file. In a browser, open a rotate tool, pick all pages or just the ones to change, rotate a quarter turn and download. On a Mac, use Preview\'s Rotate button and save. A reader\'s "rotate view" alone does not save the change.' },
+      { type: 'p', text: 'To change a PDF from portrait to landscape, rotate its pages 90 degrees and save the file. In a browser, open [Rotate PDF](/tools/rotate-pdf), pick all pages or just the ones to change, rotate a quarter turn and download. On a Mac, use Preview\'s Rotate button and save. A reader\'s "rotate view" alone does not save the change.' },
       { type: 'list', items: [
         'Browser (any device): Rotate PDF tool → choose pages → rotate 90° → download.',
         'Mac: Preview → Tools → Rotate Left or Right → File → Save.',
@@ -252,7 +252,7 @@ export const newPosts18: BlogPost[] = [
       { type: 'h2', text: 'Why forcing orientation breaks documents' },
       { type: 'p', text: 'A chart made wider than it is tall needs its landscape page to stay that way; rotating it to portrait compresses the labels until they overlap. If a document mixes orientations deliberately, keep it mixed and rotate only the wrong pages — a normalizing pass that flips everything makes a readable deck unreadable. Decide by looking at the content, not by tidiness.' },
       { type: 'h2', text: 'Saved rotation versus view rotation' },
-      { type: 'p', text: 'The rotate button inside most readers spins what you see on screen and forgets it when you close the file — that changes nothing for anyone you send the PDF to. A tool that writes the rotation into the document is what makes the portrait-to-landscape change permanent. If a file keeps reopening in the wrong orientation, you were probably looking at the view, not the saved rotation.' },
+      { type: 'p', text: 'The rotate button inside most readers spins what you see on screen and forgets it when you close the file — that changes nothing for anyone you send the PDF to. A tool that writes the rotation into the document is what makes the portrait-to-landscape change permanent, as [how to rotate a PDF and save it](/blog/how-to-rotate-a-pdf-and-save-it) shows step by step. If a file keeps reopening in the wrong orientation, you were probably looking at the view, not the saved rotation.' },
     ],
     faqs: [
       { q: 'Can I change a PDF from portrait to landscape permanently?', a: 'Yes — rotate the pages 90 degrees and save. The rotation is stored in the file, so every reader and printout shows it landscape.' },

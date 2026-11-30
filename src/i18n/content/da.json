@@ -1320,7 +1320,7 @@
     "sign-pdf": {
       "slug": "underskriv-pdf",
       "name": "Underskriv PDF",
-      "description": "Placer din tegnede, skrevne eller uploadede underskrift på en PDF",
+      "description": "Placer din tegnede, skrevne eller uploadede underskrift på en PDF — ingen konto, ingen upload",
       "seoTitle": "Underskriv PDF – elektronisk underskrift gratis online",
       "metaDescription": "Underskriv en PDF online: tegn, skriv eller upload din underskrift, og placer den på en hvilken som helst side. Gratis, uden tilmelding, og underskriften uploades aldrig.",
       "faqs": [

@@ -3,5 +3,5 @@
   "Convert to HTML": "Chuyển sang HTML",
   "Copy to clipboard": "Sao chép vào bộ nhớ tạm",
   "Preview": "Xem trước",
-  "The PDF text becomes a plain HTML page, one section per PDF page. It moves the words, not the layout — images and exact formatting are not carried over.": "Văn bản PDF trở thành một trang HTML đơn giản, một mục cho mỗi trang PDF. Nó chuyển từ ngữ, không phải bố cục — hình ảnh và định dạng chính xác không được mang theo."
+  "The PDF text becomes a plain HTML page, one section per PDF page. It moves the words, not the layout — images and exact formatting are not carried over.": "Văn bản PDF trở thành một trang HTML đơn giản, một mục cho mỗi trang PDF. Nó chuyển từ ngữ, không phải bố cục — hình ảnh và định dạng chính xác không được mang theo. Nếu hình ảnh bị thiếu trên trang đã chuyển đổi, hướng dẫn về hình ảnh không hiển thị sẽ giải thích lý do: chúng chưa bao giờ được nhúng, hoặc trình xem không thể hiển thị chúng."
 }
