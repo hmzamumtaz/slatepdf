@@ -41,7 +41,7 @@
   "This PDF is password protected. Remove the password with Unlock PDF first, then bring it back here.": "ה-PDF הזה מוגן בסיסמה. יש להסיר קודם את הסיסמה בעזרת ביטול נעילת PDF, ואז להחזיר אותו לכאן.",
   "This document is encrypted — step back to keep editing.": "המסמך הזה מוצפן — כדי להמשיך לערוך, יש לחזור צעד אחורה.",
   "This document is locked": "המסמך הזה נעול",
-  "Watermark and page numbers": "סימן מים ומספרי עמודים",
+  "Watermark, page numbers or an image": "סימן מים, מספרי עמודים או תמונה",
   "Working": "עובד",
   "{count} page": "{count} עמוד",
   "{count} pages": "{count} עמודים",

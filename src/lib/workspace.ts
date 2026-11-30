@@ -93,32 +93,66 @@ export interface Placement {
   height: number;
 }
 
+/** Extra options for {@link stampImage}. */
+export interface StampOptions {
+  /** 0–1. Defaults to fully opaque. */
+  opacity?: number;
+  /**
+   * Put the image on every page instead of only on `at.pageIndex`. Its spot is
+   * kept proportional to each page, so a logo placed top-right on the page you
+   * see stays top-right on a page of another size.
+   */
+  allPages?: boolean;
+}
+
+/** JPEG files start with FF D8; anything else is treated as PNG. */
+function isJpeg(bytes: Uint8Array): boolean {
+  return bytes.length > 2 && bytes[0] === 0xff && bytes[1] === 0xd8;
+}
+
 /**
- * Stamp a transparent PNG — a signature, initials, a logo — onto one page.
+ * Stamp an image — a signature, initials, a logo, a seal — onto a page.
  *
- * The placement is given in the coordinates of the page *as displayed*, which is
- * what a user clicking on a preview means. On a page carrying a /Rotate that is
- * not the page's own coordinate system, so the corner is mapped across and the
- * image is turned by the same amount, leaving it upright on screen.
+ * Takes PNG (kept transparent) or JPEG bytes. The placement is given in the
+ * coordinates of the page *as displayed*, which is what a user clicking on a
+ * preview means. On a page carrying a /Rotate that is not the page's own
+ * coordinate system, so the corner is mapped across and the image is turned by
+ * the same amount, leaving it upright on screen.
  */
-export async function stampImage(file: File, png: Uint8Array, at: Placement): Promise<Blob> {
+export async function stampImage(
+  file: File,
+  bytes: Uint8Array,
+  at: Placement,
+  options: StampOptions = {},
+): Promise<Blob> {
   const doc = await loadPdf(await readFileAsArrayBuffer(file));
   if (at.pageIndex < 0 || at.pageIndex >= doc.getPageCount()) {
     throw new Error(msg('That page is not in this document any more.'));
   }
 
-  const page = doc.getPage(at.pageIndex);
-  const frame = displayFrame(page);
-  const [x, y] = frame.toUser(at.x, at.y);
+  // Embedded once and drawn on each page, so "every page" costs one copy of
+  // the image in the file, not one per page.
+  const image = isJpeg(bytes)
+    ? await doc.embedJpg(bytes as unknown as ArrayBuffer)
+    : await doc.embedPng(bytes as unknown as ArrayBuffer);
+  const opacity = options.opacity === undefined ? 1 : Math.min(1, Math.max(0, options.opacity));
+  const targets = options.allPages ? doc.getPages() : [doc.getPage(at.pageIndex)];
+  const reference = displayFrame(doc.getPage(at.pageIndex));
+  const fx = at.x / reference.width;
+  const fy = at.y / reference.height;
 
-  const image = await doc.embedPng(png as unknown as ArrayBuffer);
-  page.drawImage(image, {
-    x,
-    y,
-    width: at.width,
-    height: at.height,
-    rotate: degrees(frame.turn),
-  });
+  for (const page of targets) {
+    const frame = displayFrame(page);
+    const [x, y] = frame.toUser(fx * frame.width, fy * frame.height);
+    page.drawImage(image, {
+      x,
+      y,
+      width: at.width,
+      height: at.height,
+      rotate: degrees(frame.turn),
+      opacity,
+    });
+  }
   return new Blob([await doc.save() as unknown as BlobPart], { type: 'application/pdf' });
 }
 

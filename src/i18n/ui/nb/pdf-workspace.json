@@ -41,7 +41,7 @@
   "This PDF is password protected. Remove the password with Unlock PDF first, then bring it back here.": "Denne PDF-en er passordbeskyttet. Fjern passordet med Lås opp PDF først, og ta den deretter med tilbake hit.",
   "This document is encrypted — step back to keep editing.": "Dette dokumentet er kryptert – gå et steg tilbake for å fortsette redigeringen.",
   "This document is locked": "Dette dokumentet er låst",
-  "Watermark and page numbers": "Vannmerke og sidetall",
+  "Watermark, page numbers or an image": "Vannmerke, sidetall eller et bilde",
   "Working": "Arbeider",
   "{count} page": "{count} side",
   "{count} pages": "{count} sider",

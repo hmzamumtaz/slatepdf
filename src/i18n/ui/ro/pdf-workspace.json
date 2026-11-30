@@ -41,7 +41,7 @@
   "This PDF is password protected. Remove the password with Unlock PDF first, then bring it back here.": "Acest PDF este protejat cu parolă. Elimină mai întâi parola cu Deblocare PDF, apoi adu-l înapoi aici.",
   "This document is encrypted — step back to keep editing.": "Documentul este criptat — fă un pas înapoi pentru a continua editarea.",
   "This document is locked": "Documentul este blocat",
-  "Watermark and page numbers": "Filigran și numere de pagină",
+  "Watermark, page numbers or an image": "Filigran, numere de pagină sau o imagine",
   "Working": "Se lucrează",
   "{count} page": "{count} pagină",
   "{count} pages": "Pagini: {count}",

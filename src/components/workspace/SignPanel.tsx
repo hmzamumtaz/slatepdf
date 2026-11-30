@@ -1,15 +1,15 @@
 'use client';
 
-import { useState, useEffect, useRef, useCallback } from 'react';
+import { useState, useRef, useCallback } from 'react';
 import { Dancing_Script } from 'next/font/google';
-import { ChevronLeft, ChevronRight, PenLine, Type as TypeIcon, Eraser, MoveDiagonal } from 'lucide-react';
-import { renderPdfPreviews, type PagePreview } from '@/lib/pdf-engine';
+import { PenLine, Type as TypeIcon, Eraser } from 'lucide-react';
 import { friendlyError } from '@/lib/errors';
 import { trimCanvas, renderTextSignature } from '@/lib/signature-render';
 import { stampImage } from '@/lib/workspace';
 import { msg } from '@/i18n/format';
 import { useT } from '@/i18n/I18nProvider';
-import { PanelHeader, ApplyButton, Loading, inputClass, type PanelProps } from './shared';
+import { PanelHeader, ApplyButton, inputClass, type PanelProps } from './shared';
+import { PagePlacer, usePagePreviews, type Box } from './PagePlacer';
 
 /** The handwriting face a typed name is turned into when the user asks for it. */
 const handwriting = Dancing_Script({ weight: '600', subsets: ['latin'], display: 'swap' });
@@ -28,25 +28,19 @@ type Kind = 'draw' | 'type';
  */
 export default function SignPanel({ file, busy, apply }: PanelProps) {
   const t = useT();
-  const [previews, setPreviews] = useState<PagePreview[]>([]);
-  const [loading, setLoading] = useState(true);
-  const [current, setCurrent] = useState(0);
+  const { previews, loading, current, setCurrent, page } = usePagePreviews(file);
 
   const [kind, setKind] = useState<Kind>('draw');
   const [name, setName] = useState('');
   const [handwritten, setHandwritten] = useState<boolean | null>(null);
   const [stamp, setStamp] = useState<{ url: string; aspect: number } | null>(null);
   /** Only set once the signature has been moved — until then the default stands. */
-  const [moved, setMoved] = useState<{ x: number; y: number; width: number } | null>(null);
+  const [moved, setMoved] = useState<Box | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const drawing = useRef(false);
   const hasDrawn = useRef(false);
-  const surface = useRef<HTMLDivElement>(null);
-  const drag = useRef<{ kind: 'move' | 'resize'; x: number; y: number; box: { x: number; y: number; width: number } } | null>(null);
-
-  const page = previews[current];
 
   // Where the signature sits. Deriving the default rather than storing it means
   // the signature is always placed, even if it was built before the page had
@@ -59,23 +53,6 @@ export default function SignPanel({ file, busy, apply }: PanelProps) {
       x: page.pointWidth - Math.min(180, page.pointWidth * 0.35) - 48,
       y: 56,
     };
-  const height = stamp && box ? box.width / stamp.aspect : 0;
-
-  useEffect(() => {
-    let cancelled = false;
-    (async () => {
-      setLoading(true);
-      try {
-        const rendered = await renderPdfPreviews(file, { scale: 1.6 });
-        if (cancelled) return;
-        setPreviews(rendered);
-        setCurrent(c => Math.min(c, rendered.length - 1));
-      } finally {
-        if (!cancelled) setLoading(false);
-      }
-    })();
-    return () => { cancelled = true; };
-  }, [file]);
 
   // --- drawing pad ---------------------------------------------------------
   const padPoint = (e: React.PointerEvent<HTMLCanvasElement>) => {
@@ -144,39 +121,6 @@ export default function SignPanel({ file, busy, apply }: PanelProps) {
       setError(friendlyError(err));
     }
   }, [kind, name, handwritten]);
-
-  // --- placing it ----------------------------------------------------------
-  const startDrag = (e: React.PointerEvent, mode: 'move' | 'resize') => {
-    if (!box) return;
-    e.preventDefault();
-    e.stopPropagation();
-    (e.target as HTMLElement).setPointerCapture(e.pointerId);
-    drag.current = { kind: mode, x: e.clientX, y: e.clientY, box: { ...box } };
-  };
-
-  const onPointerMove = (e: React.PointerEvent) => {
-    const active = drag.current;
-    if (!active || !page || !surface.current) return;
-    const rect = surface.current.getBoundingClientRect();
-    const dx = ((e.clientX - active.x) / rect.width) * page.pointWidth;
-    const dy = ((e.clientY - active.y) / rect.height) * page.pointHeight;
-
-    if (active.kind === 'move') {
-      setMoved({ ...active.box, x: active.box.x + dx, y: active.box.y - dy });
-    } else {
-      setMoved({ ...active.box, width: Math.max(24, active.box.width + dx) });
-    }
-  };
-
-  const onPointerUp = () => { drag.current = null; };
-
-  const placeAt = (e: React.MouseEvent) => {
-    if (!stamp || !page || !box || !surface.current || drag.current) return;
-    const rect = surface.current.getBoundingClientRect();
-    const x = ((e.clientX - rect.left) / rect.width) * page.pointWidth - box.width / 2;
-    const y = page.pointHeight - ((e.clientY - rect.top) / rect.height) * page.pointHeight - (box.width / stamp.aspect) / 2;
-    setMoved({ x, y, width: box.width });
-  };
 
   const run = async () => {
     if (!stamp || !box || !page) return;
@@ -295,68 +239,16 @@ export default function SignPanel({ file, busy, apply }: PanelProps) {
         </div>
 
         {/* Place it */}
-        <div className="flex flex-col min-h-0">
-          {previews.length > 1 && (
-            <div className="flex items-center justify-center gap-2 py-2 border-b border-border shrink-0">
-              <button
-                onClick={() => setCurrent(c => Math.max(0, c - 1))}
-                disabled={current === 0}
-                className="w-7 h-7 rounded-md border border-border flex items-center justify-center hover:bg-muted disabled:opacity-40 transition-colors"
-                aria-label={t('Previous page')}
-              >
-                <ChevronLeft className="w-3.5 h-3.5" />
-              </button>
-              <span className="text-xs text-muted-foreground tabular-nums">{t('Page {n} of {total}', { n: current + 1, total: previews.length })}</span>
-              <button
-                onClick={() => setCurrent(c => Math.min(previews.length - 1, c + 1))}
-                disabled={current >= previews.length - 1}
-                className="w-7 h-7 rounded-md border border-border flex items-center justify-center hover:bg-muted disabled:opacity-40 transition-colors"
-                aria-label={t('Next page')}
-              >
-                <ChevronRight className="w-3.5 h-3.5" />
-              </button>
-            </div>
-          )}
-
-          <div className="flex-1 min-h-0 overflow-auto bg-gray-200/70 p-6 flex justify-center">
-            {loading ? (
-              <Loading message={t('Rendering the document…')} />
-            ) : page ? (
-              <div
-                ref={surface}
-                onClick={placeAt}
-                onPointerMove={onPointerMove}
-                onPointerUp={onPointerUp}
-                className={`relative inline-block self-start shadow-xl max-w-full ${stamp ? 'cursor-crosshair' : ''}`}
-              >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={page.url} alt={t('Page {n}', { n: current + 1 })} draggable={false} className="block max-w-full h-auto select-none" />
-
-                {stamp && box && (
-                  <div
-                    onPointerDown={(e) => startDrag(e, 'move')}
-                    className="absolute cursor-move ring-2 ring-primary/70"
-                    style={{
-                      left: `${(box.x / page.pointWidth) * 100}%`,
-                      top: `${((page.pointHeight - box.y - height) / page.pointHeight) * 100}%`,
-                      width: `${(box.width / page.pointWidth) * 100}%`,
-                      height: `${(height / page.pointHeight) * 100}%`,
-                    }}
-                  >
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={stamp.url} alt={t('Signature')} draggable={false} className="w-full h-full select-none" />
-                    <span
-                      onPointerDown={(e) => startDrag(e, 'resize')}
-                      className="absolute -right-1.5 -bottom-1.5 w-4 h-4 rounded-sm bg-primary text-white flex items-center justify-center cursor-nwse-resize"
-                    >
-                      <MoveDiagonal className="w-2.5 h-2.5" />
-                    </span>
-                  </div>
-                )}
-              </div>
-            ) : null}
-          </div>
-        </div>
+        <PagePlacer
+          previews={previews}
+          loading={loading}
+          current={current}
+          setCurrent={setCurrent}
+          image={stamp}
+          box={box}
+          onBoxChange={setMoved}
+          imageAlt={t('Signature')}
+        />
       </div>
     </>
   );

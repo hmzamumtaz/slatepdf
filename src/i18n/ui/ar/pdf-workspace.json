@@ -41,7 +41,7 @@
   "This PDF is password protected. Remove the password with Unlock PDF first, then bring it back here.": "ملف PDF هذا محمي بكلمة مرور. أزل كلمة المرور أولًا باستخدام أداة فك حماية PDF، ثم أعده إلى هنا.",
   "This document is encrypted — step back to keep editing.": "هذا المستند مشفّر، فارجع خطوة لمتابعة التعديل.",
   "This document is locked": "هذا المستند مقفل",
-  "Watermark and page numbers": "العلامة المائية وأرقام الصفحات",
+  "Watermark, page numbers or an image": "علامة مائية أو أرقام صفحات أو صورة",
   "Working": "جارٍ العمل",
   "{count} page": "{count} صفحة",
   "{count} pages": "عدد الصفحات: {count}",

@@ -39,7 +39,7 @@ const TABS: { id: TabId; label: string; icon: typeof Eraser; blurb: string }[] =
   { id: 'redact', label: msg('Redact'), icon: Eraser, blurb: msg('Remove what should not be seen') },
   { id: 'pages', label: msg('Pages'), icon: Files, blurb: msg('Reorder, turn, drop, insert') },
   { id: 'sign', label: msg('Sign'), icon: PenTool, blurb: msg('Draw or type a signature') },
-  { id: 'stamp', label: msg('Stamp'), icon: Droplets, blurb: msg('Watermark and page numbers') },
+  { id: 'stamp', label: msg('Stamp'), icon: Droplets, blurb: msg('Watermark, page numbers or an image') },
   { id: 'adjust', label: msg('Adjust'), icon: Crop, blurb: msg('Crop margins, shrink the file') },
   { id: 'protect', label: msg('Protect'), icon: Lock, blurb: msg('Lock it with a password') },
 ];

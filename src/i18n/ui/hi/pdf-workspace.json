@@ -41,7 +41,7 @@
   "This PDF is password protected. Remove the password with Unlock PDF first, then bring it back here.": "इस PDF पर पासवर्ड है। पहले PDF अनलॉक करें से पासवर्ड हटाएँ, फिर इसे यहाँ वापस लाएँ।",
   "This document is encrypted — step back to keep editing.": "यह दस्तावेज़ एन्क्रिप्ट है — एडिटिंग जारी रखने के लिए एक कदम पीछे जाएँ।",
   "This document is locked": "यह दस्तावेज़ लॉक है",
-  "Watermark and page numbers": "वॉटरमार्क और पेज नंबर",
+  "Watermark, page numbers or an image": "वॉटरमार्क, पेज नंबर या कोई इमेज",
   "Working": "काम चल रहा है",
   "{count} page": "{count} पेज",
   "{count} pages": "{count} पेज",
