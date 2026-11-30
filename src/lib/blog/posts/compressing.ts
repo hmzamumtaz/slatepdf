@@ -145,7 +145,7 @@ export const compressingPosts: BlogPost[] = [
   {
     slug: 'how-to-compress-pdf-for-email-attachment',
     title: 'How to Share Large PDFs via Email (4 Ways, 2026)',
-    description: 'Share large PDFs via email: compress them under Gmail and Outlook limits, the safe target size, and what to do when compression is not enough. Free.',
+    description: 'Compress the PDF under 10 MB and attach it, or send a cloud link instead — Gmail caps attachments at 25 MB, and encoding inflates every file by about a third.',
     keyword: 'compress pdf for email',
     category: 'Compressing',
     published: '2026-03-24',
