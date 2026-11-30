@@ -23,7 +23,7 @@ const HUB_DATE = new Date('2026-11-25');
 // Last real change to every tool page, in every language: the 2026-11-25
 // site-wide redesign (new headers, trust chips on every tool page) and
 // the Edit PDF annotate set (shapes, whiteout, freehand, undo).
-const TOOL_DATE = new Date('2026-11-25');
+const TOOL_DATE = new Date('2026-11-30');
 // Translated home and hub pages first published.
 const I18N_DATE = new Date('2026-10-12');
 // Homepage redesigned 2026-11-25 (search-first hero, category tabs,
