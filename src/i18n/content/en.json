@@ -54,6 +54,7 @@
     "footerTagline": "Free PDF tools that run in your browser. Edit, convert, merge and compress PDFs without uploading them.",
     "footerPrivate": "100% private. Files never leave your device.",
     "footerAllTools": "All {count} PDF tools",
+    "footerLanguages": "Languages",
     "footerNoSignup": "No sign-up",
     "footerNoWatermark": "No watermarks",
     "footerAbout": "About (English)",
@@ -776,7 +777,7 @@
       "name": "TIFF to PDF",
       "description": "Convert TIFF images to PDF documents",
       "seoTitle": "TIFF to PDF — Convert TIFF Images to PDF Free Online",
-      "metaDescription": "Convert TIFF and TIF images to PDF documents. Supports multi-page TIFFs. Free, browser-based processing with no file upload required.",
+      "metaDescription": "Convert TIFF and TIF images from scanners and fax machines to PDF documents. Multi-page TIFFs become multi-page PDFs. Free, no upload.",
       "faqs": [
         {
           "q": "Does this support multi-page TIFF files?",
@@ -789,14 +790,23 @@
         {
           "q": "Can I convert multiple TIFF files at once?",
           "a": "Yes. Select several TIFF files and each becomes its own PDF containing all of its pages. Download them one by one or as a ZIP, then use Merge PDF if you want a single file."
+        },
+        {
+          "q": "Can I convert a TIF file to PDF?",
+          "a": "Yes. TIF and TIFF are the same format with different extensions — the tool reads both, including multi-page files."
+        },
+        {
+          "q": "Will my scanned TIFF stay searchable after converting?",
+          "a": "No — a TIFF is a picture of text, and so is the PDF made from it. Run the converted PDF through OCR PDF to add a searchable text layer."
         }
       ],
       "howTo": {
         "title": "How to convert TIFF to PDF",
-        "intro": "TIFF to PDF converts TIFF images, common from scanners and fax software, into PDFs, one PDF per file.",
+        "intro": "TIFF to PDF converts TIFF and TIF images — the format scanners and fax machines produce — into PDFs, one PDF per file. A multi-page TIFF becomes a multi-page PDF with every page in order, stored losslessly; a single-page TIFF becomes a one-page PDF.",
         "steps": [
           "Select one or more TIFF files",
           "Click Convert to PDF",
+          "For a multi-page TIFF, every page becomes a page in the PDF — nothing is flattened or lost",
           "Download each PDF, or use Download All for a ZIP"
         ],
         "benefits": [
@@ -811,7 +821,7 @@
       "name": "SVG to PDF",
       "description": "Convert SVG vector images to PDF",
       "seoTitle": "SVG to PDF — Convert SVG Vector Images to PDF Free",
-      "metaDescription": "Convert SVG files to PDF in your browser. Free, no upload, no sign-up — your SVG files never leave your device. Sharp high-res output, one or many files.",
+      "metaDescription": "Convert SVG vector images to PDF in your browser — logos, icons and diagrams stay sharp at any size. Free, no upload, no sign-up.",
       "faqs": [
         {
           "q": "Does converting SVG to PDF preserve vector quality?",
@@ -824,11 +834,15 @@
         {
           "q": "Is this free to use?",
           "a": "Yes. SVG to PDF conversion is completely free with no daily limit, no watermarks, and no sign-up required."
+        },
+        {
+          "q": "Can I convert an SVG logo to PDF?",
+          "a": "Yes — that is the most common use. The logo is rendered at up to three times its own size into a sharp, high-resolution image on a page the size of the original, so it prints cleanly."
         }
       ],
       "howTo": {
         "title": "How to convert SVG to PDF",
-        "intro": "SVG to PDF turns SVG graphics into PDFs, one PDF per file — handy for sending logos and diagrams to people who cannot open SVG.",
+        "intro": "SVG to PDF turns SVG graphics — logos, icons, diagrams and illustrations — into PDFs, one PDF per file. Each graphic is rendered at up to three times its own size, so it stays sharp on screen and in print; handy for sending a logo to someone who cannot open SVG.",
         "steps": [
           "Select one or more SVG files",
           "Click Convert to PDF",
@@ -1344,7 +1358,7 @@
       "name": "Redact PDF",
       "description": "Black out text, images or pages permanently",
       "seoTitle": "Redact PDF Free — Black Out Text, No Upload",
-      "metaDescription": "Redact a PDF free in your browser: draw boxes over names, numbers or signatures and they are permanently removed. No upload, no account, no watermark.",
+      "metaDescription": "Redact a PDF free in your browser: black out or censor names, numbers and signatures so they are permanently removed. No upload, no account, no watermark.",
       "faqs": [
         {
           "q": "Is redaction permanent?",
@@ -1365,21 +1379,27 @@
         {
           "q": "Can I black out an entire page?",
           "a": "Yes. Switch to \"Whole pages\" and click each page that must go. It stays in the document as a solid black page, so page count and numbering do not change."
+        },
+        {
+          "q": "What should I redact before sharing a PDF?",
+          "a": "Names, addresses, phone numbers, account and ID numbers, signatures, and anything that identifies a person — on every page, including headers, footers and scanned image pages. Check the whole document before downloading, because redaction is permanent."
         }
       ],
       "howTo": {
         "title": "How to redact a PDF",
-        "intro": "Redact PDF permanently blacks out what you mark. Each marked page is rebuilt as an image, so the hidden text is gone from the file — not just covered by a box.",
+        "intro": "Redact PDF permanently blacks out what you mark. Each marked page is rebuilt as an image, so the hidden text is gone from the file — not just covered by a box. Use it to black out text in a contract, censor personal details on an ID or a bank statement, or remove a signature from a shared file — the marked content is gone from the downloaded file, not hidden under a black box.",
         "steps": [
           "Choose your PDF",
           "Draw boxes over the text or images to hide, or select whole pages",
           "Click Redact",
-          "Download the redacted PDF and check it before sharing"
+          "Download the redacted PDF and check it before sharing",
+          "Check the result with the copy-paste test: try to select text from a blacked-out area — nothing should come back"
         ],
         "benefits": [
           "Private — the file is processed in your browser and never uploaded",
           "Free, with no account, no watermark and no daily limit",
-          "True redaction: the hidden content cannot be copied back out"
+          "True redaction: the hidden content cannot be copied back out",
+          "Works on any page, including scanned image pages — mark what you need and it is gone"
         ]
       }
     },

@@ -161,12 +161,12 @@ export const mergingPosts: BlogPost[] = [
 
   {
     slug: 'how-to-split-a-pdf-into-separate-pages',
-    title: 'How to Split a PDF Into Separate Pages',
-    description: 'Break a PDF into single pages or custom ranges without installing anything. Covers page ranges, splitting scanned batches, and keeping quality intact.',
+    title: 'How to Split a PDF Into Separate Pages (Free, No Upload)',
+    description: 'Split a PDF into separate pages by range, size or bookmark, free in your browser, no upload. Covers page ranges, scanned batches and keeping quality intact.',
     keyword: 'how to split a pdf into separate pages',
     category: 'Merging & Organizing',
     published: '2026-02-11',
-    updated: '2026-11-25',
+    updated: '2026-11-29',
     tool: 'split-pdf',
     blocks: [
       { type: 'p', text: 'Splitting a PDF turns one file into several. You might need every page as its own file, or you might need three specific chunks — a cover letter, a report and an appendix — pulled out of a single scanned batch.' },
@@ -214,13 +214,15 @@ export const mergingPosts: BlogPost[] = [
       { type: 'h2', text: 'Split a PDF every N pages' },
       { type: 'p', text: 'Some tools have a one-click "every N pages" mode; this one does the same job with ranges, which is worth knowing because the ranges also let you make the last chunk a different size. For a 30-page file split every 5 pages, type 1-5, 6-10, 11-15, 16-20, 21-25, 26-30 — six files, each five pages. For every page, list every page as its own range, as in the section above.' },
       { type: 'h2', text: 'Split a PDF by file size' },
-      { type: 'p', text: 'Splitting by size is really splitting by pages, then checking the size of each part: work out roughly how many pages fit under your limit, split on those ranges, and check each download. If a part is still too big, split it again or compress it instead. The full walkthrough, including when compressing beats splitting, is in [how to split a PDF by file size](/blog/how-to-split-a-pdf-by-file-size).' },
+      { type: 'p', text: 'Choose the By file size mode, type the largest size each part may be — 10 MB for an email limit, 5 MB for a portal — and the tool groups pages so every file stays under it. A single page bigger than the limit goes in a file on its own. This is the mode to use when the limit is a number of megabytes rather than a number of pages: the tool works out the page ranges for you instead of you guessing how many pages fit under the limit. The full walkthrough, including when compressing beats splitting, is in [how to split a PDF by file size](/blog/how-to-split-a-pdf-by-file-size).' },
+      { type: 'h2', text: 'Split a PDF by bookmark' },
+      { type: 'p', text: 'If the PDF has bookmarks — the outline most readers show in a sidebar — you do not need to work out the page ranges at all. Choose the By bookmark mode and the tool reads the outline: every bookmark starts a new file, running from its page to the page before the next bookmark, and the files download together as a ZIP. Pages before the first bookmark become their own leading file, so nothing is lost. It only works on PDFs that actually have bookmarks; if the outline is empty, the tool says so, and page ranges are the fallback. For a book, a manual or a dissertation, it turns a job that would take twenty typed ranges into one click.' },
       { type: 'h2', text: 'Split, extract or remove?' },
       { type: 'table', head: ['Goal', 'Use'], rows: [
         ['Turn one file into many', 'Split PDF'],
-        ['Pull a few pages out into one new file', 'Extract Pages'],
+        ['Pull a few pages out into one new file', '[Extract Pages](/tools/extract-pages)'],
         ['Throw some pages away and keep the rest as one file', 'Remove Pages'],
-        ['Change the order of pages', 'Organize PDF'],
+        ['Change the order of pages', '[Organize PDF](/tools/organize-pdf)'],
       ] },
     ],
     faqs: [
@@ -230,7 +232,7 @@ export const mergingPosts: BlogPost[] = [
       { q: 'How do I extract only pages 1 to 5?', a: 'Type 1-5 as the only range. The preview highlights those pages, and the download is a single PDF containing exactly that excerpt — the rest of the document is simply left out.' },
       { q: 'How do I split a PDF without Adobe Acrobat?', a: 'Any browser-based split tool does it without installing anything. Acrobat is not required, and for a straightforward split it is considerably slower to open than a web page.' },
       { q: 'Will the split files keep the original password?', a: 'No. Unlock the document first, split it, and apply protection to the resulting files if they need it.' },
-      { q: 'Can I split a PDF by bookmarks or chapters?', a: 'Not directly, but the outline tells you where each chapter starts. Read the starting pages off the bookmarks, then enter them as ranges.' },
+      { q: 'Can I split a PDF by bookmarks or chapters?', a: 'Yes. Choose the By bookmark mode: every bookmark starts a new file, running from its page to the page before the next, and pages before the first bookmark become their own leading file. It needs a PDF with a real outline — if there are no bookmarks, split by page ranges instead.' },
       { q: 'Why is my split file bigger than a fair share of the original?', a: 'Because each new file embeds the fonts its pages need. Shared resources that were stored once in the original are now stored in every file that uses them.' },
     ],
     related: ['how-to-merge-pdf-files', 'extract-pages-from-pdf', 'how-to-delete-pages-from-a-pdf', 'how-to-split-a-pdf-by-file-size', 'how-to-extract-odd-or-even-pages-from-a-pdf'],

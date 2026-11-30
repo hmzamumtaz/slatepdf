@@ -141,12 +141,12 @@ export const compressingPosts: BlogPost[] = [
 
   {
     slug: 'how-to-compress-pdf-for-email-attachment',
-    title: 'How to Compress a PDF for an Email Attachment',
-    description: 'How to compress a PDF for email: get under Gmail and Outlook limits, the safe target size to aim for, and what to do when compression is not enough.',
+    title: 'How to Share Large PDFs via Email (Compress to Fit)',
+    description: 'Share large PDFs via email: compress them under Gmail and Outlook limits, the safe target size, and what to do when compression is not enough. Free.',
     keyword: 'compress pdf for email',
     category: 'Compressing',
     published: '2026-03-24',
-    updated: '2026-10-13',
+    updated: '2026-11-29',
     tool: 'compress-pdf',
     blocks: [
       { type: 'p', text: 'The bounce message arrives a minute after you thought the email had gone. Attachment limits are the most common reason anyone needs to compress a PDF for email at all — and the limit that bites is often not the one you checked.' },
@@ -168,7 +168,7 @@ export const compressingPosts: BlogPost[] = [
       ] },
       { type: 'callout', title: 'Aim for 60% of the stated limit', text: 'Attachments are encoded for transmission, which inflates them by roughly a third. A 24 MB file can be rejected by a 25 MB limit. And the binding limit is the receiving server\'s, which you cannot see — target 10 MB unless you know better.' },
       { type: 'h2', text: 'Why is my PDF too big to email?' },
-      { type: 'p', text: 'Almost always images: scanned pages, phone photos of documents, or high-resolution pictures in a report. Text is tiny by comparison. That is good news, because images are what compression shrinks best. If the target is less than about 60% of the original, Slate PDF warns that pages will be redrawn as images; the text is kept as an invisible searchable layer, but it is no longer crisp vector text.' },
+      { type: 'p', text: 'Almost always images: scanned pages, phone photos of documents, or high-resolution pictures in a report. Text is tiny by comparison. That is good news, because images are what compression shrinks best. If the target is less than about 60% of the original, Slate PDF warns that pages will be redrawn as images; the text is kept as an invisible searchable layer, but it is no longer crisp vector text. How far you can push compression before text softens is covered in [how to compress a PDF without losing quality](/blog/how-to-compress-a-pdf-without-losing-quality).' },
       { type: 'h2', text: 'Getting under the line' },
       { type: 'steps', items: [
         'Compress to a sensible target first.',

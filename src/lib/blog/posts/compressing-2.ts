@@ -72,26 +72,26 @@ export const compressingPosts2: BlogPost[] = [
 
   {
     slug: 'how-to-reduce-pdf-size-without-adobe',
-    title: 'How to Reduce PDF Size Without Adobe Acrobat',
-    description: 'Compress a PDF to a smaller size without Acrobat — set a target size in your browser, or use macOS, Windows or the command line. The trade-offs.',
+    title: 'How to Reduce PDF Size Without Adobe (Free, Online)',
+    description: 'Reduce PDF size without Adobe: set a target size in your browser, or use macOS, Windows or the command line. Free — your files stay on your device.',
     keyword: 'reduce pdf size without adobe',
     category: 'Compressing',
     published: '2026-06-27',
-    updated: '2026-10-04',
+    updated: '2026-11-29',
     tool: 'compress-pdf',
     blocks: [
       { type: 'p', text: 'Acrobat is not required to compress a PDF, and for a one-off job it is the slowest option available — you have to install it and sign in before it will do anything. Below are four free ways to reduce PDF size without Adobe, starting with the quickest: compressing the PDF to a smaller size in your browser.' },
       { type: 'h2', text: 'Compress a PDF to a smaller size in the browser' },
       { type: 'p', text: 'To compress a PDF to a smaller size, open it in a browser-based compressor, enter the size the file has to fit under — in MB or KB — run the compression and download the result. Naming the limit you are up against is faster than guessing at a vague "medium" setting and checking whether it was enough.' },
       { type: 'steps', items: [
-        'Open the Compress PDF tool and add your file — the original size is shown straight away. Nothing is uploaded.',
+        'Open the [Compress PDF tool](/tools/compress-pdf) and add your file — the original size is shown straight away. Nothing is uploaded.',
         'Enter a target size in MB or KB, or pick a quick preset: 50%, 25%, 10% or 5% of the original.',
         'Check the planned reduction and the quality warning, which gets stronger the further you push.',
         'Compress and download. If the target cannot be reached, the tool tells you the smallest size it managed.',
       ] },
       { type: 'p', text: 'The trade-off is memory: very large files are processed on your own machine, so a 300 MB scan will be slower than it would be on a server. For everything short of that, it is the quickest route there is, and it needs no install and no account.' },
       { type: 'h3', text: 'What happens to the file on the way down' },
-      { type: 'p', text: 'The compressor tries a lossless pass first, which tidies the file\'s internal structure without touching what is on the page — if that alone reaches your target, text, links and quality are untouched. If it does not, the pages are re-rendered as images at progressively lower quality until the file fits. That last step is where the savings come from, and also where the cost is: the PDF becomes image-based, an invisible text layer keeps it searchable, but links and form fields do not survive and text loses its vector crispness.' },
+      { type: 'p', text: 'The compressor tries a lossless pass first, which tidies the file\'s internal structure without touching what is on the page — if that alone reaches your target, text, links and quality are untouched. If it does not, the pages are re-rendered as images at progressively lower quality until the file fits. That last step is where the savings come from, and also where the cost is: the PDF becomes image-based, an invisible text layer keeps it searchable, but links and form fields do not survive and text loses its vector crispness. The full explanation of what survives compression and what does not is in [how to compress a PDF without losing quality](/blog/how-to-compress-a-pdf-without-losing-quality).' },
       { type: 'callout', title: 'Aim for the largest target that still fits', text: 'Every file has a point of diminishing returns, and the further below it you push, the softer the pages get. If a portal accepts 5 MB, ask for 4.5 MB, not 1 MB. Targets below about 50 KB are refused outright — there is not enough room left for a legible page.' },
       { type: 'h3', text: 'Choosing the right target' },
       { type: 'list', items: [

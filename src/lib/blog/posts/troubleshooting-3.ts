@@ -69,12 +69,12 @@ export const troubleshootingPosts3: BlogPost[] = [
 
   {
     slug: 'how-to-fix-a-pdf-that-wont-print',
-    title: 'PDF Won\'t Print? How to Fix It, Step by Step',
-    description: 'PDF won\'t print, prints blank or stalls in the queue? Fix print permissions, drivers, rendering and spool problems in order and get it printed.',
+    title: 'PDF Won\'t Print? Fix It in Minutes, Step by Step',
+    description: 'PDF won\'t print, prints blank, or stalls in the queue? Fix drivers, spooler and permissions in order. Free, no install, works in your browser.',
     keyword: 'pdf wont print',
     category: 'Troubleshooting',
     published: '2026-07-29',
-    updated: '2026-10-13',
+    updated: '2026-11-29',
     tool: 'unlock-pdf',
     blocks: [
       { type: 'p', text: 'A PDF that opens fine and refuses to print has a small number of causes. Work through them in order and one of them is the answer — usually within five minutes, and usually without touching the file at all.' },
@@ -122,7 +122,7 @@ export const troubleshootingPosts3: BlogPost[] = [
       { type: 'p', text: 'Convert the pages to images and print those. It bypasses every rendering issue at once. [PDF to JPG](/tools/pdf-to-jpg) saves each page at 144 DPI (standard) or 216 DPI (high) — choose High and PNG for text-heavy pages. That is a little below a laser printer\'s best, so text is slightly softer, but when you need the document on paper today it works.' },
       { type: 'callout', title: 'Never reinstall the printer first', text: 'People reinstall drivers when the real problem is one file. Print a plain test page from another app before touching the driver. If that prints, leave the printer alone and work on the PDF.' },
       { type: 'h2', text: 'Getting the printout right once it prints' },
-      { type: 'p', text: 'Once the job goes through, scaling is the next trap: "Fit to page" shrinks content, "Actual size" can clip it. For forms, tickets and anything measured, print at 100%. More on scaling, margins and double-sided settings in [how to print a PDF correctly](/blog/how-to-print-a-pdf-correctly).' },
+      { type: 'p', text: 'Once the job goes through, scaling is the next trap: "Fit to page" shrinks content, "Actual size" can clip it. For forms, tickets and anything measured, print at 100%. More on scaling, margins and double-sided settings in [how to print a PDF correctly](/blog/how-to-print-a-pdf-correctly). If the printout comes out soft rather than sharp, the file itself may be blurry — see [why your PDF is blurry](/blog/why-is-my-pdf-blurry).' },
     ],
     faqs: [
       { q: 'Why does my PDF say printing is not allowed?', a: 'A permission restriction is set in the document. It can be removed from a file you are entitled to print.' },
@@ -141,10 +141,10 @@ export const troubleshootingPosts3: BlogPost[] = [
     keyword: 'pdf images not showing',
     category: 'Troubleshooting',
     published: '2026-08-19',
-    updated: '2026-10-12',
+    updated: '2026-11-29',
     tool: 'repair-pdf',
     blocks: [
-      { type: 'p', text: 'PDF images not showing — blank boxes, grey rectangles, a missing logo, or the words "image unavailable" — almost never means the file is ruined. In most cases the viewer is the problem, not the document. The test below tells you which in under a minute, and the sections after it fix each cause.' },
+      { type: 'p', text: 'PDF images not showing — blank boxes, grey rectangles, a missing logo, or the words "image unavailable" — almost never means the file is ruined. In most cases the viewer is the problem, not the document. The test below tells you which in under a minute, and the sections after it fix each cause. If the problem is softness rather than missing pictures, [why your PDF is blurry](/blog/why-is-my-pdf-blurry) covers that separately.' },
       { type: 'h2', text: 'Why are images not showing in my PDF?' },
       { type: 'p', text: 'Images usually go missing in a PDF because the viewer cannot draw them, not because they are gone. The common causes are a reader setting that hides images, an email or phone preview that skips them, an image format the viewer does not support, transparency it mishandles, or an export that never embedded the picture. Open the file in a browser first: if the images appear, the PDF is fine.' },
       { type: 'list', items: [
@@ -177,7 +177,7 @@ export const troubleshootingPosts3: BlogPost[] = [
       { type: 'h3', text: 'Exports from AutoCAD, Pages and design tools' },
       { type: 'p', text: 'In CAD drawings, raster images are attached as external references; if the reference path is broken when you plot, the PDF gets an empty frame — check the External References palette first. In Pages, Word and design apps, try a different PDF export preset: a "best quality" or "print" preset embeds images that a "smallest size" or web preset may downsample or drop.' },
       { type: 'h2', text: 'Cause 6: the file was damaged in transit' },
-      { type: 'p', text: 'A truncated download or a broken email attachment can cut off image data near the end of the file, so later pages show gaps while earlier ones are fine. Download the file again first. If it still fails in every viewer, run it through a repair tool — it rebuilds the file\'s structure and recovers any image data that is still present.' },
+      { type: 'p', text: 'A truncated download or a broken email attachment can cut off image data near the end of the file, so later pages show gaps while earlier ones are fine. Download the file again first. If it still fails in every viewer, run it through [Repair PDF](/tools/repair-pdf) — it rebuilds the file\'s structure and recovers any image data that is still present.' },
       { type: 'h2', text: 'Cause 7: the image data is genuinely gone' },
       { type: 'p', text: 'If the bytes for a picture are corrupted or missing, no viewer can draw it and no tool can invent it. A repair may save the rest of the document; for the image itself you need the original source or a fresh copy from the sender.' },
       { type: 'h2', text: 'Cause and fix at a glance' },

@@ -46,7 +46,17 @@ export default async function ToolPageSEO({ slug, guide, locale = DEFAULT_LOCALE
   const faqs = english ? getToolFaqs(slug) : local.faqs;
   const howTo = english ? getToolHowTo(slug) : local.howTo;
   // Guides are English articles, so only the English page lists them.
-  const guides = english ? posts.filter((p) => p.tool === slug) : [];
+  // EXTRA_GUIDES links a tool to a guide filed under another tool's slug:
+  // the images guide belongs to repair-pdf, but it is also the right
+  // next read from the other image-related tools.
+  const EXTRA_GUIDES: Record<string, string[]> = {
+    'extract-images': ['why-are-my-pdf-images-not-showing'],
+    'pdf-to-jpg': ['why-are-my-pdf-images-not-showing'],
+    'pdf-to-html': ['why-are-my-pdf-images-not-showing'],
+  };
+  const guides = english
+    ? posts.filter((p) => p.tool === slug || (EXTRA_GUIDES[slug] ?? []).includes(p.slug))
+    : [];
   const nextTools = getNextTools(slug, 4).map(t => ({ ...t, ...toolContent(content, t.slug), href: toolHref(locale, t.slug) }));
   // Prerendered and refreshed hourly; the widget also fetches the live figure.
   const rating = await getPageRating(slug);
