@@ -1826,6 +1826,41 @@
         ]
       }
     },
+    "create-fillable-pdf": {
+      "slug": "create-fillable-pdf",
+      "name": "Lag utfyllbar PDF",
+      "description": "Legg til tekstfelt, avkrysningsbokser, nedtrekkslister og radioknapper i en hvilken som helst PDF – gratis og uten opplasting",
+      "seoTitle": "Lag et utfyllbart PDF-skjema online gratis, uten opplasting",
+      "metaDescription": "Gjør en hvilken som helst PDF om til et utfyllbart skjema online gratis: legg til tekstfelt, avkrysningsbokser, nedtrekkslister og radioknapper i nettleseren din. Ingen opplasting, ingen konto.",
+      "faqs": [
+        {
+          "q": "Kan jeg fylle ut feltene jeg lager?",
+          "a": "Ja. Resultatet er et standard PDF-skjema: åpne det i en hvilken som helst PDF-leser, eller fyll det ut her med Fyll ut PDF-skjema, og lagre den ferdige kopien."
+        },
+        {
+          "q": "Finner det de tomme linjene i skjemaet mitt?",
+          "a": "Nei. Feltene plasseres der du klikker på siden – det er ingen automatisk gjenkjenning. Hvis skjemaet ditt er skannet, fungerer feltene likevel, men du plasserer dem på øyemål."
+        },
+        {
+          "q": "Lastes PDF-en min opp?",
+          "a": "Nei. Feltene legges til helt i nettleseren din, så PDF-filen forlater aldri enheten din."
+        }
+      ],
+      "howTo": {
+        "title": "Slik lager du et utfyllbart PDF-skjema",
+        "intro": "Lag utfyllbar PDF legger til ekte skjemafelt – tekstfelt, avkrysningsbokser, nedtrekkslister og radioknapper – i en hvilken som helst PDF, der du klikker på siden.",
+        "steps": [
+          "Velg PDF-en din",
+          "Velg en felttype og klikk på siden for å plassere den",
+          "Klikk på Lag utfyllbar PDF og last ned skjemaet"
+        ],
+        "benefits": [
+          "Privat – filen behandles i nettleseren og lastes aldri opp",
+          "Gratis, uten konto, uten vannmerke og uten daglig grense",
+          "Fungerer i alle moderne nettlesere på Windows, Mac, Linux, iPhone og Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Tekst til PDF",

@@ -1826,6 +1826,41 @@
         ]
       }
     },
+    "create-fillable-pdf": {
+      "slug": "create-fillable-pdf",
+      "name": "Kitölthető PDF létrehozása",
+      "description": "Adjon szövegmezőket, jelölőnégyzeteket, legördülő listákat és választógombokat bármely PDF-hez, ingyen és feltöltés nélkül",
+      "seoTitle": "Kitölthető PDF űrlap létrehozása online ingyen, feltöltés nélkül",
+      "metaDescription": "Alakítson bármely PDF-et kitölthető űrlappá online ingyen: adjon hozzá szövegmezőket, jelölőnégyzeteket, legördülő listákat és választógombokat a böngészőjében. Nincs feltöltés, nincs fiók.",
+      "faqs": [
+        {
+          "q": "Ki tudom tölteni a létrehozott mezőket?",
+          "a": "Igen. Az eredmény egy szabványos PDF űrlap: nyissa meg bármely PDF-olvasóban, vagy töltse ki itt a PDF űrlap kitöltése lehetőséggel, és mentse el a kész másolatot."
+        },
+        {
+          "q": "Észleli az űrlapom üres sorait?",
+          "a": "Nem. A mezők oda kerülnek, ahová az oldalon kattint – nincs automatikus észlelés. Ha az űrlapja szkennelt, a mezők akkor is működnek, de szemmértékre helyezi el őket."
+        },
+        {
+          "q": "Feltöltődik a PDF-em?",
+          "a": "Nem. A mezők teljes egészében a böngészőjében kerülnek hozzáadásra, így a PDF soha nem hagyja el az eszközét."
+        }
+      ],
+      "howTo": {
+        "title": "Kitölthető PDF űrlap létrehozása",
+        "intro": "A Kitölthető PDF létrehozása valódi űrlapmezőket ad hozzá – szövegmezőket, jelölőnégyzeteket, legördülő listákat és választógombokat – bármely PDF-hez, oda, ahová az oldalon kattint.",
+        "steps": [
+          "Válassza ki a PDF-et",
+          "Válasszon mezőtípust, és kattintson az oldalra az elhelyezéshez",
+          "Kattintson a Kitölthető PDF létrehozása lehetőségre, és töltse le az űrlapot"
+        ],
+        "benefits": [
+          "Privát – a fájlt a böngésződ dolgozza fel, és sosem töltődik fel",
+          "Ingyenes, fiók, vízjel és napi korlát nélkül",
+          "Bármely modern böngészőben működik Windowson, Macen, Linuxon, iPhone-on és Androidon"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Szövegből PDF",

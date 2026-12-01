@@ -1826,6 +1826,41 @@
         "title": "Jak wypełnić formularz PDF"
       }
     },
+    "create-fillable-pdf": {
+      "slug": "create-fillable-pdf",
+      "name": "Utwórz wypełnialny PDF",
+      "description": "Dodawaj pola tekstowe, pola wyboru, listy rozwijane i przyciski opcji do dowolnego PDF — za darmo i bez przesyłania",
+      "seoTitle": "Utwórz wypełnialny formularz PDF online za darmo, bez przesyłania",
+      "metaDescription": "Zmień dowolny PDF w wypełnialny formularz online za darmo: dodawaj pola tekstowe, pola wyboru, listy rozwijane i przyciski opcji w przeglądarce. Bez przesyłania, bez konta.",
+      "faqs": [
+        {
+          "q": "Czy mogę wypełnić utworzone pola?",
+          "a": "Tak. Wynik to standardowy formularz PDF: otwórz go w dowolnym czytniku PDF albo wypełnij tutaj za pomocą Wypełnij formularz PDF i zapisz gotową kopię."
+        },
+        {
+          "q": "Czy wykrywa puste wiersze w moim formularzu?",
+          "a": "Nie. Pola są umieszczane tam, gdzie klikniesz na stronie — nie ma automatycznego wykrywania. Jeśli formularz jest skanem, pola i tak działają, ale umieszczasz je na oko."
+        },
+        {
+          "q": "Czy mój PDF jest przesyłany?",
+          "a": "Nie. Pola są dodawane w całości w Twojej przeglądarce, więc PDF nigdy nie opuszcza Twojego urządzenia."
+        }
+      ],
+      "howTo": {
+        "title": "Jak utworzyć wypełnialny formularz PDF",
+        "intro": "Utwórz wypełnialny PDF dodaje prawdziwe pola formularza — pola tekstowe, pola wyboru, listy rozwijane i przyciski opcji — do dowolnego PDF, tam gdzie klikniesz na stronie.",
+        "steps": [
+          "Wybierz swój PDF",
+          "Wybierz typ pola i kliknij na stronie, aby je umieścić",
+          "Kliknij Utwórz wypełnialny PDF i pobierz formularz"
+        ],
+        "benefits": [
+          "Prywatnie — plik jest przetwarzany w przeglądarce i nigdy nie jest przesyłany na serwer",
+          "Za darmo, bez konta, bez znaku wodnego i bez dziennego limitu",
+          "Działa w każdej nowoczesnej przeglądarce na Windowsie, Macu, Linuksie, iPhonie i Androidzie"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Tekst na PDF",

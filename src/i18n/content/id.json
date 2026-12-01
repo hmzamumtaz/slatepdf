@@ -1826,6 +1826,41 @@
         ]
       }
     },
+    "create-fillable-pdf": {
+      "slug": "create-fillable-pdf",
+      "name": "Buat PDF yang Dapat Diisi",
+      "description": "Tambahkan kolom teks, kotak centang, daftar dropdown, dan tombol radio ke PDF apa pun — gratis, tanpa unggah",
+      "seoTitle": "Buat Formulir PDF yang Dapat Diisi Online Gratis, Tanpa Unggah",
+      "metaDescription": "Ubah PDF apa pun menjadi formulir yang dapat diisi online gratis: tambahkan kolom teks, kotak centang, daftar dropdown, dan tombol radio di browser Anda. Tanpa unggah, tanpa akun.",
+      "faqs": [
+        {
+          "q": "Bisakah saya mengisi kolom yang saya buat?",
+          "a": "Ya. Hasilnya adalah formulir PDF standar: buka di pembaca PDF apa pun, atau isi di sini dengan Isi Formulir PDF, lalu simpan salinan yang sudah selesai."
+        },
+        {
+          "q": "Apakah ini mendeteksi baris kosong di formulir saya?",
+          "a": "Tidak. Kolom ditempatkan di tempat Anda mengklik halaman — tidak ada deteksi otomatis. Jika formulir Anda hasil pindaian, kolom tetap berfungsi, tetapi Anda menempatkannya dengan perkiraan."
+        },
+        {
+          "q": "Apakah PDF saya diunggah?",
+          "a": "Tidak. Kolom ditambahkan sepenuhnya di browser Anda, jadi PDF tidak pernah meninggalkan perangkat Anda."
+        }
+      ],
+      "howTo": {
+        "title": "Cara Membuat Formulir PDF yang Dapat Diisi",
+        "intro": "Buat PDF yang Dapat Diisi menambahkan kolom formulir asli — kolom teks, kotak centang, daftar dropdown, dan tombol radio — ke PDF apa pun, ditempatkan di tempat Anda mengklik halaman.",
+        "steps": [
+          "Pilih PDF Anda",
+          "Pilih jenis kolom dan klik halaman untuk menempatkannya",
+          "Klik Buat PDF yang Dapat Diisi dan unduh formulirnya"
+        ],
+        "benefits": [
+          "Privat — file diproses di browser Anda dan tidak pernah diunggah",
+          "Gratis, tanpa akun, tanpa tanda air, dan tanpa batas harian",
+          "Berfungsi di browser modern apa pun di Windows, Mac, Linux, iPhone, dan Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Teks ke PDF",

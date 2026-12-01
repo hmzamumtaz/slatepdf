@@ -1826,6 +1826,41 @@
         "title": "Zo vul je een PDF-formulier in"
       }
     },
+    "create-fillable-pdf": {
+      "slug": "create-fillable-pdf",
+      "name": "Invulbare PDF maken",
+      "description": "Voeg tekstvelden, selectievakjes, keuzelijsten en keuzerondjes toe aan elke PDF, gratis en zonder upload",
+      "seoTitle": "Invulbaar PDF-formulier online gratis maken, zonder upload",
+      "metaDescription": "Maak van elke PDF online gratis een invulbaar formulier: voeg tekstvelden, selectievakjes, keuzelijsten en keuzerondjes toe in je browser. Geen upload, geen account.",
+      "faqs": [
+        {
+          "q": "Kan ik de velden die ik maak zelf invullen?",
+          "a": "Ja. Het resultaat is een standaard PDF-formulier: open het in elke PDF-lezer, of vul het hier in met PDF-formulier invullen, en sla de ingevulde kopie op."
+        },
+        {
+          "q": "Detecteert het de lege regels in mijn formulier?",
+          "a": "Nee. Velden worden geplaatst waar je op de pagina klikt: er is geen automatische detectie. Als je formulier een scan is, werken de velden toch, maar plaats je ze op het oog."
+        },
+        {
+          "q": "Wordt mijn PDF geüpload?",
+          "a": "Nee. De velden worden volledig in je browser toegevoegd, dus de PDF verlaat je apparaat nooit."
+        }
+      ],
+      "howTo": {
+        "title": "Een invulbaar PDF-formulier maken",
+        "intro": "Invulbare PDF maken voegt echte formuliervelden toe — tekstvelden, selectievakjes, keuzelijsten en keuzerondjes — aan elke PDF, geplaatst waar je op de pagina klikt.",
+        "steps": [
+          "Kies je PDF",
+          "Kies een veldtype en klik op de pagina om het te plaatsen",
+          "Klik op Invulbare PDF maken en download het formulier"
+        ],
+        "benefits": [
+          "Privé — het bestand wordt in je browser verwerkt en nooit geüpload",
+          "Gratis, zonder account, zonder watermerk en zonder daglimiet",
+          "Werkt in elke moderne browser op Windows, Mac, Linux, iPhone en Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Tekst naar PDF",

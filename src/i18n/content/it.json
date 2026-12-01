@@ -1826,6 +1826,41 @@
         ]
       }
     },
+    "create-fillable-pdf": {
+      "slug": "create-fillable-pdf",
+      "name": "Crea PDF compilabile",
+      "description": "Aggiungi campi di testo, caselle di spunta, menu a tendina e pulsanti di opzione a qualsiasi PDF, gratis e senza caricamenti",
+      "seoTitle": "Crea un modulo PDF compilabile online gratis, senza caricamenti",
+      "metaDescription": "Trasforma qualsiasi PDF in un modulo compilabile online gratis: aggiungi campi di testo, caselle di spunta, menu a tendina e pulsanti di opzione nel tuo browser. Nessun caricamento, nessun account.",
+      "faqs": [
+        {
+          "q": "Posso compilare i campi che creo?",
+          "a": "Sì. Il risultato è un modulo PDF standard: aprilo in qualsiasi lettore PDF, oppure compilalo qui con Compilare modulo PDF, e salva la copia completata."
+        },
+        {
+          "q": "Rileva le righe vuote del mio modulo?",
+          "a": "No. I campi vengono posizionati dove fai clic sulla pagina: non c’è rilevamento automatico. Se il modulo è una scansione, i campi funzionano comunque, ma li posizioni a occhio."
+        },
+        {
+          "q": "Il mio PDF viene caricato?",
+          "a": "No. I campi vengono aggiunti interamente nel tuo browser, quindi il PDF non lascia mai il tuo dispositivo."
+        }
+      ],
+      "howTo": {
+        "title": "Come creare un modulo PDF compilabile",
+        "intro": "Crea PDF compilabile aggiunge veri campi di modulo — campi di testo, caselle di spunta, menu a tendina e pulsanti di opzione — a qualsiasi PDF, posizionati dove fai clic sulla pagina.",
+        "steps": [
+          "Scegli il tuo PDF",
+          "Scegli un tipo di campo e fai clic sulla pagina per posizionarlo",
+          "Fai clic su Crea PDF compilabile e scarica il modulo"
+        ],
+        "benefits": [
+          "Privato: il file viene elaborato nel browser e non viene mai caricato",
+          "Gratis, senza account, senza filigrana e senza limiti giornalieri",
+          "Funziona in qualsiasi browser moderno su Windows, Mac, Linux, iPhone e Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Testo in PDF",

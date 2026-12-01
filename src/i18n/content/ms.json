@@ -1826,6 +1826,41 @@
         ]
       }
     },
+    "create-fillable-pdf": {
+      "slug": "create-fillable-pdf",
+      "name": "Cipta PDF Boleh Diisi",
+      "description": "Tambahkan ruangan teks, kotak tanda, senarai juntai dan butang radio pada mana-mana PDF — percuma, tanpa muat naik",
+      "seoTitle": "Cipta Borang PDF Boleh Diisi Dalam Talian Percuma, Tanpa Muat Naik",
+      "metaDescription": "Tukar mana-mana PDF menjadi borang boleh diisi dalam talian secara percuma: tambahkan ruangan teks, kotak tanda, senarai juntai dan butang radio dalam pelayar anda. Tanpa muat naik, tanpa akaun.",
+      "faqs": [
+        {
+          "q": "Bolehkah saya mengisi ruangan yang saya cipta?",
+          "a": "Ya. Hasilnya ialah borang PDF standard: bukanya dalam mana-mana pembaca PDF, atau isinya di sini dengan Isi Borang PDF, dan simpan salinan yang lengkap."
+        },
+        {
+          "q": "Adakah ia mengesan baris kosong dalam borang saya?",
+          "a": "Tidak. Ruangan diletakkan di tempat anda klik pada halaman — tiada pengesanan automatik. Jika borang anda adalah imbasan, ruangan tetap berfungsi, tetapi anda meletakkannya mengikut anggaran."
+        },
+        {
+          "q": "Adakah PDF saya dimuat naik?",
+          "a": "Tidak. Ruangan ditambah sepenuhnya dalam pelayar anda, jadi PDF tidak pernah meninggalkan peranti anda."
+        }
+      ],
+      "howTo": {
+        "title": "Cara Mencipta Borang PDF Boleh Diisi",
+        "intro": "Cipta PDF Boleh Diisi menambah ruangan borang sebenar — ruangan teks, kotak tanda, senarai juntai dan butang radio — pada mana-mana PDF, diletakkan di tempat anda klik pada halaman.",
+        "steps": [
+          "Pilih PDF anda",
+          "Pilih jenis ruangan dan klik halaman untuk meletakkannya",
+          "Klik Cipta PDF Boleh Diisi dan muat turun borang itu"
+        ],
+        "benefits": [
+          "Peribadi — fail diproses dalam pelayar anda dan tidak pernah dimuat naik",
+          "Percuma, tanpa akaun, tanpa tera air dan tanpa had harian",
+          "Berfungsi dalam mana-mana pelayar moden pada Windows, Mac, Linux, iPhone dan Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Teks ke PDF",
