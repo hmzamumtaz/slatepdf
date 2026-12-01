@@ -1968,6 +1968,41 @@
         ]
       }
     },
+    "invert-pdf": {
+      "slug": "invert-pdf",
+      "name": "Inverser un PDF",
+      "description": "Inversez les couleurs d’un PDF : les pages sombres deviennent claires et les claires sombres, gratuitement et sans téléversement",
+      "seoTitle": "Inverser un PDF en ligne gratuitement : inversez les couleurs d’un PDF",
+      "metaDescription": "Inversez un PDF en ligne gratuitement : retournez les couleurs de chaque page, les sombres deviennent claires et les claires sombres. Votre fichier ne quitte jamais votre navigateur : aucun téléversement, aucun compte.",
+      "faqs": [
+        {
+          "q": "Le texte restera-t-il sélectionnable ?",
+          "a": "Non. Les pages sont reconstruites en images inversées, donc le texte fait partie de l’image. Utilisez-le pour lire sur écran sombre ou pour imprimer, pas pour modifier le texte ensuite."
+        },
+        {
+          "q": "Cela fonctionne-t-il avec les PDF numérisés ?",
+          "a": "Oui. Les pages numérisées sont déjà des images, elles s’inversent donc proprement : une page sombre devient claire et facile à lire."
+        },
+        {
+          "q": "Mon PDF est-il téléversé ?",
+          "a": "Non. L’inversion se fait entièrement dans votre navigateur, donc le PDF ne quitte jamais votre appareil."
+        }
+      ],
+      "howTo": {
+        "title": "Comment inverser un PDF",
+        "intro": "Inverser un PDF retourne les couleurs de chaque page : les sombres deviennent claires et les claires sombres. Les pages deviennent des images, donc le texte n’est plus sélectionnable ensuite.",
+        "steps": [
+          "Choisissez votre PDF",
+          "Cliquez sur Inverser les couleurs",
+          "Téléchargez le PDF inversé"
+        ],
+        "benefits": [
+          "Confidentiel — le fichier est traité dans votre navigateur et n’est jamais envoyé",
+          "Gratuit, sans compte, sans filigrane et sans limite quotidienne",
+          "Fonctionne dans tout navigateur récent sous Windows, Mac, Linux, iPhone et Android"
+        ]
+      }
+    },
     "resize-pdf": {
       "slug": "resize-pdf",
       "name": "Redimensionner PDF",

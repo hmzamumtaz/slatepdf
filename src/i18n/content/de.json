@@ -1968,6 +1968,41 @@
         ]
       }
     },
+    "invert-pdf": {
+      "slug": "invert-pdf",
+      "name": "PDF invertieren",
+      "description": "PDF-Farben invertieren – dunkle Seiten werden hell und helle Seiten dunkel, kostenlos, ohne Upload",
+      "seoTitle": "PDF invertieren – PDF-Farben online kostenlos umkehren",
+      "metaDescription": "Invertieren Sie ein PDF online kostenlos: kehren Sie die Farben jeder Seite um – dunkle Seiten werden hell, helle Seiten dunkel. Ihre Datei verlässt nie Ihren Browser – kein Upload, kein Konto.",
+      "faqs": [
+        {
+          "q": "Bleibt der Text dann noch markierbar?",
+          "a": "Nein. Die Seiten werden als invertierte Bilder neu aufgebaut, der Text wird also Teil des Bildes. Nutzen Sie es zum Lesen auf dunklen Bildschirmen oder zum Drucken, nicht zum nachträglichen Bearbeiten von Text."
+        },
+        {
+          "q": "Funktioniert es bei gescannten PDFs?",
+          "a": "Ja. Gescannte Seiten sind ohnehin Bilder, sie lassen sich also sauber invertieren – ein dunkler Scan wird hell und gut lesbar."
+        },
+        {
+          "q": "Wird mein PDF hochgeladen?",
+          "a": "Nein. Die Invertierung läuft vollständig in Ihrem Browser, das PDF verlässt also nie Ihr Gerät."
+        }
+      ],
+      "howTo": {
+        "title": "PDF invertieren – so geht’s",
+        "intro": "„PDF invertieren“ kehrt die Farben jeder Seite um: dunkle Seiten werden hell und helle Seiten dunkel. Die Seiten werden zu Bildern, der Text ist danach also nicht mehr markierbar.",
+        "steps": [
+          "Wählen Sie Ihr PDF aus",
+          "Klicken Sie auf Farben invertieren",
+          "Laden Sie das invertierte PDF herunter"
+        ],
+        "benefits": [
+          "Privat – die Datei wird in Ihrem Browser verarbeitet und nie hochgeladen",
+          "Kostenlos, ohne Konto, ohne Wasserzeichen und ohne Tageslimit",
+          "Funktioniert in jedem modernen Browser unter Windows, Mac, Linux, iPhone und Android"
+        ]
+      }
+    },
     "resize-pdf": {
       "slug": "resize-pdf",
       "name": "PDF-Größe ändern",

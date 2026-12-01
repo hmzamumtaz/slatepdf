@@ -1968,6 +1968,41 @@
         ]
       }
     },
+    "invert-pdf": {
+      "slug": "invert-pdf",
+      "name": "Käännä PDF:n värit",
+      "description": "Käännä PDF:n värit: tummat sivut vaalenevat ja vaaleat tummenevat, ilmaiseksi ja ilman latausta",
+      "seoTitle": "Käännä PDF:n värit verkossa ilmaiseksi",
+      "metaDescription": "Käännä PDF:n värit verkossa ilmaiseksi: käännä jokaisen sivun värit – tummat vaalenevat ja vaaleat tummenevat. Tiedostosi ei koskaan poistu selaimestasi: ei latausta, ei tiliä.",
+      "faqs": [
+        {
+          "q": "Voiko tekstiä edelleen valita?",
+          "a": "Ei. Sivut rakennetaan uudelleen käännettyinä kuvina, joten tekstistä tulee osa kuvaa. Käytä sitä lukemiseen tummilla näytöillä tai tulostamiseen, älä tekstin muokkaamiseen jälkikäteen."
+        },
+        {
+          "q": "Toimiiko se skannatuissa PDF-tiedostoissa?",
+          "a": "Kyllä. Skannatut sivut ovat jo kuvia, joten ne kääntyvät siististi: tumma skannaus vaalenee ja on helppo lukea."
+        },
+        {
+          "q": "Ladataanko PDF-tiedostoni palvelimelle?",
+          "a": "Ei. Kääntäminen tapahtuu kokonaan selaimessasi, joten PDF ei koskaan poistu laitteeltasi."
+        }
+      ],
+      "howTo": {
+        "title": "Näin käännät PDF:n värit",
+        "intro": "PDF:n värien kääntäminen kääntää jokaisen sivun värit: tummat vaalenevat ja vaaleat tummenevat. Sivuista tulee kuvia, joten tekstiä ei voi enää valita jälkeenpäin.",
+        "steps": [
+          "Valitse PDF-tiedostosi",
+          "Napsauta Käännä värit",
+          "Lataa käännetty PDF"
+        ],
+        "benefits": [
+          "Yksityinen – tiedosto käsitellään selaimessasi, eikä sitä koskaan lähetetä palvelimelle",
+          "Ilmainen: ei tiliä, ei vesileimaa eikä päivittäistä käyttörajaa",
+          "Toimii kaikissa nykyaikaisissa selaimissa Windowsissa, Macissa, Linuxissa, iPhonessa ja Androidissa"
+        ]
+      }
+    },
     "resize-pdf": {
       "slug": "resize-pdf",
       "name": "Muuta PDF:n kokoa",

@@ -1968,6 +1968,41 @@
         ]
       }
     },
+    "invert-pdf": {
+      "slug": "invert-pdf",
+      "name": "Invertovat PDF",
+      "description": "Invertujte barvy PDF: tmavé stránky zesvětlí a světlé ztmavnou, zdarma a bez nahrávání",
+      "seoTitle": "Invertovat PDF online zdarma: invertujte barvy PDF",
+      "metaDescription": "Invertujte PDF online zdarma: otočte barvy každé stránky — tmavé zesvětlí a světlé ztmavnou. Váš soubor nikdy neopustí prohlížeč: bez nahrávání, bez účtu.",
+      "faqs": [
+        {
+          "q": "Půjde text stále označit?",
+          "a": "Ne. Stránky se přestaví jako invertované obrázky, takže se text stane součástí obrázku. Použijte to ke čtení na tmavých obrazovkách nebo k tisku, ne k následné úpravě textu."
+        },
+        {
+          "q": "Funguje to u naskenovaných PDF?",
+          "a": "Ano. Naskenované stránky jsou už obrázky, takže se invertují čistě: tmavý sken zesvětlí a půjde snadno přečíst."
+        },
+        {
+          "q": "Nahrává se moje PDF?",
+          "a": "Ne. Inverze probíhá celá ve vašem prohlížeči, takže PDF nikdy neopustí vaše zařízení."
+        }
+      ],
+      "howTo": {
+        "title": "Jak invertovat PDF",
+        "intro": "Invertování PDF otočí barvy každé stránky: tmavé zesvětlí a světlé ztmavnou. Stránky se stanou obrázky, takže text pak už nelze označit.",
+        "steps": [
+          "Vyberte své PDF",
+          "Klikněte na Invertovat barvy",
+          "Stáhněte invertované PDF"
+        ],
+        "benefits": [
+          "Soukromé – soubor se zpracuje ve vašem prohlížeči a nikdy se nenahrává",
+          "Zdarma, bez účtu, bez vodoznaku a bez denního limitu",
+          "Funguje v každém moderním prohlížeči na Windows, Macu, Linuxu, iPhonu i Androidu"
+        ]
+      }
+    },
     "resize-pdf": {
       "slug": "resize-pdf",
       "name": "Změnit velikost PDF",

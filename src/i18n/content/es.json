@@ -1968,6 +1968,41 @@
         ]
       }
     },
+    "invert-pdf": {
+      "slug": "invert-pdf",
+      "name": "Invertir PDF",
+      "description": "Invierte los colores de un PDF: las páginas oscuras se vuelven claras y las claras oscuras, gratis y sin subir archivos",
+      "seoTitle": "Invertir PDF online gratis: invierte los colores de un PDF",
+      "metaDescription": "Invierte un PDF online gratis: cambia los colores de cada página, las oscuras se vuelven claras y las claras oscuras. Tu archivo nunca sale de tu navegador: sin subir nada, sin cuenta.",
+      "faqs": [
+        {
+          "q": "¿El texto seguirá siendo seleccionable?",
+          "a": "No. Las páginas se reconstruyen como imágenes invertidas, así que el texto pasa a formar parte de la imagen. Úsalo para leer en pantallas oscuras o para imprimir, no para editar el texto después."
+        },
+        {
+          "q": "¿Funciona con PDF escaneados?",
+          "a": "Sí. Las páginas escaneadas ya son imágenes, así que se invierten sin problema: una página oscura se vuelve clara y fácil de leer."
+        },
+        {
+          "q": "¿Se sube mi PDF?",
+          "a": "No. La inversión se hace por completo en tu navegador, así que el PDF nunca sale de tu dispositivo."
+        }
+      ],
+      "howTo": {
+        "title": "Cómo invertir un PDF",
+        "intro": "Invertir PDF cambia los colores de cada página: las oscuras se vuelven claras y las claras oscuras. Las páginas se convierten en imágenes, así que el texto ya no se puede seleccionar después.",
+        "steps": [
+          "Elige tu PDF",
+          "Haz clic en Invertir colores",
+          "Descarga el PDF invertido"
+        ],
+        "benefits": [
+          "Privado: el archivo se procesa en tu navegador y nunca se sube",
+          "Gratis, sin cuenta, sin marca de agua y sin límite diario",
+          "Funciona en cualquier navegador moderno en Windows, Mac, Linux, iPhone y Android"
+        ]
+      }
+    },
     "resize-pdf": {
       "slug": "resize-pdf",
       "name": "Redimensionar PDF",
