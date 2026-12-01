@@ -1686,6 +1686,41 @@
         ]
       }
     },
+    "pdf-to-epub": {
+      "slug": "pdf-to-epub",
+      "name": "PDF do EPUB",
+      "description": "Převeďte PDF na EPUB e-knihu s přizpůsobivým textem pro jakoukoli čtečku",
+      "seoTitle": "PDF do EPUB — Převeďte PDF do EPUB zdarma, bez nahrávání",
+      "metaDescription": "Převeďte PDF do EPUB zdarma ve svém prohlížeči: e-kniha s přizpůsobivým textem pro Kindle, Kobo a Apple Books, s kapitolami a obsahem. Bez nahrávání a registrace.",
+      "faqs": [
+        {
+          "q": "Bude EPUB fungovat na mém Kindle?",
+          "a": "Ano. Send to Kindle od Amazonu přijímá soubory EPUB přímo a Kobo, Apple Books i Google Play Knihy čtou EPUB nativně. Soubor je standardní kniha EPUB 3."
+        },
+        {
+          "q": "Zachová převod obrázky?",
+          "a": "Textové stránky si zachovají text; vložené fotografie a obrázky se nepřenášejí. Naskenovaná stránka bez textu se místo toho stane obrázkem stránky, takže nic nevyjde prázdné."
+        },
+        {
+          "q": "Nahrává se můj PDF kvůli převodu?",
+          "a": "Ne. EPUB se sestaví ve vašem prohlížeči z textu přečteného z vašeho PDF, takže soubor nikdy neopustí vaše zařízení."
+        }
+      ],
+      "howTo": {
+        "title": "Jak převést PDF do EPUB",
+        "intro": "PDF do EPUB promění PDF v e-knihu s přizpůsobivým textem: jedna kapitola na stránku, s obsahem, připravenou pro Kindle, Kobo a Apple Books.",
+        "steps": [
+          "Vyberte PDF se skutečným textem (naskenované stránky se stanou obrázky stránek)",
+          "Klikněte na Převést do EPUB",
+          "Stáhněte soubor .epub a otevřete jej ve své čtecí aplikaci"
+        ],
+        "benefits": [
+          "Soukromé – soubor se zpracuje ve vašem prohlížeči a nikdy se nenahrává",
+          "Zdarma, bez účtu, bez vodoznaku a bez denního limitu",
+          "Funguje v každém moderním prohlížeči na Windows, Macu, Linuxu, iPhonu i Androidu"
+        ]
+      }
+    },
     "edit-metadata": {
       "slug": "edit-metadata",
       "name": "Upravit metadata",

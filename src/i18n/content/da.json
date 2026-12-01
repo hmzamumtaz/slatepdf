@@ -1686,6 +1686,41 @@
         ]
       }
     },
+    "pdf-to-epub": {
+      "slug": "pdf-to-epub",
+      "name": "PDF til EPUB",
+      "description": "Lav en PDF om til en EPUB-e-bog med flydende tekst til enhver e-bogslæser",
+      "seoTitle": "PDF til EPUB — Konverter PDF til EPUB gratis, uden upload",
+      "metaDescription": "Konverter en PDF til EPUB gratis i din browser: en e-bog med flydende tekst til Kindle, Kobo og Apple Books, med kapitler og indholdsfortegnelse. Ingen upload, ingen tilmelding.",
+      "faqs": [
+        {
+          "q": "Virker EPUB på min Kindle?",
+          "a": "Ja. Send to Kindle fra Amazon modtager EPUB-filer direkte, og Kobo, Apple Books og Google Play Bøger læser EPUB direkte. Filen er en standard EPUB 3-bog."
+        },
+        {
+          "q": "Bevarer konverteringen billederne?",
+          "a": "Tekstsider bevarer deres tekst; indlejrede fotos og figurer følger ikke med. En scannet side uden tekst bliver i stedet et sidebillede, så intet kommer ud tomt."
+        },
+        {
+          "q": "Uploades min PDF for at blive konverteret?",
+          "a": "Nej. EPUB'en bygges i din browser ud fra teksten, der læses ud af din PDF, så filen forlader aldrig din enhed."
+        }
+      ],
+      "howTo": {
+        "title": "Sådan konverterer du PDF til EPUB",
+        "intro": "PDF til EPUB laver en PDF om til en e-bog med flydende tekst: ét kapitel pr. side, med indholdsfortegnelse, klar til Kindle, Kobo og Apple Books.",
+        "steps": [
+          "Vælg en PDF med rigtig tekst (scannede sider bliver sidebilleder)",
+          "Klik på Konverter til EPUB",
+          "Download .epub-filen og åbn den i din e-bogslæser-app"
+        ],
+        "benefits": [
+          "Privat – filen behandles i din browser og uploades aldrig",
+          "Gratis, uden konto, uden vandmærke og uden daglig grænse",
+          "Fungerer i enhver moderne browser på Windows, Mac, Linux, iPhone og Android"
+        ]
+      }
+    },
     "edit-metadata": {
       "slug": "edit-metadata",
       "name": "Rediger metadata",

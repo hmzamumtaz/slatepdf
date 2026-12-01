@@ -1686,6 +1686,41 @@
         ]
       }
     },
+    "pdf-to-epub": {
+      "slug": "pdf-to-epub",
+      "name": "PDF til EPUB",
+      "description": "Gjør en PDF om til en EPUB-e-bok med flytende tekst for enhver e-leser",
+      "seoTitle": "PDF til EPUB — Konverter PDF til EPUB gratis, uten opplasting",
+      "metaDescription": "Konverter en PDF til EPUB gratis i nettleseren: en e-bok med flytende tekst for Kindle, Kobo og Apple Books, med kapitler og innholdsfortegnelse. Ingen opplasting, ingen registrering.",
+      "faqs": [
+        {
+          "q": "Fungerer EPUB på min Kindle?",
+          "a": "Ja. Send to Kindle fra Amazon tar imot EPUB-filer direkte, og Kobo, Apple Books og Google Play Bøker leser EPUB direkte. Filen er en standard EPUB 3-bok."
+        },
+        {
+          "q": "Bevares bildene ved konverteringen?",
+          "a": "Tekstsider beholder teksten sin; innebygde bilder og figurer blir ikke med. En skannet side uten tekst blir et sidebilde i stedet, så ingenting kommer ut tomt."
+        },
+        {
+          "q": "Lastes PDF-en min opp for å konverteres?",
+          "a": "Nei. EPUB-en bygges i nettleseren din fra teksten som leses ut av PDF-en din, så filen forlater aldri enheten din."
+        }
+      ],
+      "howTo": {
+        "title": "Slik konverterer du PDF til EPUB",
+        "intro": "PDF til EPUB gjør en PDF om til en e-bok med flytende tekst: ett kapittel per side, med innholdsfortegnelse, klar for Kindle, Kobo og Apple Books.",
+        "steps": [
+          "Velg en PDF med ekte tekst (skannede sider blir sidebilder)",
+          "Klikk på Konverter til EPUB",
+          "Last ned .epub-filen og åpne den i e-leserappen din"
+        ],
+        "benefits": [
+          "Privat – filen behandles i nettleseren og lastes aldri opp",
+          "Gratis, uten konto, uten vannmerke og uten daglig grense",
+          "Fungerer i alle moderne nettlesere på Windows, Mac, Linux, iPhone og Android"
+        ]
+      }
+    },
     "edit-metadata": {
       "slug": "edit-metadata",
       "name": "Rediger metadata",

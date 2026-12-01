@@ -1686,6 +1686,41 @@
         ]
       }
     },
+    "pdf-to-epub": {
+      "slug": "pdf-to-epub",
+      "name": "PDF para EPUB",
+      "description": "Transforme um PDF em um ebook EPUB de texto adaptável para qualquer leitor",
+      "seoTitle": "PDF para EPUB — Converta PDF em EPUB grátis, sem enviar",
+      "metaDescription": "Converta um PDF em EPUB grátis no seu navegador: um ebook adaptável para Kindle, Kobo e Apple Books, com capítulos e índice. Sem envio, sem cadastro.",
+      "faqs": [
+        {
+          "q": "O EPUB vai funcionar no meu Kindle?",
+          "a": "Sim. O Send to Kindle da Amazon aceita arquivos EPUB diretamente, e Kobo, Apple Books e Google Play Books leem EPUB nativamente. O arquivo é um livro EPUB 3 padrão."
+        },
+        {
+          "q": "A conversão mantém as imagens?",
+          "a": "As páginas de texto mantêm o texto; fotos e figuras embutidas não são transferidas. Uma página digitalizada sem texto vira uma imagem da página, então nada fica vazio."
+        },
+        {
+          "q": "Meu PDF é enviado para converter?",
+          "a": "Não. O EPUB é criado no seu navegador a partir do texto lido do seu PDF, então o arquivo nunca sai do seu dispositivo."
+        }
+      ],
+      "howTo": {
+        "title": "Como converter PDF em EPUB",
+        "intro": "PDF para EPUB transforma um PDF em um ebook de texto adaptável: um capítulo por página, com índice, pronto para Kindle, Kobo e Apple Books.",
+        "steps": [
+          "Escolha um PDF com texto real (páginas digitalizadas viram imagens)",
+          "Clique em Converter para EPUB",
+          "Baixe o arquivo .epub e abra-o no seu aplicativo de leitura"
+        ],
+        "benefits": [
+          "Privado — o arquivo é processado no seu navegador e nunca é enviado",
+          "Grátis, sem conta, sem marca d'água e sem limite diário",
+          "Funciona em qualquer navegador moderno no Windows, Mac, Linux, iPhone e Android"
+        ]
+      }
+    },
     "edit-metadata": {
       "slug": "edit-metadata",
       "name": "Editar metadados",

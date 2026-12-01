@@ -1686,6 +1686,41 @@
         ]
       }
     },
+    "pdf-to-epub": {
+      "slug": "pdf-to-epub",
+      "name": "PDF ke EPUB",
+      "description": "Ubah PDF menjadi ebook EPUB dengan teks yang mengalir untuk e-reader apa pun",
+      "seoTitle": "PDF ke EPUB — Ubah PDF ke EPUB Gratis, Tanpa Unggah",
+      "metaDescription": "Ubah PDF ke EPUB gratis di browser Anda: ebook dengan teks mengalir untuk Kindle, Kobo, dan Apple Books, lengkap dengan bab dan daftar isi. Tanpa unggah, tanpa daftar.",
+      "faqs": [
+        {
+          "q": "Apakah EPUB berfungsi di Kindle saya?",
+          "a": "Ya. Send to Kindle dari Amazon menerima file EPUB secara langsung, dan Kobo, Apple Books, serta Google Play Books membaca EPUB secara native. File ini adalah buku EPUB 3 standar."
+        },
+        {
+          "q": "Apakah konversi mempertahankan gambar?",
+          "a": "Halaman teks tetap menyimpan teksnya; foto dan gambar yang disematkan tidak ikut terbawa. Halaman pindaian tanpa teks menjadi gambar halaman, jadi tidak ada yang kosong."
+        },
+        {
+          "q": "Apakah PDF saya diunggah untuk dikonversi?",
+          "a": "Tidak. EPUB dibuat di browser Anda dari teks yang dibaca dari PDF Anda, jadi file tidak pernah meninggalkan perangkat Anda."
+        }
+      ],
+      "howTo": {
+        "title": "Cara mengubah PDF ke EPUB",
+        "intro": "PDF ke EPUB mengubah PDF menjadi ebook dengan teks mengalir: satu bab per halaman, dengan daftar isi, siap untuk Kindle, Kobo, dan Apple Books.",
+        "steps": [
+          "Pilih PDF dengan teks asli (halaman pindaian menjadi gambar halaman)",
+          "Klik Ubah ke EPUB",
+          "Unduh file .epub lalu buka di aplikasi e-reader Anda"
+        ],
+        "benefits": [
+          "Privat — file diproses di browser Anda dan tidak pernah diunggah",
+          "Gratis, tanpa akun, tanpa tanda air, dan tanpa batas harian",
+          "Berfungsi di browser modern apa pun di Windows, Mac, Linux, iPhone, dan Android"
+        ]
+      }
+    },
     "edit-metadata": {
       "slug": "edit-metadata",
       "name": "Edit Metadata",

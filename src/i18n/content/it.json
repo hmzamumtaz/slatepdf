@@ -1686,6 +1686,41 @@
         ]
       }
     },
+    "pdf-to-epub": {
+      "slug": "pdf-to-epub",
+      "name": "PDF in EPUB",
+      "description": "Trasforma un PDF in un ebook EPUB a testo adattabile per qualsiasi e-reader",
+      "seoTitle": "PDF in EPUB — Converti PDF in EPUB gratis, senza caricamento",
+      "metaDescription": "Converti un PDF in EPUB gratis nel browser: un ebook a testo adattabile per Kindle, Kobo e Apple Books, con capitoli e indice. Senza caricamento né registrazione.",
+      "faqs": [
+        {
+          "q": "L’EPUB funzionerà sul mio Kindle?",
+          "a": "Sì. Send to Kindle di Amazon accetta direttamente i file EPUB, e Kobo, Apple Books e Google Play Books leggono l’EPUB in modo nativo. Il file è un libro EPUB 3 standard."
+        },
+        {
+          "q": "La conversione mantiene le immagini?",
+          "a": "Le pagine di testo mantengono il testo; foto e figure incorporate non vengono trasferite. Una pagina scansionata senza testo diventa un’immagine della pagina, così nulla esce vuoto."
+        },
+        {
+          "q": "Il mio PDF viene caricato per convertirlo?",
+          "a": "No. L’EPUB viene creato nel browser a partire dal testo letto dal tuo PDF, quindi il file non lascia mai il tuo dispositivo."
+        }
+      ],
+      "howTo": {
+        "title": "Come convertire PDF in EPUB",
+        "intro": "PDF in EPUB trasforma un PDF in un ebook a testo adattabile: un capitolo per pagina, con indice, pronto per Kindle, Kobo e Apple Books.",
+        "steps": [
+          "Scegli un PDF con testo vero (le pagine scansionate diventano immagini)",
+          "Fai clic su Converti in EPUB",
+          "Scarica il file .epub e aprilo nella tua app di lettura"
+        ],
+        "benefits": [
+          "Privato: il file viene elaborato nel browser e non viene mai caricato",
+          "Gratis, senza account, senza filigrana e senza limiti giornalieri",
+          "Funziona in qualsiasi browser moderno su Windows, Mac, Linux, iPhone e Android"
+        ]
+      }
+    },
     "edit-metadata": {
       "slug": "edit-metadata",
       "name": "Modificare metadati",

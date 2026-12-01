@@ -1686,6 +1686,41 @@
         ]
       }
     },
+    "pdf-to-epub": {
+      "slug": "pdf-to-epub",
+      "name": "PDF转EPUB",
+      "description": "将 PDF 转换为可在任何电子阅读器上阅读的可重排 EPUB 电子书",
+      "seoTitle": "PDF转EPUB — 免费在线转换，无需上传",
+      "metaDescription": "在浏览器中免费将 PDF 转换为 EPUB：适用于 Kindle、Kobo 和 Apple Books 的可重排电子书，带章节和目录。无需上传，无需注册。",
+      "faqs": [
+        {
+          "q": "EPUB 能在我的 Kindle 上使用吗？",
+          "a": "可以。亚马逊的 Send to Kindle 可直接接收 EPUB 文件，Kobo、Apple Books 和 Google Play Books 均原生支持 EPUB。该文件是标准的 EPUB 3 电子书。"
+        },
+        {
+          "q": "转换后会保留图片吗？",
+          "a": "文字页面保留文字；嵌入的图片和插图不会一同转换。没有文字的扫描页会变成页面图片，因此不会出现空白页。"
+        },
+        {
+          "q": "转换时需要上传我的 PDF 吗？",
+          "a": "不需要。EPUB 在您的浏览器中根据 PDF 中读取的文字生成，文件永远不会离开您的设备。"
+        }
+      ],
+      "howTo": {
+        "title": "如何将 PDF 转换为 EPUB",
+        "intro": "PDF转EPUB 可将 PDF 转换为可重排电子书：每页一章，带目录，可直接在 Kindle、Kobo 和 Apple Books 上阅读。",
+        "steps": [
+          "选择带有真实文字的 PDF（扫描页将变成页面图片）",
+          "点击“转换为 EPUB”",
+          "下载 .epub 文件，并在电子阅读器应用中打开"
+        ],
+        "benefits": [
+          "私密：文件在浏览器中处理，绝不上传",
+          "免费，无需账号，没有水印，没有每日次数限制",
+          "适用于Windows、Mac、Linux、iPhone和Android上的任何现代浏览器"
+        ]
+      }
+    },
     "edit-metadata": {
       "slug": "edit-metadata",
       "name": "编辑元数据",

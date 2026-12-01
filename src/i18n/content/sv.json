@@ -1686,6 +1686,41 @@
         ]
       }
     },
+    "pdf-to-epub": {
+      "slug": "pdf-to-epub",
+      "name": "PDF till EPUB",
+      "description": "Gör om en PDF till en EPUB-e-bok med flytande text för alla läsplattor",
+      "seoTitle": "PDF till EPUB — Konvertera PDF till EPUB gratis, utan uppladdning",
+      "metaDescription": "Konvertera en PDF till EPUB gratis i webbläsaren: en e-bok med flytande text för Kindle, Kobo och Apple Books, med kapitel och innehållsförteckning. Ingen uppladdning, ingen registrering.",
+      "faqs": [
+        {
+          "q": "Fungerar EPUB på min Kindle?",
+          "a": "Ja. Send to Kindle från Amazon tar emot EPUB-filer direkt, och Kobo, Apple Books och Google Play Böcker läser EPUB direkt. Filen är en vanlig EPUB 3-bok."
+        },
+        {
+          "q": "Bevaras bilderna vid konverteringen?",
+          "a": "Textsidor behåller sin text; inbäddade foton och figurer följer inte med. En inskannad sida utan text blir en sidbild i stället, så ingenting kommer ut tomt."
+        },
+        {
+          "q": "Laddas min PDF upp för att konverteras?",
+          "a": "Nej. EPUB-boken byggs i din webbläsare från texten som läses ur din PDF, så filen lämnar aldrig din enhet."
+        }
+      ],
+      "howTo": {
+        "title": "Så konverterar du PDF till EPUB",
+        "intro": "PDF till EPUB gör om en PDF till en e-bok med flytande text: ett kapitel per sida, med innehållsförteckning, redo för Kindle, Kobo och Apple Books.",
+        "steps": [
+          "Välj en PDF med riktig text (inskannade sidor blir sidbilder)",
+          "Klicka på Konvertera till EPUB",
+          "Ladda ned .epub-filen och öppna den i din läsapp"
+        ],
+        "benefits": [
+          "Privat – filen bearbetas i din webbläsare och laddas aldrig upp",
+          "Gratis, utan konto, utan vattenstämpel och utan daglig gräns",
+          "Fungerar i alla moderna webbläsare på Windows, Mac, Linux, iPhone och Android"
+        ]
+      }
+    },
     "edit-metadata": {
       "slug": "edit-metadata",
       "name": "Redigera metadata",
