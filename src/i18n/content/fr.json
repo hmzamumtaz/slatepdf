@@ -1686,6 +1686,41 @@
         ]
       }
     },
+    "pdf-to-epub": {
+      "slug": "pdf-to-epub",
+      "name": "PDF en EPUB",
+      "description": "Transformez un PDF en livre EPUB au texte adaptable, pour toute liseuse",
+      "seoTitle": "PDF en EPUB — Convertir un PDF en EPUB gratuitement, sans envoi",
+      "metaDescription": "Convertissez un PDF en EPUB gratuitement dans votre navigateur : un livre adaptable pour Kindle, Kobo et Apple Books, avec chapitres et sommaire. Sans envoi ni inscription.",
+      "faqs": [
+        {
+          "q": "L’EPUB fonctionnera-t-il sur mon Kindle ?",
+          "a": "Oui. Send to Kindle d’Amazon accepte directement les fichiers EPUB, et Kobo, Apple Books et Google Play Books lisent l’EPUB nativement. Le fichier est un livre EPUB 3 standard."
+        },
+        {
+          "q": "La conversion conserve-t-elle les images ?",
+          "a": "Les pages de texte gardent leur texte ; les photos et figures intégrées ne sont pas reprises. Une page numérisée sans texte devient une image de la page, donc rien ne sort vide."
+        },
+        {
+          "q": "Mon PDF est-il envoyé pour être converti ?",
+          "a": "Non. L’EPUB est construit dans votre navigateur à partir du texte lu dans votre PDF, donc le fichier ne quitte jamais votre appareil."
+        }
+      ],
+      "howTo": {
+        "title": "Comment convertir un PDF en EPUB",
+        "intro": "PDF en EPUB transforme un PDF en livre au texte adaptable : un chapitre par page, avec un sommaire, prêt pour Kindle, Kobo et Apple Books.",
+        "steps": [
+          "Choisissez un PDF avec du vrai texte (les pages numérisées deviennent des images)",
+          "Cliquez sur Convertir en EPUB",
+          "Téléchargez le fichier .epub et ouvrez-le dans votre application de lecture"
+        ],
+        "benefits": [
+          "Confidentiel — le fichier est traité dans votre navigateur et n’est jamais envoyé",
+          "Gratuit, sans compte, sans filigrane et sans limite quotidienne",
+          "Fonctionne dans tout navigateur récent sous Windows, Mac, Linux, iPhone et Android"
+        ]
+      }
+    },
     "edit-metadata": {
       "slug": "edit-metadata",
       "name": "Modifier les métadonnées",

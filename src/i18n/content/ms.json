@@ -1686,6 +1686,41 @@
         ]
       }
     },
+    "pdf-to-epub": {
+      "slug": "pdf-to-epub",
+      "name": "PDF ke EPUB",
+      "description": "Tukar PDF menjadi ebook EPUB dengan teks mengalir untuk mana-mana e-reader",
+      "seoTitle": "PDF ke EPUB — Tukar PDF ke EPUB Percuma, Tanpa Muat Naik",
+      "metaDescription": "Tukar PDF ke EPUB secara percuma dalam pelayar anda: ebook dengan teks mengalir untuk Kindle, Kobo dan Apple Books, dengan bab dan isi kandungan. Tanpa muat naik, tanpa pendaftaran.",
+      "faqs": [
+        {
+          "q": "Adakah EPUB berfungsi pada Kindle saya?",
+          "a": "Ya. Send to Kindle daripada Amazon menerima fail EPUB secara langsung, dan Kobo, Apple Books serta Google Play Books membaca EPUB secara natif. Fail ini ialah buku EPUB 3 standard."
+        },
+        {
+          "q": "Adakah penukaran mengekalkan imej?",
+          "a": "Halaman teks mengekalkan teksnya; foto dan rajah terbenam tidak dibawa bersama. Halaman imbasan tanpa teks menjadi imej halaman, jadi tiada yang kosong."
+        },
+        {
+          "q": "Adakah PDF saya dimuat naik untuk penukaran?",
+          "a": "Tidak. EPUB dibina dalam pelayar anda daripada teks yang dibaca daripada PDF anda, jadi fail tidak pernah meninggalkan peranti anda."
+        }
+      ],
+      "howTo": {
+        "title": "Cara menukar PDF ke EPUB",
+        "intro": "PDF ke EPUB menukar PDF menjadi ebook dengan teks mengalir: satu bab bagi setiap halaman, dengan isi kandungan, sedia untuk Kindle, Kobo dan Apple Books.",
+        "steps": [
+          "Pilih PDF dengan teks sebenar (halaman imbasan menjadi imej halaman)",
+          "Klik Tukar ke EPUB",
+          "Muat turun fail .epub dan bukanya dalam aplikasi e-reader anda"
+        ],
+        "benefits": [
+          "Peribadi — fail diproses dalam pelayar anda dan tidak pernah dimuat naik",
+          "Percuma, tanpa akaun, tanpa tera air dan tanpa had harian",
+          "Berfungsi dalam mana-mana pelayar moden pada Windows, Mac, Linux, iPhone dan Android"
+        ]
+      }
+    },
     "edit-metadata": {
       "slug": "edit-metadata",
       "name": "Edit Metadata",

@@ -1686,6 +1686,41 @@
         ]
       }
     },
+    "pdf-to-epub": {
+      "slug": "pdf-to-epub",
+      "name": "PDF in EPUB",
+      "description": "Wandeln Sie ein PDF in ein EPUB-E-Book mit anpassbarem Text für jeden E-Reader um",
+      "seoTitle": "PDF in EPUB — PDF kostenlos in EPUB umwandeln, ohne Upload",
+      "metaDescription": "Wandeln Sie ein PDF kostenlos in Ihrem Browser in EPUB um: ein E-Book mit anpassbarem Text für Kindle, Kobo und Apple Books, mit Kapiteln und Inhaltsverzeichnis. Kein Upload, keine Anmeldung.",
+      "faqs": [
+        {
+          "q": "Funktioniert das EPUB auf meinem Kindle?",
+          "a": "Ja. Send to Kindle von Amazon nimmt EPUB-Dateien direkt an, und Kobo, Apple Books und Google Play Books lesen EPUB nativ. Die Datei ist ein standardmäßiges EPUB-3-Buch."
+        },
+        {
+          "q": "Bleiben die Bilder bei der Umwandlung erhalten?",
+          "a": "Textseiten behalten ihren Text; eingebettete Fotos und Abbildungen werden nicht übernommen. Eine gescannte Seite ohne Text wird stattdessen zu einem Seitenbild, sodass nichts leer herauskommt."
+        },
+        {
+          "q": "Wird mein PDF zum Umwandeln hochgeladen?",
+          "a": "Nein. Das EPUB wird in Ihrem Browser aus dem Text Ihres PDFs erstellt, die Datei verlässt also nie Ihr Gerät."
+        }
+      ],
+      "howTo": {
+        "title": "PDF in EPUB umwandeln – so geht’s",
+        "intro": "PDF in EPUB verwandelt ein PDF in ein E-Book mit anpassbarem Text: ein Kapitel pro Seite, mit Inhaltsverzeichnis, bereit für Kindle, Kobo und Apple Books.",
+        "steps": [
+          "Wählen Sie ein PDF mit echtem Text (gescannte Seiten werden zu Seitenbildern)",
+          "Klicken Sie auf „In EPUB umwandeln“",
+          "Laden Sie die .epub-Datei herunter und öffnen Sie sie in Ihrer Lese-App"
+        ],
+        "benefits": [
+          "Privat – die Datei wird in Ihrem Browser verarbeitet und nie hochgeladen",
+          "Kostenlos, ohne Konto, ohne Wasserzeichen und ohne Tageslimit",
+          "Funktioniert in jedem modernen Browser unter Windows, Mac, Linux, iPhone und Android"
+        ]
+      }
+    },
     "edit-metadata": {
       "slug": "edit-metadata",
       "name": "Metadaten bearbeiten",

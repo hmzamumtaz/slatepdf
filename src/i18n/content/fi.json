@@ -1686,6 +1686,41 @@
         ]
       }
     },
+    "pdf-to-epub": {
+      "slug": "pdf-to-epub",
+      "name": "PDF EPUB:ksi",
+      "description": "Muunna PDF uudelleenjuoksevaksi EPUB-e-kirjaksi mille tahansa e-lukulaitteelle",
+      "seoTitle": "PDF EPUB:ksi — Muunna PDF EPUB:ksi ilmaiseksi, ilman latausta",
+      "metaDescription": "Muunna PDF EPUB:ksi ilmaiseksi selaimessasi: uudelleenjuokseva e-kirja Kindle-, Kobo- ja Apple Books -laitteille, lukuineen ja sisällysluetteloineen. Ei latausta, ei rekisteröitymistä.",
+      "faqs": [
+        {
+          "q": "Toimiiko EPUB Kindlessäni?",
+          "a": "Kyllä. Amazonin Send to Kindle hyväksyy EPUB-tiedostot suoraan, ja Kobo, Apple Books ja Google Play Kirjat lukevat EPUBia natiivisti. Tiedosto on tavallinen EPUB 3 -kirja."
+        },
+        {
+          "q": "Säilyvätkö kuvat muunnoksessa?",
+          "a": "Tekstisivut säilyttävät tekstinsä; upotetut valokuvat ja kuvat eivät siirry mukana. Tekstitön skannattu sivu muuttuu sivukuvaksi, joten mikään ei tule ulos tyhjänä."
+        },
+        {
+          "q": "Ladataanko PDF-tiedostoni muunnosta varten?",
+          "a": "Ei. EPUB rakennetaan selaimessasi PDF-tiedostostasi luetusta tekstistä, joten tiedosto ei koskaan poistu laitteeltasi."
+        }
+      ],
+      "howTo": {
+        "title": "PDF:n muuntaminen EPUB:ksi",
+        "intro": "PDF EPUB:ksi muuttaa PDF:n uudelleenjuoksevaksi e-kirjaksi: yksi luku sivua kohden, sisällysluetteloineen, valmiina Kindle-, Kobo- ja Apple Books -laitteille.",
+        "steps": [
+          "Valitse PDF, jossa on oikeaa tekstiä (skannatuista sivuista tulee sivukuvia)",
+          "Napsauta Muunna EPUB:ksi",
+          "Lataa .epub-tiedosto ja avaa se e-lukusovelluksessasi"
+        ],
+        "benefits": [
+          "Yksityinen – tiedosto käsitellään selaimessasi, eikä sitä koskaan lähetetä palvelimelle",
+          "Ilmainen: ei tiliä, ei vesileimaa eikä päivittäistä käyttörajaa",
+          "Toimii kaikissa nykyaikaisissa selaimissa Windowsissa, Macissa, Linuxissa, iPhonessa ja Androidissa"
+        ]
+      }
+    },
     "edit-metadata": {
       "slug": "edit-metadata",
       "name": "Muokkaa metatietoja",

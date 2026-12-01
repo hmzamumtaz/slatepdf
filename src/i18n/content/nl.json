@@ -1686,6 +1686,41 @@
         "title": "Zo zet je een PDF om naar HTML"
       }
     },
+    "pdf-to-epub": {
+      "slug": "pdf-to-epub",
+      "name": "PDF naar EPUB",
+      "description": "Zet een PDF om in een EPUB-e-book met meevloeiende tekst voor elke e-reader",
+      "seoTitle": "PDF naar EPUB — PDF gratis omzetten naar EPUB, zonder upload",
+      "metaDescription": "Zet een PDF gratis in uw browser om naar EPUB: een e-book met meevloeiende tekst voor Kindle, Kobo en Apple Books, met hoofdstukken en inhoudsopgave. Geen upload, geen account.",
+      "faqs": [
+        {
+          "q": "Werkt de EPUB op mijn Kindle?",
+          "a": "Ja. Send to Kindle van Amazon accepteert EPUB-bestanden direct, en Kobo, Apple Books en Google Play Boeken lezen EPUB native. Het bestand is een standaard EPUB 3-boek."
+        },
+        {
+          "q": "Blijven de afbeeldingen behouden bij het omzetten?",
+          "a": "Tekstpagina's behouden hun tekst; ingesloten foto's en figuren worden niet meegenomen. Een gescande pagina zonder tekst wordt een pagina-afbeelding, zodat er niets leeg uitkomt."
+        },
+        {
+          "q": "Wordt mijn PDF geüpload om om te zetten?",
+          "a": "Nee. De EPUB wordt in uw browser gebouwd uit de tekst die uit uw PDF wordt gelezen, dus het bestand verlaat uw apparaat nooit."
+        }
+      ],
+      "howTo": {
+        "title": "PDF omzetten naar EPUB",
+        "intro": "PDF naar EPUB maakt van een PDF een e-book met meevloeiende tekst: één hoofdstuk per pagina, met inhoudsopgave, klaar voor Kindle, Kobo en Apple Books.",
+        "steps": [
+          "Kies een PDF met echte tekst (gescande pagina's worden pagina-afbeeldingen)",
+          "Klik op Omzetten naar EPUB",
+          "Download het .epub-bestand en open het in uw e-reader-app"
+        ],
+        "benefits": [
+          "Privé — het bestand wordt in je browser verwerkt en nooit geüpload",
+          "Gratis, zonder account, zonder watermerk en zonder daglimiet",
+          "Werkt in elke moderne browser op Windows, Mac, Linux, iPhone en Android"
+        ]
+      }
+    },
     "edit-metadata": {
       "slug": "edit-metadata",
       "name": "PDF-metadata bewerken",

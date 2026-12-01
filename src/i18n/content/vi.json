@@ -1686,6 +1686,41 @@
         ]
       }
     },
+    "pdf-to-epub": {
+      "slug": "pdf-to-epub",
+      "name": "PDF sang EPUB",
+      "description": "Chuyển PDF thành sách điện tử EPUB với văn bản tự chảy cho mọi máy đọc sách",
+      "seoTitle": "PDF sang EPUB — Chuyển PDF sang EPUB miễn phí, không tải lên",
+      "metaDescription": "Chuyển PDF sang EPUB miễn phí ngay trong trình duyệt: sách điện tử với văn bản tự chảy cho Kindle, Kobo và Apple Books, có chương và mục lục. Không tải lên, không đăng ký.",
+      "faqs": [
+        {
+          "q": "EPUB có chạy được trên Kindle của tôi không?",
+          "a": "Có. Send to Kindle của Amazon nhận trực tiếp tệp EPUB, còn Kobo, Apple Books và Google Play Sách đọc EPUB gốc. Tệp này là sách EPUB 3 chuẩn."
+        },
+        {
+          "q": "Chuyển đổi có giữ lại hình ảnh không?",
+          "a": "Trang văn bản giữ nguyên văn bản; ảnh và hình nhúng không được chuyển theo. Trang quét không có chữ sẽ thành ảnh của trang, nên không có trang nào trống."
+        },
+        {
+          "q": "PDF của tôi có bị tải lên để chuyển đổi không?",
+          "a": "Không. EPUB được tạo trong trình duyệt của bạn từ văn bản đọc ra từ PDF, nên tệp không bao giờ rời khỏi thiết bị của bạn."
+        }
+      ],
+      "howTo": {
+        "title": "Cách chuyển PDF sang EPUB",
+        "intro": "PDF sang EPUB biến PDF thành sách điện tử với văn bản tự chảy: một chương cho mỗi trang, có mục lục, sẵn sàng cho Kindle, Kobo và Apple Books.",
+        "steps": [
+          "Chọn PDF có văn bản thật (trang quét sẽ thành ảnh trang)",
+          "Nhấn Chuyển sang EPUB",
+          "Tải tệp .epub xuống và mở trong ứng dụng đọc sách"
+        ],
+        "benefits": [
+          "Riêng tư — tệp được xử lý trong trình duyệt của bạn và không bao giờ bị tải lên",
+          "Miễn phí, không cần tài khoản, không watermark và không giới hạn mỗi ngày",
+          "Hoạt động trên mọi trình duyệt hiện đại trên Windows, Mac, Linux, iPhone và Android"
+        ]
+      }
+    },
     "edit-metadata": {
       "slug": "edit-metadata",
       "name": "Chỉnh sửa siêu dữ liệu",

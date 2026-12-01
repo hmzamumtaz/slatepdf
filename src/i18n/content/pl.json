@@ -1686,6 +1686,41 @@
         "title": "Jak zamienić PDF na HTML"
       }
     },
+    "pdf-to-epub": {
+      "slug": "pdf-to-epub",
+      "name": "PDF na EPUB",
+      "description": "Zamień PDF w reflowowalny ebook EPUB do dowolnego czytnika",
+      "seoTitle": "PDF na EPUB — konwertuj PDF na EPUB za darmo, bez przesyłania",
+      "metaDescription": "Konwertuj PDF na EPUB za darmo w przeglądarce: reflowowalny ebook na Kindle, Kobo i Apple Books, z rozdziałami i spisem treści. Bez przesyłania i rejestracji.",
+      "faqs": [
+        {
+          "q": "Czy EPUB zadziała na moim Kindle?",
+          "a": "Tak. Send to Kindle od Amazon przyjmuje pliki EPUB bezpośrednio, a Kobo, Apple Books i Google Play Książki czytają EPUB natywnie. Plik to standardowa książka EPUB 3."
+        },
+        {
+          "q": "Czy konwersja zachowuje obrazy?",
+          "a": "Strony tekstowe zachowują tekst; osadzone zdjęcia i rysunki nie są przenoszone. Zeskanowana strona bez tekstu staje się obrazem strony, więc nic nie wychodzi puste."
+        },
+        {
+          "q": "Czy mój PDF jest przesyłany do konwersji?",
+          "a": "Nie. EPUB jest budowany w przeglądarce z tekstu odczytanego z Twojego PDF, więc plik nigdy nie opuszcza Twojego urządzenia."
+        }
+      ],
+      "howTo": {
+        "title": "Jak przekonwertować PDF na EPUB",
+        "intro": "PDF na EPUB zamienia PDF w reflowowalny ebook: jeden rozdział na stronę, ze spisem treści, gotowy na Kindle, Kobo i Apple Books.",
+        "steps": [
+          "Wybierz PDF z prawdziwym tekstem (zeskanowane strony staną się obrazami stron)",
+          "Kliknij Konwertuj na EPUB",
+          "Pobierz plik .epub i otwórz go w aplikacji czytnika"
+        ],
+        "benefits": [
+          "Prywatnie — plik jest przetwarzany w przeglądarce i nigdy nie jest przesyłany na serwer",
+          "Za darmo, bez konta, bez znaku wodnego i bez dziennego limitu",
+          "Działa w każdej nowoczesnej przeglądarce na Windowsie, Macu, Linuksie, iPhonie i Androidzie"
+        ]
+      }
+    },
     "edit-metadata": {
       "slug": "edit-metadata",
       "name": "Edytuj metadane PDF",

@@ -1686,6 +1686,41 @@
         ]
       }
     },
+    "pdf-to-epub": {
+      "slug": "pdf-to-epub",
+      "name": "PDF-ből EPUB",
+      "description": "PDF átalakítása újrafolyó szövegű EPUB e-könyvvé, bármilyen e-olvasóhoz",
+      "seoTitle": "PDF-ből EPUB — PDF átalakítása EPUB-ba ingyen, feltöltés nélkül",
+      "metaDescription": "Alakítsa át PDF-jét EPUB-ba ingyen, a böngészőben: újrafolyó szövegű e-könyv Kindle, Kobo és Apple Books eszközökre, fejezetekkel és tartalomjegyzékkel. Feltöltés és regisztráció nélkül.",
+      "faqs": [
+        {
+          "q": "Működni fog az EPUB a Kindle-emen?",
+          "a": "Igen. Az Amazon Send to Kindle szolgáltatása közvetlenül fogadja az EPUB-fájlokat, a Kobo, az Apple Books és a Google Play Könyvek pedig natívan olvassák az EPUB-ot. A fájl szabványos EPUB 3 könyv."
+        },
+        {
+          "q": "Megmaradnak a képek az átalakításkor?",
+          "a": "A szöveges oldalak megőrzik a szövegüket; a beágyazott fényképek és ábrák nem kerülnek át. A szöveg nélküli beolvasott oldal oldal-képpé válik, így semmi sem lesz üres."
+        },
+        {
+          "q": "Feltöltődik a PDF-em az átalakításhoz?",
+          "a": "Nem. Az EPUB a böngészőben készül el, a PDF-ből kiolvasott szövegből, így a fájl sosem hagyja el az eszközét."
+        }
+      ],
+      "howTo": {
+        "title": "PDF átalakítása EPUB-ba",
+        "intro": "A PDF-ből EPUB a PDF-et újrafolyó szövegű e-könyvvé alakítja: oldalanként egy fejezet, tartalomjegyzékkel, Kindle, Kobo és Apple Books eszközökre készen.",
+        "steps": [
+          "Válasszon valódi szöveget tartalmazó PDF-et (a beolvasott oldalak oldal-képek lesznek)",
+          "Kattintson az Átalakítás EPUB-ba gombra",
+          "Töltse le az .epub fájlt, és nyissa meg az e-olvasó alkalmazásban"
+        ],
+        "benefits": [
+          "Privát – a fájlt a böngésződ dolgozza fel, és sosem töltődik fel",
+          "Ingyenes, fiók, vízjel és napi korlát nélkül",
+          "Bármely modern böngészőben működik Windowson, Macen, Linuxon, iPhone-on és Androidon"
+        ]
+      }
+    },
     "edit-metadata": {
       "slug": "edit-metadata",
       "name": "Metaadatok szerkesztése",

@@ -1686,6 +1686,41 @@
         "title": "PDF HTML'ye nasıl çevrilir"
       }
     },
+    "pdf-to-epub": {
+      "slug": "pdf-to-epub",
+      "name": "PDF'den EPUB'a",
+      "description": "PDF'yi herhangi bir e-kitap okuyucuda okunabilen, akışkan metinli EPUB e-kitaba dönüştürün",
+      "seoTitle": "PDF'den EPUB'a — PDF'yi EPUB'a ücretsiz dönüştürün, yükleme yok",
+      "metaDescription": "PDF'yi tarayıcınızda ücretsiz EPUB'a dönüştürün: Kindle, Kobo ve Apple Books için akışkan metinli e-kitap; bölümler ve içindekiler ile. Yükleme yok, kayıt yok.",
+      "faqs": [
+        {
+          "q": "EPUB Kindle'ımda çalışır mı?",
+          "a": "Evet. Amazon'un Send to Kindle özelliği EPUB dosyalarını doğrudan kabul eder; Kobo, Apple Books ve Google Play Kitaplar EPUB'u doğal olarak okur. Dosya standart bir EPUB 3 kitabıdır."
+        },
+        {
+          "q": "Dönüştürme görselleri korur mu?",
+          "a": "Metin sayfaları metinlerini korur; gömülü fotoğraf ve şekiller aktarılmaz. Metni olmayan taranmış sayfa, sayfa görseli olur; böylece hiçbir sayfa boş çıkmaz."
+        },
+        {
+          "q": "Dönüştürmek için PDF'm yükleniyor mu?",
+          "a": "Hayır. EPUB, tarayıcınızda PDF'nizden okunan metinden oluşturulur; dosya cihazınızdan asla ayrılmaz."
+        }
+      ],
+      "howTo": {
+        "title": "PDF EPUB'a nasıl dönüştürülür",
+        "intro": "PDF'den EPUB'a, PDF'yi akışkan metinli e-kitaba dönüştürür: sayfa başına bir bölüm, içindekiler ile; Kindle, Kobo ve Apple Books için hazır.",
+        "steps": [
+          "Gerçek metni olan bir PDF seçin (taranmış sayfalar sayfa görseli olur)",
+          "EPUB'a Dönüştür'e tıklayın",
+          ".epub dosyasını indirip e-kitap uygulamanızda açın"
+        ],
+        "benefits": [
+          "Gizli — dosya tarayıcınızda işlenir ve asla yüklenmez",
+          "Ücretsiz; hesap, filigran ve günlük sınır yok",
+          "Windows, Mac, Linux, iPhone ve Android'deki her modern tarayıcıda çalışır"
+        ]
+      }
+    },
     "edit-metadata": {
       "slug": "edit-metadata",
       "name": "PDF Meta Verilerini Düzenle",
