@@ -70,7 +70,7 @@ export const tools: ToolInfo[] = [
   { slug: 'rotate-pdf', name: 'Rotate PDF', description: 'Rotate PDF pages by 90°, 180° or 270°', icon: 'RotateCw', category: 'Modify PDF', color: '#a855f7' },
   { slug: 'add-page-numbers', name: 'Add Page Numbers', description: 'Insert page numbers into your PDF', icon: 'Hash', category: 'Modify PDF', color: '#3b82f6' },
   { slug: 'add-watermark', name: 'Add Watermark', description: 'Stamp a text watermark on every page', icon: 'Droplets', category: 'Modify PDF', color: '#0891b2' },
-  { slug: 'crop-pdf', name: 'Crop PDF', description: 'Crop and resize PDF pages', icon: 'Crop', category: 'Modify PDF', color: '#65a30d' },
+  { slug: 'crop-pdf', name: 'Crop PDF', description: 'Crop a PDF free — trim margins and white space, no upload, no account', icon: 'Crop', category: 'Modify PDF', color: '#65a30d' },
   { slug: 'sign-pdf', name: 'Sign PDF', description: 'Place your drawn, typed or uploaded signature on a PDF — no account, no upload', icon: 'PenTool', category: 'Modify PDF', color: '#1d4ed8' },
   { slug: 'redact-pdf', name: 'Redact PDF', description: 'Black out text, images or pages permanently', icon: 'Eraser', category: 'Modify PDF', color: '#991b1b' },
   { slug: 'edit-metadata', name: 'Edit Metadata', description: 'Change a PDF title, author, subject and keywords', icon: 'Info', category: 'Modify PDF', color: '#0891b2' },
@@ -79,7 +79,7 @@ export const tools: ToolInfo[] = [
   { slug: 'header-footer', name: 'Header & Footer', description: 'Stamp a header and footer on every page', icon: 'Heading', category: 'Modify PDF', color: '#ea580c' },
   { slug: 'bates-numbering', name: 'Bates Numbering', description: 'Stamp sequential Bates numbers on every page', icon: 'Hash', category: 'Modify PDF', color: '#dc2626' },
   { slug: 'grayscale-pdf', name: 'Grayscale PDF', description: 'Turn a colour PDF black and white', icon: 'Contrast', category: 'Modify PDF', color: '#64748b' },
-  { slug: 'resize-pdf', name: 'Resize PDF', description: 'Change PDF pages to A4, Letter, A3 or a custom size', icon: 'Scaling', category: 'Modify PDF', color: '#0ea5e9' },
+  { slug: 'resize-pdf', name: 'Resize PDF', description: 'Resize PDF pages to A4, Letter, A3 or a custom size, free, no upload', icon: 'Scaling', category: 'Modify PDF', color: '#0ea5e9' },
   { slug: 'deskew-pdf', name: 'Deskew PDF', description: 'Straighten tilted scanned pages', icon: 'RotateCcw', category: 'Modify PDF', color: '#8b5cf6' },
 
   // Security
