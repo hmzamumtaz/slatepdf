@@ -167,7 +167,7 @@ export const mergingPosts: BlogPost[] = [
     keyword: 'how to split a pdf into separate pages',
     category: 'Merging & Organizing',
     published: '2026-02-11',
-    updated: '2026-11-29',
+    updated: '2026-12-01',
     tool: 'split-pdf',
     blocks: [
       { type: 'p', text: 'Splitting a PDF turns one file into several. You might need every page as its own file, or you might need three specific chunks — a cover letter, a report and an appendix — pulled out of a single scanned batch.' },
@@ -198,7 +198,7 @@ export const mergingPosts: BlogPost[] = [
       ] },
       { type: 'p', text: 'Page numbers here mean the position in the file, not whatever is printed on the page. A report whose body starts at printed page 1 but which has four pages of front matter has its printed page 1 at position 5.' },
       { type: 'h2', text: 'How to split every page into a separate file' },
-      { type: 'p', text: 'The pre-filled range (1-12 for a twelve-page file) is a single range, so running it unchanged gives you one copy of the whole document — not twelve files. To get one file per page, list every page as its own range: 1, 2, 3, 4 and so on up to the last page. The output files come back numbered in the order you wrote the ranges.' },
+      { type: 'p', text: 'The pre-filled range (1-12 for a twelve-page file) is a single range, so running it unchanged gives you one copy of the whole document — not twelve files. This is how to separate pages in a PDF when you want one file per page: to split a PDF into single pages, list every page as its own range — 1, 2, 3, 4 and so on up to the last page. The output files come back numbered in the order you wrote the ranges.' },
       { type: 'callout', title: 'Your original stays untouched', text: 'Splitting never edits the source file. Every output is a new copy, so you can experiment with ranges as often as you like — the worst case is a few extra downloads to delete.' },
       { type: 'h2', text: 'Splitting a scanned batch back into documents' },
       { type: 'p', text: 'The classic case: someone fed twenty separate letters through a sheet feeder and produced one sixty-page PDF. To recover the individual documents:' },

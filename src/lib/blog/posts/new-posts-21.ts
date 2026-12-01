@@ -224,10 +224,10 @@ export const newPosts21: BlogPost[] = [
     keyword: 'add a seal or stamp image to a pdf',
     category: 'Editing & Signing',
     published: '2026-09-24',
-    updated: '2026-11-29',
+    updated: '2026-12-01',
     tool: 'edit-pdf',
     blocks: [
-      { type: 'p', text: 'A round official seal, a company stamp, an approval mark — adding an image like these to a finished PDF is a common finishing step before a document goes out. It is a visual mark on the page, not a certificate-based digital signature, and getting it to look like real ink comes down to the image file more than the tool.' },
+      { type: 'p', text: 'A round official seal, a company stamp, an approval mark — learning how to add a stamp to a PDF is a common finishing step before a document goes out. It is a visual mark on the page, not a certificate-based digital signature, and getting it to look like real ink comes down to the image file more than the tool.' },
       { type: 'h2', text: 'How to add a seal or stamp image to a PDF' },
       { type: 'p', text: 'To add a seal or stamp image to a PDF, open the document in a PDF editor, choose Add image, pick a transparent PNG of the seal, then drag it into position and resize it from the corner, keeping its proportions round. Save the edited PDF. In Slate PDF this happens in your browser, so the document is never uploaded.' },
       { type: 'steps', items: [

@@ -8,7 +8,7 @@ export const editingPosts: BlogPost[] = [
     keyword: 'how to sign a pdf electronically',
     category: 'Editing & Signing',
     published: '2026-02-08',
-    updated: '2026-11-30',
+    updated: '2026-12-01',
     tool: 'sign-pdf',
     blocks: [
       { type: 'p', text: 'Printing a document, signing it, scanning it back and emailing the result is a ritual that survives out of habit. Signing the PDF directly takes about thirty seconds and produces a cleaner document — and you can sign a PDF electronically for free, in the browser, without Acrobat, an account or an upload. If there is no printer at all, the same flow is [how to sign a PDF without printing it](/blog/how-to-sign-a-pdf-without-printing-it).' },
@@ -62,6 +62,7 @@ export const editingPosts: BlogPost[] = [
       { q: 'Does signing upload my contract?', a: 'Not with a tool that works in the browser. Check the network activity if you want to be sure.' },
       { q: 'Can I sign many PDFs at once?', a: 'Not in the browser tool — it signs one file at a time, about thirty seconds each. There is no batch mode, so for a large set, work through the files one by one in the same session.' },
       { q: 'How do I make a PDF that someone else can sign?', a: 'That is a form with a signature field, which is different from signing a document yourself. Slate PDF\'s sign tool signs a PDF you have; a fillable form with a signature field is what you send out for someone else to sign.' },
+      { q: 'Can I send a PDF for signature free?', a: 'You can sign it yourself in the browser and email the signed copy for free — that is what "send pdf for signature free" usually means in practice. Collecting someone else\'s signature is a different job: it needs a service that sends the document, tracks who signed and returns it, which Slate PDF does not do.' },
     ],
     related: ['how-to-add-a-handwritten-signature-to-a-pdf', 'how-to-sign-a-pdf-without-printing-it', 'how-to-sign-a-pdf-on-iphone', 'how-to-fill-out-a-pdf-form', 'how-to-redact-a-pdf-properly'],
   },

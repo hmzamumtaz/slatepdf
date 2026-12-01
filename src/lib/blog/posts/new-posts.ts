@@ -9,7 +9,7 @@ export const newPosts: BlogPost[] = [
     keyword: 'compress pdf without losing quality',
     category: 'Compressing',
     published: '2026-08-25',
-    updated: '2026-11-30',
+    updated: '2026-12-01',
     tool: 'compress-pdf',
     blocks: [
       { type: 'p', text: 'Yes — you can shrink a PDF by 60–80% with no visible quality loss by down-sampling its images to 150 DPI and re-encoding them, which is what a browser compressor does. A ten-megabyte document typically comes out under two megabytes, with the text untouched. A PDF that is too large to email, upload to a portal, or store efficiently is a problem everyone hits eventually, and this guide explains exactly how to compress your file in a browser without installing anything.' },
@@ -73,6 +73,7 @@ export const newPosts: BlogPost[] = [
       { q: 'Can I compress a password-protected PDF?', a: 'You need to unlock it first. Password-protected PDFs cannot be read by compression tools until the password is removed.' },
       { q: 'Is compressed PDF quality good enough for printing?', a: 'At the Low compression level, yes — images stay at original resolution. At Recommended, printing is fine for everyday documents. For professional print shops, use Low or skip compression entirely.' },
       { q: 'Does compression remove text or links?', a: 'It depends on the route. Lossless compression preserves everything — text, links, bookmarks and form fields. But if the file needs real shrinking, the compressor rebuilds each page as an image, which flattens form fields into pictures and drops links and bookmarks. Check the compressed file before sending it, and keep the original.' },
+      { q: 'Is it possible to compress a PDF without re-saving it in a way that breaks form fields, links, or bookmarks?', a: 'Yes, if the compression is lossless: text, links, bookmarks and form fields all survive, because nothing is rebuilt. The breakage happens when a compressor rebuilds each page as an image to shrink the file — that flattens form fields into pictures and drops links and bookmarks. A browser compressor that re-encodes images rather than rebuilding pages keeps them intact. Check the compressed file before sending it: click a link, open a form field, and keep the original.' },
       { q: 'Can I compress many PDFs at once?', a: 'Not in the browser tool — it compresses one file at a time, in a few seconds each. For a hundred files, work through them one by one, or use a desktop batch tool such as Ghostscript, which can process a whole folder from the command line.' },
     ],
     related: ['how-to-compress-pdf-for-email-attachment', 'how-to-reduce-pdf-file-size-to-100kb', 'combine-pdf-files-without-losing-quality'],

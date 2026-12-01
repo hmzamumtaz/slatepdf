@@ -240,12 +240,12 @@ export const newPosts3: BlogPost[] = [
     keyword: 'how to convert tiff to pdf',
     category: 'Converting',
     published: '2026-08-27',
-    updated: '2026-10-13',
+    updated: '2026-12-01',
     tool: 'tiff-to-pdf',
     blocks: [
       { type: 'p', text: 'TIFF is the workhorse format of document scanning, faxing and archiving. Banks, law offices and government agencies have saved scans as TIFF for decades because it can store every bit of image detail, and a single TIFF can hold many pages. But a multi-page TIFF is awkward to open, share and print. Here is how to convert TIFF to PDF for free, without installing anything.' },
       { type: 'h2', text: 'How do you convert TIFF to PDF?' },
-      { type: 'p', text: 'To convert TIFF to PDF, open a converter that reads TIFF, add your files and download the PDFs. Slate PDF\'s TIFF to PDF tool runs in your browser with no upload: every page inside a multi-page TIFF becomes a page of that file\'s PDF, stored losslessly, and each TIFF produces its own PDF.' },
+      { type: 'p', text: 'To convert TIFF to PDF free, open a converter that reads TIFF, add your files and download the PDFs. Slate PDF\'s TIFF to PDF tool runs in your browser with no upload: every page inside a multi-page TIFF becomes a page of that file\'s PDF, stored losslessly, and each TIFF produces its own PDF.' },
       { type: 'steps', items: [
         'Open the [TIFF to PDF tool](/tools/tiff-to-pdf).',
         'Drag your .tif or .tiff files in, or click to choose them.',
@@ -287,6 +287,7 @@ export const newPosts3: BlogPost[] = [
       { q: 'Why is my PDF bigger than the TIFF?', a: 'Black-and-white TIFFs often use compact fax compression, while the PDF stores each page as a lossless image. Compress the PDF afterwards if size matters.' },
       { q: 'Can I combine several TIFF files into one PDF?', a: 'Yes. Convert them, then merge the PDFs in the order you want with Merge PDF.' },
       { q: 'Is my scanned document uploaded to a server?', a: 'No. The TIFF is decoded and converted on your device in the browser and never uploaded.' },
+      { q: 'Is there a free TIFF to PDF converter?', a: 'Yes. The TIFF to PDF tool in this guide is a TIFF to PDF converter free to use — no account, no upload, no watermark — and it handles multi-page TIFFs, keeping every page in order.' },
     ],
     related: ['how-to-convert-a-scanned-document-to-pdf', 'how-to-make-a-scanned-pdf-searchable', 'how-to-merge-pdf-files'],
   },
