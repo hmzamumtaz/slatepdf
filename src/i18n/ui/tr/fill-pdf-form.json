@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "«Doldurulabilir PDF Oluştur» ile alan ekle",
   "Checked": "İşaretli",
   "Choose a PDF with fillable form fields to see them here.": "Doldurulabilir form alanları olan bir PDF seçin; alanlar burada görünür.",
   "Choose…": "Seç…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "Alanları Adobe XFA (LiveCycle) teknolojisiyle oluşturulmuş; bu alanları yalnızca Adobe Acrobat ve Adobe Reader doldurabilir. Dosyayı Adobe Reader’da açın veya gönderenden standart bir PDF formu isteyin.",
+  "No fillable fields in this PDF": "Bu PDF’de doldurulabilir alan yok",
+  "Only the first 20 pages are shown.": "Yalnızca ilk 20 sayfa gösterilir.",
+  "Page": "Sayfa",
+  "Page {page}": "Sayfa {page}",
   "Save Filled PDF": "Doldurulmuş PDF’yi kaydet",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "Doldurulan değerler PDF’ye kaydedilir. Yanıtların artık düzenlenememesi gerekiyorsa ardından «PDF’yi düzleştir»i kullanın.",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "Bu PDF’de doldurulabilir form alanı yok. Düz bir tarama veya basılı bir form olabilir — doldurulabilir alanlar, PDF okuyucunun yazmaya izin verdiği alanlardır.",
-  "This field type cannot be filled here.": "Bu alan türü burada doldurulamaz."
+  "This PDF could not be opened": "Bu PDF açılamadı",
+  "This PDF has no fillable fields to fill.": "Bu PDF’de doldurulacak doldurulabilir alan yok.",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "Bu PDF’de yazı yazılabilecek form alanı yok — bir tarama veya Word’den kaydedilmiş bir form gibi düz bir belge. Bazı PDF okuyucular boşlukların yerini tahmin eder, ancak dosyada gerçek alan yoktur. Önce alan ekleyebilir veya metni doğrudan sayfaya yazabilirsiniz.",
+  "This is an XFA form": "Bu bir XFA formu",
+  "Type on the page with Edit PDF": "«PDF Düzenle» ile sayfaya yaz",
+  "Type straight into the fields on the page.": "Doğrudan sayfadaki alanlara yazın.",
+  "{count} fillable field found": "{count} doldurulabilir alan bulundu",
+  "{count} fillable fields found": "{count} doldurulabilir alan bulundu"
 }

@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "Dodaj pola za pomocą „Utwórz wypełnialny PDF”",
   "Checked": "Zaznaczone",
   "Choose a PDF with fillable form fields to see them here.": "Wybierz plik PDF z polami formularza do wypełnienia, aby zobaczyć je tutaj.",
   "Choose…": "Wybierz…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "Jego pola są zbudowane w technologii Adobe XFA (LiveCycle), którą potrafią wypełnić tylko Adobe Acrobat i Adobe Reader. Otwórz plik w Adobe Reader albo poproś nadawcę o standardowy formularz PDF.",
+  "No fillable fields in this PDF": "Ten PDF nie ma pól do wypełnienia",
+  "Only the first 20 pages are shown.": "Pokazywane jest tylko pierwszych 20 stron.",
+  "Page": "Strona",
+  "Page {page}": "Strona {page}",
   "Save Filled PDF": "Zapisz wypełniony PDF",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "Wypełnione wartości są zapisywane w pliku PDF. Użyj potem opcji „Spłaszcz PDF”, jeśli odpowiedzi nie powinny już być edytowalne.",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "Ten plik PDF nie ma pól formularza do wypełnienia. Może to być płaski skan lub wydrukowany formularz — pola do wypełnienia to te, w które czytnik PDF pozwala wpisywać tekst.",
-  "This field type cannot be filled here.": "Tego typu pola nie można wypełnić tutaj."
+  "This PDF could not be opened": "Nie udało się otworzyć tego pliku PDF",
+  "This PDF has no fillable fields to fill.": "Ten PDF nie ma pól do wypełnienia.",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "Ten PDF nie ma pól formularza, w które można wpisywać tekst — to płaski dokument, np. skan albo formularz zapisany z Worda. Niektóre czytniki PDF zgadują, gdzie są puste miejsca, ale w pliku nie ma prawdziwych pól. Możesz najpierw dodać pola albo wpisać tekst bezpośrednio na stronie.",
+  "This is an XFA form": "To jest formularz XFA",
+  "Type on the page with Edit PDF": "Pisz na stronie za pomocą „Edytuj PDF”",
+  "Type straight into the fields on the page.": "Wpisuj bezpośrednio w pola na stronie.",
+  "{count} fillable field found": "Znaleziono {count} pole do wypełnienia",
+  "{count} fillable fields found": "Znaleziono pól do wypełnienia: {count}"
 }

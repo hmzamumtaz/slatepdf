@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "إضافة حقول باستخدام «إنشاء نموذج PDF قابل للتعبئة»",
   "Checked": "محدد",
   "Choose a PDF with fillable form fields to see them here.": "اختر ملف PDF يحتوي على حقول نموذج قابلة للتعبئة لعرضها هنا.",
   "Choose…": "اختر…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "حقوله مبنية بتقنية Adobe XFA (LiveCycle)، التي لا يستطيع تعبئتها إلا Adobe Acrobat وAdobe Reader. افتحه في Adobe Reader، أو اطلب من المرسل نموذج PDF قياسيًا.",
+  "No fillable fields in this PDF": "لا توجد حقول قابلة للتعبئة في ملف PDF هذا",
+  "Only the first 20 pages are shown.": "يتم عرض أول 20 صفحة فقط.",
+  "Page": "صفحة",
+  "Page {page}": "صفحة {page}",
   "Save Filled PDF": "حفظ PDF المعبأ",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "تُحفظ القيم المعبأة في ملف PDF. استخدم بعد ذلك «تسطيح PDF» إذا لم تعد الإجابات قابلة للتحرير.",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "لا يحتوي ملف PDF هذا على حقول نموذج قابلة للتعبئة. قد يكون مسحًا مسطحًا أو نموذجًا مطبوعًا — الحقول القابلة للتعبئة هي التي يتيح قارئ PDF الكتابة فيها.",
-  "This field type cannot be filled here.": "لا يمكن تعبئة هذا النوع من الحقول هنا."
+  "This PDF could not be opened": "تعذّر فتح ملف PDF هذا",
+  "This PDF has no fillable fields to fill.": "لا يحتوي ملف PDF هذا على حقول قابلة للتعبئة.",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "لا يحتوي ملف PDF هذا على حقول نماذج للكتابة فيها — إنه مستند مسطّح، مثل مسح ضوئي أو نموذج محفوظ من Word. تحاول بعض برامج قراءة PDF تخمين أماكن الفراغات، لكن لا توجد حقول حقيقية في الملف. يمكنك إضافة حقول أولًا، أو كتابة النص مباشرةً على الصفحة.",
+  "This is an XFA form": "هذا نموذج XFA",
+  "Type on the page with Edit PDF": "الكتابة على الصفحة باستخدام «تعديل PDF»",
+  "Type straight into the fields on the page.": "اكتب مباشرةً في الحقول على الصفحة.",
+  "{count} fillable field found": "تم العثور على {count} حقل قابل للتعبئة",
+  "{count} fillable fields found": "تم العثور على {count} من الحقول القابلة للتعبئة"
 }

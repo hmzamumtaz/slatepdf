@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "เพิ่มฟิลด์ด้วย «สร้าง PDF ที่กรอกได้»",
   "Checked": "เลือกแล้ว",
   "Choose a PDF with fillable form fields to see them here.": "เลือกไฟล์ PDF ที่มีช่องฟอร์มที่กรอกได้เพื่อดูที่นี่",
   "Choose…": "เลือก…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "ฟิลด์ของแบบฟอร์มนี้สร้างด้วยเทคโนโลยี Adobe XFA (LiveCycle) ซึ่งกรอกได้เฉพาะใน Adobe Acrobat และ Adobe Reader เท่านั้น เปิดไฟล์ใน Adobe Reader หรือขอแบบฟอร์ม PDF มาตรฐานจากผู้ส่ง",
+  "No fillable fields in this PDF": "PDF นี้ไม่มีฟิลด์ที่กรอกได้",
+  "Only the first 20 pages are shown.": "แสดงเพียง 20 หน้าแรกเท่านั้น",
+  "Page": "หน้า",
+  "Page {page}": "หน้า {page}",
   "Save Filled PDF": "บันทึก PDF ที่กรอกแล้ว",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "ค่าที่กรอกจะถูกบันทึกใน PDF หากไม่ต้องการให้แก้ไขคำตอบได้อีก ให้ใช้ «รวมเลเยอร์ PDF» หลังจากนั้น",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "PDF นี้ไม่มีช่องฟอร์มที่กรอกได้ อาจเป็นไฟล์สแกนแบบเรียบหรือแบบฟอร์มที่พิมพ์ออกมา — ช่องที่กรอกได้คือช่องที่โปรแกรมอ่าน PDF อนุญาตให้พิมพ์ได้",
-  "This field type cannot be filled here.": "ไม่สามารถกรอกช่องประเภทนี้ที่นี่ได้"
+  "This PDF could not be opened": "ไม่สามารถเปิด PDF นี้ได้",
+  "This PDF has no fillable fields to fill.": "PDF นี้ไม่มีฟิลด์ที่กรอกได้ให้กรอก",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "PDF นี้ไม่มีฟิลด์แบบฟอร์มให้พิมพ์ — เป็นเอกสารแบบแบน เช่น ไฟล์สแกนหรือแบบฟอร์มที่บันทึกจาก Word โปรแกรมอ่าน PDF บางตัวจะเดาตำแหน่งช่องว่าง แต่ในไฟล์ไม่มีฟิลด์จริงอยู่ คุณสามารถเพิ่มฟิลด์ก่อน หรือพิมพ์ข้อความลงบนหน้าโดยตรง",
+  "This is an XFA form": "นี่คือแบบฟอร์ม XFA",
+  "Type on the page with Edit PDF": "พิมพ์บนหน้าด้วย «แก้ไข PDF»",
+  "Type straight into the fields on the page.": "พิมพ์ลงในฟิลด์บนหน้าได้โดยตรง",
+  "{count} fillable field found": "พบฟิลด์ที่กรอกได้ {count} ฟิลด์",
+  "{count} fillable fields found": "พบฟิลด์ที่กรอกได้ {count} ฟิลด์"
 }

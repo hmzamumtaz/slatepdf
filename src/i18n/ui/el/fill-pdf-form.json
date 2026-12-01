@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "Προσθήκη πεδίων με το «Δημιουργία συμπληρώσιμου PDF»",
   "Checked": "Επιλεγμένο",
   "Choose a PDF with fillable form fields to see them here.": "Επιλέξτε ένα PDF με συμπληρώσιμα πεδία φόρμας για να τα δείτε εδώ.",
   "Choose…": "Επιλογή…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "Τα πεδία του έχουν δημιουργηθεί με την τεχνολογία Adobe XFA (LiveCycle), που μόνο το Adobe Acrobat και το Adobe Reader μπορούν να συμπληρώσουν. Ανοίξτε το στο Adobe Reader ή ζητήστε από τον αποστολέα μια τυπική φόρμα PDF.",
+  "No fillable fields in this PDF": "Δεν υπάρχουν συμπληρώσιμα πεδία σε αυτό το PDF",
+  "Only the first 20 pages are shown.": "Εμφανίζονται μόνο οι πρώτες 20 σελίδες.",
+  "Page": "Σελίδα",
+  "Page {page}": "Σελίδα {page}",
   "Save Filled PDF": "Αποθήκευση συμπληρωμένου PDF",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "Οι συμπληρωμένες τιμές αποθηκεύονται στο PDF. Χρησιμοποιήστε μετά το «Ισοπέδωση PDF», αν οι απαντήσεις δεν πρέπει πλέον να είναι επεξεργάσιμες.",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "Αυτό το PDF δεν έχει συμπληρώσιμα πεδία φόρμας. Μπορεί να είναι επίπεδη σάρωση ή έντυπη φόρμα — συμπληρώσιμα πεδία είναι αυτά στα οποία ένας αναγνώστης PDF επιτρέπει την πληκτρολόγηση.",
-  "This field type cannot be filled here.": "Αυτός ο τύπος πεδίου δεν μπορεί να συμπληρωθεί εδώ."
+  "This PDF could not be opened": "Δεν ήταν δυνατό να ανοίξει αυτό το PDF",
+  "This PDF has no fillable fields to fill.": "Αυτό το PDF δεν έχει συμπληρώσιμα πεδία.",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "Αυτό το PDF δεν έχει πεδία φόρμας για να πληκτρολογήσετε — είναι ένα επίπεδο έγγραφο, όπως μια σάρωση ή μια φόρμα αποθηκευμένη από το Word. Ορισμένα προγράμματα ανάγνωσης PDF μαντεύουν πού βρίσκονται τα κενά, αλλά στο αρχείο δεν υπάρχουν πραγματικά πεδία. Μπορείτε πρώτα να προσθέσετε πεδία ή να πληκτρολογήσετε κείμενο απευθείας στη σελίδα.",
+  "This is an XFA form": "Αυτή είναι φόρμα XFA",
+  "Type on the page with Edit PDF": "Πληκτρολόγηση στη σελίδα με το «Επεξεργασία PDF»",
+  "Type straight into the fields on the page.": "Πληκτρολογήστε απευθείας στα πεδία της σελίδας.",
+  "{count} fillable field found": "Βρέθηκε {count} συμπληρώσιμο πεδίο",
+  "{count} fillable fields found": "Βρέθηκαν {count} συμπληρώσιμα πεδία"
 }

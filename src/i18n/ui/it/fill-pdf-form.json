@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "Aggiungi campi con «Crea PDF compilabile»",
   "Checked": "Selezionato",
   "Choose a PDF with fillable form fields to see them here.": "Scegli un PDF con campi modulo compilabili per vederli qui.",
   "Choose…": "Scegli…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "I suoi campi sono realizzati con la tecnologia Adobe XFA (LiveCycle), che solo Adobe Acrobat e Adobe Reader possono compilare. Aprilo in Adobe Reader oppure chiedi al mittente un modulo PDF standard.",
+  "No fillable fields in this PDF": "Nessun campo compilabile in questo PDF",
+  "Only the first 20 pages are shown.": "Vengono mostrate solo le prime 20 pagine.",
+  "Page": "Pagina",
+  "Page {page}": "Pagina {page}",
   "Save Filled PDF": "Salva il PDF compilato",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "I valori inseriti vengono salvati nel PDF. Usa poi «Appiattisci PDF» se le risposte non devono più essere modificabili.",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "Questo PDF non ha campi modulo compilabili. Potrebbe essere una scansione piatta o un modulo stampato: i campi compilabili sono quelli in cui un lettore PDF consente di digitare.",
-  "This field type cannot be filled here.": "Questo tipo di campo non può essere compilato qui."
+  "This PDF could not be opened": "Impossibile aprire questo PDF",
+  "This PDF has no fillable fields to fill.": "Questo PDF non ha campi compilabili da compilare.",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "Questo PDF non ha campi modulo in cui scrivere: è un documento piatto, come una scansione o un modulo salvato da Word. Alcuni lettori PDF provano a indovinare dove sono gli spazi vuoti, ma nel file non ci sono veri campi. Puoi prima aggiungere dei campi oppure scrivere il testo direttamente sulla pagina.",
+  "This is an XFA form": "Questo è un modulo XFA",
+  "Type on the page with Edit PDF": "Scrivi sulla pagina con «Modificare PDF»",
+  "Type straight into the fields on the page.": "Scrivi direttamente nei campi sulla pagina.",
+  "{count} fillable field found": "{count} campo compilabile trovato",
+  "{count} fillable fields found": "{count} campi compilabili trovati"
 }

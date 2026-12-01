@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "Velden toevoegen met «Invulbare PDF maken»",
   "Checked": "Aangevinkt",
   "Choose a PDF with fillable form fields to see them here.": "Kies een PDF met invulbare formuliervelden om ze hier te zien.",
   "Choose…": "Kiezen…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "De velden zijn gemaakt met Adobe XFA-technologie (LiveCycle), die alleen Adobe Acrobat en Adobe Reader kunnen invullen. Open het bestand in Adobe Reader, of vraag de afzender om een standaard PDF-formulier.",
+  "No fillable fields in this PDF": "Geen invulbare velden in deze PDF",
+  "Only the first 20 pages are shown.": "Alleen de eerste 20 pagina’s worden getoond.",
+  "Page": "Pagina",
+  "Page {page}": "Pagina {page}",
   "Save Filled PDF": "Ingevulde PDF opslaan",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "De ingevulde waarden worden in de PDF opgeslagen. Gebruik daarna «PDF afvlakken» als de antwoorden niet meer bewerkbaar mogen zijn.",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "Deze PDF heeft geen invulbare formuliervelden. Het kan een platte scan of een afgedrukt formulier zijn: invulbare velden zijn velden waarin een PDF-lezer laat typen.",
-  "This field type cannot be filled here.": "Dit veldtype kan hier niet worden ingevuld."
+  "This PDF could not be opened": "Deze PDF kon niet worden geopend",
+  "This PDF has no fillable fields to fill.": "Deze PDF heeft geen invulbare velden om in te vullen.",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "Deze PDF heeft geen formuliervelden om in te typen — het is een plat document, zoals een scan of een formulier dat vanuit Word is opgeslagen. Sommige PDF-lezers raden waar de lege plekken zijn, maar het bestand bevat geen echte velden. Je kunt eerst velden toevoegen, of tekst rechtstreeks op de pagina typen.",
+  "This is an XFA form": "Dit is een XFA-formulier",
+  "Type on the page with Edit PDF": "Op de pagina typen met «PDF bewerken»",
+  "Type straight into the fields on the page.": "Typ rechtstreeks in de velden op de pagina.",
+  "{count} fillable field found": "{count} invulbaar veld gevonden",
+  "{count} fillable fields found": "{count} invulbare velden gevonden"
 }

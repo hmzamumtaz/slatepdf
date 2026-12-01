@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "Mezők hozzáadása a „Kitölthető PDF létrehozása” eszközzel",
   "Checked": "Bejelölve",
   "Choose a PDF with fillable form fields to see them here.": "Válasszon kitölthető űrlapmezőket tartalmazó PDF-et, hogy itt lássa őket.",
   "Choose…": "Választás…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "A mezői Adobe XFA (LiveCycle) technológiával készültek, amelyeket csak az Adobe Acrobat és az Adobe Reader tud kitölteni. Nyissa meg az Adobe Readerben, vagy kérjen a küldőtől szabványos PDF űrlapot.",
+  "No fillable fields in this PDF": "Ebben a PDF-ben nincsenek kitölthető mezők",
+  "Only the first 20 pages are shown.": "Csak az első 20 oldal jelenik meg.",
+  "Page": "Oldal",
+  "Page {page}": "Oldal {page}",
   "Save Filled PDF": "Kitöltött PDF mentése",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "A kitöltött értékek a PDF-be mentődnek. Ezután használja a „PDF lapítása” funkciót, ha a válaszok már nem szerkeszthetők.",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "Ez a PDF nem tartalmaz kitölthető űrlapmezőket. Lehet, hogy lapos szkennelés vagy nyomtatott űrlap – a kitölthető mezők azok, amelyekbe a PDF-olvasó enged gépelni.",
-  "This field type cannot be filled here.": "Ez a mezőtípus itt nem tölthető ki."
+  "This PDF could not be opened": "Ezt a PDF-et nem sikerült megnyitni",
+  "This PDF has no fillable fields to fill.": "Ebben a PDF-ben nincsenek kitölthető mezők.",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "Ebben a PDF-ben nincsenek űrlapmezők, amelyekbe gépelni lehetne — ez egy sík dokumentum, például egy szkennelés vagy egy Wordből mentett űrlap. Egyes PDF-olvasók megpróbálják kitalálni, hol vannak az üres helyek, de a fájlban nincsenek valódi mezők. Először hozzáadhat mezőket, vagy közvetlenül az oldalra is írhat szöveget.",
+  "This is an XFA form": "Ez egy XFA űrlap",
+  "Type on the page with Edit PDF": "Írás az oldalra a „PDF szerkesztés” eszközzel",
+  "Type straight into the fields on the page.": "Gépeljen közvetlenül az oldalon lévő mezőkbe.",
+  "{count} fillable field found": "{count} kitölthető mező található",
+  "{count} fillable fields found": "{count} kitölthető mező található"
 }

@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "Lägg till fält med «Skapa ifyllbar PDF»",
   "Checked": "Markerad",
   "Choose a PDF with fillable form fields to see them here.": "Välj en PDF med ifyllbara formulärfält för att se dem här.",
   "Choose…": "Välj…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "Fälten är byggda med Adobe XFA-teknik (LiveCycle), som bara Adobe Acrobat och Adobe Reader kan fylla i. Öppna filen i Adobe Reader, eller be avsändaren om ett vanligt PDF-formulär.",
+  "No fillable fields in this PDF": "Inga ifyllbara fält i den här PDF:en",
+  "Only the first 20 pages are shown.": "Endast de 20 första sidorna visas.",
+  "Page": "Sida",
+  "Page {page}": "Sida {page}",
   "Save Filled PDF": "Spara ifylld PDF",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "De ifyllda värdena sparas i PDF:en. Använd sedan «Platta till PDF» om svaren inte längre ska gå att redigera.",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "Den här PDF:en har inga ifyllbara formulärfält. Det kan vara en platt inskanning eller ett utskrivet formulär – ifyllbara fält är de som en PDF-läsare låter dig skriva i.",
-  "This field type cannot be filled here.": "Den här fälttypen kan inte fyllas i här."
+  "This PDF could not be opened": "Den här PDF:en kunde inte öppnas",
+  "This PDF has no fillable fields to fill.": "Den här PDF:en har inga ifyllbara fält att fylla i.",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "Den här PDF:en har inga formulärfält att skriva i – det är ett platt dokument, till exempel en skanning eller ett formulär som sparats från Word. Vissa PDF-läsare gissar var de tomma fälten finns, men det finns inga riktiga fält i filen. Du kan lägga till fält först, eller skriva text direkt på sidan.",
+  "This is an XFA form": "Det här är ett XFA-formulär",
+  "Type on the page with Edit PDF": "Skriv på sidan med «Redigera PDF»",
+  "Type straight into the fields on the page.": "Skriv direkt i fälten på sidan.",
+  "{count} fillable field found": "{count} ifyllbart fält hittades",
+  "{count} fillable fields found": "{count} ifyllbara fält hittades"
 }

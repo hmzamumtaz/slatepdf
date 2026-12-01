@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "«भरने योग्य PDF बनाएँ» से फ़ील्ड जोड़ें",
   "Checked": "चयनित",
   "Choose a PDF with fillable form fields to see them here.": "भरे जा सकने वाले फ़ॉर्म फ़ील्ड वाला PDF चुनें, वे यहाँ दिखेंगे।",
   "Choose…": "चुनें…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "इसके फ़ील्ड Adobe XFA (LiveCycle) तकनीक से बने हैं, जिन्हें केवल Adobe Acrobat और Adobe Reader ही भर सकते हैं। इसे Adobe Reader में खोलें, या भेजने वाले से सामान्य PDF फ़ॉर्म माँगें।",
+  "No fillable fields in this PDF": "इस PDF में भरे जा सकने वाले फ़ील्ड नहीं हैं",
+  "Only the first 20 pages are shown.": "केवल पहले 20 पेज दिखाए जाते हैं।",
+  "Page": "पेज",
+  "Page {page}": "पेज {page}",
   "Save Filled PDF": "भरा हुआ PDF सहेजें",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "भरे हुए मान PDF में सहेजे जाते हैं। यदि उत्तर अब संपादन योग्य नहीं होने चाहिए, तो बाद में «PDF फ़्लैट करें» का उपयोग करें।",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "इस PDF में भरने योग्य फ़ॉर्म फ़ील्ड नहीं हैं। यह एक सपाट स्कैन या मुद्रित फ़ॉर्म हो सकता है — भरने योग्य फ़ील्ड वे होते हैं जिनमें PDF रीडर टाइप करने देता है।",
-  "This field type cannot be filled here.": "इस प्रकार का फ़ील्ड यहाँ भरा नहीं जा सकता।"
+  "This PDF could not be opened": "यह PDF खोला नहीं जा सका",
+  "This PDF has no fillable fields to fill.": "इस PDF में भरने के लिए कोई भरे जा सकने वाला फ़ील्ड नहीं है।",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "इस PDF में टाइप करने के लिए कोई फ़ॉर्म फ़ील्ड नहीं है — यह एक फ़्लैट दस्तावेज़ है, जैसे कोई स्कैन या Word से सहेजा गया फ़ॉर्म। कुछ PDF रीडर अंदाज़ा लगाते हैं कि खाली जगहें कहाँ हैं, लेकिन फ़ाइल में असली फ़ील्ड नहीं हैं। आप पहले फ़ील्ड जोड़ सकते हैं, या सीधे पेज पर टेक्स्ट टाइप कर सकते हैं।",
+  "This is an XFA form": "यह एक XFA फ़ॉर्म है",
+  "Type on the page with Edit PDF": "«PDF एडिट करें» से पेज पर टाइप करें",
+  "Type straight into the fields on the page.": "पेज के फ़ील्ड में सीधे टाइप करें।",
+  "{count} fillable field found": "{count} भरे जा सकने वाला फ़ील्ड मिला",
+  "{count} fillable fields found": "{count} भरे जा सकने वाले फ़ील्ड मिले"
 }

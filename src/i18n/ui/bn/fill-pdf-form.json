@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "«পূরণযোগ্য PDF তৈরি করুন» দিয়ে ফিল্ড যোগ করুন",
   "Checked": "চিহ্নিত",
   "Choose a PDF with fillable form fields to see them here.": "পূরণযোগ্য ফর্ম ফিল্ড আছে এমন PDF বেছে নিন, সেগুলো এখানে দেখা যাবে।",
   "Choose…": "বেছে নিন…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "এর ফিল্ডগুলো Adobe XFA (LiveCycle) প্রযুক্তিতে তৈরি, যা শুধু Adobe Acrobat ও Adobe Reader পূরণ করতে পারে। এটি Adobe Reader-এ খুলুন, অথবা প্রেরকের কাছে একটি সাধারণ PDF ফর্ম চেয়ে নিন।",
+  "No fillable fields in this PDF": "এই PDF-এ কোনো পূরণযোগ্য ফিল্ড নেই",
+  "Only the first 20 pages are shown.": "শুধু প্রথম 20টি পাতা দেখানো হয়।",
+  "Page": "পাতা",
+  "Page {page}": "পাতা {page}",
   "Save Filled PDF": "পূরণ করা PDF সংরক্ষণ করুন",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "পূরণ করা মানগুলো PDF-এ সংরক্ষিত হয়। উত্তরগুলো আর সম্পাদনাযোগ্য না হওয়া উচিত হলে পরে «PDF ফ্ল্যাট করুন» ব্যবহার করুন।",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "এই PDF-এ পূরণযোগ্য ফর্ম ফিল্ড নেই। এটি ফ্ল্যাট স্ক্যান বা মুদ্রিত ফর্ম হতে পারে — পূরণযোগ্য ফিল্ড হলো সেগুলো যেখানে PDF রিডার টাইপ করতে দেয়।",
-  "This field type cannot be filled here.": "এই ধরনের ফিল্ড এখানে পূরণ করা যায় না।"
+  "This PDF could not be opened": "এই PDF খোলা যায়নি",
+  "This PDF has no fillable fields to fill.": "এই PDF-এ পূরণ করার মতো কোনো পূরণযোগ্য ফিল্ড নেই।",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "এই PDF-এ টাইপ করার মতো কোনো ফর্ম ফিল্ড নেই — এটি একটি ফ্ল্যাট ডকুমেন্ট, যেমন একটি স্ক্যান বা Word থেকে সংরক্ষণ করা ফর্ম। কিছু PDF রিডার ফাঁকা জায়গাগুলো কোথায় তা অনুমান করে, কিন্তু ফাইলে কোনো আসল ফিল্ড নেই। আপনি আগে ফিল্ড যোগ করতে পারেন, অথবা সরাসরি পাতায় টেক্সট টাইপ করতে পারেন।",
+  "This is an XFA form": "এটি একটি XFA ফর্ম",
+  "Type on the page with Edit PDF": "«PDF এডিট» দিয়ে পাতায় টাইপ করুন",
+  "Type straight into the fields on the page.": "পাতার ফিল্ডগুলোতে সরাসরি টাইপ করুন।",
+  "{count} fillable field found": "{count}টি পূরণযোগ্য ফিল্ড পাওয়া গেছে",
+  "{count} fillable fields found": "{count}টি পূরণযোগ্য ফিল্ড পাওয়া গেছে"
 }

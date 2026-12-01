@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "Ajouter des champs avec « Créer un PDF à remplir »",
   "Checked": "Coché",
   "Choose a PDF with fillable form fields to see them here.": "Choisissez un PDF avec des champs de formulaire remplissables pour les voir ici.",
   "Choose…": "Choisir…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "Ses champs reposent sur la technologie Adobe XFA (LiveCycle), que seuls Adobe Acrobat et Adobe Reader peuvent remplir. Ouvrez-le dans Adobe Reader ou demandez à l’expéditeur un formulaire PDF standard.",
+  "No fillable fields in this PDF": "Aucun champ remplissable dans ce PDF",
+  "Only the first 20 pages are shown.": "Seules les 20 premières pages sont affichées.",
+  "Page": "Page",
+  "Page {page}": "Page {page}",
   "Save Filled PDF": "Enregistrer le PDF rempli",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "Les valeurs saisies sont enregistrées dans le PDF. Utilisez ensuite « Aplatir le PDF » si les réponses ne doivent plus être modifiables.",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "Ce PDF ne contient aucun champ de formulaire remplissable. Il s’agit peut-être d’une numérisation plate ou d’un formulaire imprimé : les champs remplissables sont ceux dans lesquels un lecteur PDF permet de taper.",
-  "This field type cannot be filled here.": "Ce type de champ ne peut pas être rempli ici."
+  "This PDF could not be opened": "Impossible d’ouvrir ce PDF",
+  "This PDF has no fillable fields to fill.": "Ce PDF ne contient aucun champ remplissable à remplir.",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "Ce PDF ne contient aucun champ de formulaire où saisir du texte : c’est un document plat, comme une numérisation ou un formulaire enregistré depuis Word. Certains lecteurs PDF devinent où se trouvent les zones vides, mais le fichier ne contient aucun vrai champ. Vous pouvez d’abord ajouter des champs, ou saisir du texte directement sur la page.",
+  "This is an XFA form": "Il s’agit d’un formulaire XFA",
+  "Type on the page with Edit PDF": "Écrire sur la page avec « Modifier PDF »",
+  "Type straight into the fields on the page.": "Saisissez directement dans les champs de la page.",
+  "{count} fillable field found": "{count} champ remplissable trouvé",
+  "{count} fillable fields found": "{count} champs remplissables trouvés"
 }

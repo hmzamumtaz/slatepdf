@@ -11,10 +11,17 @@ import ToolsModal from './ToolsModal';
 import { useT } from '@/i18n/I18nProvider';
 import type { NavCategory, NavData } from '@/i18n/nav';
 
-function DropdownMenu({ category, alignRight }: { category: NavCategory; alignRight?: boolean }) {
+/** Columns for a menu: wide grids for long categories, so every tool fits on screen. */
+const menuColumns = (count: number) => (count > 8 ? 3 : count > 4 ? 2 : 1);
+const COLUMN_WIDTH = 288;
+
+function DropdownMenu({ category }: { category: NavCategory }) {
   const tools = category.tools;
   const [open, setOpen] = useState(false);
+  const [place, setPlace] = useState<{ top: number; left: number; width: number; maxHeight: number } | null>(null);
   const ref = useRef<HTMLDivElement>(null);
+  const button = useRef<HTMLButtonElement>(null);
+  const columns = menuColumns(tools.length);
 
   useEffect(() => {
     const handler = (e: MouseEvent) => {
@@ -24,38 +31,62 @@ function DropdownMenu({ category, alignRight }: { category: NavCategory; alignRi
     return () => document.removeEventListener('mousedown', handler);
   }, []);
 
+  // Place the panel under its button but inside the window: as wide as its
+  // columns need, shifted left when it would run off the right edge, and never
+  // taller than the space below the header.
+  const show = () => {
+    const r = button.current?.getBoundingClientRect();
+    if (r) {
+      const vw = document.documentElement.clientWidth;
+      const width = Math.min(columns * COLUMN_WIDTH + 16, vw - 32);
+      const left = Math.max(16, Math.min(r.left, vw - width - 16));
+      setPlace({ top: r.bottom, left, width, maxHeight: window.innerHeight - r.bottom - 24 });
+    }
+    setOpen(true);
+  };
+
   const label = category.shortLabel;
 
   return (
-    <div ref={ref} className="relative" onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)}>
+    <div ref={ref} onMouseEnter={show} onMouseLeave={() => setOpen(false)}>
       <button
-        onClick={() => setOpen(!open)}
+        ref={button}
+        onClick={() => (open ? setOpen(false) : show())}
+        aria-expanded={open}
         className="flex items-center gap-1 px-3 py-2 text-sm font-medium text-muted-foreground hover:text-foreground hover:bg-muted rounded-lg transition-colors"
       >
         {label}
         <ChevronDown className={`w-3.5 h-3.5 transition-transform ${open ? 'rotate-180' : ''}`} />
       </button>
-      {open && (
-        <div className={`absolute top-full mt-1 w-80 bg-white border border-border rounded-xl shadow-xl py-2 animate-fade-in z-50 ${alignRight ? 'right-0' : 'left-0'}`}>
-          {tools.map((tool) => {
-            const IconComp = toolIcon(tool.icon);
-            return (
-              <Link
-                key={tool.slug}
-                href={tool.href}
-                onClick={() => setOpen(false)}
-                className="flex items-center gap-3 px-4 py-2.5 hover:bg-muted transition-colors"
-              >
-                <div className="w-8 h-8 rounded-lg flex items-center justify-center shrink-0" style={{ backgroundColor: `${tool.color}12` }}>
-                  <IconComp className="w-4 h-4" style={{ color: tool.color }} />
-                </div>
-                <div className="min-w-0">
-                  <p className="text-sm font-medium text-foreground">{tool.name}</p>
-                  <p className="text-xs text-muted-foreground truncate">{tool.description}</p>
-                </div>
-              </Link>
-            );
-          })}
+      {open && place && (
+        // Fixed inside the header (its containing block, because of the
+        // backdrop blur), which starts at the top-left of the window. The top
+        // padding is a hover bridge from the button down to the panel.
+        <div className="fixed z-50 pt-1.5" style={{ top: place.top, left: place.left, width: place.width }}>
+          <div
+            className="bg-white border border-border rounded-xl shadow-xl p-2 animate-fade-in overflow-y-auto grid gap-x-1"
+            style={{ gridTemplateColumns: `repeat(${columns}, minmax(0, 1fr))`, maxHeight: place.maxHeight }}
+          >
+            {tools.map((tool) => {
+              const IconComp = toolIcon(tool.icon);
+              return (
+                <Link
+                  key={tool.slug}
+                  href={tool.href}
+                  onClick={() => setOpen(false)}
+                  className="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-muted transition-colors min-w-0"
+                >
+                  <div className="w-8 h-8 rounded-lg flex items-center justify-center shrink-0" style={{ backgroundColor: `${tool.color}12` }}>
+                    <IconComp className="w-4 h-4" style={{ color: tool.color }} />
+                  </div>
+                  <div className="min-w-0">
+                    <p className="text-sm font-medium text-foreground truncate">{tool.name}</p>
+                    <p className="text-xs text-muted-foreground truncate">{tool.description}</p>
+                  </div>
+                </Link>
+              );
+            })}
+          </div>
         </div>
       )}
     </div>
@@ -106,10 +137,10 @@ export default function Header({ nav }: { nav: NavData }) {
               <LayoutGrid className="w-4 h-4" />
               {nav.workspace.label}
             </Link>
-            {navCategories.map((cat, i) => (
-              <DropdownMenu key={cat} category={byId(cat)} alignRight={i >= 2} />
+            {navCategories.map((cat) => (
+              <DropdownMenu key={cat} category={byId(cat)} />
             ))}
-            <DropdownMenu category={byId('PDF Intelligence')} alignRight={true} />
+            <DropdownMenu category={byId('PDF Intelligence')} />
             <Link
               href={nav.hubHref}
               className="px-3 py-2 text-sm font-medium text-muted-foreground hover:text-foreground hover:bg-muted rounded-lg transition-colors"
