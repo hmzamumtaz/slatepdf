@@ -1826,6 +1826,41 @@
         ]
       }
     },
+    "create-fillable-pdf": {
+      "slug": "create-fillable-pdf",
+      "name": "Creează PDF completabil",
+      "description": "Adaugă câmpuri de text, casete de bifat, liste derulante și butoane radio la orice PDF, gratuit și fără încărcare",
+      "seoTitle": "Creează un formular PDF completabil online gratuit, fără încărcare",
+      "metaDescription": "Transformă orice PDF într-un formular completabil online gratuit: adaugă câmpuri de text, casete de bifat, liste derulante și butoane radio în browserul tău. Fără încărcare, fără cont.",
+      "faqs": [
+        {
+          "q": "Pot completa câmpurile pe care le creez?",
+          "a": "Da. Rezultatul este un formular PDF standard: deschide-l în orice cititor PDF sau completează-l aici cu Completare formular PDF și salvează copia terminată."
+        },
+        {
+          "q": "Detectează rândurile goale din formularul meu?",
+          "a": "Nu. Câmpurile sunt plasate acolo unde dai clic pe pagină: nu există detectare automată. Dacă formularul tău este scanat, câmpurile funcționează oricum, dar le plasezi după ochi."
+        },
+        {
+          "q": "PDF-ul meu este încărcat?",
+          "a": "Nu. Câmpurile sunt adăugate complet în browserul tău, așa că PDF-ul nu părăsește niciodată dispozitivul tău."
+        }
+      ],
+      "howTo": {
+        "title": "Cum să creezi un formular PDF completabil",
+        "intro": "Creează PDF completabil adaugă câmpuri de formular reale — câmpuri de text, casete de bifat, liste derulante și butoane radio — la orice PDF, acolo unde dai clic pe pagină.",
+        "steps": [
+          "Alege PDF-ul tău",
+          "Alege un tip de câmp și dă clic pe pagină pentru a-l plasa",
+          "Dă clic pe Creează PDF completabil și descarcă formularul"
+        ],
+        "benefits": [
+          "Privat — fișierul este procesat în browser și nu este încărcat niciodată",
+          "Gratuit, fără cont, fără filigran și fără limită zilnică",
+          "Funcționează în orice browser modern pe Windows, Mac, Linux, iPhone și Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Text în PDF",

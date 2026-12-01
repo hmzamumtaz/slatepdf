@@ -1826,6 +1826,41 @@
         ]
       }
     },
+    "create-fillable-pdf": {
+      "slug": "create-fillable-pdf",
+      "name": "Tạo PDF có thể điền",
+      "description": "Thêm trường chữ, ô tick, danh sách thả xuống và nút radio vào bất kỳ PDF nào — miễn phí, không tải lên",
+      "seoTitle": "Tạo biểu mẫu PDF có thể điền trực tuyến miễn phí, không tải lên",
+      "metaDescription": "Biến bất kỳ PDF nào thành biểu mẫu có thể điền trực tuyến miễn phí: thêm trường chữ, ô tick, danh sách thả xuống và nút radio ngay trong trình duyệt của bạn. Không tải lên, không cần tài khoản.",
+      "faqs": [
+        {
+          "q": "Tôi có thể điền vào các trường mình tạo không?",
+          "a": "Có. Kết quả là một biểu mẫu PDF chuẩn: mở nó trong bất kỳ trình đọc PDF nào, hoặc điền ngay tại đây bằng Điền biểu mẫu PDF, rồi lưu bản đã hoàn thành."
+        },
+        {
+          "q": "Nó có phát hiện các dòng trống trong biểu mẫu của tôi không?",
+          "a": "Không. Các trường được đặt ở nơi bạn nhấp trên trang — không có tính năng phát hiện tự động. Nếu biểu mẫu của bạn là bản quét, các trường vẫn hoạt động, nhưng bạn đặt chúng theo ước lượng."
+        },
+        {
+          "q": "PDF của tôi có được tải lên không?",
+          "a": "Không. Các trường được thêm hoàn toàn trong trình duyệt của bạn, vì vậy PDF không bao giờ rời khỏi thiết bị của bạn."
+        }
+      ],
+      "howTo": {
+        "title": "Cách tạo biểu mẫu PDF có thể điền",
+        "intro": "Tạo PDF có thể điền thêm các trường biểu mẫu thật — trường chữ, ô tick, danh sách thả xuống và nút radio — vào bất kỳ PDF nào, đặt ở nơi bạn nhấp trên trang.",
+        "steps": [
+          "Chọn PDF của bạn",
+          "Chọn loại trường và nhấp vào trang để đặt nó",
+          "Nhấp vào Tạo PDF có thể điền và tải biểu mẫu về"
+        ],
+        "benefits": [
+          "Riêng tư — tệp được xử lý trong trình duyệt của bạn và không bao giờ bị tải lên",
+          "Miễn phí, không cần tài khoản, không watermark và không giới hạn mỗi ngày",
+          "Hoạt động trên mọi trình duyệt hiện đại trên Windows, Mac, Linux, iPhone và Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Văn bản sang PDF",

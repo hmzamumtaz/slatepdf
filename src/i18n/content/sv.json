@@ -1826,6 +1826,41 @@
         ]
       }
     },
+    "create-fillable-pdf": {
+      "slug": "create-fillable-pdf",
+      "name": "Skapa ifyllbar PDF",
+      "description": "Lägg till textfält, kryssrutor, rullgardinslistor och radioknappar i vilken PDF som helst – gratis och utan uppladdning",
+      "seoTitle": "Skapa ett ifyllbart PDF-formulär online gratis, utan uppladdning",
+      "metaDescription": "Gör vilken PDF som helst till ett ifyllbart formulär online gratis: lägg till textfält, kryssrutor, rullgardinslistor och radioknappar i din webbläsare. Ingen uppladdning, inget konto.",
+      "faqs": [
+        {
+          "q": "Kan jag fylla i fälten jag skapar?",
+          "a": "Ja. Resultatet är ett standard-PDF-formulär: öppna det i vilken PDF-läsare som helst, eller fyll i det här med Fyll i PDF-formulär, och spara den färdiga kopian."
+        },
+        {
+          "q": "Hittar det de tomma raderna i mitt formulär?",
+          "a": "Nej. Fälten placeras där du klickar på sidan – det finns ingen automatisk upptäckt. Om formuläret är en skanning fungerar fälten ändå, men du placerar dem på ögonmått."
+        },
+        {
+          "q": "Laddas min PDF upp?",
+          "a": "Nej. Fälten läggs till helt i din webbläsare, så PDF-filen lämnar aldrig din enhet."
+        }
+      ],
+      "howTo": {
+        "title": "Så skapar du ett ifyllbart PDF-formulär",
+        "intro": "Skapa ifyllbar PDF lägger till riktiga formulärfält – textfält, kryssrutor, rullgardinslistor och radioknappar – i vilken PDF som helst, där du klickar på sidan.",
+        "steps": [
+          "Välj din PDF",
+          "Välj en fälttyp och klicka på sidan för att placera den",
+          "Klicka på Skapa ifyllbar PDF och ladda ned formuläret"
+        ],
+        "benefits": [
+          "Privat – filen bearbetas i din webbläsare och laddas aldrig upp",
+          "Gratis, utan konto, utan vattenstämpel och utan daglig gräns",
+          "Fungerar i alla moderna webbläsare på Windows, Mac, Linux, iPhone och Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Text till PDF",

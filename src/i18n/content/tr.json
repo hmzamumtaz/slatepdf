@@ -1826,6 +1826,41 @@
         "title": "PDF formu nasıl doldurulur"
       }
     },
+    "create-fillable-pdf": {
+      "slug": "create-fillable-pdf",
+      "name": "Doldurulabilir PDF Oluştur",
+      "description": "Herhangi bir PDF dosyasına metin alanları, onay kutuları, açılır listeler ve radyo düğmeleri ekleyin — ücretsiz, yükleme yok",
+      "seoTitle": "Çevrimiçi Ücretsiz Doldurulabilir PDF Formu Oluştur, Yükleme Yok",
+      "metaDescription": "Herhangi bir PDF dosyasını çevrimiçi ücretsiz doldurulabilir forma dönüştürün: tarayıcınızda metin alanları, onay kutuları, açılır listeler ve radyo düğmeleri ekleyin. Yükleme yok, hesap yok.",
+      "faqs": [
+        {
+          "q": "Oluşturduğum alanları doldurabilir miyim?",
+          "a": "Evet. Çıktı standart bir PDF formudur: herhangi bir PDF okuyucusunda açın veya burada PDF Formu Doldur ile doldurup tamamlanmış kopyayı kaydedin."
+        },
+        {
+          "q": "Formumdaki boş satırları algılıyor mu?",
+          "a": "Hayır. Alanlar sayfada tıkladığınız yere yerleştirilir — otomatik algılama yoktur. Formunuz taranmışsa alanlar yine de çalışır, ancak onları göz kararıyla yerleştirirsiniz."
+        },
+        {
+          "q": "PDF dosyam yükleniyor mu?",
+          "a": "Hayır. Alanlar tamamen tarayıcınızda eklenir, bu nedenle PDF cihazınızdan asla ayrılmaz."
+        }
+      ],
+      "howTo": {
+        "title": "Doldurulabilir PDF Formu Nasıl Oluşturulur",
+        "intro": "Doldurulabilir PDF Oluştur, herhangi bir PDF dosyasına gerçek form alanları — metin alanları, onay kutuları, açılır listeler ve radyo düğmeleri — ekler; sayfada tıkladığınız yere yerleştirilir.",
+        "steps": [
+          "PDF dosyanızı seçin",
+          "Bir alan türü seçin ve yerleştirmek için sayfaya tıklayın",
+          "Doldurulabilir PDF Oluştur’a tıklayın ve formu indirin"
+        ],
+        "benefits": [
+          "Gizli — dosya tarayıcınızda işlenir ve asla yüklenmez",
+          "Ücretsiz; hesap, filigran ve günlük sınır yok",
+          "Windows, Mac, Linux, iPhone ve Android'deki her modern tarayıcıda çalışır"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Metinden PDF'ye",
