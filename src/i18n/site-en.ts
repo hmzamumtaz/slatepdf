@@ -44,6 +44,7 @@ export const site = {
   footerPrivacy: 'Privacy (English)',
   footerTerms: 'Terms (English)',
   listedOn: 'Listed on',
+  footerLanguages: 'Languages',
   breadcrumbHome: 'Home',
   breadcrumbTools: 'PDF Tools',
   whyToolHeading: 'Why use {tool} here?',

@@ -3361,7 +3361,14 @@ export async function buildEpub(title: string, pages: EpubPage[]): Promise<Blob>
   if (pages.length === 0) throw new Error('That PDF has no pages to convert.');
   const JSZip = (await import('jszip')).default;
   const zip = new JSZip();
-  const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  // Text pulled from a PDF can carry characters XML forbids — control codes
+  // from broken font maps, lone surrogates, U+FFFE/FFFF. One of those makes the
+  // whole chapter unparseable and readers refuse the book, so drop them first.
+  const xmlSafe = (s: string) => s.replace(
+    /[\u0000-\u0008\u000B\u000C\u000E-\u001F\uFFFE\uFFFF]|[\uD800-\uDBFF](?![\uDC00-\uDFFF])|(?<![\uD800-\uDBFF])[\uDC00-\uDFFF]/g,
+    '',
+  );
+  const esc = (s: string) => xmlSafe(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   const id = epubId();
   const modified = new Date().toISOString().replace(/\.\d{3}Z$/, 'Z');
   const pad = (n: number) => String(n).padStart(3, '0');

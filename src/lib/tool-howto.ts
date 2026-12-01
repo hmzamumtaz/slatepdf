@@ -326,7 +326,7 @@ const howTos: Record<string, Omit<ToolHowTo, 'benefits'> & { benefits?: string[]
   },
   'crop-pdf': {
     title: 'How to crop a PDF',
-    intro: 'Crop PDF trims the same margin from the top, bottom, left and right of every page — ideal for cutting away white space or scanner borders.',
+    intro: 'Crop a PDF free in your browser: trim the same margin from the top, bottom, left and right of every page to cut away white space or scanner borders. Nothing is uploaded.',
     steps: [
       'Choose one or more PDFs',
       'Set how many points to trim from each edge',
