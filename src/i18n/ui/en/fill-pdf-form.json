@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "Add fields with Create Fillable PDF",
   "Checked": "Checked",
   "Choose a PDF with fillable form fields to see them here.": "Choose a PDF with fillable form fields to see them here.",
   "Choose…": "Choose…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.",
+  "No fillable fields in this PDF": "No fillable fields in this PDF",
+  "Only the first 20 pages are shown.": "Only the first 20 pages are shown.",
+  "Page": "Page",
+  "Page {page}": "Page {page}",
   "Save Filled PDF": "Save Filled PDF",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.",
-  "This field type cannot be filled here.": "This field type cannot be filled here."
+  "This PDF could not be opened": "This PDF could not be opened",
+  "This PDF has no fillable fields to fill.": "This PDF has no fillable fields to fill.",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.",
+  "This is an XFA form": "This is an XFA form",
+  "Type on the page with Edit PDF": "Type on the page with Edit PDF",
+  "Type straight into the fields on the page.": "Type straight into the fields on the page.",
+  "{count} fillable field found": "{count} fillable field found",
+  "{count} fillable fields found": "{count} fillable fields found"
 }
