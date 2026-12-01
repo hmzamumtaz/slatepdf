@@ -1968,6 +1968,41 @@
         ]
       }
     },
+    "invert-pdf": {
+      "slug": "invert-pdf",
+      "name": "Inverter PDF",
+      "description": "Inverta as cores de um PDF: páginas escuras ficam claras e claras ficam escuras, grátis e sem upload",
+      "seoTitle": "Inverter PDF online grátis: inverta as cores de um PDF",
+      "metaDescription": "Inverta um PDF online grátis: vire as cores de cada página, as escuras ficam claras e as claras escuras. Seu arquivo nunca sai do navegador: sem upload, sem conta.",
+      "faqs": [
+        {
+          "q": "O texto continuará selecionável?",
+          "a": "Não. As páginas são reconstruídas como imagens invertidas, então o texto passa a fazer parte da imagem. Use para ler em telas escuras ou para imprimir, não para editar o texto depois."
+        },
+        {
+          "q": "Funciona com PDFs digitalizados?",
+          "a": "Sim. As páginas digitalizadas já são imagens, então invertem sem problema: uma página escura fica clara e fácil de ler."
+        },
+        {
+          "q": "Meu PDF é enviado?",
+          "a": "Não. A inversão acontece totalmente no seu navegador, então o PDF nunca sai do seu dispositivo."
+        }
+      ],
+      "howTo": {
+        "title": "Como inverter um PDF",
+        "intro": "Inverter PDF vira as cores de cada página: as escuras ficam claras e as claras escuras. As páginas viram imagens, então o texto não pode mais ser selecionado depois.",
+        "steps": [
+          "Escolha seu PDF",
+          "Clique em Inverter cores",
+          "Baixe o PDF invertido"
+        ],
+        "benefits": [
+          "Privado — o arquivo é processado no seu navegador e nunca é enviado",
+          "Grátis, sem conta, sem marca d'água e sem limite diário",
+          "Funciona em qualquer navegador moderno no Windows, Mac, Linux, iPhone e Android"
+        ]
+      }
+    },
     "resize-pdf": {
       "slug": "resize-pdf",
       "name": "Redimensionar PDF",

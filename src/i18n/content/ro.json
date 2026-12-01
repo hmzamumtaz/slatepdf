@@ -1968,6 +1968,41 @@
         ]
       }
     },
+    "invert-pdf": {
+      "slug": "invert-pdf",
+      "name": "Inversează PDF",
+      "description": "Inversează culorile unui PDF: paginile întunecate devin deschise și cele deschise întunecate, gratuit și fără încărcare",
+      "seoTitle": "Inversează PDF online gratuit: inversează culorile unui PDF",
+      "metaDescription": "Inversează un PDF online gratuit: răstoarnă culorile fiecărei pagini – cele întunecate devin deschise și cele deschise întunecate. Fișierul tău nu părăsește niciodată browserul: fără încărcare, fără cont.",
+      "faqs": [
+        {
+          "q": "Textul va mai putea fi selectat?",
+          "a": "Nu. Paginile sunt reconstruite ca imagini inversate, așa că textul devine parte a imaginii. Folosește-l pentru a citi pe ecrane întunecate sau pentru a imprima, nu pentru a edita textul după aceea."
+        },
+        {
+          "q": "Funcționează cu PDF-uri scanate?",
+          "a": "Da. Paginile scanate sunt deja imagini, așa că se inversează curat: o scanare întunecată devine deschisă și ușor de citit."
+        },
+        {
+          "q": "PDF-ul meu este încărcat?",
+          "a": "Nu. Inversarea se face complet în browserul tău, așa că PDF-ul nu părăsește niciodată dispozitivul tău."
+        }
+      ],
+      "howTo": {
+        "title": "Cum să inversezi un PDF",
+        "intro": "Inversează PDF răstoarnă culorile fiecărei pagini: cele întunecate devin deschise și cele deschise întunecate. Paginile devin imagini, așa că textul nu mai poate fi selectat după aceea.",
+        "steps": [
+          "Alege PDF-ul tău",
+          "Dă clic pe Inversează culorile",
+          "Descarcă PDF-ul inversat"
+        ],
+        "benefits": [
+          "Privat — fișierul este procesat în browser și nu este încărcat niciodată",
+          "Gratuit, fără cont, fără filigran și fără limită zilnică",
+          "Funcționează în orice browser modern pe Windows, Mac, Linux, iPhone și Android"
+        ]
+      }
+    },
     "resize-pdf": {
       "slug": "resize-pdf",
       "name": "Redimensionare PDF",

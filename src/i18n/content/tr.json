@@ -1968,6 +1968,41 @@
         "title": "PDF gri tonlamaya nasıl çevrilir"
       }
     },
+    "invert-pdf": {
+      "slug": "invert-pdf",
+      "name": "PDF Ters Çevir",
+      "description": "Bir PDF’nin renklerini tersine çevirin: koyu sayfalar açık, açık sayfalar koyu olur, ücretsiz ve yükleme yok",
+      "seoTitle": "PDF Ters Çevir çevrimiçi ücretsiz: PDF renklerini tersine çevirin",
+      "metaDescription": "Bir PDF’yi çevrimiçi ücretsiz tersine çevirin: her sayfanın renklerini çevirin – koyu sayfalar açık, açık sayfalar koyu olur. Dosyanız tarayıcınızdan asla ayrılmaz: yükleme yok, hesap yok.",
+      "faqs": [
+        {
+          "q": "Metin hâlâ seçilebilecek mi?",
+          "a": "Hayır. Sayfalar ters çevrilmiş görüntüler olarak yeniden oluşturulur, bu yüzden metin görüntünün bir parçası olur. Bunu koyu ekranlarda okumak veya yazdırmak için kullanın, metni sonradan düzenlemek için değil."
+        },
+        {
+          "q": "Taranmış PDF’lerde çalışır mı?",
+          "a": "Evet. Taranmış sayfalar zaten görüntüdür, bu yüzden tertemiz ters çevrilir: koyu bir tarama açık ve okunması kolay olur."
+        },
+        {
+          "q": "PDF’m yükleniyor mu?",
+          "a": "Hayır. Ters çevirme tamamen tarayıcınızda gerçekleşir, bu yüzden PDF cihazınızdan asla ayrılmaz."
+        }
+      ],
+      "howTo": {
+        "title": "PDF nasıl ters çevrilir",
+        "intro": "PDF Ters Çevir, her sayfanın renklerini çevirir: koyu sayfalar açık, açık sayfalar koyu olur. Sayfalar görüntüye dönüşür, bu yüzden metin sonrasında seçilemez.",
+        "steps": [
+          "PDF’nizi seçin",
+          "Renkleri Ters Çevir’e tıklayın",
+          "Ters çevrilmiş PDF’yi indirin"
+        ],
+        "benefits": [
+          "Gizli — dosya tarayıcınızda işlenir ve asla yüklenmez",
+          "Ücretsiz; hesap, filigran ve günlük sınır yok",
+          "Windows, Mac, Linux, iPhone ve Android'deki her modern tarayıcıda çalışır"
+        ]
+      }
+    },
     "resize-pdf": {
       "slug": "resize-pdf",
       "name": "PDF Yeniden Boyutlandır",
