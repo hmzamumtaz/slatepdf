@@ -1686,6 +1686,41 @@
         ]
       }
     },
+    "pdf-to-epub": {
+      "slug": "pdf-to-epub",
+      "name": "PDF EPUB 変換",
+      "description": "PDFをあらゆる電子書籍リーダーで読めるリフロー型EPUB電子書籍に変換",
+      "seoTitle": "PDF EPUB 変換 — 無料、アップロード不要でPDFをEPUBに",
+      "metaDescription": "ブラウザでPDFをEPUBに無料変換。Kindle、Kobo、Apple Books対応のリフロー型電子書籍で、章と目次付き。アップロードも登録も不要です。",
+      "faqs": [
+        {
+          "q": "EPUBはKindleで使えますか？",
+          "a": "はい。AmazonのSend to KindleはEPUBファイルを直接受け付けます。Kobo、Apple Books、Google Play ブックスもEPUBにネイティブ対応しています。このファイルは標準のEPUB 3です。"
+        },
+        {
+          "q": "変換で画像は保持されますか？",
+          "a": "テキストページはテキストを保持しますが、埋め込まれた写真や図は引き継がれません。テキストのないスキャンページはページ画像になるため、空のページは出ません。"
+        },
+        {
+          "q": "変換のためにPDFをアップロードしますか？",
+          "a": "いいえ。EPUBはお使いのブラウザでPDFから読み取ったテキストから作られるため、ファイルがデバイスから出ることはありません。"
+        }
+      ],
+      "howTo": {
+        "title": "PDFをEPUBに変換する方法",
+        "intro": "PDF EPUB 変換は、PDFをリフロー型の電子書籍に変えます。1ページが1章になり、目次付きでKindle、Kobo、Apple Booksですぐ読めます。",
+        "steps": [
+          "実際のテキストがあるPDFを選んでください（スキャンページはページ画像になります）",
+          "「EPUBに変換」をクリック",
+          ".epubファイルをダウンロードし、電子書籍アプリで開く"
+        ],
+        "benefits": [
+          "プライベート：ファイルはブラウザー内で処理され、アップロードされません",
+          "無料で、アカウント登録・透かし・1日の利用制限はありません",
+          "Windows、Mac、Linux、iPhone、Androidの最新ブラウザーで動作します"
+        ]
+      }
+    },
     "edit-metadata": {
       "slug": "edit-metadata",
       "name": "メタデータ編集",
