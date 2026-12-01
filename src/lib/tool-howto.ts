@@ -438,6 +438,15 @@ const howTos: Record<string, Omit<ToolHowTo, 'benefits'> & { benefits?: string[]
       'Download the .html file, or copy the markup from the preview',
     ],
   },
+  'pdf-to-epub': {
+    title: 'How to convert PDF to EPUB',
+    intro: 'PDF to EPUB turns a PDF into a reflowable ebook: one chapter per PDF page, with a table of contents, ready for Kindle, Kobo and Apple Books.',
+    steps: [
+      'Choose a PDF with real text (scanned pages become page images)',
+      'Click Convert to EPUB',
+      'Download the .epub file and open it in your e-reader app',
+    ],
+  },
   'edit-metadata': {
     title: 'How to edit PDF metadata',
     intro: 'Edit Metadata changes the information stored about a PDF — its title, author, subject and keywords — without touching the pages.',

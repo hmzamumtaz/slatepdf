@@ -441,6 +441,16 @@ const toolSeo: Record<string, {
       { q: 'Is my PDF uploaded to convert it to HTML?', a: 'No. The text is extracted and the HTML is built in your browser, so the PDF never leaves your device.' },
     ],
   },
+  'pdf-to-epub': {
+    title: 'PDF to EPUB — Convert PDF to EPUB Free, No Upload',
+    description: 'Convert a PDF to EPUB free in your browser: a reflowable ebook for Kindle, Kobo and Apple Books, with chapters and a table of contents. No upload, no sign-up.',
+    keywords: ['pdf to epub', 'convert pdf to epub', 'pdf to epub free', 'pdf to ebook', 'pdf to epub converter'],
+    faqs: [
+      { q: 'Will the EPUB work on my Kindle?', a: 'Yes. Amazon’s Send to Kindle accepts EPUB files directly, and Kobo, Apple Books and Google Play Books read EPUB natively. The file is a standard EPUB 3 book.' },
+      { q: 'Does converting keep the images?', a: 'Text pages keep their text; embedded photos and figures are not carried over. A scanned page with no text becomes a page image instead, so nothing comes out empty.' },
+      { q: 'Is my PDF uploaded to convert it?', a: 'No. The EPUB is built in your browser from the text read out of your PDF, so the file never leaves your device.' },
+    ],
+  },
   'edit-metadata': {
     title: 'Edit PDF Metadata — Change Title, Author & Keywords',
     description: 'Change a PDF title, author, subject and keywords in your browser. Free, no sign-up, no upload.',

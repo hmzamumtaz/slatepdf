@@ -35,6 +35,7 @@ interface ProcessedResult {
 
 const EXT_MAP: Record<string, string> = {
   'application/pdf': '.pdf',
+  'application/epub+zip': '.epub',
   'application/vnd.openxmlformats-officedocument.wordprocessingml.document': '.docx',
   'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet': '.xlsx',
   'application/vnd.openxmlformats-officedocument.presentationml.presentation': '.pptx',

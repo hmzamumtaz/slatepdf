@@ -28,6 +28,7 @@ import OcrPdfTool from './OcrPdfTool';
 import OptimizePdfTool from './OptimizePdfTool';
 import OrganizePdfTool from './OrganizePdfTool';
 import PdfToExcelTool from './PdfToExcelTool';
+import PdfToEpubTool from './PdfToEpubTool';
 import PdfToJpgTool from './PdfToJpgTool';
 import PdfToHtmlTool from './PdfToHtmlTool';
 import PdfToMarkdownTool from './PdfToMarkdownTool';
@@ -87,6 +88,7 @@ export const toolComponents: Record<string, ComponentType> = {
   'optimize-pdf': OptimizePdfTool,
   'organize-pdf': OrganizePdfTool,
   'pdf-to-excel': PdfToExcelTool,
+  'pdf-to-epub': PdfToEpubTool,
   'pdf-to-jpg': PdfToJpgTool,
   'pdf-to-html': PdfToHtmlTool,
   'pdf-to-markdown': PdfToMarkdownTool,

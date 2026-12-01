@@ -1686,6 +1686,41 @@
         ]
       }
     },
+    "pdf-to-epub": {
+      "slug": "pdf-to-epub",
+      "name": "PDF to EPUB",
+      "description": "Turn a PDF into a reflowable EPUB ebook for any e-reader",
+      "seoTitle": "PDF to EPUB — Convert PDF to EPUB Free, No Upload",
+      "metaDescription": "Convert a PDF to EPUB free in your browser: a reflowable ebook for Kindle, Kobo and Apple Books, with chapters and a table of contents. No upload, no sign-up.",
+      "faqs": [
+        {
+          "q": "Will the EPUB work on my Kindle?",
+          "a": "Yes. Amazon’s Send to Kindle accepts EPUB files directly, and Kobo, Apple Books and Google Play Books read EPUB natively. The file is a standard EPUB 3 book."
+        },
+        {
+          "q": "Does converting keep the images?",
+          "a": "Text pages keep their text; embedded photos and figures are not carried over. A scanned page with no text becomes a page image instead, so nothing comes out empty."
+        },
+        {
+          "q": "Is my PDF uploaded to convert it?",
+          "a": "No. The EPUB is built in your browser from the text read out of your PDF, so the file never leaves your device."
+        }
+      ],
+      "howTo": {
+        "title": "How to convert PDF to EPUB",
+        "intro": "PDF to EPUB turns a PDF into a reflowable ebook: one chapter per PDF page, with a table of contents, ready for Kindle, Kobo and Apple Books.",
+        "steps": [
+          "Choose a PDF with real text (scanned pages become page images)",
+          "Click Convert to EPUB",
+          "Download the .epub file and open it in your e-reader app"
+        ],
+        "benefits": [
+          "Private — the file is processed in your browser and never uploaded",
+          "Free, with no account, no watermark and no daily limit",
+          "Works in any modern browser on Windows, Mac, Linux, iPhone and Android"
+        ]
+      }
+    },
     "edit-metadata": {
       "slug": "edit-metadata",
       "name": "Edit Metadata",

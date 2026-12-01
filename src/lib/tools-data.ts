@@ -64,6 +64,7 @@ export const tools: ToolInfo[] = [
   { slug: 'pdf-to-text', name: 'PDF to Text', description: 'Extract all the text from a PDF into a plain .txt file', icon: 'AlignLeft', category: 'Export PDF', color: '#64748b' },
   { slug: 'extract-images', name: 'Extract Images', description: 'Pull the photos and figures out of a PDF as PNG files', icon: 'Image', category: 'Export PDF', color: '#d946ef' },
   { slug: 'pdf-to-html', name: 'PDF to HTML', description: 'Turn a PDF into a plain HTML web page', icon: 'FileCode', category: 'Export PDF', color: '#0f766e' },
+  { slug: 'pdf-to-epub', name: 'PDF to EPUB', description: 'Turn a PDF into a reflowable EPUB ebook for any e-reader', icon: 'BookOpen', category: 'Export PDF', color: '#7c3aed' },
 
   // Edit
   { slug: 'edit-pdf', name: 'Edit PDF', description: 'Change the text, headings and numbers in a PDF', icon: 'TextCursorInput', category: 'Modify PDF', color: '#7c3aed' },

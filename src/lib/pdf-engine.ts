@@ -3302,6 +3302,117 @@ export async function pdfToHtml(file: File): Promise<string> {
 }
 
 /**
+ * Convert a PDF into a reflowable EPUB 3 ebook, in the browser.
+ *
+ * Each PDF page becomes one chapter: pages with real text become
+ * reflowable text, and pages with no text layer (scans) become a page
+ * image instead, so no page comes out empty. The book is a standard
+ * EPUB 3 package — mimetype, container, OPF, nav and NCX table of
+ * contents — built with JSZip. No upload, no server.
+ */
+export interface EpubResult {
+  blob: Blob;
+  title: string;
+  pageCount: number;
+  /** Text of the first page that has any, for the on-page preview. */
+  previewText: string;
+}
+
+export interface EpubPage {
+  text: string;
+  image?: { bytes: Uint8Array; mediaType: 'image/jpeg' | 'image/png' };
+}
+
+export async function pdfToEpub(file: File): Promise<EpubResult> {
+  const pages = await extractTextFromPdf(file);
+  if (pages.length === 0) throw new Error('That PDF has no pages to convert.');
+  const title = file.name.replace(/\.pdf$/i, '') || 'Untitled';
+
+  const epubPages: EpubPage[] = pages.map(text => ({ text }));
+  const empty = pages.map((t, i) => (t.trim() ? -1 : i)).filter(i => i >= 0);
+  if (empty.length > 0) {
+    const rendered = await renderPdfPages(file, empty.map(i => i + 1));
+    for (const r of rendered) {
+      const base64 = r.url.split(',')[1] ?? '';
+      const bin = atob(base64);
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      epubPages[r.page - 1].image = { bytes, mediaType: 'image/jpeg' };
+    }
+  }
+
+  const blob = await buildEpub(title, epubPages);
+  return { blob, title, pageCount: pages.length, previewText: pages.find(p => p.trim()) ?? '' };
+}
+
+function epubId(): string {
+  const c = globalThis.crypto;
+  if (c && typeof c.randomUUID === 'function') return `urn:uuid:${c.randomUUID()}`;
+  return `urn:uuid:slatepdf-${Date.now().toString(36)}-${Math.floor(Math.random() * 1e9).toString(36)}`;
+}
+
+/**
+ * Package page text (and optional page images) as a valid EPUB 3 file.
+ * Pure packaging — no PDF reading here — so the output structure can be
+ * checked on its own. The mimetype entry is stored uncompressed and
+ * added first, as the EPUB spec requires.
+ */
+export async function buildEpub(title: string, pages: EpubPage[]): Promise<Blob> {
+  if (pages.length === 0) throw new Error('That PDF has no pages to convert.');
+  const JSZip = (await import('jszip')).default;
+  const zip = new JSZip();
+  const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const id = epubId();
+  const modified = new Date().toISOString().replace(/\.\d{3}Z$/, 'Z');
+  const pad = (n: number) => String(n).padStart(3, '0');
+  const chapterName = (i: number) => `chapter-${pad(i + 1)}.xhtml`;
+  const imageName = (i: number) => `images/page-${pad(i + 1)}.${pages[i].image?.mediaType === 'image/png' ? 'png' : 'jpg'}`;
+
+  zip.file('mimetype', 'application/epub+zip', { compression: 'STORE' });
+  zip.file('META-INF/container.xml',
+    `<?xml version="1.0" encoding="utf-8"?>\n<container version="1.0" xmlns="urn:oasis:names:tc:opendocument:xmlns:container">\n  <rootfiles>\n    <rootfile full-path="OEBPS/content.opf" media-type="application/oebps-package+xml"/>\n  </rootfiles>\n</container>\n`);
+
+  const manifestItems = [
+    `<item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>`,
+    `<item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>`,
+    `<item id="css" href="style.css" media-type="text/css"/>`,
+    ...pages.map((p, i) => `<item id="ch${i + 1}" href="${chapterName(i)}" media-type="application/xhtml+xml"/>`),
+    ...pages.map((p, i) => p.image ? `<item id="img${i + 1}" href="${imageName(i)}" media-type="${p.image.mediaType}"/>` : '').filter(Boolean),
+  ];
+  const spineItems = pages.map((_, i) => `    <itemref idref="ch${i + 1}"/>`).join('\n');
+  zip.file('OEBPS/content.opf',
+    `<?xml version="1.0" encoding="utf-8"?>\n<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="book-id" version="3.0">\n  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">\n    <dc:identifier id="book-id">${esc(id)}</dc:identifier>\n    <dc:title>${esc(title)}</dc:title>\n    <dc:language>en</dc:language>\n    <meta property="dcterms:modified">${modified}</meta>\n  </metadata>\n  <manifest>\n    ${manifestItems.join('\n    ')}\n  </manifest>\n  <spine toc="ncx">\n${spineItems}\n  </spine>\n</package>\n`);
+
+  const navItems = pages.map((_, i) => `      <li><a href="${chapterName(i)}">Page ${i + 1}</a></li>`).join('\n');
+  zip.file('OEBPS/nav.xhtml',
+    `<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" xml:lang="en" lang="en">\n<head><title>${esc(title)}</title></head>\n<body>\n<nav epub:type="toc">\n<h1>Contents</h1>\n<ol>\n${navItems}\n</ol>\n</nav>\n</body>\n</html>\n`);
+
+  const ncxPoints = pages.map((_, i) =>
+    `    <navPoint id="np${i + 1}" playOrder="${i + 1}"><navLabel><text>Page ${i + 1}</text></navLabel><content src="${chapterName(i)}"/></navPoint>`).join('\n');
+  zip.file('OEBPS/toc.ncx',
+    `<?xml version="1.0" encoding="utf-8"?>\n<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">\n  <head>\n    <meta name="dtb:uid" content="${esc(id)}"/>\n    <meta name="dtb:depth" content="1"/>\n    <meta name="dtb:totalPageCount" content="0"/>\n    <meta name="dtb:maxPageNumber" content="0"/>\n  </head>\n  <docTitle><text>${esc(title)}</text></docTitle>\n  <navMap>\n${ncxPoints}\n  </navMap>\n</ncx>\n`);
+
+  zip.file('OEBPS/style.css',
+    'body { font-family: serif; line-height: 1.5; margin: 5%; }\n' +
+    'h1 { font-size: 1.3em; }\n' +
+    'p { margin: 0 0 0.8em 0; }\n' +
+    'img { max-width: 100%; height: auto; }\n' +
+    '.page-image { text-align: center; }\n');
+
+  pages.forEach((p, i) => {
+    const paras = p.text.split('\n').filter(l => l.trim()).map(l => `<p>${esc(l.trim())}</p>`).join('\n');
+    const imageBlock = p.image
+      ? `<div class="page-image"><img src="${imageName(i)}" alt="Page ${i + 1}"/></div>\n<p>This page is a scanned image, so it is kept as a picture.</p>`
+      : '';
+    zip.file(`OEBPS/${chapterName(i)}`,
+      `<?xml version="1.0" encoding="utf-8"?>\n<!DOCTYPE html>\n<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en">\n<head><title>Page ${i + 1}</title><link rel="stylesheet" type="text/css" href="style.css"/></head>\n<body>\n<h1>Page ${i + 1}</h1>\n${paras}${paras && imageBlock ? '\n' : ''}${imageBlock}\n</body>\n</html>\n`);
+    if (p.image) zip.file(`OEBPS/${imageName(i)}`, p.image.bytes);
+  });
+
+  return zip.generateAsync({ type: 'blob', mimeType: 'application/epub+zip', compression: 'DEFLATE', compressionOptions: { level: 6 } });
+}
+
+/**
  * Decode a BMP or GIF image (which pdf-lib cannot embed directly) to PNG
  * via canvas, so the image-to-PDF tools accept them like JPG/PNG/WebP.
  */
