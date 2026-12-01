@@ -54,13 +54,13 @@
     "footerTagline": "Free PDF tools that run in your browser. Edit, convert, merge and compress PDFs without uploading them.",
     "footerPrivate": "100% private. Files never leave your device.",
     "footerAllTools": "All {count} PDF tools",
+    "footerLanguages": "Languages",
     "footerNoSignup": "No sign-up",
     "footerNoWatermark": "No watermarks",
     "footerAbout": "About (English)",
     "footerPrivacy": "Privacy (English)",
     "footerTerms": "Terms (English)",
     "listedOn": "Listed on",
-    "footerLanguages": "Languages",
     "breadcrumbHome": "Home",
     "breadcrumbTools": "PDF Tools",
     "whyToolHeading": "Why use {tool} here?",
@@ -323,149 +323,6 @@
           "Rewrite the list in the order you want, for example 3, 1, 2, 4",
           "Check the preview of the new order",
           "Click Organize PDF and download the result"
-        ],
-        "benefits": [
-          "Private — the file is processed in your browser and never uploaded",
-          "Free, with no account, no watermark and no daily limit",
-          "Works in any modern browser on Windows, Mac, Linux, iPhone and Android"
-        ]
-      }
-    },
-    "alternate-mix": {
-      "slug": "alternate-mix",
-      "name": "Alternate & Mix",
-      "description": "Interleave the pages of two PDFs, one after the other",
-      "seoTitle": "Alternate & Mix PDF — Interleave Two PDFs Free",
-      "metaDescription": "Interleave the pages of two PDFs — page 1 of each, then page 2 of each — into one file. Free, no sign-up, no upload.",
-      "faqs": [
-        {
-          "q": "What if the two PDFs have different lengths?",
-          "a": "The shorter one runs out first; the longer one's remaining pages go at the end, in order."
-        },
-        {
-          "q": "Which document comes first?",
-          "a": "The first document you add supplies page 1, the second supplies page 2, and they keep alternating from there."
-        },
-        {
-          "q": "What is this used for?",
-          "a": "Combining two versions of a document page by page, interleaving questions and answers, or merging front and back scans into reading order."
-        }
-      ],
-      "howTo": {
-        "title": "How to interleave two PDFs",
-        "intro": "Alternate & Mix takes two PDFs and interleaves their pages — page 1 of each, then page 2 of each — into a single file.",
-        "steps": [
-          "Add the first document, then the second",
-          "Click Mix PDFs",
-          "Download the interleaved file"
-        ],
-        "benefits": [
-          "Private — the file is processed in your browser and never uploaded",
-          "Free, with no account, no watermark and no daily limit",
-          "Works in any modern browser on Windows, Mac, Linux, iPhone and Android"
-        ]
-      }
-    },
-    "remove-blank-pages": {
-      "slug": "remove-blank-pages",
-      "name": "Remove Blank Pages",
-      "description": "Delete the blank pages from a PDF",
-      "seoTitle": "Remove Blank Pages — Delete Blank PDF Pages Free",
-      "metaDescription": "Find and delete the blank pages in a PDF — the ones scanners add by mistake. Free, no sign-up, no upload.",
-      "faqs": [
-        {
-          "q": "How does it know a page is blank?",
-          "a": "It renders each page and measures how much ink is on it. Pages below the threshold are listed before anything is removed, so you see exactly what will go."
-        },
-        {
-          "q": "Will it remove a page that only has a page number?",
-          "a": "Not on the Balanced setting — a page number counts as ink. If it still removes a page you wanted, use Strict and run it again."
-        },
-        {
-          "q": "Is my PDF uploaded?",
-          "a": "No. Detection and removal run entirely in your browser."
-        }
-      ],
-      "howTo": {
-        "title": "How to remove blank pages from a PDF",
-        "intro": "Remove Blank Pages finds the blank pages a scanner added — usually at the end of a stack — lists them, and drops them, leaving the rest untouched.",
-        "steps": [
-          "Choose your PDF",
-          "Check the blank pages it found, and change the sensitivity if it missed any or flagged a page you want",
-          "Click Remove Blank Pages",
-          "Download the cleaned PDF"
-        ],
-        "benefits": [
-          "Private — the file is processed in your browser and never uploaded",
-          "Free, with no account, no watermark and no daily limit",
-          "Works in any modern browser on Windows, Mac, Linux, iPhone and Android"
-        ]
-      }
-    },
-    "n-up-pdf": {
-      "slug": "n-up-pdf",
-      "name": "N-up PDF",
-      "description": "Put 2, 4, 6 or 9 pages on each sheet",
-      "seoTitle": "N-up PDF — Put Multiple Pages on One Sheet Free",
-      "metaDescription": "Put 2, 4, 6 or 9 PDF pages on each sheet, for booklets and handouts. Free, no sign-up, no upload.",
-      "faqs": [
-        {
-          "q": "What size are the sheets?",
-          "a": "Each sheet stays the size of the first page of your PDF — usually A4 or Letter. Source pages are scaled to fit their cell."
-        },
-        {
-          "q": "Will the text stay readable?",
-          "a": "Yes. Pages are re-laid-out, not re-rendered, so text and vectors stay sharp. At 9-up the print is small, as it should be."
-        },
-        {
-          "q": "Can I choose the order?",
-          "a": "Pages run left to right, top to bottom, in the original order."
-        }
-      ],
-      "howTo": {
-        "title": "How to put multiple PDF pages on one sheet",
-        "intro": "N-up PDF lays 2, 4, 6 or 9 source pages on each sheet, for booklets and handouts. Each sheet stays the size of the first page.",
-        "steps": [
-          "Choose your PDF",
-          "Pick 2-up, 4-up, 6-up or 9-up",
-          "Click Create N-up PDF",
-          "Download the result"
-        ],
-        "benefits": [
-          "Private — the file is processed in your browser and never uploaded",
-          "Free, with no account, no watermark and no daily limit",
-          "Works in any modern browser on Windows, Mac, Linux, iPhone and Android"
-        ]
-      }
-    },
-    "add-blank-page": {
-      "slug": "add-blank-page",
-      "name": "Add Blank Page",
-      "description": "Insert blank pages or pages from another PDF",
-      "seoTitle": "Add Blank Page — Insert Pages into a PDF Free",
-      "metaDescription": "Insert blank pages — or every page of another PDF — into a PDF, at the start, the end, after every page, or after a chosen page. Free, no upload.",
-      "faqs": [
-        {
-          "q": "Where can the blank page go?",
-          "a": "At the start, at the end, after every page, or after any page number you choose."
-        },
-        {
-          "q": "How do I insert pages from another PDF?",
-          "a": "Choose \"Pages from another PDF\", add the second file after the first, and pick where its pages go."
-        },
-        {
-          "q": "What size is the blank page?",
-          "a": "The same size as the first page of your PDF."
-        }
-      ],
-      "howTo": {
-        "title": "How to add a blank page to a PDF",
-        "intro": "Add Blank Page inserts blank pages — or every page of a second PDF — at the start, the end, after every page, or after a page you choose.",
-        "steps": [
-          "Choose your PDF",
-          "Pick Blank page, or Pages from another PDF and add the second file",
-          "Choose where the pages go",
-          "Click Add Blank Page and download the result"
         ],
         "benefits": [
           "Private — the file is processed in your browser and never uploaded",
@@ -1033,41 +890,6 @@
         ]
       }
     },
-    "text-to-pdf": {
-      "slug": "text-to-pdf",
-      "name": "Text to PDF",
-      "description": "Turn plain text into a PDF document",
-      "seoTitle": "Text to PDF — Turn Plain Text into a PDF Free",
-      "metaDescription": "Type or paste plain text and turn it into a PDF document in your browser. Free, no sign-up, no upload, no watermark.",
-      "faqs": [
-        {
-          "q": "Can I format the text?",
-          "a": "No. This tool turns plain text into a clean PDF — headings and bold are not carried over. For styled documents, use Word to PDF or HTML to PDF instead."
-        },
-        {
-          "q": "What about long text?",
-          "a": "It flows across as many pages as it needs, with a title on the first page if you add one."
-        },
-        {
-          "q": "Is my text uploaded?",
-          "a": "No. The PDF is built in your browser, so the text never leaves your device."
-        }
-      ],
-      "howTo": {
-        "title": "How to turn text into a PDF",
-        "intro": "Text to PDF turns plain text you type or paste into a clean PDF document, with an optional title on the first page.",
-        "steps": [
-          "Type or paste your text",
-          "Add a document title if you want one",
-          "Click Convert to PDF and download it"
-        ],
-        "benefits": [
-          "Private — the file is processed in your browser and never uploaded",
-          "Free, with no account, no watermark and no daily limit",
-          "Works in any modern browser on Windows, Mac, Linux, iPhone and Android"
-        ]
-      }
-    },
     "pdf-to-jpg": {
       "slug": "pdf-to-jpg",
       "name": "PDF to JPG",
@@ -1307,147 +1129,6 @@
           "Choose one or more PDFs",
           "Click Convert to Markdown",
           "Preview and copy the text on the page, or download the .md file"
-        ],
-        "benefits": [
-          "Private — the file is processed in your browser and never uploaded",
-          "Free, with no account, no watermark and no daily limit",
-          "Works in any modern browser on Windows, Mac, Linux, iPhone and Android"
-        ]
-      }
-    },
-    "pdf-to-text": {
-      "slug": "pdf-to-text",
-      "name": "PDF to Text",
-      "description": "Extract all the text from a PDF into a plain .txt file",
-      "seoTitle": "PDF to Text — Extract Text from PDF Free",
-      "metaDescription": "Extract all the text from a PDF into a plain .txt file, with an optional heading per page. Free, no sign-up, no upload.",
-      "faqs": [
-        {
-          "q": "What does the .txt file contain?",
-          "a": "The text of every page, in page order. Turn on page headings to get a \"Page N\" line before each page, which makes long documents easier to navigate."
-        },
-        {
-          "q": "Does this work on scanned PDFs?",
-          "a": "Only if the scan has a text layer. A plain photo-scan has no text to extract and comes out empty — run OCR PDF on it first, then convert the searchable result to text."
-        },
-        {
-          "q": "Is my PDF uploaded to extract the text?",
-          "a": "No. The text is read from the PDF in your browser, so the file never leaves your device."
-        }
-      ],
-      "howTo": {
-        "title": "How to extract text from a PDF",
-        "intro": "PDF to Text pulls the text out of a PDF into a plain .txt file, one page after another, with an optional heading per page.",
-        "steps": [
-          "Choose a PDF with real text (run OCR PDF first on scans)",
-          "Tick \"Add a heading for each page\" if you want Page N markers",
-          "Click Convert to Text",
-          "Download the .txt, or copy the text from the preview"
-        ],
-        "benefits": [
-          "Private — the file is processed in your browser and never uploaded",
-          "Free, with no account, no watermark and no daily limit",
-          "Works in any modern browser on Windows, Mac, Linux, iPhone and Android"
-        ]
-      }
-    },
-    "extract-images": {
-      "slug": "extract-images",
-      "name": "Extract Images",
-      "description": "Pull the photos and figures out of a PDF as PNG files",
-      "seoTitle": "Extract Images from PDF — Save Photos as PNG Free",
-      "metaDescription": "Pull the photos, logos and figures out of a PDF and save them as PNG files. Free, no sign-up, the PDF never leaves your browser.",
-      "faqs": [
-        {
-          "q": "What quality are the extracted images?",
-          "a": "Full embedded quality — the image is saved exactly as it sits inside the PDF, as a PNG. Nothing is re-compressed or downscaled."
-        },
-        {
-          "q": "What if my PDF is a scan?",
-          "a": "A scanned page is one big image, so you get that whole page image back. For real text pages, each embedded photo, logo and figure is extracted separately."
-        },
-        {
-          "q": "Is my PDF uploaded to extract the images?",
-          "a": "No. The images are pulled out of the PDF in your browser, so the file never leaves your device."
-        }
-      ],
-      "howTo": {
-        "title": "How to extract images from a PDF",
-        "intro": "Extract Images pulls every embedded photo, logo and figure out of a PDF and saves them as PNG files at full embedded quality.",
-        "steps": [
-          "Choose a PDF",
-          "Click Extract Images",
-          "Download the images — several download together as a ZIP"
-        ],
-        "benefits": [
-          "Private — the file is processed in your browser and never uploaded",
-          "Free, with no account, no watermark and no daily limit",
-          "Works in any modern browser on Windows, Mac, Linux, iPhone and Android"
-        ]
-      }
-    },
-    "pdf-to-html": {
-      "slug": "pdf-to-html",
-      "name": "PDF to HTML",
-      "description": "Turn a PDF into a plain HTML web page",
-      "seoTitle": "PDF to HTML — Convert PDF to a Web Page Free",
-      "metaDescription": "Turn a PDF into a plain HTML page, one section per PDF page. Free, no sign-up, no upload — the text never leaves your browser.",
-      "faqs": [
-        {
-          "q": "Will the HTML look like the PDF?",
-          "a": "No. It moves the words, not the layout: each PDF page becomes a section with its text as paragraphs. Images and exact formatting are not carried over."
-        },
-        {
-          "q": "What can I do with the HTML file?",
-          "a": "Open it in any browser, paste it into a website or a content editor, or use it as the starting point for a web page built from a document."
-        },
-        {
-          "q": "Is my PDF uploaded to convert it to HTML?",
-          "a": "No. The text is extracted and the HTML is built in your browser, so the PDF never leaves your device."
-        }
-      ],
-      "howTo": {
-        "title": "How to convert PDF to HTML",
-        "intro": "PDF to HTML turns a PDF into a plain web page: one section per PDF page, with the text as paragraphs. It moves the words, not the layout.",
-        "steps": [
-          "Choose a PDF with real text (run OCR PDF first on scans)",
-          "Click Convert to HTML",
-          "Download the .html file, or copy the markup from the preview"
-        ],
-        "benefits": [
-          "Private — the file is processed in your browser and never uploaded",
-          "Free, with no account, no watermark and no daily limit",
-          "Works in any modern browser on Windows, Mac, Linux, iPhone and Android"
-        ]
-      }
-    },
-    "pdf-to-epub": {
-      "slug": "pdf-to-epub",
-      "name": "PDF to EPUB",
-      "description": "Turn a PDF into a reflowable EPUB ebook for any e-reader",
-      "seoTitle": "PDF to EPUB — Convert PDF to EPUB Free, No Upload",
-      "metaDescription": "Convert a PDF to EPUB free in your browser: a reflowable ebook for Kindle, Kobo and Apple Books, with chapters and a table of contents. No upload, no sign-up.",
-      "faqs": [
-        {
-          "q": "Will the EPUB work on my Kindle?",
-          "a": "Yes. Amazon’s Send to Kindle accepts EPUB files directly, and Kobo, Apple Books and Google Play Books read EPUB natively. The file is a standard EPUB 3 book."
-        },
-        {
-          "q": "Does converting keep the images?",
-          "a": "Text pages keep their text; embedded photos and figures are not carried over. A scanned page with no text becomes a page image instead, so nothing comes out empty."
-        },
-        {
-          "q": "Is my PDF uploaded to convert it?",
-          "a": "No. The EPUB is built in your browser from the text read out of your PDF, so the file never leaves your device."
-        }
-      ],
-      "howTo": {
-        "title": "How to convert PDF to EPUB",
-        "intro": "PDF to EPUB turns a PDF into a reflowable ebook: one chapter per PDF page, with a table of contents, ready for Kindle, Kobo and Apple Books.",
-        "steps": [
-          "Choose a PDF with real text (scanned pages become page images)",
-          "Click Convert to EPUB",
-          "Download the .epub file and open it in your e-reader app"
         ],
         "benefits": [
           "Private — the file is processed in your browser and never uploaded",
@@ -1722,6 +1403,324 @@
         ]
       }
     },
+    "unlock-pdf": {
+      "slug": "unlock-pdf",
+      "name": "Unlock PDF",
+      "description": "Remove password protection from PDF",
+      "seoTitle": "Unlock PDF — Remove Password Protection Free",
+      "metaDescription": "Remove the password and the print, copy or edit restrictions from a PDF you have the right to unlock. Free, no sign-up, runs in your browser.",
+      "faqs": [
+        {
+          "q": "Do I need the password to unlock a PDF?",
+          "a": "Only if the PDF asks for a password to open. Files that open freely but block printing, copying or editing are unlocked without one. An open password cannot be bypassed: without it, the file stays locked."
+        },
+        {
+          "q": "Will unlocking change the PDF content?",
+          "a": "The pages look the same, but each one is rebuilt as a high-resolution image with an invisible text layer: text stays searchable and copyable but is no longer editable as text, and links and form fields are not kept. The file may also get larger."
+        },
+        {
+          "q": "Is it safe to enter my PDF password here?",
+          "a": "Yes. The password and the file stay in your browser and are never sent to a server."
+        }
+      ],
+      "howTo": {
+        "title": "How to remove a password from a PDF",
+        "intro": "Unlock PDF saves a copy of a protected PDF without its password or restrictions. You need the right to unlock the file, and the password if it asks for one to open.",
+        "steps": [
+          "Choose the protected PDF",
+          "Enter the password if the file needs one to open",
+          "Click Unlock PDF to download an unlocked copy"
+        ],
+        "benefits": [
+          "Private — the file is processed in your browser and never uploaded",
+          "Free, with no account, no watermark and no daily limit",
+          "Works in any modern browser on Windows, Mac, Linux, iPhone and Android"
+        ]
+      }
+    },
+    "protect-pdf": {
+      "slug": "protect-pdf",
+      "name": "Protect PDF",
+      "description": "Add password protection to PDF",
+      "seoTitle": "Protect PDF — Add Password Protection Free",
+      "metaDescription": "Add a password to a PDF so it can't be opened without it. Standard 128-bit PDF encryption, applied in your browser. Free, no sign-up, no upload required.",
+      "faqs": [
+        {
+          "q": "How strong is PDF password protection?",
+          "a": "Slate PDF applies standard 128-bit RC4 PDF encryption, which every PDF reader can open. It stops casual access, but RC4 is an older algorithm: for highly sensitive files use a long, unique password, or a tool that offers AES-256."
+        },
+        {
+          "q": "What happens if I forget the password?",
+          "a": "There is no recovery mechanism. The file is permanently inaccessible without the password. Always store it somewhere safe."
+        },
+        {
+          "q": "Is my PDF uploaded to add a password?",
+          "a": "No. Encryption happens in your browser, so the unprotected file and the password never leave your device."
+        }
+      ],
+      "howTo": {
+        "title": "How to password protect a PDF",
+        "intro": "Protect PDF encrypts a PDF so it needs a password to open, with an optional separate owner password, and can block printing, copying or editing.",
+        "steps": [
+          "Choose your PDF",
+          "Enter the open password, and optionally a different owner password",
+          "Optionally open the permission settings to restrict printing, copying and editing",
+          "Click Protect PDF to download the encrypted file"
+        ],
+        "benefits": [
+          "Private — the file is processed in your browser and never uploaded",
+          "Free, with no account, no watermark and no daily limit",
+          "Your password never leaves your device"
+        ]
+      }
+    },
+    "compare-pdf": {
+      "slug": "compare-pdf",
+      "name": "Compare PDF",
+      "description": "Compare two PDF files for differences",
+      "seoTitle": "Compare PDF — Find Differences Between Two PDFs",
+      "metaDescription": "Check whether two PDFs match: get a similarity score and the exact pages that differ. Free, browser-based, no upload required.",
+      "faqs": [
+        {
+          "q": "What does the comparison show?",
+          "a": "Whether the two files are identical, a similarity percentage, which page numbers differ, and each file's page count, size and document details. It points you to the changed pages rather than marking up individual words."
+        },
+        {
+          "q": "Can I compare scanned PDFs?",
+          "a": "Run OCR PDF on both scans first. Comparison works on the text inside the files, so image-only scans have nothing to compare."
+        },
+        {
+          "q": "Are both PDFs uploaded to compare them?",
+          "a": "No. Both files are read and compared in your browser, so neither one leaves your device."
+        }
+      ],
+      "howTo": {
+        "title": "How to compare two PDFs",
+        "intro": "Compare PDF checks an original against a changed version and tells you whether they match, how similar they are, and which pages differ.",
+        "steps": [
+          "Choose two PDFs: the original first, then the changed version",
+          "Click Compare PDFs",
+          "Read the result: similarity, the list of differing pages, and each file's details"
+        ],
+        "benefits": [
+          "Private — the file is processed in your browser and never uploaded",
+          "Free, with no account, no watermark and no daily limit",
+          "Works in any modern browser on Windows, Mac, Linux, iPhone and Android"
+        ]
+      }
+    },
+    "ai-summarizer": {
+      "slug": "ai-summarizer",
+      "name": "Summarizer",
+      "description": "Summarize PDF content",
+      "seoTitle": "PDF Summarizer — Summarize a PDF Free, No Upload",
+      "metaDescription": "Get the key points and top topics of a PDF in seconds. The summary is worked out on your device, so the document is never uploaded. Free.",
+      "faqs": [
+        {
+          "q": "How does the summarizer work?",
+          "a": "It scores every sentence by how many of the document's key terms it contains and keeps the strongest ones as key points. The words are the author's own, not rewritten by a chatbot — always check important documents against the original."
+        },
+        {
+          "q": "Is my document sent to a server?",
+          "a": "No. The summary is computed in your browser, and the PDF never leaves your device."
+        },
+        {
+          "q": "Can it summarize a scanned PDF?",
+          "a": "Not directly. A scanned PDF has no text layer to read. Run it through OCR PDF first, then summarize the searchable result."
+        }
+      ],
+      "howTo": {
+        "title": "How to summarize a PDF",
+        "intro": "Summarizer picks out the most important sentences of a PDF and lists its key points and top topics. It works entirely on your device — no AI service sees your document.",
+        "steps": [
+          "Choose your PDF",
+          "Click Generate Summary",
+          "Read the key points and topics, and copy them if you need them elsewhere"
+        ],
+        "benefits": [
+          "Private — the file is processed in your browser and never uploaded",
+          "Free, with no account, no watermark and no daily limit",
+          "Works in any modern browser on Windows, Mac, Linux, iPhone and Android"
+        ]
+      }
+    },
+    "translate-pdf": {
+      "slug": "translate-pdf",
+      "name": "Translate PDF",
+      "description": "Translate PDF text into 42 languages",
+      "seoTitle": "Translate PDF — Translate PDF Text Into 42 Languages",
+      "metaDescription": "Translate the text of a PDF into 42 languages and download it as a new PDF. Free, no sign-up. Text is sent to a translation service.",
+      "faqs": [
+        {
+          "q": "How many languages are supported?",
+          "a": "42, with automatic detection of the source language."
+        },
+        {
+          "q": "Will formatting be preserved?",
+          "a": "No. You get the translated text on screen and as a new text-only PDF; the original layout and images are not rebuilt."
+        },
+        {
+          "q": "Is my document uploaded?",
+          "a": "This is the one Slate PDF tool that sends data online: the extracted text goes to a free public translation service. Do not use it for confidential documents."
+        }
+      ],
+      "howTo": {
+        "title": "How to translate a PDF",
+        "intro": "Translate PDF translates the text of a PDF into one of 42 languages and gives you the translation on screen or as a new text-only PDF. Unlike our other tools, it sends the text to a free online translation service — the page tells you before you start.",
+        "steps": [
+          "Choose a PDF with real text (run OCR PDF first on scans)",
+          "Pick the source language, or leave it on Auto-detect, and the target language",
+          "Click Translate",
+          "Copy the translation, or download it as a PDF"
+        ],
+        "benefits": [
+          "Free, with no account, no watermark and no daily limit",
+          "Upfront about privacy: this is the one tool that sends text online, and it says so",
+          "Works in any modern browser on Windows, Mac, Linux, iPhone and Android"
+        ]
+      }
+    },
+    "pdf-to-text": {
+      "slug": "pdf-to-text",
+      "name": "PDF to Text",
+      "description": "Extract all the text from a PDF into a plain .txt file",
+      "seoTitle": "PDF to Text — Extract Text from PDF Free",
+      "metaDescription": "Extract all the text from a PDF into a plain .txt file, with an optional heading per page. Free, no sign-up, no upload.",
+      "faqs": [
+        {
+          "q": "What does the .txt file contain?",
+          "a": "The text of every page, in page order. Turn on page headings to get a \"Page N\" line before each page, which makes long documents easier to navigate."
+        },
+        {
+          "q": "Does this work on scanned PDFs?",
+          "a": "Only if the scan has a text layer. A plain photo-scan has no text to extract and comes out empty — run OCR PDF on it first, then convert the searchable result to text."
+        },
+        {
+          "q": "Is my PDF uploaded to extract the text?",
+          "a": "No. The text is read from the PDF in your browser, so the file never leaves your device."
+        }
+      ],
+      "howTo": {
+        "title": "How to extract text from a PDF",
+        "intro": "PDF to Text pulls the text out of a PDF into a plain .txt file, one page after another, with an optional heading per page.",
+        "steps": [
+          "Choose a PDF with real text (run OCR PDF first on scans)",
+          "Tick \"Add a heading for each page\" if you want Page N markers",
+          "Click Convert to Text",
+          "Download the .txt, or copy the text from the preview"
+        ],
+        "benefits": [
+          "Private — the file is processed in your browser and never uploaded",
+          "Free, with no account, no watermark and no daily limit",
+          "Works in any modern browser on Windows, Mac, Linux, iPhone and Android"
+        ]
+      }
+    },
+    "extract-images": {
+      "slug": "extract-images",
+      "name": "Extract Images",
+      "description": "Pull the photos and figures out of a PDF as PNG files",
+      "seoTitle": "Extract Images from PDF — Save Photos as PNG Free",
+      "metaDescription": "Pull the photos, logos and figures out of a PDF and save them as PNG files. Free, no sign-up, the PDF never leaves your browser.",
+      "faqs": [
+        {
+          "q": "What quality are the extracted images?",
+          "a": "Full embedded quality — the image is saved exactly as it sits inside the PDF, as a PNG. Nothing is re-compressed or downscaled."
+        },
+        {
+          "q": "What if my PDF is a scan?",
+          "a": "A scanned page is one big image, so you get that whole page image back. For real text pages, each embedded photo, logo and figure is extracted separately."
+        },
+        {
+          "q": "Is my PDF uploaded to extract the images?",
+          "a": "No. The images are pulled out of the PDF in your browser, so the file never leaves your device."
+        }
+      ],
+      "howTo": {
+        "title": "How to extract images from a PDF",
+        "intro": "Extract Images pulls every embedded photo, logo and figure out of a PDF and saves them as PNG files at full embedded quality.",
+        "steps": [
+          "Choose a PDF",
+          "Click Extract Images",
+          "Download the images — several download together as a ZIP"
+        ],
+        "benefits": [
+          "Private — the file is processed in your browser and never uploaded",
+          "Free, with no account, no watermark and no daily limit",
+          "Works in any modern browser on Windows, Mac, Linux, iPhone and Android"
+        ]
+      }
+    },
+    "pdf-to-html": {
+      "slug": "pdf-to-html",
+      "name": "PDF to HTML",
+      "description": "Turn a PDF into a plain HTML web page",
+      "seoTitle": "PDF to HTML — Convert PDF to a Web Page Free",
+      "metaDescription": "Turn a PDF into a plain HTML page, one section per PDF page. Free, no sign-up, no upload — the text never leaves your browser.",
+      "faqs": [
+        {
+          "q": "Will the HTML look like the PDF?",
+          "a": "No. It moves the words, not the layout: each PDF page becomes a section with its text as paragraphs. Images and exact formatting are not carried over."
+        },
+        {
+          "q": "What can I do with the HTML file?",
+          "a": "Open it in any browser, paste it into a website or a content editor, or use it as the starting point for a web page built from a document."
+        },
+        {
+          "q": "Is my PDF uploaded to convert it to HTML?",
+          "a": "No. The text is extracted and the HTML is built in your browser, so the PDF never leaves your device."
+        }
+      ],
+      "howTo": {
+        "title": "How to convert PDF to HTML",
+        "intro": "PDF to HTML turns a PDF into a plain web page: one section per PDF page, with the text as paragraphs. It moves the words, not the layout.",
+        "steps": [
+          "Choose a PDF with real text (run OCR PDF first on scans)",
+          "Click Convert to HTML",
+          "Download the .html file, or copy the markup from the preview"
+        ],
+        "benefits": [
+          "Private — the file is processed in your browser and never uploaded",
+          "Free, with no account, no watermark and no daily limit",
+          "Works in any modern browser on Windows, Mac, Linux, iPhone and Android"
+        ]
+      }
+    },
+    "pdf-to-epub": {
+      "slug": "pdf-to-epub",
+      "name": "PDF to EPUB",
+      "description": "Turn a PDF into a reflowable EPUB ebook for any e-reader",
+      "seoTitle": "PDF to EPUB — Convert PDF to EPUB Free, No Upload",
+      "metaDescription": "Convert a PDF to EPUB free in your browser: a reflowable ebook for Kindle, Kobo and Apple Books, with chapters and a table of contents. No upload, no sign-up.",
+      "faqs": [
+        {
+          "q": "Will the EPUB work on my Kindle?",
+          "a": "Yes. Amazon’s Send to Kindle accepts EPUB files directly, and Kobo, Apple Books and Google Play Books read EPUB natively. The file is a standard EPUB 3 book."
+        },
+        {
+          "q": "Does converting keep the images?",
+          "a": "Text pages keep their text; embedded photos and figures are not carried over. A scanned page with no text becomes a page image instead, so nothing comes out empty."
+        },
+        {
+          "q": "Is my PDF uploaded to convert it?",
+          "a": "No. The EPUB is built in your browser from the text read out of your PDF, so the file never leaves your device."
+        }
+      ],
+      "howTo": {
+        "title": "How to convert PDF to EPUB",
+        "intro": "PDF to EPUB turns a PDF into a reflowable ebook: one chapter per PDF page, with a table of contents, ready for Kindle, Kobo and Apple Books.",
+        "steps": [
+          "Choose a PDF with real text (scanned pages become page images)",
+          "Click Convert to EPUB",
+          "Download the .epub file and open it in your e-reader app"
+        ],
+        "benefits": [
+          "Private — the file is processed in your browser and never uploaded",
+          "Free, with no account, no watermark and no daily limit",
+          "Works in any modern browser on Windows, Mac, Linux, iPhone and Android"
+        ]
+      }
+    },
     "edit-metadata": {
       "slug": "edit-metadata",
       "name": "Edit Metadata",
@@ -1819,6 +1818,76 @@
           "Choose a PDF with fillable form fields",
           "Fill in each field in the panel",
           "Click Save Filled PDF and download the completed copy"
+        ],
+        "benefits": [
+          "Private — the file is processed in your browser and never uploaded",
+          "Free, with no account, no watermark and no daily limit",
+          "Works in any modern browser on Windows, Mac, Linux, iPhone and Android"
+        ]
+      }
+    },
+    "create-fillable-pdf": {
+      "slug": "create-fillable-pdf",
+      "name": "Create Fillable PDF",
+      "description": "Add text fields, tick boxes, dropdowns and radio buttons to any PDF — free, no upload",
+      "seoTitle": "Create a Fillable PDF Form Online Free — No Upload",
+      "metaDescription": "Turn any PDF into a fillable form online free: add text fields, tick boxes, dropdowns and radio buttons in your browser. No upload, no account.",
+      "faqs": [
+        {
+          "q": "Can I fill in the fields I create?",
+          "a": "Yes. The output is a standard PDF form — open it in any PDF reader, or fill it in here with Fill PDF Form, and save the completed copy."
+        },
+        {
+          "q": "Does it detect the blank lines in my form?",
+          "a": "No. Fields are placed where you click on the page — there is no automatic detection. If your form is a scan, the fields still work, but you place them by eye."
+        },
+        {
+          "q": "Is my PDF uploaded?",
+          "a": "No. The fields are added entirely in your browser, so the PDF never leaves your device."
+        }
+      ],
+      "howTo": {
+        "title": "How to create a fillable PDF form",
+        "intro": "Create Fillable PDF adds real form fields — text fields, tick boxes, dropdowns and radio buttons — to any PDF, placed where you click on the page.",
+        "steps": [
+          "Choose your PDF",
+          "Pick a field type and click on the page to place it",
+          "Click Create Fillable PDF and download the form"
+        ],
+        "benefits": [
+          "Private — the file is processed in your browser and never uploaded",
+          "Free, with no account, no watermark and no daily limit",
+          "Works in any modern browser on Windows, Mac, Linux, iPhone and Android"
+        ]
+      }
+    },
+    "text-to-pdf": {
+      "slug": "text-to-pdf",
+      "name": "Text to PDF",
+      "description": "Turn plain text into a PDF document",
+      "seoTitle": "Text to PDF — Turn Plain Text into a PDF Free",
+      "metaDescription": "Type or paste plain text and turn it into a PDF document in your browser. Free, no sign-up, no upload, no watermark.",
+      "faqs": [
+        {
+          "q": "Can I format the text?",
+          "a": "No. This tool turns plain text into a clean PDF — headings and bold are not carried over. For styled documents, use Word to PDF or HTML to PDF instead."
+        },
+        {
+          "q": "What about long text?",
+          "a": "It flows across as many pages as it needs, with a title on the first page if you add one."
+        },
+        {
+          "q": "Is my text uploaded?",
+          "a": "No. The PDF is built in your browser, so the text never leaves your device."
+        }
+      ],
+      "howTo": {
+        "title": "How to turn text into a PDF",
+        "intro": "Text to PDF turns plain text you type or paste into a clean PDF document, with an optional title on the first page.",
+        "steps": [
+          "Type or paste your text",
+          "Add a document title if you want one",
+          "Click Convert to PDF and download it"
         ],
         "benefits": [
           "Private — the file is processed in your browser and never uploaded",
@@ -2041,33 +2110,33 @@
         ]
       }
     },
-    "unlock-pdf": {
-      "slug": "unlock-pdf",
-      "name": "Unlock PDF",
-      "description": "Remove password protection from PDF",
-      "seoTitle": "Unlock PDF — Remove Password Protection Free",
-      "metaDescription": "Remove the password and the print, copy or edit restrictions from a PDF you have the right to unlock. Free, no sign-up, runs in your browser.",
+    "alternate-mix": {
+      "slug": "alternate-mix",
+      "name": "Alternate & Mix",
+      "description": "Interleave the pages of two PDFs, one after the other",
+      "seoTitle": "Alternate & Mix PDF — Interleave Two PDFs Free",
+      "metaDescription": "Interleave the pages of two PDFs — page 1 of each, then page 2 of each — into one file. Free, no sign-up, no upload.",
       "faqs": [
         {
-          "q": "Do I need the password to unlock a PDF?",
-          "a": "Only if the PDF asks for a password to open. Files that open freely but block printing, copying or editing are unlocked without one. An open password cannot be bypassed: without it, the file stays locked."
+          "q": "What if the two PDFs have different lengths?",
+          "a": "The shorter one runs out first; the longer one's remaining pages go at the end, in order."
         },
         {
-          "q": "Will unlocking change the PDF content?",
-          "a": "The pages look the same, but each one is rebuilt as a high-resolution image with an invisible text layer: text stays searchable and copyable but is no longer editable as text, and links and form fields are not kept. The file may also get larger."
+          "q": "Which document comes first?",
+          "a": "The first document you add supplies page 1, the second supplies page 2, and they keep alternating from there."
         },
         {
-          "q": "Is it safe to enter my PDF password here?",
-          "a": "Yes. The password and the file stay in your browser and are never sent to a server."
+          "q": "What is this used for?",
+          "a": "Combining two versions of a document page by page, interleaving questions and answers, or merging front and back scans into reading order."
         }
       ],
       "howTo": {
-        "title": "How to remove a password from a PDF",
-        "intro": "Unlock PDF saves a copy of a protected PDF without its password or restrictions. You need the right to unlock the file, and the password if it asks for one to open.",
+        "title": "How to interleave two PDFs",
+        "intro": "Alternate & Mix takes two PDFs and interleaves their pages — page 1 of each, then page 2 of each — into a single file.",
         "steps": [
-          "Choose the protected PDF",
-          "Enter the password if the file needs one to open",
-          "Click Unlock PDF to download an unlocked copy"
+          "Add the first document, then the second",
+          "Click Mix PDFs",
+          "Download the interleaved file"
         ],
         "benefits": [
           "Private — the file is processed in your browser and never uploaded",
@@ -2076,69 +2145,34 @@
         ]
       }
     },
-    "protect-pdf": {
-      "slug": "protect-pdf",
-      "name": "Protect PDF",
-      "description": "Add password protection to PDF",
-      "seoTitle": "Protect PDF — Add Password Protection Free",
-      "metaDescription": "Add a password to a PDF so it can't be opened without it. Standard 128-bit PDF encryption, applied in your browser. Free, no sign-up, no upload required.",
+    "remove-blank-pages": {
+      "slug": "remove-blank-pages",
+      "name": "Remove Blank Pages",
+      "description": "Delete the blank pages from a PDF",
+      "seoTitle": "Remove Blank Pages — Delete Blank PDF Pages Free",
+      "metaDescription": "Find and delete the blank pages in a PDF — the ones scanners add by mistake. Free, no sign-up, no upload.",
       "faqs": [
         {
-          "q": "How strong is PDF password protection?",
-          "a": "Slate PDF applies standard 128-bit RC4 PDF encryption, which every PDF reader can open. It stops casual access, but RC4 is an older algorithm: for highly sensitive files use a long, unique password, or a tool that offers AES-256."
+          "q": "How does it know a page is blank?",
+          "a": "It renders each page and measures how much ink is on it. Pages below the threshold are listed before anything is removed, so you see exactly what will go."
         },
         {
-          "q": "What happens if I forget the password?",
-          "a": "There is no recovery mechanism. The file is permanently inaccessible without the password. Always store it somewhere safe."
+          "q": "Will it remove a page that only has a page number?",
+          "a": "Not on the Balanced setting — a page number counts as ink. If it still removes a page you wanted, use Strict and run it again."
         },
         {
-          "q": "Is my PDF uploaded to add a password?",
-          "a": "No. Encryption happens in your browser, so the unprotected file and the password never leave your device."
+          "q": "Is my PDF uploaded?",
+          "a": "No. Detection and removal run entirely in your browser."
         }
       ],
       "howTo": {
-        "title": "How to password protect a PDF",
-        "intro": "Protect PDF encrypts a PDF so it needs a password to open, with an optional separate owner password, and can block printing, copying or editing.",
+        "title": "How to remove blank pages from a PDF",
+        "intro": "Remove Blank Pages finds the blank pages a scanner added — usually at the end of a stack — lists them, and drops them, leaving the rest untouched.",
         "steps": [
           "Choose your PDF",
-          "Enter the open password, and optionally a different owner password",
-          "Optionally open the permission settings to restrict printing, copying and editing",
-          "Click Protect PDF to download the encrypted file"
-        ],
-        "benefits": [
-          "Private — the file is processed in your browser and never uploaded",
-          "Free, with no account, no watermark and no daily limit",
-          "Your password never leaves your device"
-        ]
-      }
-    },
-    "compare-pdf": {
-      "slug": "compare-pdf",
-      "name": "Compare PDF",
-      "description": "Compare two PDF files for differences",
-      "seoTitle": "Compare PDF — Find Differences Between Two PDFs",
-      "metaDescription": "Check whether two PDFs match: get a similarity score and the exact pages that differ. Free, browser-based, no upload required.",
-      "faqs": [
-        {
-          "q": "What does the comparison show?",
-          "a": "Whether the two files are identical, a similarity percentage, which page numbers differ, and each file's page count, size and document details. It points you to the changed pages rather than marking up individual words."
-        },
-        {
-          "q": "Can I compare scanned PDFs?",
-          "a": "Run OCR PDF on both scans first. Comparison works on the text inside the files, so image-only scans have nothing to compare."
-        },
-        {
-          "q": "Are both PDFs uploaded to compare them?",
-          "a": "No. Both files are read and compared in your browser, so neither one leaves your device."
-        }
-      ],
-      "howTo": {
-        "title": "How to compare two PDFs",
-        "intro": "Compare PDF checks an original against a changed version and tells you whether they match, how similar they are, and which pages differ.",
-        "steps": [
-          "Choose two PDFs: the original first, then the changed version",
-          "Click Compare PDFs",
-          "Read the result: similarity, the list of differing pages, and each file's details"
+          "Check the blank pages it found, and change the sensitivity if it missed any or flagged a page you want",
+          "Click Remove Blank Pages",
+          "Download the cleaned PDF"
         ],
         "benefits": [
           "Private — the file is processed in your browser and never uploaded",
@@ -2147,33 +2181,34 @@
         ]
       }
     },
-    "ai-summarizer": {
-      "slug": "ai-summarizer",
-      "name": "Summarizer",
-      "description": "Summarize PDF content",
-      "seoTitle": "PDF Summarizer — Summarize a PDF Free, No Upload",
-      "metaDescription": "Get the key points and top topics of a PDF in seconds. The summary is worked out on your device, so the document is never uploaded. Free.",
+    "n-up-pdf": {
+      "slug": "n-up-pdf",
+      "name": "N-up PDF",
+      "description": "Put 2, 4, 6 or 9 pages on each sheet",
+      "seoTitle": "N-up PDF — Put Multiple Pages on One Sheet Free",
+      "metaDescription": "Put 2, 4, 6 or 9 PDF pages on each sheet, for booklets and handouts. Free, no sign-up, no upload.",
       "faqs": [
         {
-          "q": "How does the summarizer work?",
-          "a": "It scores every sentence by how many of the document's key terms it contains and keeps the strongest ones as key points. The words are the author's own, not rewritten by a chatbot — always check important documents against the original."
+          "q": "What size are the sheets?",
+          "a": "Each sheet stays the size of the first page of your PDF — usually A4 or Letter. Source pages are scaled to fit their cell."
         },
         {
-          "q": "Is my document sent to a server?",
-          "a": "No. The summary is computed in your browser, and the PDF never leaves your device."
+          "q": "Will the text stay readable?",
+          "a": "Yes. Pages are re-laid-out, not re-rendered, so text and vectors stay sharp. At 9-up the print is small, as it should be."
         },
         {
-          "q": "Can it summarize a scanned PDF?",
-          "a": "Not directly. A scanned PDF has no text layer to read. Run it through OCR PDF first, then summarize the searchable result."
+          "q": "Can I choose the order?",
+          "a": "Pages run left to right, top to bottom, in the original order."
         }
       ],
       "howTo": {
-        "title": "How to summarize a PDF",
-        "intro": "Summarizer picks out the most important sentences of a PDF and lists its key points and top topics. It works entirely on your device — no AI service sees your document.",
+        "title": "How to put multiple PDF pages on one sheet",
+        "intro": "N-up PDF lays 2, 4, 6 or 9 source pages on each sheet, for booklets and handouts. Each sheet stays the size of the first page.",
         "steps": [
           "Choose your PDF",
-          "Click Generate Summary",
-          "Read the key points and topics, and copy them if you need them elsewhere"
+          "Pick 2-up, 4-up, 6-up or 9-up",
+          "Click Create N-up PDF",
+          "Download the result"
         ],
         "benefits": [
           "Private — the file is processed in your browser and never uploaded",
@@ -2182,38 +2217,38 @@
         ]
       }
     },
-    "translate-pdf": {
-      "slug": "translate-pdf",
-      "name": "Translate PDF",
-      "description": "Translate PDF text into 42 languages",
-      "seoTitle": "Translate PDF — Translate PDF Text Into 42 Languages",
-      "metaDescription": "Translate the text of a PDF into 42 languages and download it as a new PDF. Free, no sign-up. Text is sent to a translation service.",
+    "add-blank-page": {
+      "slug": "add-blank-page",
+      "name": "Add Blank Page",
+      "description": "Insert blank pages or pages from another PDF",
+      "seoTitle": "Add Blank Page — Insert Pages into a PDF Free",
+      "metaDescription": "Insert blank pages — or every page of another PDF — into a PDF, at the start, the end, after every page, or after a chosen page. Free, no upload.",
       "faqs": [
         {
-          "q": "How many languages are supported?",
-          "a": "42, with automatic detection of the source language."
+          "q": "Where can the blank page go?",
+          "a": "At the start, at the end, after every page, or after any page number you choose."
         },
         {
-          "q": "Will formatting be preserved?",
-          "a": "No. You get the translated text on screen and as a new text-only PDF; the original layout and images are not rebuilt."
+          "q": "How do I insert pages from another PDF?",
+          "a": "Choose \"Pages from another PDF\", add the second file after the first, and pick where its pages go."
         },
         {
-          "q": "Is my document uploaded?",
-          "a": "This is the one Slate PDF tool that sends data online: the extracted text goes to a free public translation service. Do not use it for confidential documents."
+          "q": "What size is the blank page?",
+          "a": "The same size as the first page of your PDF."
         }
       ],
       "howTo": {
-        "title": "How to translate a PDF",
-        "intro": "Translate PDF translates the text of a PDF into one of 42 languages and gives you the translation on screen or as a new text-only PDF. Unlike our other tools, it sends the text to a free online translation service — the page tells you before you start.",
+        "title": "How to add a blank page to a PDF",
+        "intro": "Add Blank Page inserts blank pages — or every page of a second PDF — at the start, the end, after every page, or after a page you choose.",
         "steps": [
-          "Choose a PDF with real text (run OCR PDF first on scans)",
-          "Pick the source language, or leave it on Auto-detect, and the target language",
-          "Click Translate",
-          "Copy the translation, or download it as a PDF"
+          "Choose your PDF",
+          "Pick Blank page, or Pages from another PDF and add the second file",
+          "Choose where the pages go",
+          "Click Add Blank Page and download the result"
         ],
         "benefits": [
+          "Private — the file is processed in your browser and never uploaded",
           "Free, with no account, no watermark and no daily limit",
-          "Upfront about privacy: this is the one tool that sends text online, and it says so",
           "Works in any modern browser on Windows, Mac, Linux, iPhone and Android"
         ]
       }

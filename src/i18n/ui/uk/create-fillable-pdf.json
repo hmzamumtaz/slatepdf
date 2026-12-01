@@ -1,0 +1,20 @@
+{
+  "Create Fillable PDF": "Створити заповнювану PDF-форму",
+  "The output is a standard PDF form that opens in any reader.": "На виході — стандартна PDF-форма, яка відкривається в будь-якому рідері.",
+  "Could not render a preview of this PDF.": "Не вдалося показати попередній перегляд цього PDF.",
+  "Click on the page to place a field.": "Клацніть на сторінці, щоб поставити поле.",
+  "Page": "Сторінка",
+  "Page {page}": "Сторінка {page}",
+  "Field type": "Тип поля",
+  "Text field": "Текстове поле",
+  "Checkbox": "Прапорець",
+  "Dropdown": "Список, що випадає",
+  "Radio button": "Перемикач",
+  "Field name": "Ім’я поля",
+  "Options, separated by commas": "Параметри, розділені комами",
+  "Placed fields": "Розміщені поля",
+  "No fields placed yet — click on the page above to add one.": "Поля ще не розміщені — клацніть на сторінці вище, щоб додати одне.",
+  "Remove": "Видалити",
+  "Only the first 20 pages are shown.": "Показано лише перші 20 сторінок.",
+  "Place at least one field first.": "Спочатку розмістіть хоча б одне поле."
+}

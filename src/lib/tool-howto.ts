@@ -326,7 +326,7 @@ const howTos: Record<string, Omit<ToolHowTo, 'benefits'> & { benefits?: string[]
   },
   'crop-pdf': {
     title: 'How to crop a PDF',
-    intro: 'Crop a PDF free in your browser: trim the same margin from the top, bottom, left and right of every page to cut away white space or scanner borders. Nothing is uploaded.',
+    intro: 'Crop PDF trims the same margin from the top, bottom, left and right of every page — ideal for cutting away white space or scanner borders.',
     steps: [
       'Choose one or more PDFs',
       'Set how many points to trim from each edge',
@@ -472,6 +472,15 @@ const howTos: Record<string, Omit<ToolHowTo, 'benefits'> & { benefits?: string[]
       'Choose a PDF with fillable form fields',
       'Fill in each field in the panel',
       'Click Save Filled PDF and download the completed copy',
+    ],
+  },
+  'create-fillable-pdf': {
+    title: 'How to create a fillable PDF form',
+    intro: 'Create Fillable PDF adds real form fields — text fields, tick boxes, dropdowns and radio buttons — to any PDF, placed where you click on the page.',
+    steps: [
+      'Choose your PDF',
+      'Pick a field type and click on the page to place it',
+      'Click Create Fillable PDF and download the form',
     ],
   },
   'text-to-pdf': {

@@ -1,0 +1,20 @@
+{
+  "Create Fillable PDF": "إنشاء نموذج PDF قابل للتعبئة",
+  "The output is a standard PDF form that opens in any reader.": "الناتج هو نموذج PDF قياسي يُفتح في أي قارئ.",
+  "Could not render a preview of this PDF.": "تعذّر عرض معاينة لملف PDF هذا.",
+  "Click on the page to place a field.": "انقر على الصفحة لوضع حقل.",
+  "Page": "صفحة",
+  "Page {page}": "صفحة {page}",
+  "Field type": "نوع الحقل",
+  "Text field": "حقل نصي",
+  "Checkbox": "مربع اختيار",
+  "Dropdown": "قائمة منسدلة",
+  "Radio button": "زر اختيار",
+  "Field name": "اسم الحقل",
+  "Options, separated by commas": "خيارات، مفصولة بفواصل",
+  "Placed fields": "الحقول الموضوعة",
+  "No fields placed yet — click on the page above to add one.": "لم يتم وضع أي حقول بعد — انقر على الصفحة أعلاه لإضافة حقل.",
+  "Remove": "إزالة",
+  "Only the first 20 pages are shown.": "يتم عرض أول 20 صفحة فقط.",
+  "Place at least one field first.": "ضع حقلًا واحدًا على الأقل أولًا."
+}

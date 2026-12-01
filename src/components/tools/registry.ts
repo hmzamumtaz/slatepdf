@@ -7,6 +7,7 @@ import AlternateMixTool from './AlternateMixTool';
 import BatesNumberingTool from './BatesNumberingTool';
 import ComparePdfTool from './ComparePdfTool';
 import CompressPdfTool from './CompressPdfTool';
+import CreateFillablePdfTool from './CreateFillablePdfTool';
 import CropPdfTool from './CropPdfTool';
 import DeskewPdfTool from './DeskewPdfTool';
 import EditPdfTool from './EditPdfTool';
@@ -68,6 +69,7 @@ export const toolComponents: Record<string, ComponentType> = {
   'bates-numbering': BatesNumberingTool,
   'compare-pdf': ComparePdfTool,
   'compress-pdf': CompressPdfTool,
+  'create-fillable-pdf': CreateFillablePdfTool,
   'crop-pdf': CropPdfTool,
   'deskew-pdf': DeskewPdfTool,
   'edit-pdf': EditPdfTool,

@@ -1,0 +1,20 @@
+{
+  "Create Fillable PDF": "Tạo PDF có thể điền",
+  "The output is a standard PDF form that opens in any reader.": "Kết quả là một biểu mẫu PDF chuẩn, mở được trong mọi trình đọc.",
+  "Could not render a preview of this PDF.": "Không thể hiển thị bản xem trước của PDF này.",
+  "Click on the page to place a field.": "Nhấp vào trang để đặt một trường.",
+  "Page": "Trang",
+  "Page {page}": "Trang {page}",
+  "Field type": "Loại trường",
+  "Text field": "Trường chữ",
+  "Checkbox": "Ô tick",
+  "Dropdown": "Danh sách thả xuống",
+  "Radio button": "Nút radio",
+  "Field name": "Tên trường",
+  "Options, separated by commas": "Các lựa chọn, phân tách bằng dấu phẩy",
+  "Placed fields": "Các trường đã đặt",
+  "No fields placed yet — click on the page above to add one.": "Chưa có trường nào được đặt — nhấp vào trang phía trên để thêm một trường.",
+  "Remove": "Xóa",
+  "Only the first 20 pages are shown.": "Chỉ 20 trang đầu tiên được hiển thị.",
+  "Place at least one field first.": "Hãy đặt ít nhất một trường trước."
+}

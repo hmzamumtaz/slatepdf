@@ -77,6 +77,7 @@ export const tools: ToolInfo[] = [
   { slug: 'edit-metadata', name: 'Edit Metadata', description: 'Change a PDF title, author, subject and keywords', icon: 'Info', category: 'Modify PDF', color: '#0891b2' },
   { slug: 'flatten-pdf', name: 'Flatten PDF', description: 'Make form fields permanent and strip annotations', icon: 'Layers', category: 'Modify PDF', color: '#7c3aed' },
   { slug: 'fill-pdf-form', name: 'Fill PDF Form', description: 'Fill in a PDF form and save the completed copy', icon: 'ClipboardList', category: 'Modify PDF', color: '#16a34a' },
+  { slug: 'create-fillable-pdf', name: 'Create Fillable PDF', description: 'Add text fields, tick boxes, dropdowns and radio buttons to any PDF — free, no upload', icon: 'FileType', category: 'Modify PDF', color: '#b45309' },
   { slug: 'header-footer', name: 'Header & Footer', description: 'Stamp a header and footer on every page', icon: 'Heading', category: 'Modify PDF', color: '#ea580c' },
   { slug: 'bates-numbering', name: 'Bates Numbering', description: 'Stamp sequential Bates numbers on every page', icon: 'Hash', category: 'Modify PDF', color: '#dc2626' },
   { slug: 'grayscale-pdf', name: 'Grayscale PDF', description: 'Turn a colour PDF black and white', icon: 'Contrast', category: 'Modify PDF', color: '#64748b' },

@@ -1,0 +1,20 @@
+{
+  "Create Fillable PDF": "भरने योग्य PDF बनाएँ",
+  "The output is a standard PDF form that opens in any reader.": "परिणाम एक मानक PDF फ़ॉर्म होता है जो किसी भी रीडर में खुलता है।",
+  "Could not render a preview of this PDF.": "इस PDF का पूर्वावलोकन नहीं बनाया जा सका।",
+  "Click on the page to place a field.": "फ़ील्ड रखने के लिए पेज पर क्लिक करें।",
+  "Page": "पेज",
+  "Page {page}": "पेज {page}",
+  "Field type": "फ़ील्ड का प्रकार",
+  "Text field": "टेक्स्ट फ़ील्ड",
+  "Checkbox": "चेकबॉक्स",
+  "Dropdown": "ड्रॉपडाउन",
+  "Radio button": "रेडियो बटन",
+  "Field name": "फ़ील्ड का नाम",
+  "Options, separated by commas": "विकल्प, अल्पविराम से अलग किए गए",
+  "Placed fields": "रखे गए फ़ील्ड",
+  "No fields placed yet — click on the page above to add one.": "अभी कोई फ़ील्ड नहीं रखा गया है — जोड़ने के लिए ऊपर वाले पेज पर क्लिक करें।",
+  "Remove": "हटाएँ",
+  "Only the first 20 pages are shown.": "केवल पहले 20 पेज दिखाए जाते हैं।",
+  "Place at least one field first.": "पहले कम से कम एक फ़ील्ड रखें।"
+}

@@ -1,0 +1,20 @@
+{
+  "Create Fillable PDF": "Kitölthető PDF létrehozása",
+  "The output is a standard PDF form that opens in any reader.": "Az eredmény egy szabványos PDF űrlap, amely bármely olvasóban megnyílik.",
+  "Could not render a preview of this PDF.": "Nem sikerült előnézetet készíteni erről a PDF-ről.",
+  "Click on the page to place a field.": "Kattintson az oldalra egy mező elhelyezéséhez.",
+  "Page": "Oldal",
+  "Page {page}": "Oldal {page}",
+  "Field type": "Mező típusa",
+  "Text field": "Szövegmező",
+  "Checkbox": "Jelölőnégyzet",
+  "Dropdown": "Legördülő lista",
+  "Radio button": "Választógomb",
+  "Field name": "Mező neve",
+  "Options, separated by commas": "Beállítások, vesszővel elválasztva",
+  "Placed fields": "Elhelyezett mezők",
+  "No fields placed yet — click on the page above to add one.": "Még nincs elhelyezett mező – kattintson a fenti oldalra egy hozzáadásához.",
+  "Remove": "Eltávolítás",
+  "Only the first 20 pages are shown.": "Csak az első 20 oldal jelenik meg.",
+  "Place at least one field first.": "Először helyezzen el legalább egy mezőt."
+}

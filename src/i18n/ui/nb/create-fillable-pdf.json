@@ -1,0 +1,20 @@
+{
+  "Create Fillable PDF": "Lag utfyllbar PDF",
+  "The output is a standard PDF form that opens in any reader.": "Resultatet er et standard PDF-skjema som åpnes i en hvilken som helst leser.",
+  "Could not render a preview of this PDF.": "Kunne ikke vise en forhåndsvisning av denne PDF-en.",
+  "Click on the page to place a field.": "Klikk på siden for å plassere et felt.",
+  "Page": "Side",
+  "Page {page}": "Side {page}",
+  "Field type": "Felttype",
+  "Text field": "Tekstfelt",
+  "Checkbox": "Avkrysningsboks",
+  "Dropdown": "Nedtrekksliste",
+  "Radio button": "Radioknapp",
+  "Field name": "Feltnavn",
+  "Options, separated by commas": "Alternativer, atskilt med komma",
+  "Placed fields": "Plasserte felt",
+  "No fields placed yet — click on the page above to add one.": "Ingen felt plassert ennå – klikk på siden over for å legge til et.",
+  "Remove": "Fjern",
+  "Only the first 20 pages are shown.": "Bare de første 20 sidene vises.",
+  "Place at least one field first.": "Plasser minst ett felt først."
+}

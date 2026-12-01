@@ -1,0 +1,20 @@
+{
+  "Create Fillable PDF": "สร้าง PDF ที่กรอกได้",
+  "The output is a standard PDF form that opens in any reader.": "ผลลัพธ์คือแบบฟอร์ม PDF มาตรฐานที่เปิดได้ในโปรแกรมอ่านใดก็ได้",
+  "Could not render a preview of this PDF.": "ไม่สามารถแสดงตัวอย่าง PDF นี้ได้",
+  "Click on the page to place a field.": "คลิกบนหน้าเพื่อวางฟิลด์",
+  "Page": "หน้า",
+  "Page {page}": "หน้า {page}",
+  "Field type": "ประเภทฟิลด์",
+  "Text field": "ฟิลด์ข้อความ",
+  "Checkbox": "ช่องติ๊ก",
+  "Dropdown": "รายการแบบเลื่อนลง",
+  "Radio button": "ปุ่มตัวเลือก",
+  "Field name": "ชื่อฟิลด์",
+  "Options, separated by commas": "ตัวเลือก คั่นด้วยเครื่องหมายจุลภาค",
+  "Placed fields": "ฟิลด์ที่วางไว้",
+  "No fields placed yet — click on the page above to add one.": "ยังไม่มีฟิลด์ที่วางไว้ — คลิกบนหน้าด้านบนเพื่อเพิ่มหนึ่งฟิลด์",
+  "Remove": "ลบ",
+  "Only the first 20 pages are shown.": "แสดงเพียง 20 หน้าแรกเท่านั้น",
+  "Place at least one field first.": "วางฟิลด์อย่างน้อยหนึ่งฟิลด์ก่อน"
+}

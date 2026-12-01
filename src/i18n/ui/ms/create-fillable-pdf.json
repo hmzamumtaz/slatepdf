@@ -1,0 +1,20 @@
+{
+  "Create Fillable PDF": "Cipta PDF Boleh Diisi",
+  "The output is a standard PDF form that opens in any reader.": "Hasilnya ialah borang PDF standard yang dibuka dalam mana-mana pembaca.",
+  "Could not render a preview of this PDF.": "Tidak dapat memaparkan pratonton PDF ini.",
+  "Click on the page to place a field.": "Klik halaman untuk meletakkan ruangan.",
+  "Page": "Halaman",
+  "Page {page}": "Halaman {page}",
+  "Field type": "Jenis ruangan",
+  "Text field": "Ruangan teks",
+  "Checkbox": "Kotak tanda",
+  "Dropdown": "Senarai juntai",
+  "Radio button": "Butang radio",
+  "Field name": "Nama ruangan",
+  "Options, separated by commas": "Pilihan, dipisahkan dengan koma",
+  "Placed fields": "Ruangan yang diletakkan",
+  "No fields placed yet — click on the page above to add one.": "Tiada ruangan diletakkan lagi — klik halaman di atas untuk menambah satu.",
+  "Remove": "Buang",
+  "Only the first 20 pages are shown.": "Hanya 20 halaman pertama ditunjukkan.",
+  "Place at least one field first.": "Letakkan sekurang-kurangnya satu ruangan dahulu."
+}

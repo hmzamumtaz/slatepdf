@@ -1,0 +1,20 @@
+{
+  "Create Fillable PDF": "Creează PDF completabil",
+  "The output is a standard PDF form that opens in any reader.": "Rezultatul este un formular PDF standard care se deschide în orice cititor.",
+  "Could not render a preview of this PDF.": "Nu s-a putut genera o previzualizare a acestui PDF.",
+  "Click on the page to place a field.": "Dă clic pe pagină pentru a plasa un câmp.",
+  "Page": "Pagina",
+  "Page {page}": "Pagina {page}",
+  "Field type": "Tipul câmpului",
+  "Text field": "Câmp de text",
+  "Checkbox": "Căsuță de bifat",
+  "Dropdown": "Listă derulantă",
+  "Radio button": "Buton radio",
+  "Field name": "Numele câmpului",
+  "Options, separated by commas": "Opțiuni, separate prin virgule",
+  "Placed fields": "Câmpuri plasate",
+  "No fields placed yet — click on the page above to add one.": "Niciun câmp plasat încă: dă clic pe pagina de mai sus pentru a adăuga unul.",
+  "Remove": "Elimină",
+  "Only the first 20 pages are shown.": "Sunt afișate doar primele 20 de pagini.",
+  "Place at least one field first.": "Plasează mai întâi cel puțin un câmp."
+}

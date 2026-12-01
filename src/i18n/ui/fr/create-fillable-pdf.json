@@ -1,0 +1,20 @@
+{
+  "Create Fillable PDF": "Créer un PDF à remplir",
+  "The output is a standard PDF form that opens in any reader.": "Le résultat est un formulaire PDF standard qui s’ouvre dans n’importe quel lecteur.",
+  "Could not render a preview of this PDF.": "Impossible de générer un aperçu de ce PDF.",
+  "Click on the page to place a field.": "Cliquez sur la page pour placer un champ.",
+  "Page": "Page",
+  "Page {page}": "Page {page}",
+  "Field type": "Type de champ",
+  "Text field": "Champ de texte",
+  "Checkbox": "Case à cocher",
+  "Dropdown": "Liste déroulante",
+  "Radio button": "Bouton radio",
+  "Field name": "Nom du champ",
+  "Options, separated by commas": "Options, séparées par des virgules",
+  "Placed fields": "Champs placés",
+  "No fields placed yet — click on the page above to add one.": "Aucun champ placé pour l’instant : cliquez sur la page ci-dessus pour en ajouter un.",
+  "Remove": "Supprimer",
+  "Only the first 20 pages are shown.": "Seules les 20 premières pages sont affichées.",
+  "Place at least one field first.": "Placez d’abord au moins un champ."
+}

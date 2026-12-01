@@ -1,0 +1,20 @@
+{
+  "Create Fillable PDF": "Utwórz wypełnialny PDF",
+  "The output is a standard PDF form that opens in any reader.": "Wynik to standardowy formularz PDF, który otwiera się w każdym czytniku.",
+  "Could not render a preview of this PDF.": "Nie można wygenerować podglądu tego PDF.",
+  "Click on the page to place a field.": "Kliknij na stronie, aby umieścić pole.",
+  "Page": "Strona",
+  "Page {page}": "Strona {page}",
+  "Field type": "Typ pola",
+  "Text field": "Pole tekstowe",
+  "Checkbox": "Pole wyboru",
+  "Dropdown": "Lista rozwijana",
+  "Radio button": "Przycisk opcji",
+  "Field name": "Nazwa pola",
+  "Options, separated by commas": "Opcje oddzielone przecinkami",
+  "Placed fields": "Umieszczone pola",
+  "No fields placed yet — click on the page above to add one.": "Nie umieszczono jeszcze pól — kliknij stronę powyżej, aby dodać jedno.",
+  "Remove": "Usuń",
+  "Only the first 20 pages are shown.": "Pokazywane jest tylko pierwszych 20 stron.",
+  "Place at least one field first.": "Najpierw umieść co najmniej jedno pole."
+}

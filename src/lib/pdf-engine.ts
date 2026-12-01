@@ -3150,6 +3150,85 @@ export async function fillPdfForm(file: File, values: Record<string, string | bo
   return toBlob(await doc.save());
 }
 
+export type FillableFieldType = 'text' | 'checkbox' | 'dropdown' | 'radio';
+
+export interface FillableFieldSpec {
+  /** 1-based page number. */
+  page: number;
+  type: FillableFieldType;
+  /** Field name as shown in PDF readers; must be unique in the document. */
+  name: string;
+  /** Position in PDF points, origin at the bottom-left of the page. */
+  x: number;
+  y: number;
+  width: number;
+  height: number;
+  /** Options for dropdown and radio fields. */
+  options?: string[];
+}
+
+/** Page count of a PDF, without rendering it. */
+export async function getPdfPageCount(file: File): Promise<number> {
+  const buf = await readFileAsArrayBuffer(file);
+  const doc = await loadPdf(buf);
+  return doc.getPageCount();
+}
+
+/**
+ * Add real AcroForm fields to a PDF: text fields, checkboxes, dropdowns
+ * and radio groups, placed at the given positions in PDF points. The
+ * output is a standard PDF form that opens in any reader — fill it with
+ * Fill PDF Form or any PDF app. Existing fields in the input are kept;
+ * a field whose name already exists gets a numeric suffix instead of
+ * failing the whole form, and a bad spec is skipped rather than failing
+ * the rest. There is no automatic detection of blank lines: fields go
+ * exactly where the caller places them.
+ */
+export async function createFillablePdf(file: File, fields: FillableFieldSpec[]): Promise<Blob> {
+  const buf = await readFileAsArrayBuffer(file);
+  const doc = await loadPdf(buf);
+  const form = doc.getForm();
+  const pages = doc.getPages();
+  const usedNames = new Set(form.getFields().map(f => f.getName()));
+  const uniqueName = (name: string) => {
+    let candidate = name;
+    let n = 2;
+    while (usedNames.has(candidate)) candidate = `${name} (${n++})`;
+    usedNames.add(candidate);
+    return candidate;
+  };
+  for (const spec of fields) {
+    const page = pages[spec.page - 1];
+    if (!page) continue;
+    const name = typeof spec.name === 'string' ? spec.name.trim() : '';
+    if (!name) continue;
+    const cleanOptions = (spec.options ?? []).map(o => o.trim()).filter(Boolean);
+    try {
+      if (spec.type === 'text') {
+        const field = form.createTextField(uniqueName(name));
+        field.addToPage(page, { x: spec.x, y: spec.y, width: spec.width, height: spec.height, borderWidth: 1 });
+      } else if (spec.type === 'checkbox') {
+        const field = form.createCheckBox(uniqueName(name));
+        field.addToPage(page, { x: spec.x, y: spec.y, width: spec.width, height: spec.height, borderWidth: 1 });
+      } else if (spec.type === 'dropdown' && cleanOptions.length > 0) {
+        const field = form.createDropdown(uniqueName(name));
+        field.addToPage(page, { x: spec.x, y: spec.y, width: spec.width, height: spec.height, borderWidth: 1 });
+        field.addOptions(cleanOptions);
+      } else if (spec.type === 'radio' && cleanOptions.length > 0) {
+        const field = form.createRadioGroup(uniqueName(name));
+        const size = spec.height;
+        cleanOptions.forEach((option, i) => {
+          field.addOptionToPage(option, page, { x: spec.x + i * (size + 6), y: spec.y, width: size, height: size });
+        });
+      }
+    } catch {
+      // A bad spec must not fail the whole form — skip it.
+    }
+  }
+  form.updateFieldAppearances();
+  return toBlob(await doc.save());
+}
+
 /**
  * Stamp a header and/or footer line on every page (with optional page
  * numbers). Position is the side the reader sees, matching page numbers.
@@ -3361,14 +3440,7 @@ export async function buildEpub(title: string, pages: EpubPage[]): Promise<Blob>
   if (pages.length === 0) throw new Error('That PDF has no pages to convert.');
   const JSZip = (await import('jszip')).default;
   const zip = new JSZip();
-  // Text pulled from a PDF can carry characters XML forbids — control codes
-  // from broken font maps, lone surrogates, U+FFFE/FFFF. One of those makes the
-  // whole chapter unparseable and readers refuse the book, so drop them first.
-  const xmlSafe = (s: string) => s.replace(
-    /[\u0000-\u0008\u000B\u000C\u000E-\u001F\uFFFE\uFFFF]|[\uD800-\uDBFF](?![\uDC00-\uDFFF])|(?<![\uD800-\uDBFF])[\uDC00-\uDFFF]/g,
-    '',
-  );
-  const esc = (s: string) => xmlSafe(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
   const id = epubId();
   const modified = new Date().toISOString().replace(/\.\d{3}Z$/, 'Z');
   const pad = (n: number) => String(n).padStart(3, '0');

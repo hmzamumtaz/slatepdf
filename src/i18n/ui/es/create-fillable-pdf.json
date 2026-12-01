@@ -1,0 +1,20 @@
+{
+  "Create Fillable PDF": "Crear PDF rellenable",
+  "The output is a standard PDF form that opens in any reader.": "El resultado es un formulario PDF estándar que se abre en cualquier lector.",
+  "Could not render a preview of this PDF.": "No se pudo generar una vista previa de este PDF.",
+  "Click on the page to place a field.": "Haz clic en la página para colocar un campo.",
+  "Page": "Página",
+  "Page {page}": "Página {page}",
+  "Field type": "Tipo de campo",
+  "Text field": "Campo de texto",
+  "Checkbox": "Casilla de verificación",
+  "Dropdown": "Lista desplegable",
+  "Radio button": "Botón de opción",
+  "Field name": "Nombre del campo",
+  "Options, separated by commas": "Opciones, separadas por comas",
+  "Placed fields": "Campos colocados",
+  "No fields placed yet — click on the page above to add one.": "Aún no hay campos colocados: haz clic en la página de arriba para añadir uno.",
+  "Remove": "Eliminar",
+  "Only the first 20 pages are shown.": "Solo se muestran las primeras 20 páginas.",
+  "Place at least one field first.": "Coloca al menos un campo primero."
+}

@@ -1,0 +1,20 @@
+{
+  "Create Fillable PDF": "Create Fillable PDF",
+  "The output is a standard PDF form that opens in any reader.": "The output is a standard PDF form that opens in any reader.",
+  "Could not render a preview of this PDF.": "Could not render a preview of this PDF.",
+  "Click on the page to place a field.": "Click on the page to place a field.",
+  "Page": "Page",
+  "Page {page}": "Page {page}",
+  "Field type": "Field type",
+  "Text field": "Text field",
+  "Checkbox": "Checkbox",
+  "Dropdown": "Dropdown",
+  "Radio button": "Radio button",
+  "Field name": "Field name",
+  "Options, separated by commas": "Options, separated by commas",
+  "Placed fields": "Placed fields",
+  "No fields placed yet — click on the page above to add one.": "No fields placed yet — click on the page above to add one.",
+  "Remove": "Remove",
+  "Only the first 20 pages are shown.": "Only the first 20 pages are shown.",
+  "Place at least one field first.": "Place at least one field first."
+}

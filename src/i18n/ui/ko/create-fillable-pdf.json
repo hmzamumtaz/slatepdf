@@ -1,0 +1,20 @@
+{
+  "Create Fillable PDF": "작성 가능한 PDF 만들기",
+  "The output is a standard PDF form that opens in any reader.": "결과물은 모든 리더에서 열리는 표준 PDF 양식입니다.",
+  "Could not render a preview of this PDF.": "이 PDF의 미리보기를 표시할 수 없습니다.",
+  "Click on the page to place a field.": "필드를 배치하려면 페이지를 클릭하세요.",
+  "Page": "페이지",
+  "Page {page}": "페이지 {page}",
+  "Field type": "필드 유형",
+  "Text field": "텍스트 필드",
+  "Checkbox": "체크박스",
+  "Dropdown": "드롭다운 목록",
+  "Radio button": "라디오 버튼",
+  "Field name": "필드 이름",
+  "Options, separated by commas": "옵션(쉼표로 구분)",
+  "Placed fields": "배치된 필드",
+  "No fields placed yet — click on the page above to add one.": "아직 배치된 필드가 없습니다 — 위의 페이지를 클릭해 필드를 추가하세요.",
+  "Remove": "삭제",
+  "Only the first 20 pages are shown.": "처음 20페이지만 표시됩니다.",
+  "Place at least one field first.": "먼저 최소 하나의 필드를 배치하세요."
+}

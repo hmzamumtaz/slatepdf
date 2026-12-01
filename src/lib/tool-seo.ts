@@ -481,6 +481,16 @@ const toolSeo: Record<string, {
       { q: 'Can I lock the answers afterwards?', a: 'Yes. Run the filled PDF through Flatten PDF and the answers become permanent.' },
     ],
   },
+  'create-fillable-pdf': {
+    title: 'Create a Fillable PDF Form Online Free — No Upload',
+    description: 'Turn any PDF into a fillable form online free: add text fields, tick boxes, dropdowns and radio buttons in your browser. No upload, no account.',
+    keywords: ['create fillable pdf', 'create a fillable pdf form', 'make pdf fillable', 'add form fields to pdf'],
+    faqs: [
+      { q: 'Can I fill in the fields I create?', a: 'Yes. The output is a standard PDF form — open it in any PDF reader, or fill it in here with Fill PDF Form, and save the completed copy.' },
+      { q: 'Does it detect the blank lines in my form?', a: 'No. Fields are placed where you click on the page — there is no automatic detection. If your form is a scan, the fields still work, but you place them by eye.' },
+      { q: 'Is my PDF uploaded?', a: 'No. The fields are added entirely in your browser, so the PDF never leaves your device.' },
+    ],
+  },
   'text-to-pdf': {
     title: 'Text to PDF — Turn Plain Text into a PDF Free',
     description: 'Type or paste plain text and turn it into a PDF document in your browser. Free, no sign-up, no upload, no watermark.',
@@ -516,7 +526,7 @@ const toolSeo: Record<string, {
     description: 'Interleave the pages of two PDFs — page 1 of each, then page 2 of each — into one file. Free, no sign-up, no upload.',
     keywords: ['alternate mix pdf', 'interleave pdf pages', 'mix pdf pages', 'merge pdf alternating'],
     faqs: [
-      { q: 'What if the two PDFs have different lengths?', a: 'The shorter one runs out first; the longer one\'s remaining pages go at the end, in order.' },
+      { q: 'What if the two PDFs have different lengths?', a: 'The shorter one runs out first; the longer one remaining pages go at the end, in order.' },
       { q: 'Which document comes first?', a: 'The first document you add supplies page 1, the second supplies page 2, and they keep alternating from there.' },
       { q: 'What is this used for?', a: 'Combining two versions of a document page by page, interleaving questions and answers, or merging front and back scans into reading order.' },
     ],

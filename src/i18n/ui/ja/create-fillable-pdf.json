@@ -1,0 +1,20 @@
+{
+  "Create Fillable PDF": "入力可能なPDFを作成",
+  "The output is a standard PDF form that opens in any reader.": "出力は、あらゆるリーダーで開ける標準のPDFフォームです。",
+  "Could not render a preview of this PDF.": "このPDFのプレビューを表示できませんでした。",
+  "Click on the page to place a field.": "フィールドを配置するにはページをクリックしてください。",
+  "Page": "ページ",
+  "Page {page}": "ページ {page}",
+  "Field type": "フィールドの種類",
+  "Text field": "テキストフィールド",
+  "Checkbox": "チェックボックス",
+  "Dropdown": "ドロップダウンリスト",
+  "Radio button": "ラジオボタン",
+  "Field name": "フィールド名",
+  "Options, separated by commas": "選択肢（カンマ区切り）",
+  "Placed fields": "配置したフィールド",
+  "No fields placed yet — click on the page above to add one.": "まだフィールドが配置されていません — 上のページをクリックして追加してください。",
+  "Remove": "削除",
+  "Only the first 20 pages are shown.": "最初の20ページのみ表示されます。",
+  "Place at least one field first.": "まず少なくとも1つのフィールドを配置してください。"
+}

@@ -1,0 +1,20 @@
+{
+  "Create Fillable PDF": "Vytvořit vyplnitelný PDF",
+  "The output is a standard PDF form that opens in any reader.": "Výsledkem je standardní formulář PDF, který se otevře v jakékoli čtečce.",
+  "Could not render a preview of this PDF.": "Náhled tohoto PDF se nepodařilo vykreslit.",
+  "Click on the page to place a field.": "Kliknutím na stránku umístíte pole.",
+  "Page": "Stránka",
+  "Page {page}": "Stránka {page}",
+  "Field type": "Typ pole",
+  "Text field": "Textové pole",
+  "Checkbox": "Zaškrtávací políčko",
+  "Dropdown": "Rozevírací seznam",
+  "Radio button": "Přepínač",
+  "Field name": "Název pole",
+  "Options, separated by commas": "Možnosti oddělené čárkami",
+  "Placed fields": "Umístěná pole",
+  "No fields placed yet — click on the page above to add one.": "Zatím žádná pole neumístěna – klikněte na stránku výše a přidejte jedno.",
+  "Remove": "Odebrat",
+  "Only the first 20 pages are shown.": "Zobrazuje se pouze prvních 20 stránek.",
+  "Place at least one field first.": "Nejprve umístěte alespoň jedno pole."
+}

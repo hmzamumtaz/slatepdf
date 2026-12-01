@@ -1,0 +1,20 @@
+{
+  "Create Fillable PDF": "צור PDF למילוי",
+  "The output is a standard PDF form that opens in any reader.": "התוצאה היא טופס PDF סטנדרטי שנפתח בכל קורא.",
+  "Could not render a preview of this PDF.": "לא ניתן היה ליצור תצוגה מקדימה של PDF זה.",
+  "Click on the page to place a field.": "לחץ על העמוד כדי למקם שדה.",
+  "Page": "עמוד",
+  "Page {page}": "עמוד {page}",
+  "Field type": "סוג השדה",
+  "Text field": "שדה טקסט",
+  "Checkbox": "תיבת סימון",
+  "Dropdown": "רשימה נפתחת",
+  "Radio button": "כפתור רדיו",
+  "Field name": "שם השדה",
+  "Options, separated by commas": "אפשרויות, מופרדות בפסיקים",
+  "Placed fields": "שדות שהוצבו",
+  "No fields placed yet — click on the page above to add one.": "עדיין לא הוצבו שדות — לחץ על העמוד למעלה כדי להוסיף אחד.",
+  "Remove": "הסר",
+  "Only the first 20 pages are shown.": "מוצגים רק 20 העמודים הראשונים.",
+  "Place at least one field first.": "מקם תחילה לפחות שדה אחד."
+}

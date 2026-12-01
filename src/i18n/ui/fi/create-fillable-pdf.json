@@ -1,0 +1,20 @@
+{
+  "Create Fillable PDF": "Luo täytettävä PDF",
+  "The output is a standard PDF form that opens in any reader.": "Tuloksena on tavallinen PDF-lomake, joka avautuu missä tahansa lukijassa.",
+  "Could not render a preview of this PDF.": "Tämän PDF-tiedoston esikatselua ei voitu näyttää.",
+  "Click on the page to place a field.": "Napsauta sivua asettaaksesi kentän.",
+  "Page": "Sivu",
+  "Page {page}": "Sivu {page}",
+  "Field type": "Kentän tyyppi",
+  "Text field": "Tekstikenttä",
+  "Checkbox": "Valintaruutu",
+  "Dropdown": "Pudotusvalikko",
+  "Radio button": "Valintapainike",
+  "Field name": "Kentän nimi",
+  "Options, separated by commas": "Vaihtoehdot pilkuilla eroteltuina",
+  "Placed fields": "Asetetut kentät",
+  "No fields placed yet — click on the page above to add one.": "Kenttiä ei ole vielä asetettu – napsauta yllä olevaa sivua lisätäksesi yhden.",
+  "Remove": "Poista",
+  "Only the first 20 pages are shown.": "Näytetään vain 20 ensimmäistä sivua.",
+  "Place at least one field first.": "Aseta ensin vähintään yksi kenttä."
+}

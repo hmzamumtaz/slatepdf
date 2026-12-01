@@ -1,0 +1,20 @@
+{
+  "Create Fillable PDF": "Δημιουργία συμπληρώσιμου PDF",
+  "The output is a standard PDF form that opens in any reader.": "Το αποτέλεσμα είναι μια τυπική φόρμα PDF που ανοίγει σε οποιοδήποτε πρόγραμμα ανάγνωσης.",
+  "Could not render a preview of this PDF.": "Δεν ήταν δυνατή η δημιουργία προεπισκόπησης αυτού του PDF.",
+  "Click on the page to place a field.": "Κάντε κλικ στη σελίδα για να τοποθετήσετε ένα πεδίο.",
+  "Page": "Σελίδα",
+  "Page {page}": "Σελίδα {page}",
+  "Field type": "Τύπος πεδίου",
+  "Text field": "Πεδίο κειμένου",
+  "Checkbox": "Πλαίσιο επιλογής",
+  "Dropdown": "Αναπτυσσόμενη λίστα",
+  "Radio button": "Κουμπί επιλογής",
+  "Field name": "Όνομα πεδίου",
+  "Options, separated by commas": "Επιλογές, διαχωρισμένες με κόμμα",
+  "Placed fields": "Τοποθετημένα πεδία",
+  "No fields placed yet — click on the page above to add one.": "Δεν έχουν τοποθετηθεί ακόμη πεδία — κάντε κλικ στη σελίδα παραπάνω για να προσθέσετε ένα.",
+  "Remove": "Κατάργηση",
+  "Only the first 20 pages are shown.": "Εμφανίζονται μόνο οι πρώτες 20 σελίδες.",
+  "Place at least one field first.": "Τοποθετήστε πρώτα τουλάχιστον ένα πεδίο."
+}

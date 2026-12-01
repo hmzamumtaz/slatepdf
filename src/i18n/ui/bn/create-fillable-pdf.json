@@ -1,0 +1,20 @@
+{
+  "Create Fillable PDF": "পূরণযোগ্য PDF তৈরি করুন",
+  "The output is a standard PDF form that opens in any reader.": "ফলাফল একটি স্ট্যান্ডার্ড PDF ফর্ম, যা যেকোনো রিডারে খোলে।",
+  "Could not render a preview of this PDF.": "এই PDF-এর প্রিভিউ তৈরি করা যায়নি।",
+  "Click on the page to place a field.": "ফিল্ড বসাতে পাতায় ক্লিক করুন।",
+  "Page": "পাতা",
+  "Page {page}": "পাতা {page}",
+  "Field type": "ফিল্ডের ধরন",
+  "Text field": "টেক্সট ফিল্ড",
+  "Checkbox": "চেকবক্স",
+  "Dropdown": "ড্রপডাউন",
+  "Radio button": "রেডিও বাটন",
+  "Field name": "ফিল্ডের নাম",
+  "Options, separated by commas": "বিকল্প, কমা দিয়ে আলাদা করা",
+  "Placed fields": "বসানো ফিল্ড",
+  "No fields placed yet — click on the page above to add one.": "এখনো কোনো ফিল্ড বসানো হয়নি — একটি যোগ করতে উপরের পাতায় ক্লিক করুন।",
+  "Remove": "সরান",
+  "Only the first 20 pages are shown.": "শুধু প্রথম 20টি পাতা দেখানো হয়।",
+  "Place at least one field first.": "প্রথমে অন্তত একটি ফিল্ড বসান।"
+}
