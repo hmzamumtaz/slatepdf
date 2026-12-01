@@ -276,8 +276,8 @@ const toolSeo: Record<string, {
     ],
   },
   'crop-pdf': {
-    title: 'Crop PDF — Crop & Resize PDF Pages Free',
-    description: 'Crop and resize PDF pages. Remove margins, adjust page dimensions, and trim content. Free, browser-based, no upload required.',
+    title: 'Crop PDF Online Free — Trim Margins, No Upload',
+    description: 'Crop a PDF online free: trim margins, cut white space and scanner borders from every page. Your file never leaves your browser — no upload, no account.',
     keywords: ['crop pdf', 'resize pdf', 'trim pdf', 'crop pdf pages'],
     faqs: [
       { q: 'Can I crop all pages at once?', a: 'Yes — the margins you set are always trimmed from every page. Different crops for individual pages are not supported; split the PDF first if some pages need other margins.' },
@@ -532,8 +532,8 @@ const toolSeo: Record<string, {
     ],
   },
   'resize-pdf': {
-    title: 'Resize PDF — Change PDF Page Size to A4 or Letter',
-    description: 'Change every PDF page to A4, Letter, A3, A5 or a custom size. Content is scaled to fit, centred. Free, no upload, no sign-up.',
+    title: 'Resize PDF Online Free — A4, Letter, A3, Custom Size',
+    description: 'Resize a PDF online free: change every page to A4, Letter, A3, A5 or a custom size. Content is scaled to fit, centred. No upload, no sign-up.',
     keywords: ['resize pdf', 'change pdf page size', 'pdf to a4', 'pdf to letter size', 'resize pdf pages'],
     faqs: [
       { q: 'What is the difference from Crop PDF?', a: 'Crop trims the margins of a page; Resize changes the page size itself — A4, Letter, A3, A5 or any custom size — and scales the content to fit.' },
