@@ -94,6 +94,20 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-white">
+      {/* For-sale announcement — homepage only */}
+      <div className="bg-foreground text-white">
+        <p className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-2.5 text-center text-sm">
+          This website is for sale — $1,500.{' '}
+          <a
+            href="https://www.sideprojectors.com/project/93924/slate-pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-semibold underline underline-offset-2 hover:opacity-80"
+          >
+            View listing
+          </a>
+        </p>
+      </div>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(toolListSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
