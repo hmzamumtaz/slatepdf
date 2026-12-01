@@ -1861,6 +1861,45 @@
         ]
       }
     },
+    "annotate-pdf": {
+      "slug": "annoter-pdf",
+      "name": "Annoter PDF",
+      "description": "Surlignez, soulignez, commentez et dessinez sur un PDF — de vraies annotations modifiables, sans téléversement",
+      "seoTitle": "Annoter un PDF en ligne gratuitement — sans téléversement",
+      "metaDescription": "Annotez un PDF en ligne gratuitement : surlignez, soulignez, barrez, commentez et dessinez. De vraies annotations PDF, créées dans votre navigateur.",
+      "faqs": [
+        {
+          "q": "Mes annotations s’afficheront-elles dans Adobe Acrobat ?",
+          "a": "Oui. Elles sont enregistrées comme des annotations PDF standard — surlignages, soulignements, textes barrés, commentaires, tracés au stylo et cadres —, donc Acrobat, Aperçu et les autres lecteurs les affichent comme des commentaires que vous pouvez ouvrir, modifier ou supprimer."
+        },
+        {
+          "q": "Puis-je annoter un PDF numérisé ?",
+          "a": "Oui. Sur une page numérisée, il n’y a pas de texte sur lequel s’aligner : le surligneur marque donc la zone sur laquelle vous faites glisser. Les commentaires, le stylo et les cadres fonctionnent sur toutes les pages."
+        },
+        {
+          "q": "Quelqu’un peut-il supprimer mes annotations ?",
+          "a": "Oui. Les annotations se trouvent au-dessus de la page, donc toute personne disposant d’un lecteur PDF peut les supprimer. Si les marques doivent être permanentes, imprimez le fichier annoté dans un nouveau PDF (Ctrl + P, puis Enregistrer au format PDF), ce qui les intègre à la page. Ne le passez pas dans Aplatir PDF : cet outil supprime les annotations au lieu de les conserver."
+        },
+        {
+          "q": "Mon PDF est-il téléversé ?",
+          "a": "Non. Les annotations sont ajoutées entièrement dans votre navigateur, donc le PDF ne quitte jamais votre appareil."
+        }
+      ],
+      "howTo": {
+        "title": "Comment annoter un PDF",
+        "intro": "Annoter PDF ajoute de vraies annotations PDF modifiables — surlignages, soulignements, textes barrés, commentaires, tracés au stylo et cadres — dans votre navigateur, sans téléverser le fichier.",
+        "steps": [
+          "Choisissez votre PDF",
+          "Choisissez un outil et une couleur, puis faites glisser sur le texte, dessinez ou cliquez pour placer un commentaire",
+          "Cliquez sur Enregistrer le PDF annoté et téléchargez le fichier"
+        ],
+        "benefits": [
+          "Confidentiel — le fichier est traité dans votre navigateur et n’est jamais envoyé",
+          "Gratuit, sans compte, sans filigrane et sans limite quotidienne",
+          "Fonctionne dans tout navigateur récent sous Windows, Mac, Linux, iPhone et Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Texte en PDF",

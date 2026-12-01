@@ -1861,6 +1861,45 @@
         ]
       }
     },
+    "annotate-pdf": {
+      "slug": "pridat-poznamky-do-pdf",
+      "name": "Přidat poznámky do PDF",
+      "description": "Zvýrazňujte, podtrhávejte, komentujte a kreslete v PDF – skutečné, upravitelné poznámky, bez nahrávání",
+      "seoTitle": "Poznámky do PDF online zdarma – zvýraznění a komentáře",
+      "metaDescription": "Přidejte poznámky do PDF online zdarma: zvýrazněte, podtrhněte, přeškrtněte, vložte komentáře a kreslete. Skutečné poznámky PDF přímo v prohlížeči – bez nahrávání.",
+      "faqs": [
+        {
+          "q": "Zobrazí se mé poznámky v Adobe Acrobatu?",
+          "a": "Ano. Ukládají se jako standardní poznámky PDF – zvýraznění, podtržení, přeškrtnutí, komentáře, kresby perem a rámečky – takže je Acrobat, Preview i další čtečky zobrazí jako komentáře, které můžete otevřít, upravit nebo smazat."
+        },
+        {
+          "q": "Mohu přidat poznámky do naskenovaného PDF?",
+          "a": "Ano. Na naskenované stránce není text, ke kterému by se šlo přichytit, takže zvýrazňovač označí oblast, přes kterou táhnete. Komentáře, pero a rámečky fungují na každé stránce."
+        },
+        {
+          "q": "Může někdo mé poznámky odstranit?",
+          "a": "Ano. Poznámky leží nad stránkou, takže je může smazat kdokoli se čtečkou PDF. Pokud musí být označení trvalá, vytiskněte soubor s poznámkami do nového PDF (Ctrl + P, pak Uložit jako PDF) – tím se vkreslí přímo do stránky. Nepoužívejte k tomu nástroj Zploštit PDF: ten poznámky odstraní, místo aby je zachoval."
+        },
+        {
+          "q": "Nahrává se moje PDF na server?",
+          "a": "Ne. Poznámky se přidávají výhradně ve vašem prohlížeči, takže PDF nikdy neopustí vaše zařízení."
+        }
+      ],
+      "howTo": {
+        "title": "Jak přidat poznámky do PDF",
+        "intro": "Přidat poznámky do PDF vkládá skutečné, upravitelné poznámky PDF – zvýraznění, podtržení, přeškrtnutí, komentáře, kresby perem a rámečky – ve vašem prohlížeči, bez nahrávání souboru.",
+        "steps": [
+          "Vyberte své PDF",
+          "Zvolte nástroj a barvu a pak táhněte přes text, kreslete nebo kliknutím umístěte komentář",
+          "Klikněte na Uložit PDF s poznámkami a stáhněte soubor"
+        ],
+        "benefits": [
+          "Soukromé – soubor se zpracuje ve vašem prohlížeči a nikdy se nenahrává",
+          "Zdarma, bez účtu, bez vodoznaku a bez denního limitu",
+          "Funguje v každém moderním prohlížeči na Windows, Macu, Linuxu, iPhonu i Androidu"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Text do PDF",

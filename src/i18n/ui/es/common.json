@@ -2,6 +2,7 @@
   "... (truncated)": "... (recortado)",
   "A PDF needs at least one page.": "Un PDF necesita al menos una página.",
   "A scanned page could not be read as an image. Try scanning again.": "No se pudo leer una página escaneada como imagen. Intenta escanear de nuevo.",
+  "Add at least one annotation first.": "Añade al menos una anotación primero.",
   "Add at least one page to convert.": "Añade al menos una página para convertir.",
   "Add more files": "Añadir más archivos",
   "Added {added} of {total} files — {over} over the {max}-file limit and {skipped} not a supported file type.": "Se añadieron {added} de {total} archivos: {over} superan el límite de {max} archivos y {skipped} no son de un tipo compatible.",

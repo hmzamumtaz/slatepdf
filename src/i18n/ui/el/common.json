@@ -2,6 +2,7 @@
   "... (truncated)": "... (περικομμένο)",
   "A PDF needs at least one page.": "Ένα PDF χρειάζεται τουλάχιστον μία σελίδα.",
   "A scanned page could not be read as an image. Try scanning again.": "Μια σαρωμένη σελίδα δεν ήταν δυνατό να διαβαστεί ως εικόνα. Δοκιμάστε να τη σαρώσετε ξανά.",
+  "Add at least one annotation first.": "Προσθέστε πρώτα τουλάχιστον μία σημείωση.",
   "Add at least one page to convert.": "Προσθέστε τουλάχιστον μία σελίδα για μετατροπή.",
   "Add more files": "Προσθήκη αρχείων",
   "Added {added} of {total} files — {over} over the {max}-file limit and {skipped} not a supported file type.": "Προστέθηκαν {added} από {total} αρχεία — {over} πάνω από το όριο των {max} αρχείων και {skipped} μη υποστηριζόμενου τύπου.",

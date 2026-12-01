@@ -1861,6 +1861,45 @@
         ]
       }
     },
+    "annotate-pdf": {
+      "slug": "adnotare-pdf",
+      "name": "Adnotare PDF",
+      "description": "Evidențiază, subliniază, comentează și desenează pe un PDF — adnotări reale, editabile, fără încărcare",
+      "seoTitle": "Adnotare PDF online gratuit — evidențiere și comentarii",
+      "metaDescription": "Adnotează un PDF online gratuit: evidențiază, subliniază, taie text, adaugă comentarii și desenează. Adnotări PDF reale, create în browser — fără încărcare.",
+      "faqs": [
+        {
+          "q": "Adnotările mele vor apărea în Adobe Acrobat?",
+          "a": "Da. Sunt salvate ca adnotări PDF standard — evidențieri, sublinieri, tăieri, comentarii, desene cu stiloul și casete — așa că Acrobat, Preview și alte cititoare le afișează drept comentarii pe care le poți deschide, edita sau șterge."
+        },
+        {
+          "q": "Pot adnota un PDF scanat?",
+          "a": "Da. Pe o pagină scanată nu există text de care să se prindă marcajul, așa că evidențierea acoperă zona peste care tragi. Comentariile, stiloul și casetele funcționează pe orice pagină."
+        },
+        {
+          "q": "Poate cineva să-mi elimine adnotările?",
+          "a": "Da. Adnotările stau deasupra paginii, așa că oricine are un cititor PDF le poate șterge. Dacă marcajele trebuie să fie permanente, tipărește fișierul adnotat într-un PDF nou (Ctrl + P, apoi Salvează ca PDF), ceea ce le desenează în pagină. Nu îl trece prin Aplatizare PDF: acel instrument elimină adnotările în loc să le păstreze."
+        },
+        {
+          "q": "PDF-ul meu este încărcat?",
+          "a": "Nu. Adnotările sunt adăugate complet în browserul tău, așa că PDF-ul nu părăsește niciodată dispozitivul tău."
+        }
+      ],
+      "howTo": {
+        "title": "Cum adnotezi un PDF",
+        "intro": "Adnotare PDF adaugă adnotări PDF reale, editabile — evidențieri, sublinieri, tăieri, comentarii, desene cu stiloul și casete — în browser, fără să încarce fișierul.",
+        "steps": [
+          "Alege PDF-ul tău",
+          "Alege un instrument și o culoare, apoi trage peste text, desenează sau dă clic pentru a plasa un comentariu",
+          "Dă clic pe Salvează PDF-ul adnotat și descarcă fișierul"
+        ],
+        "benefits": [
+          "Privat — fișierul este procesat în browser și nu este încărcat niciodată",
+          "Gratuit, fără cont, fără filigran și fără limită zilnică",
+          "Funcționează în orice browser modern pe Windows, Mac, Linux, iPhone și Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Text în PDF",

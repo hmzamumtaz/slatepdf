@@ -1861,6 +1861,45 @@
         ]
       }
     },
+    "annotate-pdf": {
+      "slug": "kommenter-pdf",
+      "name": "Kommenter PDF",
+      "description": "Uthev, understrek, kommenter og tegn på en PDF – ekte, redigerbare merknader, uten opplasting",
+      "seoTitle": "Kommenter PDF gratis på nett – uthev og kommenter uten opplasting",
+      "metaDescription": "Kommenter en PDF gratis på nett: uthev, understrek, stryk ut, legg til kommentarer og tegn. Ekte PDF-merknader, laget i nettleseren – uten opplasting.",
+      "faqs": [
+        {
+          "q": "Vises merknadene mine i Adobe Acrobat?",
+          "a": "Ja. De lagres som standard PDF-merknader – uthevinger, understrekinger, gjennomstrekinger, kommentarer, penntegninger og bokser – så Acrobat, Preview og andre lesere viser dem som kommentarer du kan åpne, redigere eller slette."
+        },
+        {
+          "q": "Kan jeg kommentere en skannet PDF?",
+          "a": "Ja. På en skannet side finnes det ingen tekst å feste merkingen til, så uthevingen markerer området du drar over. Kommentarer, pennen og bokser fungerer på alle sider."
+        },
+        {
+          "q": "Kan noen fjerne merknadene mine?",
+          "a": "Ja. Merknader ligger oppå siden, så alle med en PDF-leser kan slette dem. Hvis merkingene må være permanente, skriver du ut den kommenterte filen til en ny PDF (Ctrl + P, deretter Lagre som PDF), som tegner dem inn i siden. Ikke kjør den gjennom Flat ut PDF: det verktøyet fjerner merknader i stedet for å beholde dem."
+        },
+        {
+          "q": "Lastes PDF-en min opp?",
+          "a": "Nei. Merknadene legges til helt i nettleseren din, så PDF-filen forlater aldri enheten din."
+        }
+      ],
+      "howTo": {
+        "title": "Slik kommenterer du en PDF",
+        "intro": "Kommenter PDF legger til ekte, redigerbare PDF-merknader – uthevinger, understrekinger, gjennomstrekinger, kommentarer, penntegninger og bokser – i nettleseren, uten å laste opp filen.",
+        "steps": [
+          "Velg PDF-en din",
+          "Velg et verktøy og en farge, og dra deretter over tekst, tegn eller klikk for å plassere en kommentar",
+          "Klikk på Lagre PDF med merknader og last ned filen"
+        ],
+        "benefits": [
+          "Privat – filen behandles i nettleseren og lastes aldri opp",
+          "Gratis, uten konto, uten vannmerke og uten daglig grense",
+          "Fungerer i alle moderne nettlesere på Windows, Mac, Linux, iPhone og Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Tekst til PDF",

@@ -2,6 +2,7 @@
   "... (truncated)": "... (zkráceno)",
   "A PDF needs at least one page.": "PDF musí mít alespoň jednu stránku.",
   "A scanned page could not be read as an image. Try scanning again.": "Naskenovanou stránku se nepodařilo načíst jako obrázek. Zkuste ji naskenovat znovu.",
+  "Add at least one annotation first.": "Nejdřív přidejte alespoň jednu poznámku.",
   "Add at least one page to convert.": "Přidejte alespoň jednu stránku k převodu.",
   "Add more files": "Přidat další soubory",
   "Added {added} of {total} files — {over} over the {max}-file limit and {skipped} not a supported file type.": "Přidáno {added} z {total} souborů – {over} nad limit {max} souborů a {skipped} v nepodporovaném formátu.",

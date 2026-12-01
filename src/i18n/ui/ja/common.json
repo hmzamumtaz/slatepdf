@@ -2,6 +2,7 @@
   "... (truncated)": "...（省略）",
   "A PDF needs at least one page.": "PDFには少なくとも1ページが必要です。",
   "A scanned page could not be read as an image. Try scanning again.": "スキャンしたページを画像として読み込めませんでした。もう一度スキャンしてください。",
+  "Add at least one annotation first.": "先に注釈を1つ以上追加してください。",
   "Add at least one page to convert.": "変換するページを少なくとも1つ追加してください。",
   "Add more files": "ファイルを追加",
   "Added {added} of {total} files — {over} over the {max}-file limit and {skipped} not a supported file type.": "{total}ファイル中{added}ファイルを追加しました。{over}ファイルは上限（{max}ファイル）を超えたため、{skipped}ファイルは対応していない形式のため追加されませんでした。",

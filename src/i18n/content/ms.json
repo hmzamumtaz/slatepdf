@@ -1861,6 +1861,45 @@
         ]
       }
     },
+    "annotate-pdf": {
+      "slug": "anotasi-pdf",
+      "name": "Anotasi PDF",
+      "description": "Serlah, garis bawah, komen dan lukis pada PDF — anotasi sebenar yang boleh diedit, tanpa muat naik",
+      "seoTitle": "Anotasi PDF Dalam Talian Percuma — Serlah & Komen",
+      "metaDescription": "Anotasi PDF dalam talian secara percuma: serlah, garis bawah, garis lorek, tambah komen dan lukis. Anotasi PDF sebenar, dibuat dalam pelayar — tanpa muat naik.",
+      "faqs": [
+        {
+          "q": "Adakah anotasi saya akan muncul dalam Adobe Acrobat?",
+          "a": "Ya. Ia disimpan sebagai anotasi PDF standard — serlahan, garis bawah, garis lorek, komen, lukisan pen dan kotak — jadi Acrobat, Preview dan pembaca lain menyenaraikannya sebagai komen yang boleh anda buka, edit atau padam."
+        },
+        {
+          "q": "Bolehkah saya membuat anotasi pada PDF imbasan?",
+          "a": "Ya. Pada halaman imbasan tiada teks untuk dilekatkan, jadi penyerlah menandakan kawasan yang anda seret. Komen, pen dan kotak berfungsi pada mana-mana halaman."
+        },
+        {
+          "q": "Bolehkah orang lain membuang anotasi saya?",
+          "a": "Ya. Anotasi terletak di atas halaman, jadi sesiapa yang mempunyai pembaca PDF boleh memadamnya. Jika tanda itu mesti kekal, cetak fail beranotasi ke PDF baharu (Ctrl + P, kemudian Simpan sebagai PDF), yang melukisnya ke dalam halaman. Jangan gunakan Ratakan PDF untuk ini: alat itu membuang anotasi dan bukannya mengekalkannya."
+        },
+        {
+          "q": "Adakah PDF saya dimuat naik?",
+          "a": "Tidak. Anotasi ditambah sepenuhnya dalam pelayar anda, jadi PDF tidak pernah meninggalkan peranti anda."
+        }
+      ],
+      "howTo": {
+        "title": "Cara membuat anotasi pada PDF",
+        "intro": "Anotasi PDF menambah anotasi PDF sebenar yang boleh diedit — serlahan, garis bawah, garis lorek, komen, lukisan pen dan kotak — dalam pelayar anda, tanpa memuat naik fail.",
+        "steps": [
+          "Pilih PDF anda",
+          "Pilih alat dan warna, kemudian seret merentasi teks, lukis atau klik untuk meletakkan komen",
+          "Klik Simpan PDF Beranotasi dan muat turun fail itu"
+        ],
+        "benefits": [
+          "Peribadi — fail diproses dalam pelayar anda dan tidak pernah dimuat naik",
+          "Percuma, tanpa akaun, tanpa tera air dan tanpa had harian",
+          "Berfungsi dalam mana-mana pelayar moden pada Windows, Mac, Linux, iPhone dan Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Teks ke PDF",

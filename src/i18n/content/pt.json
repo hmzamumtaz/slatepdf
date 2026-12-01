@@ -1861,6 +1861,45 @@
         ]
       }
     },
+    "annotate-pdf": {
+      "slug": "anotar-pdf",
+      "name": "Anotar PDF",
+      "description": "Destaque, sublinhe, comente e desenhe em um PDF — anotações reais e editáveis, sem upload",
+      "seoTitle": "Anotar PDF online grátis — destacar e comentar, sem upload",
+      "metaDescription": "Anote um PDF online grátis: destaque, sublinhe, risque, adicione comentários e desenhe. Anotações PDF reais, feitas no seu navegador — sem upload.",
+      "faqs": [
+        {
+          "q": "Minhas anotações vão aparecer no Adobe Acrobat?",
+          "a": "Sim. Elas são salvas como anotações PDF padrão — destaques, sublinhados, riscados, comentários, desenhos à caneta e caixas —, então o Acrobat, o Preview e outros leitores as mostram como comentários que você pode abrir, editar ou excluir."
+        },
+        {
+          "q": "Posso anotar um PDF digitalizado?",
+          "a": "Sim. Em uma página digitalizada não há texto para servir de guia, então o marcador destaca a área sobre a qual você arrasta. Comentários, a caneta e as caixas funcionam em qualquer página."
+        },
+        {
+          "q": "Alguém pode remover minhas anotações?",
+          "a": "Sim. As anotações ficam por cima da página, então qualquer pessoa com um leitor de PDF pode excluí-las. Se as marcas precisarem ser permanentes, imprima o arquivo anotado em um novo PDF (Ctrl + P e depois Salvar como PDF), o que as desenha dentro da página. Não use o Achatar PDF: essa ferramenta remove as anotações em vez de mantê-las."
+        },
+        {
+          "q": "Meu PDF é enviado?",
+          "a": "Não. As anotações são adicionadas totalmente no seu navegador, então o PDF nunca sai do seu dispositivo."
+        }
+      ],
+      "howTo": {
+        "title": "Como anotar um PDF",
+        "intro": "O Anotar PDF adiciona anotações PDF reais e editáveis — destaques, sublinhados, riscados, comentários, desenhos à caneta e caixas — no seu navegador, sem enviar o arquivo.",
+        "steps": [
+          "Escolha seu PDF",
+          "Escolha uma ferramenta e uma cor e depois arraste sobre o texto, desenhe ou clique para colocar um comentário",
+          "Clique em Salvar PDF anotado e baixe o arquivo"
+        ],
+        "benefits": [
+          "Privado — o arquivo é processado no seu navegador e nunca é enviado",
+          "Grátis, sem conta, sem marca d'água e sem limite diário",
+          "Funciona em qualquer navegador moderno no Windows, Mac, Linux, iPhone e Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Texto para PDF",

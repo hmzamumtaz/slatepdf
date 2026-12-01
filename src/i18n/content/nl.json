@@ -1861,6 +1861,45 @@
         ]
       }
     },
+    "annotate-pdf": {
+      "slug": "pdf-annoteren",
+      "name": "PDF annoteren",
+      "description": "Markeer, onderstreep, geef opmerkingen en teken op een PDF — echte, bewerkbare annotaties, zonder upload",
+      "seoTitle": "PDF annoteren online gratis — markeren en opmerkingen, zonder upload",
+      "metaDescription": "Annoteer een PDF online gratis: markeren, onderstrepen, doorhalen, opmerkingen toevoegen en tekenen. Echte PDF-annotaties, gemaakt in je browser — zonder upload.",
+      "faqs": [
+        {
+          "q": "Zijn mijn annotaties zichtbaar in Adobe Acrobat?",
+          "a": "Ja. Ze worden opgeslagen als standaard PDF-annotaties — markeringen, onderstrepingen, doorhalingen, opmerkingen, pentekeningen en kaders — dus Acrobat, Preview en andere lezers tonen ze als opmerkingen die je kunt openen, bewerken of verwijderen."
+        },
+        {
+          "q": "Kan ik een gescande PDF annoteren?",
+          "a": "Ja. Op een gescande pagina is geen tekst om op uit te lijnen, dus de markeerstift markeert het gebied waarover je sleept. Opmerkingen, de pen en kaders werken op elke pagina."
+        },
+        {
+          "q": "Kan iemand mijn annotaties verwijderen?",
+          "a": "Ja. Annotaties liggen bovenop de pagina, dus iedereen met een PDF-lezer kan ze verwijderen. Moeten de markeringen blijvend zijn, druk het geannoteerde bestand dan af naar een nieuwe PDF (Ctrl + P, dan Opslaan als PDF); daarmee worden ze in de pagina getekend. Gebruik er niet PDF afvlakken voor: die tool verwijdert annotaties in plaats van ze te behouden."
+        },
+        {
+          "q": "Wordt mijn PDF geüpload?",
+          "a": "Nee. De annotaties worden volledig in je browser toegevoegd, dus de PDF verlaat je apparaat nooit."
+        }
+      ],
+      "howTo": {
+        "title": "Een PDF annoteren",
+        "intro": "PDF annoteren voegt echte, bewerkbare PDF-annotaties toe — markeringen, onderstrepingen, doorhalingen, opmerkingen, pentekeningen en kaders — in je browser, zonder het bestand te uploaden.",
+        "steps": [
+          "Kies je PDF",
+          "Kies een gereedschap en een kleur, en sleep dan over tekst, teken of klik om een opmerking te plaatsen",
+          "Klik op Geannoteerde PDF opslaan en download het bestand"
+        ],
+        "benefits": [
+          "Privé — het bestand wordt in je browser verwerkt en nooit geüpload",
+          "Gratis, zonder account, zonder watermerk en zonder daglimiet",
+          "Werkt in elke moderne browser op Windows, Mac, Linux, iPhone en Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Tekst naar PDF",

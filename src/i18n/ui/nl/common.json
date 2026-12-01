@@ -2,6 +2,7 @@
   "... (truncated)": "... (ingekort)",
   "A PDF needs at least one page.": "Een PDF moet minstens één pagina hebben.",
   "A scanned page could not be read as an image. Try scanning again.": "Een gescande pagina kon niet als afbeelding worden gelezen. Probeer opnieuw te scannen.",
+  "Add at least one annotation first.": "Voeg eerst minstens één annotatie toe.",
   "Add at least one page to convert.": "Voeg minstens één pagina toe om om te zetten.",
   "Add more files": "Meer bestanden toevoegen",
   "Added {added} of {total} files — {over} over the {max}-file limit and {skipped} not a supported file type.": "{added} van {total} bestanden toegevoegd — {over} boven de limiet van {max} bestanden en {skipped} met een niet-ondersteund bestandstype.",

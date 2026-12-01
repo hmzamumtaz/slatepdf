@@ -2,6 +2,7 @@
   "... (truncated)": "... (dipendekkan)",
   "A PDF needs at least one page.": "PDF memerlukan sekurang-kurangnya satu halaman.",
   "A scanned page could not be read as an image. Try scanning again.": "Halaman imbasan tidak dapat dibaca sebagai imej. Cuba imbas semula.",
+  "Add at least one annotation first.": "Tambah sekurang-kurangnya satu anotasi dahulu.",
   "Add at least one page to convert.": "Tambah sekurang-kurangnya satu halaman untuk ditukar.",
   "Add more files": "Tambah lagi fail",
   "Added {added} of {total} files — {over} over the {max}-file limit and {skipped} not a supported file type.": "{added} daripada {total} fail ditambah — {over} melebihi had {max} fail dan {skipped} bukan jenis fail yang disokong.",

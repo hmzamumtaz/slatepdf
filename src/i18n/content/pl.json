@@ -1861,6 +1861,45 @@
         ]
       }
     },
+    "annotate-pdf": {
+      "slug": "adnotacje-pdf",
+      "name": "Adnotacje PDF",
+      "description": "Zakreślaj, podkreślaj, komentuj i rysuj na PDF — prawdziwe, edytowalne adnotacje, bez przesyłania",
+      "seoTitle": "Adnotacje PDF online za darmo — zakreślanie i komentarze",
+      "metaDescription": "Dodaj adnotacje do PDF online za darmo: zakreślaj, podkreślaj, przekreślaj, komentuj i rysuj. Prawdziwe adnotacje PDF tworzone w przeglądarce — bez przesyłania.",
+      "faqs": [
+        {
+          "q": "Czy moje adnotacje będą widoczne w Adobe Acrobat?",
+          "a": "Tak. Są zapisywane jako standardowe adnotacje PDF — zakreślenia, podkreślenia, przekreślenia, komentarze, rysunki piórem i ramki — więc Acrobat, Preview i inne czytniki pokazują je jako komentarze, które można otworzyć, edytować lub usunąć."
+        },
+        {
+          "q": "Czy mogę dodać adnotacje do zeskanowanego PDF?",
+          "a": "Tak. Na zeskanowanej stronie nie ma tekstu, do którego można by się dopasować, więc zakreślacz oznacza obszar, po którym przeciągniesz. Komentarze, pióro i ramki działają na każdej stronie."
+        },
+        {
+          "q": "Czy ktoś może usunąć moje adnotacje?",
+          "a": "Tak. Adnotacje leżą na wierzchu strony, więc każdy, kto ma czytnik PDF, może je usunąć. Jeśli oznaczenia muszą być trwałe, wydrukuj plik z adnotacjami do nowego PDF (Ctrl + P, a następnie Zapisz jako PDF) — wtedy zostaną wrysowane w stronę. Nie używaj do tego narzędzia Spłaszcz PDF: ono usuwa adnotacje, zamiast je zachować."
+        },
+        {
+          "q": "Czy mój PDF jest przesyłany na serwer?",
+          "a": "Nie. Adnotacje są dodawane w całości w przeglądarce, więc PDF nigdy nie opuszcza Twojego urządzenia."
+        }
+      ],
+      "howTo": {
+        "title": "Jak dodać adnotacje do PDF",
+        "intro": "Adnotacje PDF dodaje prawdziwe, edytowalne adnotacje PDF — zakreślenia, podkreślenia, przekreślenia, komentarze, rysunki piórem i ramki — w przeglądarce, bez przesyłania pliku.",
+        "steps": [
+          "Wybierz swój PDF",
+          "Wybierz narzędzie i kolor, a potem przeciągnij po tekście, rysuj lub kliknij, aby umieścić komentarz",
+          "Kliknij Zapisz PDF z adnotacjami i pobierz plik"
+        ],
+        "benefits": [
+          "Prywatnie — plik jest przetwarzany w przeglądarce i nigdy nie jest przesyłany na serwer",
+          "Za darmo, bez konta, bez znaku wodnego i bez dziennego limitu",
+          "Działa w każdej nowoczesnej przeglądarce na Windowsie, Macu, Linuksie, iPhonie i Androidzie"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Tekst na PDF",

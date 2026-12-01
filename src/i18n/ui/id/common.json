@@ -2,6 +2,7 @@
   "... (truncated)": "... (terpotong)",
   "A PDF needs at least one page.": "PDF harus memiliki setidaknya satu halaman.",
   "A scanned page could not be read as an image. Try scanning again.": "Halaman hasil pindaian tidak dapat dibaca sebagai gambar. Coba pindai lagi.",
+  "Add at least one annotation first.": "Tambahkan setidaknya satu anotasi terlebih dahulu.",
   "Add at least one page to convert.": "Tambahkan setidaknya satu halaman untuk dikonversi.",
   "Add more files": "Tambah file lain",
   "Added {added} of {total} files — {over} over the {max}-file limit and {skipped} not a supported file type.": "{added} dari {total} file ditambahkan — {over} melebihi batas {max} file dan {skipped} bukan jenis file yang didukung.",

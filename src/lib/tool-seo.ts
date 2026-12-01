@@ -491,6 +491,17 @@ const toolSeo: Record<string, {
       { q: 'Is my PDF uploaded?', a: 'No. The fields are added entirely in your browser, so the PDF never leaves your device.' },
     ],
   },
+  'annotate-pdf': {
+    title: 'Annotate PDF Online Free — Highlight & Comment, No Upload',
+    description: 'Annotate a PDF online free: highlight, underline, strike through, add comments and draw. Real PDF annotations, made in your browser — no upload.',
+    keywords: ['annotate pdf', 'annotate pdf online', 'pdf annotator', 'highlight pdf', 'comment on pdf', 'mark up pdf'],
+    faqs: [
+      { q: 'Will my annotations show up in Adobe Acrobat?', a: 'Yes. They are saved as standard PDF annotations — highlights, underlines, strike-throughs, comments, pen drawings and boxes — so Acrobat, Preview and other readers list them as comments you can open, edit or delete.' },
+      { q: 'Can I annotate a scanned PDF?', a: 'Yes. On a scanned page there is no text to snap to, so the highlighter marks the area you drag over. Comments, the pen and boxes work on any page.' },
+      { q: 'Can someone remove my annotations?', a: 'Yes. Annotations sit on top of the page, so anyone with a PDF reader can delete them. If the marks must be permanent, print the annotated file to a new PDF (Ctrl + P, then Save as PDF), which draws them into the page. Do not run it through Flatten PDF: that tool removes annotations rather than keeping them.' },
+      { q: 'Is my PDF uploaded?', a: 'No. The annotations are added entirely in your browser, so the PDF never leaves your device.' },
+    ],
+  },
   'text-to-pdf': {
     title: 'Text to PDF — Turn Plain Text into a PDF Free',
     description: 'Type or paste plain text and turn it into a PDF document in your browser. Free, no sign-up, no upload, no watermark.',
