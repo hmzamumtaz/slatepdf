@@ -1826,6 +1826,41 @@
         ]
       }
     },
+    "create-fillable-pdf": {
+      "slug": "create-fillable-pdf",
+      "name": "Crear PDF rellenable",
+      "description": "Añade campos de texto, casillas de verificación, listas desplegables y botones de opción a cualquier PDF, gratis y sin subir archivos",
+      "seoTitle": "Crear un formulario PDF rellenable online gratis, sin subir archivos",
+      "metaDescription": "Convierte cualquier PDF en un formulario rellenable online gratis: añade campos de texto, casillas de verificación, listas desplegables y botones de opción en tu navegador. Sin subir nada, sin cuenta.",
+      "faqs": [
+        {
+          "q": "¿Puedo rellenar los campos que creo?",
+          "a": "Sí. El resultado es un formulario PDF estándar: ábrelo en cualquier lector de PDF, o rellénalo aquí con Rellenar formulario PDF, y guarda la copia terminada."
+        },
+        {
+          "q": "¿Detecta las líneas en blanco de mi formulario?",
+          "a": "No. Los campos se colocan donde haces clic en la página: no hay detección automática. Si tu formulario es un escaneo, los campos funcionan igual, pero los colocas a ojo."
+        },
+        {
+          "q": "¿Se sube mi PDF?",
+          "a": "No. Los campos se añaden por completo en tu navegador, así que el PDF nunca sale de tu dispositivo."
+        }
+      ],
+      "howTo": {
+        "title": "Cómo crear un formulario PDF rellenable",
+        "intro": "Crear PDF rellenable añade campos de formulario reales — campos de texto, casillas de verificación, listas desplegables y botones de opción — a cualquier PDF, colocados donde haces clic en la página.",
+        "steps": [
+          "Elige tu PDF",
+          "Elige un tipo de campo y haz clic en la página para colocarlo",
+          "Haz clic en Crear PDF rellenable y descarga el formulario"
+        ],
+        "benefits": [
+          "Privado: el archivo se procesa en tu navegador y nunca se sube",
+          "Gratis, sin cuenta, sin marca de agua y sin límite diario",
+          "Funciona en cualquier navegador moderno en Windows, Mac, Linux, iPhone y Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Texto a PDF",

@@ -1826,6 +1826,41 @@
         ]
       }
     },
+    "create-fillable-pdf": {
+      "slug": "create-fillable-pdf",
+      "name": "Vytvořit vyplnitelný PDF",
+      "description": "Přidávejte textová pole, zaškrtávací políčka, rozevírací seznamy a přepínače do jakéhokoli PDF – zdarma a bez nahrávání",
+      "seoTitle": "Vytvořit vyplnitelný formulář PDF online zdarma, bez nahrávání",
+      "metaDescription": "Proměňte jakýkoli PDF ve vyplnitelný formulář online zdarma: přidávejte textová pole, zaškrtávací políčka, rozevírací seznamy a přepínače v prohlížeči. Bez nahrávání, bez účtu.",
+      "faqs": [
+        {
+          "q": "Mohu vyplnit pole, která jsem vytvořil?",
+          "a": "Ano. Výsledkem je standardní formulář PDF: otevřete jej v jakékoli čtečce PDF, nebo jej vyplňte zde pomocí Vyplnit formulář PDF a uložte hotovou kopii."
+        },
+        {
+          "q": "Rozpozná prázdné řádky v mém formuláři?",
+          "a": "Ne. Pole se umisťují tam, kam na stránce kliknete – žádné automatické rozpoznávání tu není. Pokud je formulář sken, pole stejně fungují, jen je umístíte od oka."
+        },
+        {
+          "q": "Nahrává se moje PDF?",
+          "a": "Ne. Pole se přidávají celá ve vašem prohlížeči, takže PDF nikdy neopustí vaše zařízení."
+        }
+      ],
+      "howTo": {
+        "title": "Jak vytvořit vyplnitelný formulář PDF",
+        "intro": "Vytvořit vyplnitelný PDF přidává skutečná pole formuláře – textová pole, zaškrtávací políčka, rozevírací seznamy a přepínače – do jakéhokoli PDF, tam kam na stránce kliknete.",
+        "steps": [
+          "Vyberte své PDF",
+          "Vyberte typ pole a klikněte na stránku, abyste jej umístili",
+          "Klikněte na Vytvořit vyplnitelný PDF a stáhněte formulář"
+        ],
+        "benefits": [
+          "Soukromé – soubor se zpracuje ve vašem prohlížeči a nikdy se nenahrává",
+          "Zdarma, bez účtu, bez vodoznaku a bez denního limitu",
+          "Funguje v každém moderním prohlížeči na Windows, Macu, Linuxu, iPhonu i Androidu"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Text do PDF",

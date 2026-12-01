@@ -1826,6 +1826,41 @@
         ]
       }
     },
+    "create-fillable-pdf": {
+      "slug": "create-fillable-pdf",
+      "name": "Opret udfyldelig PDF",
+      "description": "Tilføj tekstfelter, afkrydsningsfelter, rullelister og radioknapper til enhver PDF – gratis og uden upload",
+      "seoTitle": "Opret en udfyldelig PDF-formular online gratis, uden upload",
+      "metaDescription": "Gør enhver PDF til en udfyldelig formular online gratis: tilføj tekstfelter, afkrydsningsfelter, rullelister og radioknapper i din browser. Ingen upload, ingen konto.",
+      "faqs": [
+        {
+          "q": "Kan jeg udfylde de felter, jeg opretter?",
+          "a": "Ja. Resultatet er en standard-PDF-formular: åbn den i enhver PDF-læser, eller udfyld den her med Udfyld PDF-formular, og gem den færdige kopi."
+        },
+        {
+          "q": "Finder det de tomme linjer i min formular?",
+          "a": "Nej. Felterne placeres, hvor du klikker på siden – der er ingen automatisk registrering. Hvis din formular er en scanning, virker felterne alligevel, men du placerer dem på øjemål."
+        },
+        {
+          "q": "Uploades min PDF?",
+          "a": "Nej. Felterne tilføjes helt i din browser, så PDF-filen forlader aldrig din enhed."
+        }
+      ],
+      "howTo": {
+        "title": "Sådan opretter du en udfyldelig PDF-formular",
+        "intro": "Opret udfyldelig PDF tilføjer rigtige formularfelter – tekstfelter, afkrydsningsfelter, rullelister og radioknapper – til enhver PDF, der hvor du klikker på siden.",
+        "steps": [
+          "Vælg din PDF",
+          "Vælg en felttype, og klik på siden for at placere den",
+          "Klik på Opret udfyldelig PDF, og download formularen"
+        ],
+        "benefits": [
+          "Privat – filen behandles i din browser og uploades aldrig",
+          "Gratis, uden konto, uden vandmærke og uden daglig grænse",
+          "Fungerer i enhver moderne browser på Windows, Mac, Linux, iPhone og Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Tekst til PDF",

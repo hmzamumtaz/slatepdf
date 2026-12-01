@@ -1826,6 +1826,41 @@
         ]
       }
     },
+    "create-fillable-pdf": {
+      "slug": "create-fillable-pdf",
+      "name": "Créer un PDF à remplir",
+      "description": "Ajoutez des champs de texte, des cases à cocher, des listes déroulantes et des boutons radio à n’importe quel PDF, gratuitement et sans téléversement",
+      "seoTitle": "Créer un formulaire PDF à remplir en ligne gratuitement, sans téléversement",
+      "metaDescription": "Transformez n’importe quel PDF en formulaire à remplir en ligne gratuitement : ajoutez des champs de texte, des cases à cocher, des listes déroulantes et des boutons radio dans votre navigateur. Aucun téléversement, aucun compte.",
+      "faqs": [
+        {
+          "q": "Puis-je remplir les champs que je crée ?",
+          "a": "Oui. Le résultat est un formulaire PDF standard : ouvrez-le dans n’importe quel lecteur PDF, ou remplissez-le ici avec Remplir un formulaire PDF, puis enregistrez la copie terminée."
+        },
+        {
+          "q": "Détecte-t-il les lignes vides de mon formulaire ?",
+          "a": "Non. Les champs sont placés là où vous cliquez sur la page : il n’y a pas de détection automatique. Si votre formulaire est un scan, les champs fonctionnent quand même, mais vous les placez à l’œil."
+        },
+        {
+          "q": "Mon PDF est-il téléversé ?",
+          "a": "Non. Les champs sont ajoutés entièrement dans votre navigateur, donc le PDF ne quitte jamais votre appareil."
+        }
+      ],
+      "howTo": {
+        "title": "Comment créer un formulaire PDF à remplir",
+        "intro": "Créer un PDF à remplir ajoute de vrais champs de formulaire — champs de texte, cases à cocher, listes déroulantes et boutons radio — à n’importe quel PDF, placés là où vous cliquez sur la page.",
+        "steps": [
+          "Choisissez votre PDF",
+          "Choisissez un type de champ et cliquez sur la page pour le placer",
+          "Cliquez sur Créer un PDF à remplir et téléchargez le formulaire"
+        ],
+        "benefits": [
+          "Confidentiel — le fichier est traité dans votre navigateur et n’est jamais envoyé",
+          "Gratuit, sans compte, sans filigrane et sans limite quotidienne",
+          "Fonctionne dans tout navigateur récent sous Windows, Mac, Linux, iPhone et Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Texte en PDF",

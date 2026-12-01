@@ -1826,6 +1826,41 @@
         ]
       }
     },
+    "create-fillable-pdf": {
+      "slug": "create-fillable-pdf",
+      "name": "Luo täytettävä PDF",
+      "description": "Lisää tekstikenttiä, valintaruutuja, pudotusvalikoita ja valintapainikkeita mihin tahansa PDF-tiedostoon – ilmaiseksi ja ilman latausta",
+      "seoTitle": "Luo täytettävä PDF-lomake verkossa ilmaiseksi, ilman latausta",
+      "metaDescription": "Muuta mikä tahansa PDF täytettäväksi lomakkeeksi verkossa ilmaiseksi: lisää tekstikenttiä, valintaruutuja, pudotusvalikoita ja valintapainikkeita selaimessasi. Ei latausta, ei tiliä.",
+      "faqs": [
+        {
+          "q": "Voinko täyttää luomani kentät?",
+          "a": "Kyllä. Tuloksena on tavallinen PDF-lomake: avaa se missä tahansa PDF-lukijassa tai täytä se täällä valinnalla Täytä PDF-lomake ja tallenna valmis kopio."
+        },
+        {
+          "q": "Tunnistaako se lomakkeeni tyhjät rivit?",
+          "a": "Ei. Kentät asetetaan siihen, mihin klikkaat sivulla – automaattista tunnistusta ei ole. Jos lomakkeesi on skannattu, kentät toimivat silti, mutta asetat ne silmämääräisesti."
+        },
+        {
+          "q": "Ladataanko PDF-tiedostoni palvelimelle?",
+          "a": "Ei. Kentät lisätään kokonaan selaimessasi, joten PDF ei koskaan poistu laitteeltasi."
+        }
+      ],
+      "howTo": {
+        "title": "Näin luot täytettävän PDF-lomakkeen",
+        "intro": "Luo täytettävä PDF lisää oikeita lomakekenttiä – tekstikenttiä, valintaruutuja, pudotusvalikoita ja valintapainikkeita – mihin tahansa PDF-tiedostoon, siihen missä klikkaat sivulla.",
+        "steps": [
+          "Valitse PDF-tiedostosi",
+          "Valitse kentän tyyppi ja napsauta sivua asettaaksesi sen",
+          "Napsauta Luo täytettävä PDF ja lataa lomake"
+        ],
+        "benefits": [
+          "Yksityinen – tiedosto käsitellään selaimessasi, eikä sitä koskaan lähetetä palvelimelle",
+          "Ilmainen: ei tiliä, ei vesileimaa eikä päivittäistä käyttörajaa",
+          "Toimii kaikissa nykyaikaisissa selaimissa Windowsissa, Macissa, Linuxissa, iPhonessa ja Androidissa"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Teksti PDF:ksi",

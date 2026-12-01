@@ -1826,6 +1826,41 @@
         ]
       }
     },
+    "create-fillable-pdf": {
+      "slug": "create-fillable-pdf",
+      "name": "Ausfüllbares PDF erstellen",
+      "description": "Textfelder, Kontrollkästchen, Dropdown-Listen und Optionsgruppen zu jedem PDF hinzufügen – kostenlos, ohne Upload",
+      "seoTitle": "Ausfüllbares PDF-Formular online kostenlos erstellen – ohne Upload",
+      "metaDescription": "Verwandeln Sie jedes PDF online kostenlos in ein ausfüllbares Formular: Fügen Sie Textfelder, Kontrollkästchen, Dropdown-Listen und Optionsgruppen in Ihrem Browser hinzu. Kein Upload, kein Konto.",
+      "faqs": [
+        {
+          "q": "Kann ich die erstellten Felder ausfüllen?",
+          "a": "Ja. Das Ergebnis ist ein standardmäßiges PDF-Formular – öffnen Sie es in einem beliebigen PDF-Reader oder füllen Sie es hier mit PDF-Formular ausfüllen aus und speichern Sie die fertige Kopie."
+        },
+        {
+          "q": "Erkennt es die leeren Zeilen in meinem Formular?",
+          "a": "Nein. Die Felder werden dort platziert, wo Sie auf die Seite klicken – es gibt keine automatische Erkennung. Wenn Ihr Formular ein Scan ist, funktionieren die Felder trotzdem, aber Sie platzieren sie nach Augenmaß."
+        },
+        {
+          "q": "Wird mein PDF hochgeladen?",
+          "a": "Nein. Die Felder werden vollständig in Ihrem Browser hinzugefügt, das PDF verlässt also nie Ihr Gerät."
+        }
+      ],
+      "howTo": {
+        "title": "Ausfüllbares PDF-Formular erstellen – so geht’s",
+        "intro": "„Ausfüllbares PDF erstellen“ fügt jedem PDF echte Formularfelder hinzu – Textfelder, Kontrollkästchen, Dropdown-Listen und Optionsgruppen –, platziert dort, wo Sie auf die Seite klicken.",
+        "steps": [
+          "Wählen Sie Ihr PDF aus",
+          "Wählen Sie einen Feldtyp und klicken Sie auf die Seite, um ihn zu platzieren",
+          "Klicken Sie auf Ausfüllbares PDF erstellen und laden Sie das Formular herunter"
+        ],
+        "benefits": [
+          "Privat – die Datei wird in Ihrem Browser verarbeitet und nie hochgeladen",
+          "Kostenlos, ohne Konto, ohne Wasserzeichen und ohne Tageslimit",
+          "Funktioniert in jedem modernen Browser unter Windows, Mac, Linux, iPhone und Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Text in PDF",
