@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "Thêm trường bằng «Tạo PDF có thể điền»",
   "Checked": "Đã chọn",
   "Choose a PDF with fillable form fields to see them here.": "Chọn một PDF có trường biểu mẫu điền được để xem chúng ở đây.",
   "Choose…": "Chọn…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "Các trường của biểu mẫu này được tạo bằng công nghệ Adobe XFA (LiveCycle), chỉ Adobe Acrobat và Adobe Reader mới điền được. Hãy mở bằng Adobe Reader, hoặc nhờ người gửi cung cấp biểu mẫu PDF tiêu chuẩn.",
+  "No fillable fields in this PDF": "PDF này không có trường điền được",
+  "Only the first 20 pages are shown.": "Chỉ 20 trang đầu tiên được hiển thị.",
+  "Page": "Trang",
+  "Page {page}": "Trang {page}",
   "Save Filled PDF": "Lưu PDF đã điền",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "Các giá trị đã điền được lưu vào PDF. Sau đó dùng «Làm phẳng PDF» nếu đáp án không nên chỉnh sửa được nữa.",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "PDF này không có trường biểu mẫu điền được. Có thể đây là bản quét phẳng hoặc biểu mẫu in — trường điền được là trường mà trình đọc PDF cho phép nhập văn bản.",
-  "This field type cannot be filled here.": "Không thể điền loại trường này ở đây."
+  "This PDF could not be opened": "Không thể mở PDF này",
+  "This PDF has no fillable fields to fill.": "PDF này không có trường điền được nào để điền.",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "PDF này không có trường biểu mẫu nào để nhập — đây là tài liệu phẳng, chẳng hạn như bản scan hoặc biểu mẫu lưu từ Word. Một số trình đọc PDF đoán vị trí các chỗ trống, nhưng tệp không có trường thật nào. Bạn có thể thêm trường trước, hoặc nhập chữ trực tiếp lên trang.",
+  "This is an XFA form": "Đây là biểu mẫu XFA",
+  "Type on the page with Edit PDF": "Nhập lên trang bằng «Chỉnh sửa PDF»",
+  "Type straight into the fields on the page.": "Nhập trực tiếp vào các trường trên trang.",
+  "{count} fillable field found": "Tìm thấy {count} trường điền được",
+  "{count} fillable fields found": "Tìm thấy {count} trường điền được"
 }

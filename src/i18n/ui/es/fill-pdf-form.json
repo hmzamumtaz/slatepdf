@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "Añadir campos con Crear PDF rellenable",
   "Checked": "Marcado",
   "Choose a PDF with fillable form fields to see them here.": "Elige un PDF con campos de formulario rellenables para verlos aquí.",
   "Choose…": "Elegir…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "Sus campos están creados con la tecnología Adobe XFA (LiveCycle), que solo Adobe Acrobat y Adobe Reader pueden rellenar. Ábrelo en Adobe Reader o pide al remitente un formulario PDF estándar.",
+  "No fillable fields in this PDF": "Este PDF no tiene campos rellenables",
+  "Only the first 20 pages are shown.": "Solo se muestran las primeras 20 páginas.",
+  "Page": "Página",
+  "Page {page}": "Página {page}",
   "Save Filled PDF": "Guardar PDF rellenado",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "Los valores rellenados se guardan en el PDF. Usa Aplanar PDF después si las respuestas ya no deben poder editarse.",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "Este PDF no tiene campos de formulario rellenables. Puede ser un escaneo plano o un formulario impreso: los campos rellenables son aquellos en los que un lector de PDF permite escribir.",
-  "This field type cannot be filled here.": "Este tipo de campo no se puede rellenar aquí."
+  "This PDF could not be opened": "No se pudo abrir este PDF",
+  "This PDF has no fillable fields to fill.": "Este PDF no tiene campos rellenables que completar.",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "Este PDF no tiene campos de formulario en los que escribir: es un documento plano, como un escaneo o un formulario guardado desde Word. Algunos lectores de PDF intentan adivinar dónde están los espacios en blanco, pero el archivo no contiene campos reales. Puedes añadir campos primero o escribir el texto directamente sobre la página.",
+  "This is an XFA form": "Este es un formulario XFA",
+  "Type on the page with Edit PDF": "Escribir en la página con Editar PDF",
+  "Type straight into the fields on the page.": "Escribe directamente en los campos de la página.",
+  "{count} fillable field found": "{count} campo rellenable encontrado",
+  "{count} fillable fields found": "{count} campos rellenables encontrados"
 }

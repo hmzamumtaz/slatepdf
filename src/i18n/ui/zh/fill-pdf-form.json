@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "使用“创建可填写 PDF”添加字段",
   "Checked": "已勾选",
   "Choose a PDF with fillable form fields to see them here.": "选择一个含有可填写表单字段的 PDF，即可在此查看这些字段。",
   "Choose…": "选择…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "其字段采用 Adobe XFA (LiveCycle) 技术构建，只有 Adobe Acrobat 和 Adobe Reader 能够填写。请在 Adobe Reader 中打开，或向发件人索取标准 PDF 表单。",
+  "No fillable fields in this PDF": "此 PDF 中没有可填写的字段",
+  "Only the first 20 pages are shown.": "仅显示前 20 页。",
+  "Page": "页",
+  "Page {page}": "第 {page} 页",
   "Save Filled PDF": "保存已填写的 PDF",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "填写的值将保存到 PDF 中。如果希望答案之后不可再编辑，请随后使用“拼合 PDF”。",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "此 PDF 没有可填写的表单字段。它可能是平面扫描件或打印表单：可填写字段是指 PDF 阅读器允许输入文字的字段。",
-  "This field type cannot be filled here.": "此类型的字段无法在此填写。"
+  "This PDF could not be opened": "无法打开此 PDF",
+  "This PDF has no fillable fields to fill.": "此 PDF 没有可填写的字段。",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "此 PDF 没有可供输入的表单字段——它是平面文档，例如扫描件或从 Word 保存的表单。有些 PDF 阅读器会猜测空白处的位置，但文件中并没有真正的字段。你可以先添加字段，或直接在页面上输入文字。",
+  "This is an XFA form": "这是 XFA 表单",
+  "Type on the page with Edit PDF": "使用“PDF编辑”在页面上输入",
+  "Type straight into the fields on the page.": "直接在页面上的字段中输入。",
+  "{count} fillable field found": "找到 {count} 个可填写字段",
+  "{count} fillable fields found": "找到 {count} 个可填写字段"
 }

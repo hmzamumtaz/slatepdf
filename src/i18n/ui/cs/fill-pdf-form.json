@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "Přidat pole pomocí „Vytvořit vyplnitelný PDF“",
   "Checked": "Zaškrtnuto",
   "Choose a PDF with fillable form fields to see them here.": "Vyberte PDF s vyplnitelnými poli formuláře, aby se zde zobrazila.",
   "Choose…": "Vybrat…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "Jeho pole jsou vytvořena technologií Adobe XFA (LiveCycle), kterou umí vyplnit jen Adobe Acrobat a Adobe Reader. Otevřete soubor v Adobe Reader, nebo požádejte odesílatele o standardní formulář PDF.",
+  "No fillable fields in this PDF": "V tomto PDF nejsou žádná vyplnitelná pole",
+  "Only the first 20 pages are shown.": "Zobrazuje se pouze prvních 20 stránek.",
+  "Page": "Stránka",
+  "Page {page}": "Stránka {page}",
   "Save Filled PDF": "Uložit vyplněný PDF",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "Vyplněné hodnoty se uloží do PDF. Poté použijte „Sloučit PDF“, pokud už odpovědi nemají být upravitelné.",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "Tento PDF nemá žádná vyplnitelná pole formuláře. Může jít o plochý sken nebo tištěný formulář – vyplnitelná pole jsou ta, do kterých čtečka PDF umožňuje psát.",
-  "This field type cannot be filled here.": "Tento typ pole zde vyplnit nelze."
+  "This PDF could not be opened": "Toto PDF se nepodařilo otevřít",
+  "This PDF has no fillable fields to fill.": "Toto PDF nemá žádná vyplnitelná pole.",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "Toto PDF nemá žádná pole formuláře, do kterých by šlo psát — je to plochý dokument, například sken nebo formulář uložený z Wordu. Některé čtečky PDF odhadují, kde jsou prázdná místa, ale v souboru žádná skutečná pole nejsou. Můžete nejprve přidat pole, nebo psát text přímo na stránku.",
+  "This is an XFA form": "Toto je formulář XFA",
+  "Type on the page with Edit PDF": "Psát na stránku pomocí „Upravit PDF“",
+  "Type straight into the fields on the page.": "Pište přímo do polí na stránce.",
+  "{count} fillable field found": "Nalezeno {count} vyplnitelné pole",
+  "{count} fillable fields found": "Počet nalezených vyplnitelných polí: {count}"
 }

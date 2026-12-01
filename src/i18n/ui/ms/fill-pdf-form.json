@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "Tambah ruangan dengan «Cipta PDF Boleh Diisi»",
   "Checked": "Ditanda",
   "Choose a PDF with fillable form fields to see them here.": "Pilih PDF dengan medan borang yang boleh diisi untuk melihatnya di sini.",
   "Choose…": "Pilih…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "Ruangannya dibina dengan teknologi Adobe XFA (LiveCycle), yang hanya boleh diisi oleh Adobe Acrobat dan Adobe Reader. Buka dalam Adobe Reader, atau minta pengirim untuk borang PDF standard.",
+  "No fillable fields in this PDF": "Tiada ruangan boleh isi dalam PDF ini",
+  "Only the first 20 pages are shown.": "Hanya 20 halaman pertama ditunjukkan.",
+  "Page": "Halaman",
+  "Page {page}": "Halaman {page}",
   "Save Filled PDF": "Simpan PDF yang diisi",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "Nilai yang diisi disimpan ke dalam PDF. Gunakan «Ratakan PDF» selepas itu jika jawapan tidak patut boleh diedit lagi.",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "PDF ini tiada medan borang yang boleh diisi. Ia mungkin imbasan rata atau borang bercetak — medan boleh isi ialah medan yang membolehkan pembaca PDF menaip di dalamnya.",
-  "This field type cannot be filled here.": "Jenis medan ini tidak boleh diisi di sini."
+  "This PDF could not be opened": "PDF ini tidak dapat dibuka",
+  "This PDF has no fillable fields to fill.": "PDF ini tidak mempunyai ruangan boleh isi untuk diisi.",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "PDF ini tidak mempunyai ruangan borang untuk ditaip — ia ialah dokumen rata, seperti imbasan atau borang yang disimpan daripada Word. Sesetengah pembaca PDF meneka di mana tempat kosong berada, tetapi tiada ruangan sebenar dalam fail. Anda boleh menambah ruangan dahulu, atau menaip teks terus pada halaman.",
+  "This is an XFA form": "Ini ialah borang XFA",
+  "Type on the page with Edit PDF": "Taip pada halaman dengan «Edit PDF»",
+  "Type straight into the fields on the page.": "Taip terus ke dalam ruangan pada halaman.",
+  "{count} fillable field found": "{count} ruangan boleh isi ditemui",
+  "{count} fillable fields found": "{count} ruangan boleh isi ditemui"
 }

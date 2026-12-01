@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "«작성 가능한 PDF 만들기»로 필드 추가",
   "Checked": "선택됨",
   "Choose a PDF with fillable form fields to see them here.": "입력 가능한 양식 필드가 있는 PDF를 선택하면 여기에 표시됩니다.",
   "Choose…": "선택…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "이 양식의 필드는 Adobe XFA(LiveCycle) 기술로 만들어져 Adobe Acrobat과 Adobe Reader에서만 작성할 수 있습니다. Adobe Reader에서 열거나 보낸 사람에게 표준 PDF 양식을 요청하세요.",
+  "No fillable fields in this PDF": "이 PDF에는 입력 가능한 필드가 없습니다",
+  "Only the first 20 pages are shown.": "처음 20페이지만 표시됩니다.",
+  "Page": "페이지",
+  "Page {page}": "페이지 {page}",
   "Save Filled PDF": "작성한 PDF 저장",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "입력한 값은 PDF에 저장됩니다. 답변이 더 이상 편집되지 않게 하려면 그 후 «PDF 평탄화»를 사용하세요.",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "이 PDF에는 입력 가능한 양식 필드가 없습니다. 평면 스캔이나 인쇄된 양식일 수 있습니다. 입력 가능한 필드란 PDF 리더에서 입력할 수 있는 필드를 말합니다.",
-  "This field type cannot be filled here.": "이 필드 유형은 여기서 입력할 수 없습니다."
+  "This PDF could not be opened": "이 PDF를 열 수 없습니다",
+  "This PDF has no fillable fields to fill.": "이 PDF에는 작성할 수 있는 필드가 없습니다.",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "이 PDF에는 입력할 수 있는 양식 필드가 없습니다. 스캔본이나 Word에서 저장한 양식처럼 평면 문서입니다. 일부 PDF 뷰어는 빈칸 위치를 추측하지만, 파일 안에 실제 필드는 없습니다. 먼저 필드를 추가하거나 페이지에 직접 텍스트를 입력할 수 있습니다.",
+  "This is an XFA form": "XFA 양식입니다",
+  "Type on the page with Edit PDF": "«PDF 편집»으로 페이지에 입력",
+  "Type straight into the fields on the page.": "페이지의 필드에 바로 입력하세요.",
+  "{count} fillable field found": "입력 가능한 필드 {count}개 발견",
+  "{count} fillable fields found": "입력 가능한 필드 {count}개 발견"
 }

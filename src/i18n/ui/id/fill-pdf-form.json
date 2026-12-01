@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "Tambahkan kolom dengan «Buat PDF yang Dapat Diisi»",
   "Checked": "Dicentang",
   "Choose a PDF with fillable form fields to see them here.": "Pilih PDF dengan kolom formulir yang dapat diisi untuk melihatnya di sini.",
   "Choose…": "Pilih…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "Kolomnya dibuat dengan teknologi Adobe XFA (LiveCycle), yang hanya bisa diisi oleh Adobe Acrobat dan Adobe Reader. Buka di Adobe Reader, atau minta formulir PDF standar kepada pengirimnya.",
+  "No fillable fields in this PDF": "Tidak ada kolom yang dapat diisi di PDF ini",
+  "Only the first 20 pages are shown.": "Hanya 20 halaman pertama yang ditampilkan.",
+  "Page": "Halaman",
+  "Page {page}": "Halaman {page}",
   "Save Filled PDF": "Simpan PDF yang diisi",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "Nilai yang diisi disimpan ke dalam PDF. Gunakan «Ratakan PDF» setelahnya jika jawaban tidak boleh lagi diedit.",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "PDF ini tidak memiliki kolom formulir yang dapat diisi. Mungkin ini hasil pindaian datar atau formulir cetak — kolom yang dapat diisi adalah kolom yang memungkinkan pembaca PDF mengetik di dalamnya.",
-  "This field type cannot be filled here.": "Jenis kolom ini tidak dapat diisi di sini."
+  "This PDF could not be opened": "PDF ini tidak dapat dibuka",
+  "This PDF has no fillable fields to fill.": "PDF ini tidak memiliki kolom yang dapat diisi.",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "PDF ini tidak memiliki kolom formulir untuk diketik — ini adalah dokumen datar, seperti hasil pindaian atau formulir yang disimpan dari Word. Beberapa pembaca PDF menebak letak bagian yang kosong, tetapi tidak ada kolom sungguhan di dalam file. Anda bisa menambahkan kolom terlebih dahulu, atau mengetik teks langsung di halaman.",
+  "This is an XFA form": "Ini adalah formulir XFA",
+  "Type on the page with Edit PDF": "Ketik di halaman dengan «Edit PDF»",
+  "Type straight into the fields on the page.": "Ketik langsung di kolom pada halaman.",
+  "{count} fillable field found": "{count} kolom yang dapat diisi ditemukan",
+  "{count} fillable fields found": "{count} kolom yang dapat diisi ditemukan"
 }

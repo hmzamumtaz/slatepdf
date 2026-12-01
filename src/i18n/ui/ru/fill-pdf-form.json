@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "Добавить поля в «Создать заполняемую PDF-форму»",
   "Checked": "Отмечено",
   "Choose a PDF with fillable form fields to see them here.": "Выберите PDF с заполняемыми полями формы, чтобы увидеть их здесь.",
   "Choose…": "Выбрать…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "Её поля созданы по технологии Adobe XFA (LiveCycle), а заполнять такие поля умеют только Adobe Acrobat и Adobe Reader. Откройте файл в Adobe Reader или попросите отправителя прислать обычную PDF-форму.",
+  "No fillable fields in this PDF": "В этом PDF нет заполняемых полей",
+  "Only the first 20 pages are shown.": "Показаны только первые 20 страниц.",
+  "Page": "Страница",
+  "Page {page}": "Страница {page}",
   "Save Filled PDF": "Сохранить заполненный PDF",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "Заполненные значения сохраняются в PDF. Затем используйте «Свести PDF», если ответы больше не должны редактироваться.",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "В этом PDF нет заполняемых полей формы. Возможно, это плоский скан или печатная форма: заполняемые поля — это те, в которые программа для чтения PDF позволяет вводить текст.",
-  "This field type cannot be filled here.": "Поле этого типа здесь заполнить нельзя."
+  "This PDF could not be opened": "Не удалось открыть этот PDF",
+  "This PDF has no fillable fields to fill.": "В этом PDF нет заполняемых полей, которые можно заполнить.",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "В этом PDF нет полей формы для ввода — это плоский документ, например скан или форма, сохранённая из Word. Некоторые программы для просмотра PDF угадывают, где находятся пустые места, но настоящих полей в файле нет. Можно сначала добавить поля или ввести текст прямо на странице.",
+  "This is an XFA form": "Это форма XFA",
+  "Type on the page with Edit PDF": "Ввести текст на странице в «Редактировать PDF»",
+  "Type straight into the fields on the page.": "Вводите текст прямо в поля на странице.",
+  "{count} fillable field found": "Найдено заполняемых полей: {count}",
+  "{count} fillable fields found": "Найдено заполняемых полей: {count}"
 }

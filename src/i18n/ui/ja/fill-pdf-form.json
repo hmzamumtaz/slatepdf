@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "「入力可能なPDFを作成」でフィールドを追加",
   "Checked": "チェック済み",
   "Choose a PDF with fillable form fields to see them here.": "入力可能なフォームフィールドのあるPDFを選ぶと、ここに表示されます。",
   "Choose…": "選択…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "このフォームのフィールドはAdobe XFA (LiveCycle) 技術で作られており、入力できるのはAdobe AcrobatとAdobe Readerだけです。Adobe Readerで開くか、送信者に標準のPDFフォームを依頼してください。",
+  "No fillable fields in this PDF": "このPDFには入力可能なフィールドがありません",
+  "Only the first 20 pages are shown.": "最初の20ページのみ表示されます。",
+  "Page": "ページ",
+  "Page {page}": "ページ {page}",
   "Save Filled PDF": "入力済みPDFを保存",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "入力した値はPDFに保存されます。回答を編集できなくするには、その後「PDFをフラット化」を使ってください。",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "このPDFには入力可能なフォームフィールドがありません。フラットなスキャンや印刷フォームの可能性があります。入力可能なフィールドとは、PDFリーダーで文字を入力できるフィールドのことです。",
-  "This field type cannot be filled here.": "この種類のフィールドはここでは入力できません。"
+  "This PDF could not be opened": "このPDFを開けませんでした",
+  "This PDF has no fillable fields to fill.": "このPDFには入力できるフィールドがありません。",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "このPDFには入力用のフォームフィールドがありません。スキャンやWordから保存したフォームのような、フラットな文書です。空欄の位置を推測するPDFリーダーもありますが、ファイル内に実際のフィールドはありません。先にフィールドを追加するか、ページに直接テキストを入力できます。",
+  "This is an XFA form": "これはXFAフォームです",
+  "Type on the page with Edit PDF": "「PDF編集」でページに入力",
+  "Type straight into the fields on the page.": "ページ上のフィールドに直接入力します。",
+  "{count} fillable field found": "入力可能なフィールドが{count}件見つかりました",
+  "{count} fillable fields found": "入力可能なフィールドが{count}件見つかりました"
 }

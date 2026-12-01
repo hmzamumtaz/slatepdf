@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "Lisää kenttiä työkalulla «Luo täytettävä PDF»",
   "Checked": "Valittu",
   "Choose a PDF with fillable form fields to see them here.": "Valitse PDF, jossa on täytettäviä lomakekenttiä, niin ne näkyvät tässä.",
   "Choose…": "Valitse…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "Sen kentät on tehty Adobe XFA (LiveCycle) -tekniikalla, jota vain Adobe Acrobat ja Adobe Reader pystyvät täyttämään. Avaa se Adobe Readerissa tai pyydä lähettäjältä tavallinen PDF-lomake.",
+  "No fillable fields in this PDF": "Tässä PDF:ssä ei ole täytettäviä kenttiä",
+  "Only the first 20 pages are shown.": "Näytetään vain 20 ensimmäistä sivua.",
+  "Page": "Sivu",
+  "Page {page}": "Sivu {page}",
   "Save Filled PDF": "Tallenna täytetty PDF",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "Täytetyt arvot tallennetaan PDF:ään. Käytä sen jälkeen «Litistä PDF», jos vastauksia ei enää saa muokata.",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "Tässä PDF:ssä ei ole täytettäviä lomakekenttiä. Se voi olla tasoskannaus tai tulostettu lomake – täytettävät kentät ovat niitä, joihin PDF-lukija antaa kirjoittaa.",
-  "This field type cannot be filled here.": "Tämäntyyppistä kenttää ei voi täyttää tässä."
+  "This PDF could not be opened": "Tätä PDF:ää ei voitu avata",
+  "This PDF has no fillable fields to fill.": "Tässä PDF:ssä ei ole täytettäviä kenttiä.",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "Tässä PDF:ssä ei ole lomakekenttiä, joihin voisi kirjoittaa – se on litteä asiakirja, kuten skannaus tai Wordista tallennettu lomake. Jotkin PDF-lukijat arvaavat, missä tyhjät kohdat ovat, mutta tiedostossa ei ole oikeita kenttiä. Voit lisätä ensin kenttiä tai kirjoittaa tekstiä suoraan sivulle.",
+  "This is an XFA form": "Tämä on XFA-lomake",
+  "Type on the page with Edit PDF": "Kirjoita sivulle työkalulla «Muokkaa PDF:ää»",
+  "Type straight into the fields on the page.": "Kirjoita suoraan sivun kenttiin.",
+  "{count} fillable field found": "{count} täytettävä kenttä löytyi",
+  "{count} fillable fields found": "{count} täytettävää kenttää löytyi"
 }

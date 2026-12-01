@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "Felder mit „Ausfüllbares PDF erstellen“ hinzufügen",
   "Checked": "Ausgewählt",
   "Choose a PDF with fillable form fields to see them here.": "Wählen Sie eine PDF mit ausfüllbaren Formularfeldern, um sie hier zu sehen.",
   "Choose…": "Auswählen…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "Die Felder wurden mit der Technologie Adobe XFA (LiveCycle) erstellt, die nur Adobe Acrobat und Adobe Reader ausfüllen können. Öffnen Sie die Datei in Adobe Reader oder bitten Sie den Absender um ein Standard-PDF-Formular.",
+  "No fillable fields in this PDF": "Keine ausfüllbaren Felder in dieser PDF",
+  "Only the first 20 pages are shown.": "Es werden nur die ersten 20 Seiten angezeigt.",
+  "Page": "Seite",
+  "Page {page}": "Seite {page}",
   "Save Filled PDF": "Ausgefüllte PDF speichern",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "Die ausgefüllten Werte werden in der PDF gespeichert. Verwenden Sie danach „PDF abflachen“, wenn die Antworten nicht mehr bearbeitbar sein sollen.",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "Diese PDF hat keine ausfüllbaren Formularfelder. Es könnte ein flacher Scan oder ein gedrucktes Formular sein – ausfüllbare Felder sind diejenigen, in die ein PDF-Reader tippen lässt.",
-  "This field type cannot be filled here.": "Dieser Feldtyp kann hier nicht ausgefüllt werden."
+  "This PDF could not be opened": "Diese PDF konnte nicht geöffnet werden",
+  "This PDF has no fillable fields to fill.": "Diese PDF hat keine ausfüllbaren Felder zum Ausfüllen.",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "Diese PDF hat keine Formularfelder, in die Sie tippen können – es ist ein flaches Dokument, etwa ein Scan oder ein aus Word gespeichertes Formular. Manche PDF-Reader erraten, wo die Lücken sind, aber die Datei enthält keine echten Felder. Sie können zuerst Felder hinzufügen oder Text direkt auf die Seite schreiben.",
+  "This is an XFA form": "Dies ist ein XFA-Formular",
+  "Type on the page with Edit PDF": "Mit „PDF bearbeiten“ auf die Seite schreiben",
+  "Type straight into the fields on the page.": "Tippen Sie direkt in die Felder auf der Seite.",
+  "{count} fillable field found": "{count} ausfüllbares Feld gefunden",
+  "{count} fillable fields found": "{count} ausfüllbare Felder gefunden"
 }

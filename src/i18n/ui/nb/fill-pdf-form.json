@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "Legg til felt med «Lag utfyllbar PDF»",
   "Checked": "Avkrysset",
   "Choose a PDF with fillable form fields to see them here.": "Velg en PDF med utfyllbare skjemafelt for å se dem her.",
   "Choose…": "Velg…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "Feltene er laget med Adobe XFA-teknologi (LiveCycle), som bare Adobe Acrobat og Adobe Reader kan fylle ut. Åpne den i Adobe Reader, eller be avsenderen om et vanlig PDF-skjema.",
+  "No fillable fields in this PDF": "Ingen utfyllbare felt i denne PDF-en",
+  "Only the first 20 pages are shown.": "Bare de første 20 sidene vises.",
+  "Page": "Side",
+  "Page {page}": "Side {page}",
   "Save Filled PDF": "Lagre utfylt PDF",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "De utfylte verdiene lagres i PDF-en. Bruk deretter «Flat ut PDF» hvis svarene ikke lenger skal kunne redigeres.",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "Denne PDF-en har ingen utfyllbare skjemafelt. Det kan være en flat skanning eller et utskrevet skjema – utfyllbare felt er de som en PDF-leser lar deg skrive i.",
-  "This field type cannot be filled here.": "Denne felttypen kan ikke fylles ut her."
+  "This PDF could not be opened": "Denne PDF-en kunne ikke åpnes",
+  "This PDF has no fillable fields to fill.": "Denne PDF-en har ingen utfyllbare felt å fylle ut.",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "Denne PDF-en har ingen skjemafelt å skrive i – det er et flatt dokument, for eksempel en skanning eller et skjema lagret fra Word. Noen PDF-lesere gjetter hvor de tomme feltene er, men det finnes ingen ekte felt i filen. Du kan legge til felt først, eller skrive tekst rett på siden.",
+  "This is an XFA form": "Dette er et XFA-skjema",
+  "Type on the page with Edit PDF": "Skriv på siden med «Rediger PDF»",
+  "Type straight into the fields on the page.": "Skriv rett inn i feltene på siden.",
+  "{count} fillable field found": "{count} utfyllbart felt funnet",
+  "{count} fillable fields found": "{count} utfyllbare felt funnet"
 }

@@ -1,9 +1,21 @@
 {
+  "Add fields with Create Fillable PDF": "Adaugă câmpuri cu „Creează PDF completabil”",
   "Checked": "Bifat",
   "Choose a PDF with fillable form fields to see them here.": "Alege un PDF cu câmpuri de formular completabile pentru a le vedea aici.",
   "Choose…": "Alege…",
+  "Its fields are built with Adobe XFA (LiveCycle) technology, which only Adobe Acrobat and Adobe Reader can fill. Open it in Adobe Reader, or ask the sender for a standard PDF form.": "Câmpurile sale sunt create cu tehnologia Adobe XFA (LiveCycle), pe care doar Adobe Acrobat și Adobe Reader o pot completa. Deschide-l în Adobe Reader sau cere-i expeditorului un formular PDF standard.",
+  "No fillable fields in this PDF": "Niciun câmp completabil în acest PDF",
+  "Only the first 20 pages are shown.": "Sunt afișate doar primele 20 de pagini.",
+  "Page": "Pagina",
+  "Page {page}": "Pagina {page}",
   "Save Filled PDF": "Salvează PDF-ul completat",
   "The filled values are saved into the PDF. Use Flatten PDF afterwards if the answers should no longer be editable.": "Valorile completate sunt salvate în PDF. Folosește apoi „Aplatizează PDF” dacă răspunsurile nu mai trebuie să fie editabile.",
-  "This PDF has no fillable form fields. It may be a flat scan or a printed form — fillable fields are the ones a PDF reader lets you type into.": "Acest PDF nu are câmpuri de formular completabile. Poate fi o scanare plată sau un formular tipărit — câmpurile completabile sunt cele în care un cititor PDF îți permite să tastezi.",
-  "This field type cannot be filled here.": "Acest tip de câmp nu poate fi completat aici."
+  "This PDF could not be opened": "Acest PDF nu a putut fi deschis",
+  "This PDF has no fillable fields to fill.": "Acest PDF nu are câmpuri completabile.",
+  "This PDF has no form fields to type into — it is a flat document, such as a scan or a form saved from Word. Some PDF readers guess where the blanks are, but there are no real fields in the file. You can add fields first, or type text straight onto the page.": "Acest PDF nu are câmpuri de formular în care să scrii — este un document plat, cum ar fi o scanare sau un formular salvat din Word. Unele cititoare PDF ghicesc unde sunt spațiile libere, dar în fișier nu există câmpuri reale. Poți adăuga mai întâi câmpuri sau poți scrie text direct pe pagină.",
+  "This is an XFA form": "Acesta este un formular XFA",
+  "Type on the page with Edit PDF": "Scrie pe pagină cu „Editare PDF”",
+  "Type straight into the fields on the page.": "Scrie direct în câmpurile de pe pagină.",
+  "{count} fillable field found": "{count} câmp completabil găsit",
+  "{count} fillable fields found": "{count} câmpuri completabile găsite"
 }
