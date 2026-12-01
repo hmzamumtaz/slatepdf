@@ -1861,6 +1861,45 @@
         ]
       }
     },
+    "annotate-pdf": {
+      "slug": "annotare-pdf",
+      "name": "Annotare PDF",
+      "description": "Evidenzia, sottolinea, commenta e disegna su un PDF: annotazioni vere e modificabili, senza caricamenti",
+      "seoTitle": "Annotare PDF online gratis: evidenzia e commenta, no upload",
+      "metaDescription": "Annota un PDF online gratis: evidenzia, sottolinea, barra, aggiungi commenti e disegna. Vere annotazioni PDF, create nel tuo browser, senza caricamenti.",
+      "faqs": [
+        {
+          "q": "Le mie annotazioni saranno visibili in Adobe Acrobat?",
+          "a": "Sì. Vengono salvate come annotazioni PDF standard (evidenziazioni, sottolineature, barrature, commenti, disegni a penna e riquadri), quindi Acrobat, Anteprima e gli altri lettori le mostrano come commenti che puoi aprire, modificare o eliminare."
+        },
+        {
+          "q": "Posso annotare un PDF scansionato?",
+          "a": "Sì. In una pagina scansionata non c’è testo a cui agganciarsi, quindi l’evidenziatore contrassegna l’area su cui trascini. Commenti, penna e riquadri funzionano su qualsiasi pagina."
+        },
+        {
+          "q": "Qualcuno può rimuovere le mie annotazioni?",
+          "a": "Sì. Le annotazioni stanno sopra la pagina, quindi chiunque abbia un lettore PDF può eliminarle. Se i segni devono essere permanenti, stampa il file annotato in un nuovo PDF (Ctrl + P, poi Salva come PDF): così vengono disegnati nella pagina. Non usare Appiattire PDF: quello strumento rimuove le annotazioni invece di conservarle."
+        },
+        {
+          "q": "Il mio PDF viene caricato?",
+          "a": "No. Le annotazioni vengono aggiunte interamente nel tuo browser, quindi il PDF non lascia mai il tuo dispositivo."
+        }
+      ],
+      "howTo": {
+        "title": "Come annotare un PDF",
+        "intro": "Annotare PDF aggiunge vere annotazioni PDF modificabili (evidenziazioni, sottolineature, barrature, commenti, disegni a penna e riquadri) nel tuo browser, senza caricare il file.",
+        "steps": [
+          "Scegli il tuo PDF",
+          "Scegli uno strumento e un colore, poi trascina sul testo, disegna o fai clic per inserire un commento",
+          "Fai clic su Salva PDF annotato e scarica il file"
+        ],
+        "benefits": [
+          "Privato: il file viene elaborato nel browser e non viene mai caricato",
+          "Gratis, senza account, senza filigrana e senza limiti giornalieri",
+          "Funziona in qualsiasi browser moderno su Windows, Mac, Linux, iPhone e Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Testo in PDF",

@@ -2,6 +2,7 @@
   "... (truncated)": "... (קוצר)",
   "A PDF needs at least one page.": "PDF חייב להכיל לפחות עמוד אחד.",
   "A scanned page could not be read as an image. Try scanning again.": "לא ניתן לקרוא עמוד סרוק כתמונה. כדאי לנסות לסרוק שוב.",
+  "Add at least one annotation first.": "הוסף קודם לפחות הערה אחת.",
   "Add at least one page to convert.": "יש להוסיף לפחות עמוד אחד להמרה.",
   "Add more files": "הוספת קבצים נוספים",
   "Added {added} of {total} files — {over} over the {max}-file limit and {skipped} not a supported file type.": "נוספו {added} מתוך {total} קבצים — {over} מעבר למגבלה של {max} קבצים ו-{skipped} מסוג קובץ שאינו נתמך.",

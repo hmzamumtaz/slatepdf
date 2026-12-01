@@ -1861,6 +1861,45 @@
         ]
       }
     },
+    "annotate-pdf": {
+      "slug": "pdf-kommentieren",
+      "name": "PDF kommentieren",
+      "description": "PDF hervorheben, unterstreichen, kommentieren und darauf zeichnen – echte, bearbeitbare Anmerkungen, ohne Upload",
+      "seoTitle": "PDF kommentieren online kostenlos – markieren, ohne Upload",
+      "metaDescription": "PDF online kostenlos kommentieren: hervorheben, unterstreichen, durchstreichen, Kommentare hinzufügen und zeichnen. Echte PDF-Anmerkungen im Browser.",
+      "faqs": [
+        {
+          "q": "Werden meine Anmerkungen in Adobe Acrobat angezeigt?",
+          "a": "Ja. Sie werden als standardmäßige PDF-Anmerkungen gespeichert – Hervorhebungen, Unterstreichungen, Durchstreichungen, Kommentare, Stiftzeichnungen und Rahmen –, sodass Acrobat, Vorschau und andere Reader sie als Kommentare auflisten, die Sie öffnen, bearbeiten oder löschen können."
+        },
+        {
+          "q": "Kann ich ein gescanntes PDF kommentieren?",
+          "a": "Ja. Auf einer gescannten Seite gibt es keinen Text, an dem sich die Markierung ausrichten kann, daher markiert der Textmarker den Bereich, über den Sie ziehen. Kommentare, Stift und Rahmen funktionieren auf jeder Seite."
+        },
+        {
+          "q": "Kann jemand meine Anmerkungen entfernen?",
+          "a": "Ja. Anmerkungen liegen über der Seite, daher kann sie jeder mit einem PDF-Reader löschen. Wenn die Markierungen dauerhaft sein müssen, drucken Sie die kommentierte Datei in ein neues PDF (Ctrl + P, dann Als PDF speichern) – dadurch werden sie in die Seite gezeichnet. Verwenden Sie dafür nicht PDF abflachen: Dieses Werkzeug entfernt Anmerkungen, statt sie zu behalten."
+        },
+        {
+          "q": "Wird mein PDF hochgeladen?",
+          "a": "Nein. Die Anmerkungen werden vollständig in Ihrem Browser hinzugefügt, das PDF verlässt also nie Ihr Gerät."
+        }
+      ],
+      "howTo": {
+        "title": "PDF kommentieren – so geht’s",
+        "intro": "PDF kommentieren fügt echte, bearbeitbare PDF-Anmerkungen – Hervorhebungen, Unterstreichungen, Durchstreichungen, Kommentare, Stiftzeichnungen und Rahmen – in Ihrem Browser hinzu, ohne die Datei hochzuladen.",
+        "steps": [
+          "Wählen Sie Ihr PDF aus",
+          "Wählen Sie ein Werkzeug und eine Farbe und ziehen Sie dann über Text, zeichnen Sie oder klicken Sie, um einen Kommentar zu platzieren",
+          "Klicken Sie auf Kommentiertes PDF speichern und laden Sie die Datei herunter"
+        ],
+        "benefits": [
+          "Privat – die Datei wird in Ihrem Browser verarbeitet und nie hochgeladen",
+          "Kostenlos, ohne Konto, ohne Wasserzeichen und ohne Tageslimit",
+          "Funktioniert in jedem modernen Browser unter Windows, Mac, Linux, iPhone und Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Text in PDF",

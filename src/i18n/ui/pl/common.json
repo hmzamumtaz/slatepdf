@@ -2,6 +2,7 @@
   "... (truncated)": "... (skrócono)",
   "A PDF needs at least one page.": "PDF musi mieć co najmniej jedną stronę.",
   "A scanned page could not be read as an image. Try scanning again.": "Nie udało się odczytać zeskanowanej strony jako obrazu. Zeskanuj ją ponownie.",
+  "Add at least one annotation first.": "Najpierw dodaj co najmniej jedną adnotację.",
   "Add at least one page to convert.": "Dodaj co najmniej jedną stronę do konwersji.",
   "Add more files": "Dodaj więcej plików",
   "Added {added} of {total} files — {over} over the {max}-file limit and {skipped} not a supported file type.": "Dodano {added} z {total} plików — {over} ponad limit {max} plików, a {skipped} w nieobsługiwanym formacie.",

@@ -1861,6 +1861,45 @@
         ]
       }
     },
+    "annotate-pdf": {
+      "slug": "annoter-pdf",
+      "name": "Annoter PDF",
+      "description": "Fremhæv, understreg, kommentér og tegn på en PDF – rigtige, redigerbare annoteringer, uden upload",
+      "seoTitle": "Annoter PDF online gratis – fremhæv og kommentér, uden upload",
+      "metaDescription": "Annoter en PDF online gratis: fremhæv, understreg, gennemstreg, tilføj kommentarer og tegn. Rigtige PDF-annoteringer, lavet i din browser – uden upload.",
+      "faqs": [
+        {
+          "q": "Bliver mine annoteringer vist i Adobe Acrobat?",
+          "a": "Ja. De gemmes som standard-PDF-annoteringer – fremhævninger, understregninger, gennemstregninger, kommentarer, pentegninger og bokse – så Acrobat, Preview og andre læsere viser dem som kommentarer, du kan åbne, redigere eller slette."
+        },
+        {
+          "q": "Kan jeg annotere en scannet PDF?",
+          "a": "Ja. På en scannet side er der ingen tekst at gribe fat i, så fremhævningen markerer det område, du trækker hen over. Kommentarer, pennen og bokse virker på alle sider."
+        },
+        {
+          "q": "Kan andre fjerne mine annoteringer?",
+          "a": "Ja. Annoteringer ligger oven på siden, så alle med en PDF-læser kan slette dem. Hvis markeringerne skal være permanente, så udskriv den annoterede fil til en ny PDF (Ctrl + P og derefter Gem som PDF), som tegner dem ind i siden. Kør den ikke gennem Flad PDF ud: det værktøj fjerner annoteringer i stedet for at bevare dem."
+        },
+        {
+          "q": "Uploades min PDF?",
+          "a": "Nej. Annoteringerne tilføjes helt i din browser, så PDF-filen forlader aldrig din enhed."
+        }
+      ],
+      "howTo": {
+        "title": "Sådan annoterer du en PDF",
+        "intro": "Annoter PDF tilføjer rigtige, redigerbare PDF-annoteringer – fremhævninger, understregninger, gennemstregninger, kommentarer, pentegninger og bokse – i din browser, uden at uploade filen.",
+        "steps": [
+          "Vælg din PDF",
+          "Vælg et værktøj og en farve, og træk derefter hen over tekst, tegn, eller klik for at placere en kommentar",
+          "Klik på Gem annoteret PDF, og download filen"
+        ],
+        "benefits": [
+          "Privat – filen behandles i din browser og uploades aldrig",
+          "Gratis, uden konto, uden vandmærke og uden daglig grænse",
+          "Fungerer i enhver moderne browser på Windows, Mac, Linux, iPhone og Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Tekst til PDF",

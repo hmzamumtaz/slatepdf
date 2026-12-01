@@ -1861,6 +1861,45 @@
         ]
       }
     },
+    "annotate-pdf": {
+      "slug": "kommentoi-pdf",
+      "name": "Kommentoi PDF:ää",
+      "description": "Korosta, alleviivaa, kommentoi ja piirrä PDF:ään – oikeat, muokattavat merkinnät ilman latausta palvelimelle",
+      "seoTitle": "Kommentoi PDF:ää verkossa ilmaiseksi – korostukset ja kommentit",
+      "metaDescription": "Kommentoi PDF:ää verkossa ilmaiseksi: korosta, alleviivaa, yliviivaa, lisää kommentteja ja piirrä. Oikeat PDF-merkinnät selaimessasi – ei latausta palvelimelle.",
+      "faqs": [
+        {
+          "q": "Näkyvätkö merkintäni Adobe Acrobatissa?",
+          "a": "Kyllä. Ne tallennetaan tavallisina PDF-merkintöinä – korostuksina, alleviivauksina, yliviivauksina, kommentteina, kynäpiirroksina ja laatikoina – joten Acrobat, Preview ja muut lukijat näyttävät ne kommentteina, jotka voit avata, muokata tai poistaa."
+        },
+        {
+          "q": "Voinko kommentoida skannattua PDF:ää?",
+          "a": "Kyllä. Skannatulla sivulla ei ole tekstiä, johon merkintä voisi tarttua, joten korostus merkitsee alueen, jonka yli vedät. Kommentit, kynä ja laatikot toimivat millä tahansa sivulla."
+        },
+        {
+          "q": "Voiko joku poistaa merkintäni?",
+          "a": "Kyllä. Merkinnät ovat sivun päällä, joten kuka tahansa, jolla on PDF-lukija, voi poistaa ne. Jos merkintöjen on oltava pysyviä, tulosta merkitty tiedosto uudeksi PDF:ksi (Ctrl + P ja sitten Tallenna PDF-tiedostona), jolloin ne piirretään osaksi sivua. Älä käytä tähän Litteistä PDF -työkalua: se poistaa merkinnät sen sijaan, että säilyttäisi ne."
+        },
+        {
+          "q": "Ladataanko PDF-tiedostoni palvelimelle?",
+          "a": "Ei. Merkinnät lisätään kokonaan selaimessasi, joten PDF ei koskaan poistu laitteeltasi."
+        }
+      ],
+      "howTo": {
+        "title": "Näin kommentoit PDF:ää",
+        "intro": "Kommentoi PDF:ää lisää oikeita, muokattavia PDF-merkintöjä – korostuksia, alleviivauksia, yliviivauksia, kommentteja, kynäpiirroksia ja laatikoita – selaimessasi lataamatta tiedostoa palvelimelle.",
+        "steps": [
+          "Valitse PDF-tiedostosi",
+          "Valitse työkalu ja väri, ja vedä sitten tekstin yli, piirrä tai napsauta sijoittaaksesi kommentin",
+          "Napsauta Tallenna merkitty PDF ja lataa tiedosto"
+        ],
+        "benefits": [
+          "Yksityinen – tiedosto käsitellään selaimessasi, eikä sitä koskaan lähetetä palvelimelle",
+          "Ilmainen: ei tiliä, ei vesileimaa eikä päivittäistä käyttörajaa",
+          "Toimii kaikissa nykyaikaisissa selaimissa Windowsissa, Macissa, Linuxissa, iPhonessa ja Androidissa"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Teksti PDF:ksi",

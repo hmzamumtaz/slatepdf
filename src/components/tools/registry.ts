@@ -8,6 +8,7 @@ import BatesNumberingTool from './BatesNumberingTool';
 import ComparePdfTool from './ComparePdfTool';
 import CompressPdfTool from './CompressPdfTool';
 import CreateFillablePdfTool from './CreateFillablePdfTool';
+import AnnotatePdfTool from './AnnotatePdfTool';
 import CropPdfTool from './CropPdfTool';
 import DeskewPdfTool from './DeskewPdfTool';
 import EditPdfTool from './EditPdfTool';
@@ -70,6 +71,7 @@ export const toolComponents: Record<string, ComponentType> = {
   'compare-pdf': ComparePdfTool,
   'compress-pdf': CompressPdfTool,
   'create-fillable-pdf': CreateFillablePdfTool,
+  'annotate-pdf': AnnotatePdfTool,
   'crop-pdf': CropPdfTool,
   'deskew-pdf': DeskewPdfTool,
   'edit-pdf': EditPdfTool,

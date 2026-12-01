@@ -483,6 +483,15 @@ const howTos: Record<string, Omit<ToolHowTo, 'benefits'> & { benefits?: string[]
       'Click Create Fillable PDF and download the form',
     ],
   },
+  'annotate-pdf': {
+    title: 'How to annotate a PDF',
+    intro: 'Annotate PDF adds real, editable PDF annotations — highlights, underlines, strike-throughs, comments, pen drawings and boxes — in your browser, without uploading the file.',
+    steps: [
+      'Choose your PDF',
+      'Pick a tool and a colour, then drag across text, draw, or click to place a comment',
+      'Click Save Annotated PDF and download the file',
+    ],
+  },
   'text-to-pdf': {
     title: 'How to turn text into a PDF',
     intro: 'Text to PDF turns plain text you type or paste into a clean PDF document, with an optional title on the first page.',

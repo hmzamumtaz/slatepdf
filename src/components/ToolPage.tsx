@@ -17,6 +17,8 @@ import { msg } from '@/i18n/format';
 interface ToolPageProps {
   slug: string;
   children?: React.ReactNode;
+  /** Wide content shown under the original file on large screens, e.g. a page to work on. */
+  workspace?: React.ReactNode;
   options?: React.ReactNode;
   multiple?: boolean;
   accept?: string;
@@ -242,6 +244,7 @@ function ResultCard({ name, result, onDownload, onDelete }: { name: string; resu
 export default function ToolPage({
   slug,
   children,
+  workspace,
   options,
   multiple = true,
   accept = '.pdf',
@@ -478,6 +481,11 @@ export default function ToolPage({
                 <FileUpload accept={accept} multiple={multiple} files={files} onFilesSelected={handleFilesSelected} onRemoveFile={results.length === 0 ? handleRemoveFile : undefined} onMoveFile={results.length === 0 ? handleMoveFile : undefined} selectable={results.length === 0} selected={selected} onToggleFile={toggleFile} onToggleAll={toggleSelectAll} allSelected={allSelected} someSelected={someSelected} />
               ) : (
                 <FileGridPreview files={files} currentIndex={leftGridIdx} onPrev={() => setLeftGridIdx(i => Math.max(0, i - 1))} onNext={() => setLeftGridIdx(i => Math.min(files.length - 1, i + 1))} />
+              )}
+              {workspace && (
+                <div className="mt-6" onChangeCapture={bumpOptions} onInputCapture={bumpOptions} onPointerUpCapture={bumpOptions}>
+                  {workspace}
+                </div>
               )}
             </div>
 

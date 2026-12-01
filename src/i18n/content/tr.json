@@ -1861,6 +1861,45 @@
         ]
       }
     },
+    "annotate-pdf": {
+      "slug": "pdf-aciklama-ekle",
+      "name": "PDF'ye Açıklama Ekle",
+      "description": "PDF'yi vurgulayın, altını çizin, yorum ekleyin ve üzerine çizin — gerçek, düzenlenebilir açıklamalar, yükleme yok",
+      "seoTitle": "PDF'ye Ücretsiz Açıklama Ekle — Vurgula ve Yorum Yap, Yükleme Yok",
+      "metaDescription": "PDF'ye çevrimiçi ve ücretsiz açıklama ekleyin: vurgulayın, altını ve üstünü çizin, yorum ekleyin ve çizin. Tarayıcınızda gerçek PDF açıklamaları — yükleme yok.",
+      "faqs": [
+        {
+          "q": "Açıklamalarım Adobe Acrobat'ta görünür mü?",
+          "a": "Evet. Vurgular, altı çizgiler, üstü çizgiler, yorumlar, kalem çizimleri ve kutular standart PDF açıklamaları olarak kaydedilir; bu nedenle Acrobat, Preview ve diğer okuyucular bunları açabileceğiniz, düzenleyebileceğiniz veya silebileceğiniz yorumlar olarak listeler."
+        },
+        {
+          "q": "Taranmış bir PDF'ye açıklama ekleyebilir miyim?",
+          "a": "Evet. Taranmış bir sayfada hizalanacak metin olmadığından vurgulayıcı, üzerinde sürüklediğiniz alanı işaretler. Yorumlar, kalem ve kutular her sayfada çalışır."
+        },
+        {
+          "q": "Başkası açıklamalarımı kaldırabilir mi?",
+          "a": "Evet. Açıklamalar sayfanın üzerinde durur, bu yüzden PDF okuyucusu olan herkes onları silebilir. İşaretlerin kalıcı olması gerekiyorsa açıklamalı dosyayı yeni bir PDF olarak yazdırın (Ctrl + P, ardından PDF olarak kaydet); bu işlem onları sayfaya çizer. Dosyayı PDF Düzleştir aracından geçirmeyin: bu araç açıklamaları korumak yerine kaldırır."
+        },
+        {
+          "q": "PDF'im yükleniyor mu?",
+          "a": "Hayır. Açıklamalar tamamen tarayıcınızda eklenir, bu yüzden PDF cihazınızdan hiç çıkmaz."
+        }
+      ],
+      "howTo": {
+        "title": "PDF'ye açıklama nasıl eklenir",
+        "intro": "PDF'ye Açıklama Ekle; vurgular, altı çizgiler, üstü çizgiler, yorumlar, kalem çizimleri ve kutular gibi gerçek, düzenlenebilir PDF açıklamalarını dosyayı yüklemeden tarayıcınızda ekler.",
+        "steps": [
+          "PDF'nizi seçin",
+          "Bir araç ve renk seçin, ardından metnin üzerinde sürükleyin, çizin veya yorum yerleştirmek için tıklayın",
+          "Açıklamalı PDF'yi Kaydet'e tıklayın ve dosyayı indirin"
+        ],
+        "benefits": [
+          "Gizli — dosya tarayıcınızda işlenir ve asla yüklenmez",
+          "Ücretsiz; hesap, filigran ve günlük sınır yok",
+          "Windows, Mac, Linux, iPhone ve Android'deki her modern tarayıcıda çalışır"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Metinden PDF'ye",

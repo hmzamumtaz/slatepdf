@@ -2,6 +2,7 @@
   "... (truncated)": "... (afkortet)",
   "A PDF needs at least one page.": "En PDF skal have mindst én side.",
   "A scanned page could not be read as an image. Try scanning again.": "En scannet side kunne ikke læses som et billede. Prøv at scanne igen.",
+  "Add at least one annotation first.": "Tilføj mindst én annotering først.",
   "Add at least one page to convert.": "Tilføj mindst én side, der skal konverteres.",
   "Add more files": "Tilføj flere filer",
   "Added {added} of {total} files — {over} over the {max}-file limit and {skipped} not a supported file type.": "Tilføjede {added} af {total} filer – {over} over grænsen på {max} filer og {skipped} af en filtype, der ikke understøttes.",

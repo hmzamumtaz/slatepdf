@@ -2,6 +2,7 @@
   "... (truncated)": "... (скорочено)",
   "A PDF needs at least one page.": "PDF має містити щонайменше одну сторінку.",
   "A scanned page could not be read as an image. Try scanning again.": "Не вдалося прочитати скановану сторінку як зображення. Спробуйте відсканувати ще раз.",
+  "Add at least one annotation first.": "Спершу додайте хоча б одну примітку.",
   "Add at least one page to convert.": "Додайте щонайменше одну сторінку для конвертації.",
   "Add more files": "Додати ще файли",
   "Added {added} of {total} files — {over} over the {max}-file limit and {skipped} not a supported file type.": "Додано файлів: {added} із {total}. Понад ліміт ({max}): {over}; непідтримуваний тип: {skipped}.",

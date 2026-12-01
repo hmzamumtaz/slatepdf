@@ -2,6 +2,7 @@
   "... (truncated)": "... (مقتطع)",
   "A PDF needs at least one page.": "يجب أن يحتوي ملف PDF على صفحة واحدة على الأقل.",
   "A scanned page could not be read as an image. Try scanning again.": "تعذّرت قراءة صفحة ممسوحة ضوئيًا كصورة. حاول المسح مرة أخرى.",
+  "Add at least one annotation first.": "أضف تعليقًا توضيحيًا واحدًا على الأقل أولًا.",
   "Add at least one page to convert.": "أضف صفحة واحدة على الأقل للتحويل.",
   "Add more files": "إضافة ملفات أخرى",
   "Added {added} of {total} files — {over} over the {max}-file limit and {skipped} not a supported file type.": "تمت إضافة {added} من أصل {total}: تجاوز {over} منها الحد الأقصى لعدد الملفات ({max})، و{skipped} من نوع غير مدعوم.",

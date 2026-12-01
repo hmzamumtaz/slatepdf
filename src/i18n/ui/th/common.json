@@ -2,6 +2,7 @@
   "... (truncated)": "... (ตัดให้สั้นลง)",
   "A PDF needs at least one page.": "PDF ต้องมีอย่างน้อยหนึ่งหน้า",
   "A scanned page could not be read as an image. Try scanning again.": "อ่านหน้าที่สแกนเป็นรูปภาพไม่ได้ ลองสแกนอีกครั้ง",
+  "Add at least one annotation first.": "เพิ่มคำอธิบายประกอบอย่างน้อยหนึ่งรายการก่อน",
   "Add at least one page to convert.": "เพิ่มอย่างน้อยหนึ่งหน้าเพื่อแปลง",
   "Add more files": "เพิ่มไฟล์",
   "Added {added} of {total} files — {over} over the {max}-file limit and {skipped} not a supported file type.": "เพิ่มแล้ว {added} จาก {total} ไฟล์ — {over} ไฟล์เกินขีดจำกัด {max} ไฟล์ และ {skipped} ไฟล์เป็นประเภทที่ไม่รองรับ",

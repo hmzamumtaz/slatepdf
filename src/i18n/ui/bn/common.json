@@ -2,6 +2,7 @@
   "... (truncated)": "... (সংক্ষিপ্ত করা হয়েছে)",
   "A PDF needs at least one page.": "একটি PDF-এ অন্তত একটি পেজ থাকতে হবে।",
   "A scanned page could not be read as an image. Try scanning again.": "স্ক্যান করা একটি পেজ ছবি হিসেবে পড়া যায়নি। আবার স্ক্যান করে দেখুন।",
+  "Add at least one annotation first.": "আগে অন্তত একটি অ্যানোটেশন যোগ করুন।",
   "Add at least one page to convert.": "কনভার্ট করতে অন্তত একটি পেজ যোগ করুন।",
   "Add more files": "আরও ফাইল যোগ করুন",
   "Added {added} of {total} files — {over} over the {max}-file limit and {skipped} not a supported file type.": "{total}টি ফাইলের মধ্যে {added}টি যোগ হয়েছে — {over}টি {max}-ফাইলের সীমা ছাড়িয়েছে এবং {skipped}টি সমর্থিত ফাইল টাইপ নয়।",

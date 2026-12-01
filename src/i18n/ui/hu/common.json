@@ -2,6 +2,7 @@
   "... (truncated)": "... (rövidítve)",
   "A PDF needs at least one page.": "Egy PDF-nek legalább egy oldalra van szüksége.",
   "A scanned page could not be read as an image. Try scanning again.": "Egy szkennelt oldal nem olvasható képként. Próbáld újra szkennelni.",
+  "Add at least one annotation first.": "Előbb adjon hozzá legalább egy jegyzetet.",
   "Add at least one page to convert.": "Adj hozzá legalább egy oldalt a konvertáláshoz.",
   "Add more files": "További fájlok hozzáadása",
   "Added {added} of {total} files — {over} over the {max}-file limit and {skipped} not a supported file type.": "{total} fájlból {added} hozzáadva – {over} meghaladja a {max} fájlos korlátot, {skipped} pedig nem támogatott fájltípus.",

@@ -1861,6 +1861,45 @@
         ]
       }
     },
+    "annotate-pdf": {
+      "slug": "anotasi-pdf",
+      "name": "Anotasi PDF",
+      "description": "Sorot, garis bawahi, komentari, dan gambar di PDF — anotasi asli yang bisa diedit, tanpa unggah",
+      "seoTitle": "Anotasi PDF Online Gratis — Sorot & Komentar, Tanpa Unggah",
+      "metaDescription": "Anotasi PDF online gratis: sorot, garis bawahi, coret, tambahkan komentar, dan gambar. Anotasi PDF asli, dibuat di browser Anda — tanpa unggah.",
+      "faqs": [
+        {
+          "q": "Apakah anotasi saya akan muncul di Adobe Acrobat?",
+          "a": "Ya. Anotasi disimpan sebagai anotasi PDF standar — sorotan, garis bawah, coretan, komentar, gambar pena, dan kotak — sehingga Acrobat, Preview, dan pembaca lain menampilkannya sebagai komentar yang bisa Anda buka, edit, atau hapus."
+        },
+        {
+          "q": "Bisakah saya memberi anotasi pada PDF hasil pindaian?",
+          "a": "Bisa. Di halaman hasil pindaian tidak ada teks yang bisa dijadikan acuan, jadi penyorot menandai area yang Anda seret. Komentar, pena, dan kotak berfungsi di halaman mana pun."
+        },
+        {
+          "q": "Bisakah orang lain menghapus anotasi saya?",
+          "a": "Bisa. Anotasi berada di atas halaman, jadi siapa pun yang punya pembaca PDF dapat menghapusnya. Jika tanda harus permanen, cetak file beranotasi ke PDF baru (Ctrl + P, lalu Simpan sebagai PDF), yang akan menggambarnya ke dalam halaman. Jangan memprosesnya dengan Ratakan PDF: alat itu menghapus anotasi, bukan mempertahankannya."
+        },
+        {
+          "q": "Apakah PDF saya diunggah?",
+          "a": "Tidak. Anotasi ditambahkan sepenuhnya di browser Anda, jadi PDF tidak pernah meninggalkan perangkat Anda."
+        }
+      ],
+      "howTo": {
+        "title": "Cara Memberi Anotasi pada PDF",
+        "intro": "Anotasi PDF menambahkan anotasi PDF asli yang bisa diedit — sorotan, garis bawah, coretan, komentar, gambar pena, dan kotak — di browser Anda, tanpa mengunggah file.",
+        "steps": [
+          "Pilih PDF Anda",
+          "Pilih alat dan warna, lalu seret di atas teks, menggambar, atau klik untuk menempatkan komentar",
+          "Klik Simpan PDF Beranotasi dan unduh filenya"
+        ],
+        "benefits": [
+          "Privat — file diproses di browser Anda dan tidak pernah diunggah",
+          "Gratis, tanpa akun, tanpa tanda air, dan tanpa batas harian",
+          "Berfungsi di browser modern apa pun di Windows, Mac, Linux, iPhone, dan Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Teks ke PDF",

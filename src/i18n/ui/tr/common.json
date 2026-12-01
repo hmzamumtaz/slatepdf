@@ -2,6 +2,7 @@
   "... (truncated)": "... (kısaltıldı)",
   "A PDF needs at least one page.": "Bir PDF'de en az bir sayfa olmalıdır.",
   "A scanned page could not be read as an image. Try scanning again.": "Taranan bir sayfa görsel olarak okunamadı. Yeniden taramayı deneyin.",
+  "Add at least one annotation first.": "Önce en az bir açıklama ekleyin.",
   "Add at least one page to convert.": "Dönüştürmek için en az bir sayfa ekleyin.",
   "Add more files": "Daha fazla dosya ekle",
   "Added {added} of {total} files — {over} over the {max}-file limit and {skipped} not a supported file type.": "{total} dosyadan {added} tanesi eklendi — {over} tanesi {max} dosya sınırını aşıyor, {skipped} tanesi desteklenmeyen bir dosya türünde.",

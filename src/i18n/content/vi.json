@@ -1861,6 +1861,45 @@
         ]
       }
     },
+    "annotate-pdf": {
+      "slug": "chu-thich-pdf",
+      "name": "Chú thích PDF",
+      "description": "Tô sáng, gạch dưới, bình luận và vẽ trên PDF — chú thích thực sự, chỉnh sửa được, không tải lên",
+      "seoTitle": "Chú thích PDF trực tuyến miễn phí — Tô sáng, bình luận",
+      "metaDescription": "Chú thích PDF trực tuyến miễn phí: tô sáng, gạch dưới, gạch ngang, thêm bình luận và vẽ. Chú thích PDF thực sự, tạo ngay trong trình duyệt — không tải lên.",
+      "faqs": [
+        {
+          "q": "Chú thích của tôi có hiện trong Adobe Acrobat không?",
+          "a": "Có. Chúng được lưu dưới dạng chú thích PDF tiêu chuẩn — tô sáng, gạch dưới, gạch ngang, bình luận, nét bút và khung — nên Acrobat, Preview và các trình đọc khác liệt kê chúng như bình luận mà bạn có thể mở, chỉnh sửa hoặc xóa."
+        },
+        {
+          "q": "Tôi có thể chú thích PDF được scan không?",
+          "a": "Có. Trang scan không có chữ để bám theo, nên bút tô sáng sẽ đánh dấu vùng bạn kéo qua. Bình luận, bút vẽ và khung hoạt động trên mọi trang."
+        },
+        {
+          "q": "Người khác có thể xóa chú thích của tôi không?",
+          "a": "Có. Chú thích nằm trên bề mặt trang, nên bất kỳ ai có trình đọc PDF đều có thể xóa chúng. Nếu cần giữ dấu vĩnh viễn, hãy in tệp đã chú thích ra một PDF mới (Ctrl + P, rồi Lưu dưới dạng PDF) để vẽ chúng vào trang. Đừng dùng Làm phẳng PDF cho việc này: công cụ đó gỡ bỏ chú thích thay vì giữ lại."
+        },
+        {
+          "q": "PDF của tôi có bị tải lên không?",
+          "a": "Không. Chú thích được thêm hoàn toàn trong trình duyệt của bạn, nên PDF không bao giờ rời khỏi thiết bị."
+        }
+      ],
+      "howTo": {
+        "title": "Cách chú thích PDF",
+        "intro": "Chú thích PDF thêm các chú thích PDF thực sự, chỉnh sửa được — tô sáng, gạch dưới, gạch ngang, bình luận, nét bút và khung — ngay trong trình duyệt, không cần tải tệp lên.",
+        "steps": [
+          "Chọn tệp PDF của bạn",
+          "Chọn công cụ và màu, rồi kéo qua chữ, vẽ hoặc nhấp để đặt bình luận",
+          "Nhấp Lưu PDF đã chú thích và tải tệp xuống"
+        ],
+        "benefits": [
+          "Riêng tư — tệp được xử lý trong trình duyệt của bạn và không bao giờ bị tải lên",
+          "Miễn phí, không cần tài khoản, không watermark và không giới hạn mỗi ngày",
+          "Hoạt động trên mọi trình duyệt hiện đại trên Windows, Mac, Linux, iPhone và Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Văn bản sang PDF",

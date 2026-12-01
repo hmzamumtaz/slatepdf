@@ -2,6 +2,7 @@
   "... (truncated)": "……（已截断）",
   "A PDF needs at least one page.": "PDF至少需要一页。",
   "A scanned page could not be read as an image. Try scanning again.": "有一页扫描件无法作为图片读取，请重新扫描。",
+  "Add at least one annotation first.": "请先添加至少一条注释。",
   "Add at least one page to convert.": "请至少添加一页再转换。",
   "Add more files": "添加更多文件",
   "Added {added} of {total} files — {over} over the {max}-file limit and {skipped} not a supported file type.": "已添加{added}个文件（共{total}个）：{over}个超出{max}个文件的上限，{skipped}个文件类型不受支持。",

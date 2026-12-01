@@ -1861,6 +1861,45 @@
         ]
       }
     },
+    "annotate-pdf": {
+      "slug": "pdf-jegyzetelese",
+      "name": "PDF jegyzetelés",
+      "description": "Kiemelés, aláhúzás, megjegyzések és rajzolás egy PDF-en – valódi, szerkeszthető jegyzetek, feltöltés nélkül",
+      "seoTitle": "PDF jegyzetelés online ingyen – kiemelés és megjegyzés",
+      "metaDescription": "Jegyzeteljen PDF-et online ingyen: kiemelés, aláhúzás, áthúzás, megjegyzések és rajzolás. Valódi PDF-jegyzetek a böngészőben – feltöltés nélkül.",
+      "faqs": [
+        {
+          "q": "Megjelennek a jegyzeteim az Adobe Acrobatban?",
+          "a": "Igen. Szabványos PDF-jegyzetekként mentődnek – kiemelések, aláhúzások, áthúzások, megjegyzések, tollrajzok és keretek –, így az Acrobat, a Preview és más olvasók megjegyzésként listázzák őket, amelyeket megnyithat, szerkeszthet vagy törölhet."
+        },
+        {
+          "q": "Jegyzetelhetek szkennelt PDF-et?",
+          "a": "Igen. A szkennelt oldalon nincs szöveg, amelyhez a jelölés igazodhatna, ezért a kiemelő azt a területet jelöli meg, amelyen végighúzza. A megjegyzések, a toll és a keretek bármilyen oldalon működnek."
+        },
+        {
+          "q": "Eltávolíthatja valaki a jegyzeteimet?",
+          "a": "Igen. A jegyzetek az oldal fölött helyezkednek el, így bárki törölheti őket, akinek van PDF-olvasója. Ha a jelöléseknek véglegesnek kell lenniük, nyomtassa a jegyzetelt fájlt új PDF-be (Ctrl + P, majd Mentés PDF-ként), így azok belekerülnek az oldalba. Ne használja hozzá a PDF simítása eszközt: az eltávolítja a jegyzeteket ahelyett, hogy megtartaná őket."
+        },
+        {
+          "q": "Feltöltődik a PDF-em?",
+          "a": "Nem. A jegyzetek teljes egészében a böngészőjében kerülnek hozzáadásra, így a PDF soha nem hagyja el az eszközét."
+        }
+      ],
+      "howTo": {
+        "title": "Hogyan lehet jegyzetelni egy PDF-et",
+        "intro": "A PDF jegyzetelés valódi, szerkeszthető PDF-jegyzeteket – kiemeléseket, aláhúzásokat, áthúzásokat, megjegyzéseket, tollrajzokat és kereteket – ad hozzá a böngészőjében, a fájl feltöltése nélkül.",
+        "steps": [
+          "Válassza ki a PDF-et",
+          "Válasszon eszközt és színt, majd húzza végig a szövegen, rajzoljon, vagy kattintson egy megjegyzés elhelyezéséhez",
+          "Kattintson a Jegyzetelt PDF mentése gombra, és töltse le a fájlt"
+        ],
+        "benefits": [
+          "Privát – a fájlt a böngésződ dolgozza fel, és sosem töltődik fel",
+          "Ingyenes, fiók, vízjel és napi korlát nélkül",
+          "Bármely modern böngészőben működik Windowson, Macen, Linuxon, iPhone-on és Androidon"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Szövegből PDF",

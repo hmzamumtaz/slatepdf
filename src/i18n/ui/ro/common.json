@@ -2,6 +2,7 @@
   "... (truncated)": "... (trunchiat)",
   "A PDF needs at least one page.": "Un PDF trebuie să aibă cel puțin o pagină.",
   "A scanned page could not be read as an image. Try scanning again.": "O pagină scanată nu a putut fi citită ca imagine. Încearcă să scanezi din nou.",
+  "Add at least one annotation first.": "Adaugă mai întâi cel puțin o adnotare.",
   "Add at least one page to convert.": "Adaugă cel puțin o pagină pentru conversie.",
   "Add more files": "Adaugă mai multe fișiere",
   "Added {added} of {total} files — {over} over the {max}-file limit and {skipped} not a supported file type.": "Fișiere adăugate: {added} din {total} — {over} peste limita de {max} fișiere și {skipped} cu un tip de fișier neacceptat.",

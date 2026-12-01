@@ -1861,6 +1861,45 @@
         ]
       }
     },
+    "annotate-pdf": {
+      "slug": "kommentera-pdf",
+      "name": "Kommentera PDF",
+      "description": "Markera, stryk under, kommentera och rita på en PDF – riktiga, redigerbara anteckningar, utan uppladdning",
+      "seoTitle": "Kommentera PDF online gratis – markera, utan uppladdning",
+      "metaDescription": "Kommentera en PDF online gratis: markera, stryk under, stryk över, lägg till kommentarer och rita. Riktiga PDF-anteckningar, skapade i webbläsaren – utan uppladdning.",
+      "faqs": [
+        {
+          "q": "Syns mina anteckningar i Adobe Acrobat?",
+          "a": "Ja. De sparas som vanliga PDF-anteckningar – markeringar, understrykningar, genomstrykningar, kommentarer, pennritningar och rutor – så Acrobat, Preview och andra läsare listar dem som kommentarer som du kan öppna, redigera eller ta bort."
+        },
+        {
+          "q": "Kan jag kommentera en skannad PDF?",
+          "a": "Ja. På en skannad sida finns ingen text att fästa mot, så överstrykningspennan markerar det område du drar över. Kommentarer, pennan och rutor fungerar på alla sidor."
+        },
+        {
+          "q": "Kan någon ta bort mina anteckningar?",
+          "a": "Ja. Anteckningarna ligger ovanpå sidan, så vem som helst med en PDF-läsare kan ta bort dem. Om markeringarna måste vara permanenta skriver du ut den kommenterade filen till en ny PDF (Ctrl + P och sedan Spara som PDF), vilket ritar in dem i sidan. Kör den inte genom Platta till PDF: det verktyget tar bort anteckningar i stället för att behålla dem."
+        },
+        {
+          "q": "Laddas min PDF upp?",
+          "a": "Nej. Anteckningarna läggs till helt i din webbläsare, så PDF-filen lämnar aldrig din enhet."
+        }
+      ],
+      "howTo": {
+        "title": "Så kommenterar du en PDF",
+        "intro": "Kommentera PDF lägger till riktiga, redigerbara PDF-anteckningar – markeringar, understrykningar, genomstrykningar, kommentarer, pennritningar och rutor – i din webbläsare, utan att filen laddas upp.",
+        "steps": [
+          "Välj din PDF",
+          "Välj ett verktyg och en färg, och dra sedan över text, rita eller klicka för att placera en kommentar",
+          "Klicka på Spara kommenterad PDF och ladda ned filen"
+        ],
+        "benefits": [
+          "Privat – filen bearbetas i din webbläsare och laddas aldrig upp",
+          "Gratis, utan konto, utan vattenstämpel och utan daglig gräns",
+          "Fungerar i alla moderna webbläsare på Windows, Mac, Linux, iPhone och Android"
+        ]
+      }
+    },
     "text-to-pdf": {
       "slug": "text-to-pdf",
       "name": "Text till PDF",
