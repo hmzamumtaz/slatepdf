@@ -516,7 +516,7 @@ const toolSeo: Record<string, {
     description: 'Interleave the pages of two PDFs — page 1 of each, then page 2 of each — into one file. Free, no sign-up, no upload.',
     keywords: ['alternate mix pdf', 'interleave pdf pages', 'mix pdf pages', 'merge pdf alternating'],
     faqs: [
-      { q: 'What if the two PDFs have different lengths?', a: 'The shorter one runs out first; the longer one remaining pages go at the end, in order.' },
+      { q: 'What if the two PDFs have different lengths?', a: 'The shorter one runs out first; the longer one\'s remaining pages go at the end, in order.' },
       { q: 'Which document comes first?', a: 'The first document you add supplies page 1, the second supplies page 2, and they keep alternating from there.' },
       { q: 'What is this used for?', a: 'Combining two versions of a document page by page, interleaving questions and answers, or merging front and back scans into reading order.' },
     ],
