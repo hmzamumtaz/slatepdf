@@ -1968,6 +1968,41 @@
         ]
       }
     },
+    "invert-pdf": {
+      "slug": "invert-pdf",
+      "name": "Inverter PDF",
+      "description": "Inverter fargene i en PDF: mørke sider blir lyse, og lyse sider blir mørke – gratis og uten opplasting",
+      "seoTitle": "Inverter PDF online gratis: inverter fargene i en PDF",
+      "metaDescription": "Inverter en PDF online gratis: snu fargene på hver side – mørke blir lyse, og lyse blir mørke. Filen din forlater aldri nettleseren: ingen opplasting, ingen konto.",
+      "faqs": [
+        {
+          "q": "Kan teksten fortsatt markeres?",
+          "a": "Nei. Sidene bygges om som inverterte bilder, så teksten blir en del av bildet. Bruk det til å lese på mørke skjermer eller skrive ut, ikke til å redigere tekst etterpå."
+        },
+        {
+          "q": "Fungerer det med skannede PDF-er?",
+          "a": "Ja. Skannede sider er allerede bilder, så de inverteres rent: en mørk skanning blir lys og lett å lese."
+        },
+        {
+          "q": "Lastes PDF-en min opp?",
+          "a": "Nei. Inverteringen skjer helt i nettleseren din, så PDF-filen forlater aldri enheten din."
+        }
+      ],
+      "howTo": {
+        "title": "Slik inverterer du en PDF",
+        "intro": "Inverter PDF snur fargene på hver side: mørke blir lyse, og lyse blir mørke. Sidene blir bilder, så teksten kan ikke lenger markeres etterpå.",
+        "steps": [
+          "Velg PDF-en din",
+          "Klikk på Inverter farger",
+          "Last ned den inverterte PDF-en"
+        ],
+        "benefits": [
+          "Privat – filen behandles i nettleseren og lastes aldri opp",
+          "Gratis, uten konto, uten vannmerke og uten daglig grense",
+          "Fungerer i alle moderne nettlesere på Windows, Mac, Linux, iPhone og Android"
+        ]
+      }
+    },
     "resize-pdf": {
       "slug": "resize-pdf",
       "name": "Endre PDF-størrelse",

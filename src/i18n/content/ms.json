@@ -1968,6 +1968,41 @@
         ]
       }
     },
+    "invert-pdf": {
+      "slug": "invert-pdf",
+      "name": "Songsang PDF",
+      "description": "Songsangkan warna PDF: halaman gelap menjadi cerah dan halaman cerah menjadi gelap, percuma dan tanpa muat naik",
+      "seoTitle": "Songsang PDF dalam talian percuma: songsangkan warna PDF",
+      "metaDescription": "Songsangkan PDF dalam talian secara percuma: terbalikkan warna setiap halaman — halaman gelap menjadi cerah dan halaman cerah menjadi gelap. Fail anda tidak pernah meninggalkan pelayar: tanpa muat naik, tanpa akaun.",
+      "faqs": [
+        {
+          "q": "Adakah teks masih boleh dipilih?",
+          "a": "Tidak. Halaman dibina semula sebagai imej songsang, jadi teks menjadi sebahagian daripada imej. Gunakannya untuk membaca pada skrin gelap atau mencetak, bukan untuk mengedit teks selepas itu."
+        },
+        {
+          "q": "Adakah ia berfungsi dengan PDF yang diimbas?",
+          "a": "Ya. Halaman yang diimbas sudah pun imej, jadi ia songsang dengan bersih: imbasan gelap menjadi cerah dan mudah dibaca."
+        },
+        {
+          "q": "Adakah PDF saya dimuat naik?",
+          "a": "Tidak. Songsangan berjalan sepenuhnya dalam pelayar anda, jadi PDF tidak pernah meninggalkan peranti anda."
+        }
+      ],
+      "howTo": {
+        "title": "Cara menyongsangkan PDF",
+        "intro": "Songsang PDF menterbalikkan warna setiap halaman: halaman gelap menjadi cerah dan halaman cerah menjadi gelap. Halaman menjadi imej, jadi teks tidak lagi boleh dipilih selepas itu.",
+        "steps": [
+          "Pilih PDF anda",
+          "Klik Songsang Warna",
+          "Muat turun PDF yang disongsangkan"
+        ],
+        "benefits": [
+          "Peribadi — fail diproses dalam pelayar anda dan tidak pernah dimuat naik",
+          "Percuma, tanpa akaun, tanpa tera air dan tanpa had harian",
+          "Berfungsi dalam mana-mana pelayar moden pada Windows, Mac, Linux, iPhone dan Android"
+        ]
+      }
+    },
     "resize-pdf": {
       "slug": "resize-pdf",
       "name": "Saiz Semula PDF",

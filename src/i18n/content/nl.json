@@ -1968,6 +1968,41 @@
         "title": "Zo zet je een PDF om naar grijswaarden"
       }
     },
+    "invert-pdf": {
+      "slug": "invert-pdf",
+      "name": "PDF omkeren",
+      "description": "Keer de kleuren van een PDF om: donkere pagina’s worden licht en lichte pagina’s donker, gratis en zonder upload",
+      "seoTitle": "PDF omkeren online gratis: keer de kleuren van een PDF om",
+      "metaDescription": "Keer een PDF online gratis om: draai de kleuren van elke pagina om, donkere pagina’s worden licht en lichte pagina’s donker. Je bestand verlaat je browser nooit: geen upload, geen account.",
+      "faqs": [
+        {
+          "q": "Blijft de tekst selecteerbaar?",
+          "a": "Nee. Pagina’s worden opnieuw opgebouwd als omgekeerde afbeeldingen, dus de tekst wordt onderdeel van de afbeelding. Gebruik het om te lezen op donkere schermen of om te printen, niet om tekst achteraf te bewerken."
+        },
+        {
+          "q": "Werkt het met gescande PDF’s?",
+          "a": "Ja. Gescande pagina’s zijn al afbeeldingen, dus ze keren netjes om: een donkere scan wordt licht en goed leesbaar."
+        },
+        {
+          "q": "Wordt mijn PDF geüpload?",
+          "a": "Nee. Het omkeren gebeurt volledig in je browser, dus de PDF verlaat je apparaat nooit."
+        }
+      ],
+      "howTo": {
+        "title": "Een PDF omkeren: zo doe je dat",
+        "intro": "PDF omkeren draait de kleuren van elke pagina om: donkere pagina’s worden licht en lichte pagina’s donker. Pagina’s worden afbeeldingen, dus tekst is daarna niet meer selecteerbaar.",
+        "steps": [
+          "Kies je PDF",
+          "Klik op Kleuren omkeren",
+          "Download de omgekeerde PDF"
+        ],
+        "benefits": [
+          "Privé — het bestand wordt in je browser verwerkt en nooit geüpload",
+          "Gratis, zonder account, zonder watermerk en zonder daglimiet",
+          "Werkt in elke moderne browser op Windows, Mac, Linux, iPhone en Android"
+        ]
+      }
+    },
     "resize-pdf": {
       "slug": "resize-pdf",
       "name": "PDF-formaat wijzigen",

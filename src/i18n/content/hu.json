@@ -1968,6 +1968,41 @@
         ]
       }
     },
+    "invert-pdf": {
+      "slug": "invert-pdf",
+      "name": "PDF színeinek megfordítása",
+      "description": "Fordítsa meg egy PDF színeit: a sötét oldalak világosak, a világosak sötétek lesznek, ingyen és feltöltés nélkül",
+      "seoTitle": "PDF színeinek megfordítása online ingyen",
+      "metaDescription": "Fordítsa meg egy PDF színeit online ingyen: fordítsa meg minden oldal színét – a sötét világos, a világos sötét lesz. A fájl soha nem hagyja el a böngészőjét: nincs feltöltés, nincs fiók.",
+      "faqs": [
+        {
+          "q": "A szöveg továbbra is kijelölhető marad?",
+          "a": "Nem. Az oldalak megfordított képekként épülnek újra, így a szöveg a kép részévé válik. Használja sötét képernyőn való olvasáshoz vagy nyomtatáshoz, ne a szöveg utólagos szerkesztéséhez."
+        },
+        {
+          "q": "Működik beolvasott PDF-ekkel?",
+          "a": "Igen. A beolvasott oldalak már képek, így tisztán megfordulnak: a sötét beolvasás világos és könnyen olvasható lesz."
+        },
+        {
+          "q": "Feltöltődik a PDF-em?",
+          "a": "Nem. A megfordítás teljes egészében a böngészőjében történik, így a PDF soha nem hagyja el az eszközét."
+        }
+      ],
+      "howTo": {
+        "title": "PDF színeinek megfordítása",
+        "intro": "A PDF színeinek megfordítása megfordítja minden oldal színét: a sötét világos, a világos sötét lesz. Az oldalak képekké válnak, így a szöveg utána már nem jelölhető ki.",
+        "steps": [
+          "Válassza ki a PDF-et",
+          "Kattintson a Színek megfordítása lehetőségre",
+          "Töltse le a megfordított PDF-et"
+        ],
+        "benefits": [
+          "Privát – a fájlt a böngésződ dolgozza fel, és sosem töltődik fel",
+          "Ingyenes, fiók, vízjel és napi korlát nélkül",
+          "Bármely modern böngészőben működik Windowson, Macen, Linuxon, iPhone-on és Androidon"
+        ]
+      }
+    },
     "resize-pdf": {
       "slug": "resize-pdf",
       "name": "PDF átméretezése",

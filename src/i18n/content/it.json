@@ -1968,6 +1968,41 @@
         ]
       }
     },
+    "invert-pdf": {
+      "slug": "invert-pdf",
+      "name": "Inverti PDF",
+      "description": "Inverti i colori di un PDF: le pagine scure diventano chiare e le chiare scure, gratis e senza caricamenti",
+      "seoTitle": "Inverti PDF online gratis: inverti i colori di un PDF",
+      "metaDescription": "Inverti un PDF online gratis: capovolgi i colori di ogni pagina, le scure diventano chiare e le chiare scure. Il file non lascia mai il tuo browser: nessun caricamento, nessun account.",
+      "faqs": [
+        {
+          "q": "Il testo resterà selezionabile?",
+          "a": "No. Le pagine vengono ricostruite come immagini invertite, quindi il testo diventa parte dell’immagine. Usalo per leggere su schermi scuri o per stampare, non per modificare il testo dopo."
+        },
+        {
+          "q": "Funziona con i PDF scansionati?",
+          "a": "Sì. Le pagine scansionate sono già immagini, quindi si invertono facilmente: una pagina scura diventa chiara e facile da leggere."
+        },
+        {
+          "q": "Il mio PDF viene caricato?",
+          "a": "No. L’inversione avviene interamente nel tuo browser, quindi il PDF non lascia mai il tuo dispositivo."
+        }
+      ],
+      "howTo": {
+        "title": "Come invertire un PDF",
+        "intro": "Inverti PDF capovolge i colori di ogni pagina: le scure diventano chiare e le chiare scure. Le pagine diventano immagini, quindi il testo non è più selezionabile dopo.",
+        "steps": [
+          "Scegli il tuo PDF",
+          "Fai clic su Inverti colori",
+          "Scarica il PDF invertito"
+        ],
+        "benefits": [
+          "Privato: il file viene elaborato nel browser e non viene mai caricato",
+          "Gratis, senza account, senza filigrana e senza limiti giornalieri",
+          "Funziona in qualsiasi browser moderno su Windows, Mac, Linux, iPhone e Android"
+        ]
+      }
+    },
     "resize-pdf": {
       "slug": "resize-pdf",
       "name": "Ridimensionare PDF",

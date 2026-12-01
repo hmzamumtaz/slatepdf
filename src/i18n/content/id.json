@@ -1968,6 +1968,41 @@
         ]
       }
     },
+    "invert-pdf": {
+      "slug": "invert-pdf",
+      "name": "Balik PDF",
+      "description": "Balik warna PDF: halaman gelap menjadi terang dan halaman terang menjadi gelap, gratis dan tanpa unggah",
+      "seoTitle": "Balik PDF online gratis: balik warna PDF",
+      "metaDescription": "Balik PDF online gratis: balik warna setiap halaman — halaman gelap menjadi terang dan halaman terang menjadi gelap. File Anda tidak pernah meninggalkan browser: tanpa unggah, tanpa akun.",
+      "faqs": [
+        {
+          "q": "Apakah teks masih bisa dipilih?",
+          "a": "Tidak. Halaman dibangun ulang sebagai gambar terbalik, jadi teks menjadi bagian dari gambar. Gunakan untuk membaca di layar gelap atau mencetak, bukan untuk mengedit teks setelahnya."
+        },
+        {
+          "q": "Apakah ini berfungsi dengan PDF hasil pindaian?",
+          "a": "Ya. Halaman hasil pindaian sudah berupa gambar, jadi terbalik dengan bersih: pindaian gelap menjadi terang dan mudah dibaca."
+        },
+        {
+          "q": "Apakah PDF saya diunggah?",
+          "a": "Tidak. Pembalikan berjalan sepenuhnya di browser Anda, jadi PDF tidak pernah meninggalkan perangkat Anda."
+        }
+      ],
+      "howTo": {
+        "title": "Cara membalik PDF",
+        "intro": "Balik PDF membalik warna setiap halaman: halaman gelap menjadi terang dan halaman terang menjadi gelap. Halaman menjadi gambar, jadi teks tidak bisa lagi dipilih setelahnya.",
+        "steps": [
+          "Pilih PDF Anda",
+          "Klik Balik Warna",
+          "Unduh PDF yang dibalik"
+        ],
+        "benefits": [
+          "Privat — file diproses di browser Anda dan tidak pernah diunggah",
+          "Gratis, tanpa akun, tanpa tanda air, dan tanpa batas harian",
+          "Berfungsi di browser modern apa pun di Windows, Mac, Linux, iPhone, dan Android"
+        ]
+      }
+    },
     "resize-pdf": {
       "slug": "resize-pdf",
       "name": "Ubah Ukuran PDF",
