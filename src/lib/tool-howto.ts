@@ -531,6 +531,15 @@ const howTos: Record<string, Omit<ToolHowTo, 'benefits'> & { benefits?: string[]
       'Download the black-and-white PDF',
     ],
   },
+  'invert-pdf': {
+    title: 'How to invert a PDF',
+    intro: 'Invert PDF flips every page’s colours: dark pages turn light and light pages turn dark. Pages become images, so the text is no longer selectable afterwards.',
+    steps: [
+      'Choose your PDF',
+      'Click Invert Colours',
+      'Download the inverted PDF',
+    ],
+  },
   'resize-pdf': {
     title: 'How to resize PDF pages',
     intro: 'Resize PDF changes every page to A4, Letter, A3, A5 or a size you enter, scaling the content to fit, centred. Text and vectors stay intact.',

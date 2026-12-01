@@ -80,6 +80,7 @@ export const tools: ToolInfo[] = [
   { slug: 'header-footer', name: 'Header & Footer', description: 'Stamp a header and footer on every page', icon: 'Heading', category: 'Modify PDF', color: '#ea580c' },
   { slug: 'bates-numbering', name: 'Bates Numbering', description: 'Stamp sequential Bates numbers on every page', icon: 'Hash', category: 'Modify PDF', color: '#dc2626' },
   { slug: 'grayscale-pdf', name: 'Grayscale PDF', description: 'Turn a colour PDF black and white', icon: 'Contrast', category: 'Modify PDF', color: '#64748b' },
+  { slug: 'invert-pdf', name: 'Invert PDF', description: 'Invert PDF colours — turn dark pages light and light pages dark, free, no upload', icon: 'Contrast', category: 'Modify PDF', color: '#0f766e' },
   { slug: 'resize-pdf', name: 'Resize PDF', description: 'Resize PDF pages to A4, Letter, A3 or a custom size, free, no upload', icon: 'Scaling', category: 'Modify PDF', color: '#0ea5e9' },
   { slug: 'deskew-pdf', name: 'Deskew PDF', description: 'Straighten tilted scanned pages', icon: 'RotateCcw', category: 'Modify PDF', color: '#8b5cf6' },
 

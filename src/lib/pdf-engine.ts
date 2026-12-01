@@ -3485,6 +3485,45 @@ export async function grayscalePdf(file: File): Promise<Blob> {
 }
 
 /**
+ * Invert every page's colours, page by page. Like grayscalePdf, pages
+ * are rendered and rebuilt as images, so text is no longer selectable
+ * in the output. Dark pages turn light and light pages turn dark.
+ */
+export async function invertPdf(file: File): Promise<Blob> {
+  const pdfjsLib = await getPdfJs();
+  const buf = await readFileAsArrayBuffer(file);
+  const pdf = await pdfjsLib.getDocument({ data: new Uint8Array(buf) }).promise;
+  const out = await PDFDocument.create();
+  try {
+    for (let i = 1; i <= pdf.numPages; i++) {
+      const page = await pdf.getPage(i);
+      const baseVp = page.getViewport({ scale: 1 });
+      const scale = safeScale(baseVp.width, baseVp.height, 2, 4000);
+      const viewport = page.getViewport({ scale });
+      const canvas = document.createElement('canvas');
+      canvas.width = Math.floor(viewport.width);
+      canvas.height = Math.floor(viewport.height);
+      const ctx = canvas.getContext('2d')!;
+      await page.render({ canvasContext: ctx, viewport, canvas }).promise;
+      const imgData = ctx.getImageData(0, 0, canvas.width, canvas.height);
+      const d = imgData.data;
+      for (let p = 0; p < d.length; p += 4) {
+        d[p] = 255 - d[p];
+        d[p + 1] = 255 - d[p + 1];
+        d[p + 2] = 255 - d[p + 2];
+      }
+      ctx.putImageData(imgData, 0, 0);
+      const img = await out.embedJpg(canvasToJpgBytes(canvas, 0.92));
+      const newPage = out.addPage([baseVp.width, baseVp.height]);
+      newPage.drawImage(img, { x: 0, y: 0, width: baseVp.width, height: baseVp.height });
+    }
+  } finally {
+    void pdf.cleanup();
+  }
+  return toBlob(await out.save({ useObjectStreams: true }));
+}
+
+/**
  * Resize every page to the given size in PDF points (1 pt = 1/72 inch),
  * scaling the original page content to fit, centred, keeping its aspect
  * ratio. Unlike Crop, which trims margins, this changes the page size

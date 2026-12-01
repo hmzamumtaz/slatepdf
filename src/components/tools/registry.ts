@@ -21,6 +21,7 @@ import GrayscalePdfTool from './GrayscalePdfTool';
 import HeicToPdfTool from './HeicToPdfTool';
 import HtmlToPdfTool from './HtmlToPdfTool';
 import HeaderFooterTool from './HeaderFooterTool';
+import InvertPdfTool from './InvertPdfTool';
 import JpgToPdfTool from './JpgToPdfTool';
 import MergePdfTool from './MergePdfTool';
 import NUpPdfTool from './NUpPdfTool';
@@ -81,6 +82,7 @@ export const toolComponents: Record<string, ComponentType> = {
   'heic-to-pdf': HeicToPdfTool,
   'header-footer': HeaderFooterTool,
   'html-to-pdf': HtmlToPdfTool,
+  'invert-pdf': InvertPdfTool,
   'jpg-to-pdf': JpgToPdfTool,
   'merge-pdf': MergePdfTool,
   'n-up-pdf': NUpPdfTool,

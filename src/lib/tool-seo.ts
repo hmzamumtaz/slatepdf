@@ -541,6 +541,16 @@ const toolSeo: Record<string, {
       { q: 'Is my PDF uploaded?', a: 'No. The conversion runs entirely in your browser, so the PDF never leaves your device.' },
     ],
   },
+  'invert-pdf': {
+    title: 'Invert PDF Online Free — Invert PDF Colours, No Upload',
+    description: 'Invert a PDF online free: flip every page’s colours — dark pages turn light, light pages turn dark. Your file never leaves your browser — no upload, no account.',
+    keywords: ['invert pdf', 'invert pdf colours', 'invert pdf colors', 'reverse pdf colours'],
+    faqs: [
+      { q: 'Will the text still be selectable?', a: 'No. Pages are rebuilt as inverted images, so the text becomes part of the image. Use it for reading on dark screens or printing, not for editing text afterwards.' },
+      { q: 'Does it work on scanned PDFs?', a: 'Yes. Scanned pages are already images, so they invert cleanly — a dark scan becomes light and easy to read.' },
+      { q: 'Is my PDF uploaded?', a: 'No. The inversion runs entirely in your browser, so the PDF never leaves your device.' },
+    ],
+  },
   'resize-pdf': {
     title: 'Resize PDF Online Free — A4, Letter, A3, Custom Size',
     description: 'Resize a PDF online free: change every page to A4, Letter, A3, A5 or a custom size. Content is scaled to fit, centred. No upload, no sign-up.',

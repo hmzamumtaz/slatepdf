@@ -39,11 +39,13 @@ import { newPosts24 } from './new-posts-24';
 import { newPosts25 } from './new-posts-25';
 import { newPosts30 } from './new-posts-30';
 import { newPosts32 } from './new-posts-32';
+import { newPosts33 } from './new-posts-33';
 import { newPosts29 } from './new-posts-29';
 import { newPosts28 } from './new-posts-28';
 import { newPosts27 } from './new-posts-27';
 
 export const allPosts: BlogPost[] = [
+  ...newPosts33,
   ...newPosts32,
   ...newPosts30,
   ...newPosts29,

@@ -1968,6 +1968,41 @@
         ]
       }
     },
+    "invert-pdf": {
+      "slug": "invert-pdf",
+      "name": "Invert PDF",
+      "description": "Invert PDF colours — turn dark pages light and light pages dark, free, no upload",
+      "seoTitle": "Invert PDF Online Free — Invert PDF Colours, No Upload",
+      "metaDescription": "Invert a PDF online free: flip every page’s colours — dark pages turn light, light pages turn dark. Your file never leaves your browser — no upload, no account.",
+      "faqs": [
+        {
+          "q": "Will the text still be selectable?",
+          "a": "No. Pages are rebuilt as inverted images, so the text becomes part of the image. Use it for reading on dark screens or printing, not for editing text afterwards."
+        },
+        {
+          "q": "Does it work on scanned PDFs?",
+          "a": "Yes. Scanned pages are already images, so they invert cleanly — a dark scan becomes light and easy to read."
+        },
+        {
+          "q": "Is my PDF uploaded?",
+          "a": "No. The inversion runs entirely in your browser, so the PDF never leaves your device."
+        }
+      ],
+      "howTo": {
+        "title": "How to invert a PDF",
+        "intro": "Invert PDF flips every page’s colours: dark pages turn light and light pages turn dark. Pages become images, so the text is no longer selectable afterwards.",
+        "steps": [
+          "Choose your PDF",
+          "Click Invert Colours",
+          "Download the inverted PDF"
+        ],
+        "benefits": [
+          "Private — the file is processed in your browser and never uploaded",
+          "Free, with no account, no watermark and no daily limit",
+          "Works in any modern browser on Windows, Mac, Linux, iPhone and Android"
+        ]
+      }
+    },
     "resize-pdf": {
       "slug": "resize-pdf",
       "name": "Resize PDF",
