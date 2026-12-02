@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { ArrowRight, Shield } from 'lucide-react';
 import ToolGrid from '@/components/ToolGrid';
 import CategoryExplorer from '@/components/CategoryExplorer';
+import RecentlyUsedStrip from '@/components/RecentlyUsedStrip';
 import { OG_LOCALES, isLocale, type Locale } from '@/i18n/config';
 import { fill, getContent } from '@/i18n/content';
 import { getNav } from '@/i18n/nav';
@@ -79,6 +80,13 @@ export default async function LocalizedHome({ params }: PageProps<'/[lang]'>) {
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
         <h2 className="text-xl font-bold text-foreground mb-5">{site.popularTools}</h2>
         <ToolGrid tools={popular} />
+      </section>
+
+      {/* Tools this visitor actually used, on this device — one click back
+          to their last job instead of searching again. Renders nothing
+          on a first visit. */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-8">
+        <RecentlyUsedStrip />
       </section>
 
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">

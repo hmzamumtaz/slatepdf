@@ -7,6 +7,7 @@ import { toolIcon } from '@/components/tool-icons';
 import { categories, categoryAnchor, getToolsByCategory, featuredTool, getToolBySlug, tools } from '@/lib/tools-data';
 import ToolGrid from '@/components/ToolGrid';
 import CategoryExplorer from '@/components/CategoryExplorer';
+import RecentlyUsedStrip from '@/components/RecentlyUsedStrip';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
 import { SITE_AUTHOR } from '@/lib/author';
 
@@ -231,6 +232,11 @@ export default function Home() {
               Browse all {tools.length} tools <ChevronDown className="w-4 h-4" />
             </a>
           </div>
+
+          {/* Tools this visitor actually used, on this device — one click back
+              to their last job instead of searching again. Renders nothing
+              on a first visit. */}
+          <RecentlyUsedStrip />
         </div>
       </section>
 

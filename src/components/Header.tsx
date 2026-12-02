@@ -120,6 +120,15 @@ export default function Header({ nav }: { nav: NavData }) {
     return () => window.removeEventListener('keydown', handler);
   }, []);
 
+  // Register the minimal service worker (public/sw.js, no caching) so the
+  // browser can offer SlatePDF as an installable app. Header renders on
+  // every page, so this is the one global mount point that is not layout.tsx.
+  useEffect(() => {
+    if (typeof window !== 'undefined' && 'serviceWorker' in navigator) {
+      navigator.serviceWorker.register('/sw.js').catch(() => {});
+    }
+  }, []);
+
   return (
     <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-lg border-b border-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

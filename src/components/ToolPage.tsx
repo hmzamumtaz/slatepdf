@@ -4,14 +4,16 @@ import { useState, useCallback, useEffect } from 'react';
 import { ArrowLeft, Download, Loader2, Check, AlertCircle, FileText, Trash2, FileDown, List, LayoutGrid, ChevronLeft, ChevronRight, Eye } from 'lucide-react';
 import { toolIcon } from '@/components/tool-icons';
 import Link from 'next/link';
-import { getToolBySlug } from '@/lib/tools-data';
+import { getNextTools, getToolBySlug } from '@/lib/tools-data';
+import { trackGaEvent } from '@/lib/analytics';
+import { recordRecentTool } from '@/lib/recent-tools';
 import FileUpload from './FileUpload';
 import ToolTrustChips from './ToolTrustChips';
 import LivePreviewModal from './LivePreviewModal';
 import { downloadBlob, downloadBlobsAsZip, renderPdfPages, getOutputFilename } from '@/lib/pdf-engine';
 import { friendlyError } from '@/lib/errors';
 import { trackConversion } from '@/lib/stats';
-import { useT, useHomeHref } from '@/i18n/I18nProvider';
+import { useT, useHomeHref, useToolHref } from '@/i18n/I18nProvider';
 import { msg } from '@/i18n/format';
 
 interface ToolPageProps {
@@ -241,6 +243,35 @@ function ResultCard({ name, result, onDownload, onDelete }: { name: string; resu
   );
 }
 
+/**
+ * What to do next, right where the result is — the page already suggests
+ * next tools far below the fold (ToolPageSEO), but a user who just
+ * downloaded a file never scrolls that far. Same-category tools first,
+ * via the same curated list the SEO section uses.
+ */
+function NextSteps({ slug }: { slug: string }) {
+  const t = useT();
+  const toolHref = useToolHref();
+  const next = getNextTools(slug, 3);
+  if (next.length === 0) return null;
+  return (
+    <div className="mt-6 pt-5 border-t border-border">
+      <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground mb-3">{t("What's next?")}</p>
+      <div className="flex flex-wrap gap-2">
+        {next.map((tool) => (
+          <Link
+            key={tool.slug}
+            href={toolHref(tool.slug)}
+            className="inline-flex items-center gap-1.5 px-3 py-2 bg-gray-50 border border-border rounded-full text-sm font-medium text-foreground hover:bg-gray-100 hover:border-foreground/25 transition-colors"
+          >
+            {t(tool.name)}
+          </Link>
+        ))}
+      </div>
+    </div>
+  );
+}
+
 export default function ToolPage({
   slug,
   children,
@@ -351,6 +382,10 @@ export default function ToolPage({
     const indices = Array.from(selected).sort((a, b) => a - b);
     const selectedFiles = indices.map(i => files[i]);
     const newResults: ProcessedResult[] = [];
+    // A tool run with no events looks like a bounce in GA4 — a user who
+    // converts and downloads in under 10 seconds otherwise counts as
+    // NOT engaged. These events make real use visible.
+    trackGaEvent('tool_start', { tool: slug, files: selectedFiles.length });
     try {
       if (processAllTogether) {
         setProgress({ current: 1, total: 1, currentFile: t('{count} files', { count: selectedFiles.length }) });
@@ -370,8 +405,11 @@ export default function ToolPage({
       }
       setProgress(null);
       trackConversion(slug);
+      trackGaEvent('tool_complete', { tool: slug, files: newResults.length });
+      recordRecentTool(slug);
     } catch (err: any) {
       setError(friendlyError(err));
+      trackGaEvent('tool_error', { tool: slug });
       setProgress(null);
     } finally {
       setProcessing(false);
@@ -391,6 +429,7 @@ export default function ToolPage({
 
   const handleDownloadResult = useCallback((result: ProcessedResult) => {
     const index = results.indexOf(result);
+    trackGaEvent('file_download', { tool: slug });
     downloadBlob(result.result, index >= 0 ? outputNameFor(slug, results, index) : getOutputFilename(slug, extFor(result.result)));
   }, [results, slug]);
 
@@ -405,6 +444,7 @@ export default function ToolPage({
     }
     // Browsers block bursts of separate downloads — bundle into one ZIP.
     const entries = results.map((r, i) => ({ blob: r.result, name: outputNameFor(slug, results, i) }));
+    trackGaEvent('file_download', { tool: slug, files: results.length });
     await downloadBlobsAsZip(entries, getOutputFilename(slug, '.zip'));
   }, [results, handleDownloadResult, slug]);
 
@@ -464,6 +504,7 @@ export default function ToolPage({
                 ) : (
                   <ResultGridPreview results={results} currentIndex={rightGridIdx} onPrev={() => setRightGridIdx(i => Math.max(0, i - 1))} onNext={() => setRightGridIdx(i => Math.min(results.length - 1, i + 1))} onDownload={() => handleDownloadResult(results[rightGridIdx])} onDelete={() => { handleDeleteResult(rightGridIdx); setRightGridIdx(i => Math.min(i, results.length - 2)); }} />
                 )}
+                <NextSteps slug={slug} />
               </div>
             )}
           </div>
@@ -528,6 +569,7 @@ export default function ToolPage({
                         {results.length > 1 && <button onClick={handleDownloadAll} className="flex-1 px-4 py-2.5 bg-primary text-white rounded-lg text-sm font-medium hover:bg-primary-hover transition-colors flex items-center justify-center gap-1.5"><FileDown className="w-3.5 h-3.5" /> {t('Download All')}</button>}
                         <button onClick={handleReset} className="flex-1 px-4 py-2.5 bg-muted text-foreground rounded-lg text-sm font-medium hover:bg-muted/80 transition-colors">{t('Delete All')}</button>
                       </div>
+                      <NextSteps slug={slug} />
                     </div>
                   ) : (
                     <div className="space-y-2">
