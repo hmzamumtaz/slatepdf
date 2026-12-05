@@ -221,7 +221,7 @@ export const troubleshootingPosts: BlogPost[] = [
     keyword: 'pdf font problems',
     category: 'Troubleshooting',
     published: '2026-05-14',
-    updated: '2026-11-30',
+    updated: '2026-12-05',
     tool: 'ocr-pdf',
     blocks: [
       { type: 'p', text: 'A PDF can either carry its fonts inside it or simply name them and hope the reader has them. Almost every PDF font problem you will ever see comes from the second case. Colours and layout can shift too, even when the fonts are right — screens interpret the same file differently, and that side is covered below. If the missing pieces are pictures rather than letters, [why PDF images are not showing](/blog/why-are-my-pdf-images-not-showing) covers that separately — the causes are different.' },
@@ -262,6 +262,8 @@ export const troubleshootingPosts: BlogPost[] = [
       { type: 'p', text: 'Find a viewer where the document looks right — a browser often does, because it carries its own substitutes — and freeze it there. [OCR PDF](/tools/ocr-pdf) re-renders every page as a high-quality image and lays recognised text over it, so the appearance can no longer change from machine to machine and the text stays searchable. The trade-off: pages become images, links and form fields are lost, and the file usually grows. Converting to PDF/A does not solve this — [our PDF/A converter](/blog/how-to-convert-pdf-to-pdfa-for-archiving) copies pages as they are and does not embed missing fonts.' },
       { type: 'h3', text: 'If it is only on your machine' },
       { type: 'p', text: 'Install the font, or update your reader. If the document displays correctly for everyone else, the file is fine.' },
+      { type: 'h2', text: 'PDF to HTML fonts incorrect after conversion' },
+      { type: 'p', text: 'A converted page whose fonts are wrong or substituted means the converter dropped the embedded fonts along with the images — the same cause as missing pictures after conversion. Re-export the original PDF with its fonts embedded, and check the original for embedded fonts before converting again. [Why PDF images are not showing](/blog/why-are-my-pdf-images-not-showing) covers the conversion case in full, including the missing-images side of the same problem.' },
       { type: 'h2', text: 'When it is the screen, not the fonts' },
       { type: 'p', text: 'A PDF is a set of instructions, and every screen renders its own version of them. Two screens can show the same file differently because they use different colour profiles — most files are made for sRGB, while newer Apple screens use Display P3 and show a wider range of colours — or because one has Night Shift or True Tone warming the colours, or a different brightness setting. Display scaling matters too: a laptop set to 125% or 150% scaling draws the same page larger and softer than a phone at native resolution. None of this changes the file. To compare fairly, turn off Night Shift and True Tone on both devices, set both to the same brightness, and open the PDF in the same app.' },
       { type: 'h2', text: 'Fonts that change after editing' },
