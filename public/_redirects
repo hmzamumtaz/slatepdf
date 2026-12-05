@@ -95,3 +95,9 @@
 /blog/how-to-convert-jpg-and-pdf-to-pdf /blog/how-to-combine-a-photo-and-a-pdf 301
 /blog/how-to-sign-a-pdf-electronically-for-free /blog/how-to-sign-a-pdf-electronically 301
 /blog/how-to-edit-pdf-text-without-acrobat /blog/how-to-edit-a-pdf-without-adobe 301
+
+# OG images: the static export emits the og route output without the .png
+# suffix, so /og/<lang>/<slug>.png 404s. Redirect it to the extensionless
+# URL that serves the image. Dynamic rule (placeholders), so it sits after
+# the static rules above, per Cloudflare's ordering guidance.
+/og/:lang/:slug.png /og/:lang/:slug 301
