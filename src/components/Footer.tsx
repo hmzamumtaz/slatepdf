@@ -15,7 +15,7 @@ export default function Footer({ nav }: { nav: NavData }) {
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-8 mb-8">
           {/* Brand */}
           <div className="col-span-2">
-            <Link href={nav.homeHref} className="flex items-center gap-2 mb-4">
+            <Link href={nav.homeHref} prefetch={false} className="flex items-center gap-2 mb-4">
               <BrandMark className="w-8 h-8 rounded-lg" ring />
               <span className="text-lg font-bold text-white">{SITE_NAME}</span>
             </Link>
@@ -26,9 +26,9 @@ export default function Footer({ nav }: { nav: NavData }) {
               {nav.labels.footerPrivate}
             </p>
             <ul className="space-y-2 text-sm">
-              <li><Link href={nav.hubHref} className="font-medium text-white hover:text-gray-200 transition-colors">{nav.labels.footerAllTools}</Link></li>
-              <li><Link href={nav.workspace.href} className="hover:text-white transition-colors">{nav.categories[0].tools[0].name}</Link></li>
-              {english && <li><Link href="/verify-no-upload" className="hover:text-white transition-colors">Verify we never upload your files</Link></li>}
+              <li><Link href={nav.hubHref} prefetch={false} className="font-medium text-white hover:text-gray-200 transition-colors">{nav.labels.footerAllTools}</Link></li>
+              <li><Link href={nav.workspace.href} prefetch={false} className="hover:text-white transition-colors">{nav.categories[0].tools[0].name}</Link></li>
+              {english && <li><Link href="/verify-no-upload" prefetch={false} className="hover:text-white transition-colors">Verify we never upload your files</Link></li>}
             </ul>
           </div>
 
@@ -36,14 +36,14 @@ export default function Footer({ nav }: { nav: NavData }) {
           {nav.categories.filter(c => c.id !== 'All-in-one').map((category) => (
             <div key={category.id}>
               <h3 className="text-sm font-semibold text-white mb-3">
-                <Link href={`${nav.hubHref}#${categoryAnchor(category.id)}`} className="hover:text-gray-200 transition-colors">
+                <Link href={`${nav.hubHref}#${categoryAnchor(category.id)}`} prefetch={false} className="hover:text-gray-200 transition-colors">
                   {category.label}
                 </Link>
               </h3>
               <ul className="space-y-2 text-sm">
                 {category.tools.map((tool) => (
                   <li key={tool.slug}>
-                    <Link href={tool.href} className="hover:text-white transition-colors">
+                    <Link href={tool.href} prefetch={false} className="hover:text-white transition-colors">
                       {tool.name}
                     </Link>
                   </li>
@@ -57,12 +57,12 @@ export default function Footer({ nav }: { nav: NavData }) {
           <div>
             <h3 className="text-sm font-semibold text-white mb-3">Learn</h3>
             <ul className="space-y-2 text-sm">
-              <li><Link href="/blog" className="hover:text-white transition-colors">All PDF guides</Link></li>
-              <li><Link href="/blog/how-to-merge-pdf-files" className="hover:text-white transition-colors">How to merge PDFs</Link></li>
-              <li><Link href="/blog/how-to-compress-a-pdf-without-losing-quality" className="hover:text-white transition-colors">Compress without quality loss</Link></li>
-              <li><Link href="/blog/how-to-sign-a-pdf-electronically" className="hover:text-white transition-colors">Sign a PDF for free</Link></li>
-              <li><Link href="/blog/how-to-password-protect-a-pdf-without-adobe" className="hover:text-white transition-colors">Password protect PDF</Link></li>
-              <li><Link href="/blog/how-to-edit-a-pdf-without-adobe" className="hover:text-white transition-colors">Edit PDF text</Link></li>
+              <li><Link href="/blog" prefetch={false} className="hover:text-white transition-colors">All PDF guides</Link></li>
+              <li><Link href="/blog/how-to-merge-pdf-files" prefetch={false} className="hover:text-white transition-colors">How to merge PDFs</Link></li>
+              <li><Link href="/blog/how-to-compress-a-pdf-without-losing-quality" prefetch={false} className="hover:text-white transition-colors">Compress without quality loss</Link></li>
+              <li><Link href="/blog/how-to-sign-a-pdf-electronically" prefetch={false} className="hover:text-white transition-colors">Sign a PDF for free</Link></li>
+              <li><Link href="/blog/how-to-password-protect-a-pdf-without-adobe" prefetch={false} className="hover:text-white transition-colors">Password protect PDF</Link></li>
+              <li><Link href="/blog/how-to-edit-a-pdf-without-adobe" prefetch={false} className="hover:text-white transition-colors">Edit PDF text</Link></li>
             </ul>
           </div>
           )}
@@ -76,7 +76,7 @@ export default function Footer({ nav }: { nav: NavData }) {
           <ul className="flex flex-wrap gap-x-4 gap-y-2 text-sm">
             {ALL_LOCALES.map((locale) => (
               <li key={locale}>
-                <Link href={homeHref(locale)} className="hover:text-white transition-colors">
+                <Link href={homeHref(locale)} prefetch={false} className="hover:text-white transition-colors">
                   {LOCALE_NAMES[locale]}
                 </Link>
               </li>
@@ -135,11 +135,11 @@ export default function Footer({ nav }: { nav: NavData }) {
             <span>{nav.labels.noSignup}</span>
           </div>
           <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs">
-            <Link href="/about" className="hover:text-white transition-colors">{nav.labels.about}</Link>
+            <Link href="/about" prefetch={false} className="hover:text-white transition-colors">{nav.labels.about}</Link>
             <span aria-hidden="true" className="hidden sm:inline text-gray-600">|</span>
-            <Link href="/privacy" className="hover:text-white transition-colors">{nav.labels.privacy}</Link>
+            <Link href="/privacy" prefetch={false} className="hover:text-white transition-colors">{nav.labels.privacy}</Link>
             <span aria-hidden="true" className="hidden sm:inline text-gray-600">|</span>
-            <Link href="/terms" className="hover:text-white transition-colors">{nav.labels.terms}</Link>
+            <Link href="/terms" prefetch={false} className="hover:text-white transition-colors">{nav.labels.terms}</Link>
             <span aria-hidden="true" className="hidden sm:inline text-gray-600">|</span>
             <LanguageSwitcher label={nav.labels.language} dropUp dark />
           </div>
