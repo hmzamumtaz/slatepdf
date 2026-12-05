@@ -9,7 +9,7 @@ export const newPosts3: BlogPost[] = [
     keyword: 'how to convert heic to pdf',
     category: 'Converting',
     published: '2026-08-27',
-    updated: '2026-10-13',
+    updated: '2026-12-05',
     tool: 'heic-to-pdf',
     blocks: [
       { type: 'p', text: 'Every photo taken on a modern iPhone is saved as a HEIC file by default. It is a clever format — it holds more detail in a smaller file than JPG — but it creates a problem the moment you need to send those photos to someone, print them, or attach them to a form. Many printers, upload portals and older computers still do not accept HEIC. Here is how to convert HEIC to PDF for free, without installing anything.' },
@@ -42,6 +42,8 @@ export const newPosts3: BlogPost[] = [
         ['Windows', 'Install Microsoft\'s HEIF Image Extensions to view HEIC, then print to Microsoft Print to PDF'],
       ] },
       { type: 'p', text: 'If you prefer standard A4 pages, export the photos as JPEG first (Photos and Preview both can), then use [JPG to PDF](/blog/how-to-convert-jpg-to-pdf), which fits each image onto an A4 page with a margin and combines up to 20 images into one PDF.' },
+      { type: 'h2', text: 'Convert HEIC to PDF on a Mac' },
+      { type: 'p', text: 'To convert HEIC to PDF on a Mac, open the [HEIC to PDF tool](/tools/heic-to-pdf) in Safari or Chrome. It runs entirely in your browser, so there is nothing to install and your photos never leave your Mac. It works the same whether the photos came from your iPhone or are already in Photos on your Mac — drag them in, convert, and download the PDFs. If you only have one photo and prefer the built-in route, Preview does it too (see the table above), but the browser tool handles batches and keeps everything on your device.' },
       { type: 'h2', text: 'What can go wrong' },
       { type: 'list', items: [
         'A file will not decode: some HEIC variants, such as certain burst or edited files, are not supported. Export that photo as JPEG from Photos and convert it instead.',
@@ -54,6 +56,7 @@ export const newPosts3: BlogPost[] = [
     faqs: [
       { q: 'Can a PDF contain HEIC photos as pages?', a: 'A converted PDF contains the photo as a standard JPEG image on the page, so it opens anywhere, even on devices that cannot read HEIC.' },
       { q: 'Do I need to install anything to convert HEIC to PDF?', a: 'No. A browser-based converter reads HEIC files directly, so you do not need software or a JPG conversion first.' },
+      { q: 'Can I convert HEIC to PDF on a Mac?', a: 'Yes. Open the HEIC to PDF tool in Safari or Chrome on your Mac — it runs in the browser, so there is nothing to install. Select your HEIC photos, convert them, and download the PDFs. Preview can also do it one photo at a time, but the browser tool handles batches and keeps everything on your device.' },
       { q: 'Will the photos lose quality in the PDF?', a: 'Very little. Each photo keeps its full pixel dimensions and is stored as a high-quality JPEG, which is visually indistinguishable for normal viewing and printing.' },
       { q: 'Can I put multiple HEIC photos in one PDF?', a: 'Yes. Convert them together, then combine the resulting PDFs with Merge PDF in the order you want.' },
       { q: 'Are my HEIC photos uploaded anywhere?', a: 'No. The conversion runs locally in your browser, so your photos never leave your device.' },
