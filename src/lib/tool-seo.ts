@@ -361,7 +361,7 @@ const toolSeo: Record<string, {
   'heic-to-pdf': {
     title: 'HEIC to PDF — Convert Apple HEIC Images to PDF Free',
     description: 'Convert HEIC and HEIF photos from iPhone and iPad to PDF, one PDF per photo at full resolution. Free, browser-based, no upload required.',
-    keywords: ['heic to pdf', 'convert heic to pdf', 'heif to pdf', 'iphone photo to pdf', 'heic converter'],
+    keywords: ['heic to pdf', 'convert heic to pdf', 'heif to pdf', 'iphone photo to pdf', 'heic converter', 'convert heic to pdf mac', 'heic to pdf on mac', 'convert heic to pdf on mac'],
     faqs: [
       { q: 'What is a HEIC file?', a: 'HEIC (High Efficiency Image Container) is the default image format used by iPhones and iPads since iOS 11. It offers better compression than JPEG but is not universally supported by all software.' },
       { q: 'Can I convert HEIC to PDF on my phone?', a: 'Yes. The browser-based tool works on iPhone and Android. Open it in Safari or Chrome, select your HEIC photos, and download the PDF.' },
