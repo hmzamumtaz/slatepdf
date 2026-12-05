@@ -59,6 +59,7 @@ export const newPosts18: BlogPost[] = [
     keyword: 'how to convert a scanned pdf to an excel spreadsheet',
     category: 'Converting',
     published: '2026-09-24',
+    updated: '2026-12-05',
     tool: 'pdf-to-excel',
     experience: 'Bank statements and supplier invoices arrive as scans, and the whole point of the spreadsheet is the grid — dates, descriptions, amounts in their own cells. A plain converter returns nothing because the page is an image, so the dependable sequence is OCR to make the tables real text, then convert the searchable PDF to Excel. Reviewing figures against the scan afterwards is not optional; it is the job.',
     blocks: [
@@ -100,6 +101,7 @@ export const newPosts18: BlogPost[] = [
       { q: 'Will the columns come out in the right cells?', a: 'On a clean scan, mostly yes — table-aware conversion maps each value back to its row and column. Complex merged grids and tight layouts may need manual rework.' },
       { q: 'How accurate is this for bank statements and invoices?', a: 'Accurate enough to work with on a sharp 300-dpi scan, but verify amounts, dates and reference numbers against the original — zero/O and one/l are the classic misreads.' },
       { q: 'Why does copy-paste flatten my table into one column?', a: 'Pasting recognized text drops the page-position data, so rows and columns are lost. A table-aware conversion after OCR keeps the grid intact instead.' },
+      { q: 'How do I convert a scan copy to Excel?', a: 'OCR the scan first so its tables become real text, then convert the searchable PDF to Excel. A plain converter reads nothing from a scan because the page is only a picture — without the OCR step you get an empty workbook.' },
     ],
     related: ['how-to-convert-pdf-to-excel-with-tables', 'how-to-export-pdf-tables-to-csv', 'how-to-make-a-scanned-pdf-searchable', 'how-to-convert-a-scanned-pdf-to-a-word-document'],
   },
@@ -204,7 +206,7 @@ export const newPosts18: BlogPost[] = [
     keyword: 'how to change a pdf from portrait to landscape',
     category: 'Editing & Signing',
     published: '2026-09-24',
-    updated: '2026-11-30',
+    updated: '2026-12-05',
     tool: 'rotate-pdf',
     experience: 'A presentation deck I inherited had wide slides forced onto portrait pages, cutting off the chart margins when anyone printed. The clean fix was a quarter-turn rotation so every page matched the wide layout it was made for. The distinction that trips people up is "landscape page" versus "text upright on a wider sheet" — one is a rotation, the other is a re-layout, and they are different operations.',
     blocks: [
@@ -260,6 +262,7 @@ export const newPosts18: BlogPost[] = [
       { q: 'Will changing to landscape reduce quality?', a: 'No — a rotation is stored as a page value and nothing is re-rendered, so quality is unchanged. The print-to-PDF re-layout method re-renders pages, so check those separately.' },
       { q: 'Can I change only some pages to landscape?', a: 'Yes. Choose specific pages in the rotation tool so only the wide pages change and the rest of the document stays as it was.' },
       { q: 'Why does my PDF keep reopening in portrait?', a: 'You probably rotated the view in your reader rather than the document. Apply the rotation in a tool that saves it into the file and download the result.' },
+      { q: 'How do I change a PDF from landscape to portrait?', a: 'Rotate its pages 90 degrees in the other direction and save. If the text ends up upside down or sideways, rotate once more — two quarter turns either way give a full half turn. Only the pages you select change.' },
     ],
     related: ['how-to-rotate-a-pdf-and-save-it', 'how-to-rotate-a-single-page-in-a-pdf', 'how-to-change-the-page-size-of-a-pdf', 'how-to-print-a-pdf-correctly'],
   },
