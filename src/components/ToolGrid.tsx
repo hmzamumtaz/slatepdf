@@ -24,6 +24,7 @@ export default function ToolGrid({ tools }: { tools: ToolCard[] }) {
           <Link
             key={tool.slug}
             href={tool.href ?? `/tools/${tool.slug}`}
+            prefetch={false}
             className="tool-card group relative p-4 bg-white border border-border rounded-2xl hover:border-foreground/25"
           >
             {tool.badge && (
