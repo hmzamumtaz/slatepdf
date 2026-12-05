@@ -75,7 +75,7 @@ export const convertingToPdfPosts2: BlogPost[] = [
     keyword: 'convert scanned document to pdf',
     category: 'Converting',
     published: '2026-06-09',
-    updated: '2026-10-04',
+    updated: '2026-12-05',
     tool: 'ocr-pdf',
     blocks: [
       { type: 'p', text: 'A scan is a photograph of a page. It looks like a document and behaves like a picture: you cannot search it, you cannot copy a line out of it, and a screen reader finds nothing on it. To convert a scanned document to PDF properly, you need two things: the pages in one PDF file, and OCR, which adds the text layer that closes that gap.' },
@@ -84,7 +84,7 @@ export const convertingToPdfPosts2: BlogPost[] = [
       { type: 'table', head: ['You have', 'Do this', 'Result'], rows: [
         ['Paper pages', 'Scan PDF with your phone camera, Recognize text (OCR) ticked when saving', 'One searchable PDF'],
         ['JPG or PNG files from a scanner or phone', 'Import them into Scan PDF, or use JPG to PDF and then OCR', 'One searchable PDF'],
-        ['TIFF files from an office scanner', 'TIFF to PDF, then OCR', 'One searchable PDF'],
+        ['TIFF files from an office scanner', '[TIFF to PDF](/tools/tiff-to-pdf), then OCR', 'One searchable PDF'],
         ['A PDF where the text cannot be selected', 'OCR PDF', 'Same pages, now searchable'],
       ] },
       { type: 'h2', text: 'From paper: scan straight to a searchable PDF' },
@@ -100,7 +100,7 @@ export const convertingToPdfPosts2: BlogPost[] = [
       { type: 'p', text: 'If a flatbed or office scanner has already given you image files, work through these steps in order:' },
       { type: 'steps', items: [
         'Check the scan settings. 300 DPI grayscale is right for ordinary printed text.',
-        'Convert the images to PDF if your scanner produced JPGs or TIFFs rather than a PDF. Importing JPGs into Scan PDF also straightens skewed pages and evens out the lighting on the way.',
+        'Convert the images to PDF if your scanner produced JPGs or [TIFFs](/tools/tiff-to-pdf) rather than a PDF. Importing JPGs into Scan PDF also straightens skewed pages and evens out the lighting on the way.',
         'Merge the pages into one document if they came out as separate files.',
         'Remove blank pages and rotate anything sideways.',
         'Run OCR to add a text layer.',

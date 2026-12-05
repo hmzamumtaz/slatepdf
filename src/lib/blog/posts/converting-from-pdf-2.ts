@@ -202,7 +202,7 @@ export const convertingFromPdfPosts2: BlogPost[] = [
     keyword: 'convert pdf to image for printing',
     category: 'Converting',
     published: '2026-07-31',
-    updated: '2026-10-13',
+    updated: '2026-12-05',
     tool: 'pdf-to-jpg',
     blocks: [
       { type: 'p', text: 'Print shops sometimes ask for images rather than PDFs, and some large-format and photo-kiosk workflows only accept them. When you need to convert a PDF to an image for printing, resolution and format are the only settings that really matter.' },
@@ -223,6 +223,7 @@ export const convertingFromPdfPosts2: BlogPost[] = [
         ['Poster viewed at arm\'s length', '150–200', 'Scaled to the poster size'],
         ['Billboard viewed from far away', '30–72', 'Much lower is genuinely fine'],
       ] },
+      { type: 'p', text: 'The pixels you need follow one rule: print width in inches times DPI. An A4 page is 8.27 inches wide, so 300 DPI means 2,481 pixels across, 216 DPI means 1,786, and 72 DPI means 596. Work out the width first, then pick the setting that reaches it, rather than guessing from the setting name.' },
       { type: 'p', text: 'Large-format work needs less DPI than people expect, because viewing distance grows with the print. A billboard at 300 DPI would be an unmanageable file for no visible gain. One limit to know: the converter caps the longest side of a rendered page at 8,000 pixels to keep browsers stable, so very large poster pages come out at a lower effective DPI than the setting suggests.' },
       { type: 'callout', title: 'Rendering cannot add detail', text: 'Exporting a 72 DPI scan at a higher setting produces a large file containing the same blur, enlarged. Resolution is limited by what is in the PDF, not by the setting you choose on the way out. [Why is my PDF blurry](/blog/why-is-my-pdf-blurry) explains how to tell.' },
       { type: 'h2', text: 'Colour' },
@@ -241,6 +242,7 @@ export const convertingFromPdfPosts2: BlogPost[] = [
     ],
     faqs: [
       { q: 'What DPI does a print shop need?', a: 'Usually 300 for ordinary print. The PDF to JPG tool exports at up to 216 DPI, so if the shop requires 300, send the PDF instead. For large-format work the answer is usually lower than you would guess.' },
+      { q: 'Can I convert a PDF to a 300 DPI image?', a: 'Not with a browser tool that tops out below 300 DPI: the PDF to JPG tool here renders at up to 216 DPI, which is enough for proofs and posters viewed from a distance but short of a print shop\'s 300 DPI standard. For true 300 DPI, send the PDF itself: the printer renders the text at full resolution, which is sharper than any image export.' },
       { q: 'JPG or PNG for print?', a: 'PNG for pages with text or line art, since JPEG artefacts show around sharp edges. JPG is acceptable for photographic pages at high quality.' },
       { q: 'Why do my colours look different after converting?', a: 'The document was CMYK and the image is RGB. Send the PDF instead if the colour matters.' },
       { q: 'Should I convert at the highest setting to be safe?', a: 'Only if the source has that detail. Otherwise you get a much larger file and no improvement.' },

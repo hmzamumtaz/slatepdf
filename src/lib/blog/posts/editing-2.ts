@@ -70,7 +70,7 @@ export const editingPosts2: BlogPost[] = [
     keyword: 'how to crop a pdf',
     category: 'Editing & Signing',
     published: '2026-04-14',
-    updated: '2026-12-01',
+    updated: '2026-12-05',
     tool: 'crop-pdf',
     blocks: [
       { type: 'p', text: 'Cropping changes the visible area of a page. It is the fix for scanner shadows, oversized margins and pages that carry a strip of the next document down one side — and you can crop a PDF page free in the browser, with nothing uploaded.' },
@@ -94,7 +94,7 @@ export const editingPosts2: BlogPost[] = [
       { type: 'p', text: 'For scale, an A4 page is about 595 × 842 points and US Letter is 612 × 792. Start with a conservative trim, look at the result, and increase it — taking off too little costs one more run, taking off too much cuts into the text.' },
       { type: 'h2', text: 'What cropping actually does' },
       { type: 'p', text: 'A PDF page has several boxes that describe its size. Cropping shrinks those boxes to the region you keep, which is what readers display and printers print. The content outside it is still in the file, untouched — resetting the page boxes reveals it again.' },
-      { type: 'callout', title: 'Cropping is not redaction', text: 'Anything cropped away is still in the document and can be recovered by anyone who resets the crop. If information must be gone, redact it.' },
+      { type: 'callout', title: 'Cropping is not redaction', text: 'Anything cropped away is still in the document and can be recovered by anyone who resets the crop. If information must be gone, [redact it with the Redact PDF tool](/tools/redact-pdf).' },
       { type: 'h2', text: 'When cropping is the right tool' },
       { type: 'list', items: [
         'Removing the black or grey border a scanner adds around a page.',

@@ -201,7 +201,7 @@ export const newPosts18: BlogPost[] = [
 
   {
     slug: 'how-to-change-a-pdf-from-portrait-to-landscape',
-    title: 'Change a PDF From Portrait to Landscape — Free, No Upload',
+    title: 'How to Change a PDF From Portrait to Landscape (Free)',
     description: 'Change a PDF from portrait to landscape and save it: free in your browser, no upload — plus Mac Preview and Acrobat. Keeps your text upright.',
     keyword: 'how to change a pdf from portrait to landscape',
     category: 'Editing & Signing',
@@ -261,6 +261,8 @@ export const newPosts18: BlogPost[] = [
       { q: 'How do I make a PDF landscape without rotating the text?', a: 'Use the print-to-PDF method: in the print dialog set Landscape under layout and save to PDF. That re-lays the content onto a wider sheet instead of turning it.' },
       { q: 'Will changing to landscape reduce quality?', a: 'No — a rotation is stored as a page value and nothing is re-rendered, so quality is unchanged. The print-to-PDF re-layout method re-renders pages, so check those separately.' },
       { q: 'Can I change only some pages to landscape?', a: 'Yes. Choose specific pages in the rotation tool so only the wide pages change and the rest of the document stays as it was.' },
+      { q: 'How do I change a PDF to landscape on iPhone or Android?', a: 'Phones have no built-in way to save a rotation into a PDF, so use the browser method: open the Rotate PDF tool in your phone\'s browser, add the file, rotate the pages 90 degrees and download. The file is rotated inside the browser tab and is not uploaded.' },
+      { q: 'How do I change a PDF from portrait to landscape on a Mac?', a: 'Open it in Preview, show thumbnails, select the pages, choose Tools, then Rotate Left or Rotate Right, and save. Preview writes the rotation into the file.' },
       { q: 'Why does my PDF keep reopening in portrait?', a: 'You probably rotated the view in your reader rather than the document. Apply the rotation in a tool that saves it into the file and download the result.' },
       { q: 'How do I change a PDF from landscape to portrait?', a: 'Rotate its pages 90 degrees in the other direction and save. If the text ends up upside down or sideways, rotate once more — two quarter turns either way give a full half turn. Only the pages you select change.' },
     ],

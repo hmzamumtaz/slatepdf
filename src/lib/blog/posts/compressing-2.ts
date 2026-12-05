@@ -9,7 +9,7 @@ export const compressingPosts2: BlogPost[] = [
     keyword: 'how to flatten a pdf',
     category: 'Compressing',
     published: '2026-05-30',
-    updated: '2026-10-13',
+    updated: '2026-12-05',
     tool: 'optimize-pdf',
     blocks: [
       { type: 'p', text: 'Flattening takes everything sitting on top of a PDF page — filled form fields, comments, highlights, stamps, layers — and bakes it into the page content itself. After that there is nothing left to edit, toggle or fail to render: the page looks the same in every viewer.' },
@@ -50,7 +50,7 @@ export const compressingPosts2: BlogPost[] = [
         ['Clickable links and bookmarks', 'Often gone after printing to PDF'],
       ] },
       { type: 'h2', text: 'Flattening and redaction are not the same' },
-      { type: 'p', text: 'This misunderstanding causes real leaks. Drawing a black rectangle over some text and flattening does merge the rectangle into the page — but the text underneath is still in the page content, and copy-paste retrieves it. Proper redaction removes the underlying content. If information must be unreadable, [redact it properly](/blog/how-to-redact-a-pdf-properly); do not flatten a box over it and hope.' },
+      { type: 'p', text: 'This misunderstanding causes real leaks. Drawing a black rectangle over some text and flattening does merge the rectangle into the page — but the text underneath is still in the page content, and copy-paste retrieves it. Proper redaction removes the underlying content. If information must be unreadable, [redact it properly](/blog/how-to-redact-a-pdf-properly) with the [Redact PDF tool](/tools/redact-pdf); do not flatten a box over it and hope.' },
       { type: 'callout', title: 'Run the paste test', text: 'After flattening anything that covered sensitive text, select the area, copy, and paste into a plain text editor. If the hidden words appear, the box was cosmetic. I have seen "flattened" contracts give up a full bank account number this way.' },
       { type: 'h2', text: 'Does it reduce file size?' },
       { type: 'p', text: 'Sometimes, if the document carried a lot of annotations or a large form definition. On a document with a few filled fields, the difference is negligible, and printing to PDF can even make a file larger. Flatten for reliability, not for size.' },

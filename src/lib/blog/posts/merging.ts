@@ -246,7 +246,7 @@ export const mergingPosts: BlogPost[] = [
     keyword: 'extract pages from pdf',
     category: 'Merging & Organizing',
     published: '2026-03-14',
-    updated: '2026-10-13',
+    updated: '2026-12-05',
     tool: 'extract-pages',
     blocks: [
       { type: 'p', text: 'Extracting pages copies the pages you name into a new PDF and leaves the original exactly as it was. It is what you want when someone asks for "just the invoice" out of a forty-page pack, or one signed page out of a long application.' },
@@ -286,7 +286,7 @@ export const mergingPosts: BlogPost[] = [
         ['Fixing a two-sided scan', 'Odd and even pages into separate files'],
       ] },
       { type: 'p', text: 'For the last case, see [extracting odd or even pages](/blog/how-to-extract-odd-or-even-pages-from-a-pdf), which also covers putting fronts and backs back together.' },
-      { type: 'callout', title: 'Extraction is not redaction', text: 'Pulling out page 12 removes the other pages, but anything sensitive printed on page 12 itself is still there. If the page contains details the recipient should not see, redact them properly before you send it.' },
+      { type: 'callout', title: 'Extraction is not redaction', text: 'Pulling out page 12 removes the other pages, but anything sensitive printed on page 12 itself is still there. If the page contains details the recipient should not see, [redact them properly](/tools/redact-pdf) before you send it.' },
       { type: 'h2', text: 'Does extracting pages reduce quality?' },
       { type: 'p', text: 'No. Pages are copied into the new file as they are — text stays selectable, fonts stay embedded and images keep their resolution. The new file can be a bit larger than its share of the original, because every font its pages use has to travel with it.' },
       { type: 'p', text: 'A few document-level extras do not come across: bookmarks, and links that pointed to pages you left behind. Password-protected files must be unlocked before pages can be extracted.' },

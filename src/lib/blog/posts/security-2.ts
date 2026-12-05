@@ -245,7 +245,7 @@ export const securityPosts2: BlogPost[] = [
     keyword: 'protect pdf from copying',
     category: 'Security & Privacy',
     published: '2026-08-13',
-    updated: '2026-11-30',
+    updated: '2026-12-05',
     tool: 'protect-pdf',
     blocks: [
       { type: 'p', text: 'To protect a PDF from copying, encrypt it with a password and switch off the copy-text and content-extraction permissions; compliant readers then block selecting and copying. That stops casual copying only. It does not stop a determined reader: anyone who can open the file can still extract the text with a tool that ignores the flag, screenshot the pages, or photograph the screen. For leaks that matter, add a per-recipient watermark so any copy is traceable, and send only the pages the recipient needs.' },
@@ -260,6 +260,8 @@ export const securityPosts2: BlogPost[] = [
       { type: 'h2', text: 'What the copy restriction is' },
       { type: 'p', text: 'It is a permission bit stored in the document\'s encryption settings, protected by the owner password. Compliant readers see it and disable text selection. But anyone who can open the file holds the key that decrypts the text — the restriction is a request to the reader software, not a separate lock on the words.' },
       { type: 'p', text: 'So the restriction stops a reader in Acrobat from selecting a paragraph, and stops nobody from extracting the text with a script that ignores the flag.' },
+      { type: 'h2', text: 'How to stop copying in Adobe Acrobat' },
+      { type: 'p', text: 'In Acrobat Pro, open Tools, then Protect, then Encrypt, and choose Encrypt with Password. Under Permissions, untick "Enable copying of text, images, and other content", set an owner password and save. Readers that respect permissions will then refuse to copy text. It is the same flag the free browser method sets, so it has the same limit: any tool that ignores the flag can still extract the text.' },
       { type: 'h2', text: 'Ways around it, in ascending order of effort' },
       { type: 'list', items: [
         'Open the file in a reader that ignores permission flags.',
@@ -293,6 +295,7 @@ export const securityPosts2: BlogPost[] = [
     ],
     faqs: [
       { q: 'Can I stop text being copied from my PDF?', a: 'Not reliably. The flag stops casual copying in compliant readers and nothing more.' },
+      { q: 'How do I protect a PDF from copying for free?', a: 'Open the Protect PDF tool in your browser, add the file, set a password and untick Allow copying text and Allow content extraction, then download. It costs nothing and nothing is uploaded. It stops casual copying in readers that respect the flag; it does not stop a determined reader.' },
       { q: 'Can I block copying but let people open the PDF without a password?', a: 'The PDF format allows it, but Slate PDF always sets an open password alongside the restrictions. A no-password file with a copy flag is protected only by readers choosing to obey it.' },
       { q: 'What about DRM?', a: 'Proper DRM requires a licence server and specific reader software, and works only within that ecosystem. It is a different product from a PDF password.' },
       { q: 'Does blocking copying also block printing?', a: 'No, they are separate permissions. The Read-only preset blocks copying but still allows printing; the Maximum security preset blocks both.' },

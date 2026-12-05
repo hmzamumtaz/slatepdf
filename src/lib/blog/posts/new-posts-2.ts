@@ -236,10 +236,10 @@ export const newPosts2: BlogPost[] = [
     keyword: 'how to make a pdf on iphone',
     category: 'Converting',
     published: '2026-08-26',
-    updated: '2026-11-30',
+    updated: '2026-12-05',
     tool: 'scan-pdf',
     blocks: [
-      { type: 'p', text: 'You can make a PDF on iPhone from almost anything — photos, a paper document, a web page, a note or a Word file — without installing an app. iOS hides PDF creation in three places: the Files app\'s Create PDF action, the Share → Print trick, and the document scanner. Below are eight free methods and which one to use for what.' },
+      { type: 'p', text: 'The fastest way to make a PDF on iPhone is from a photo: open it in Photos, tap Share, choose Save to Files, then long-press it in Files and tap Create PDF. Files also scans paper documents, and the Share → Print trick turns web pages, notes and emails into PDFs. All eight free methods are below.' },
       { type: 'h2', text: 'How do I make a PDF on my iPhone?' },
       { type: 'p', text: 'The fastest way to make a PDF on iPhone is the Files app: select one or more photos or files, tap the three-dot menu and choose Create PDF. For paper, use Files → Scan Documents. For a web page, note or email, tap Share → Print, pinch out on the preview, then Share → Save to Files.' },
       { type: 'list', items: [
@@ -284,7 +284,7 @@ export const newPosts2: BlogPost[] = [
       { type: 'h2', text: 'Method 6: Start from a blank note' },
       { type: 'p', text: 'Need a quick one-page PDF from scratch — a letter, a list, a signed note? Type it in Notes, then use the Print → pinch → Save to Files route. For proper formatting, write it in Pages and export instead.' },
       { type: 'h2', text: 'Method 7: In the browser, no app and no upload' },
-      { type: 'p', text: 'When you need more than iOS offers — straightening a crooked photo of a page, cleaning a shadowy scan, combining photos in a precise order, or shrinking the file before emailing — a browser tool does it in Safari without installing anything. Slate PDF\'s Scan PDF and JPG to PDF tools run on the iPhone itself: the photos are processed in the browser tab and never uploaded to a server.' },
+      { type: 'p', text: 'When you need more than iOS offers — straightening a crooked photo of a page, cleaning a shadowy scan, combining photos in a precise order, or shrinking the file before emailing — a browser tool does it in Safari without installing anything. Slate PDF\'s [Scan PDF](/tools/scan-pdf) and [JPG to PDF](/tools/jpg-to-pdf) tools run on the iPhone itself: the photos are processed in the browser tab and never uploaded to a server.' },
       { type: 'h2', text: 'Method 8: Use the Preview app (iOS 26 and later)' },
       { type: 'p', text: 'iOS 26 added a dedicated Preview app for PDFs and images. Open a PDF in Preview to read it, fill in a form, sign it with a saved signature, or mark it up — and scan a paper document straight into a PDF from inside the app. It is the first built-in place on iPhone where a PDF can be edited after it is made, rather than only created.' },
       { type: 'h2', text: 'Edit the PDF after making it' },
@@ -307,6 +307,8 @@ export const newPosts2: BlogPost[] = [
     faqs: [
       { q: 'Do I need an app to make a PDF on iPhone?', a: 'No. The Files app (Create PDF and Scan Documents), the Print preview trick and Notes all make PDFs for free with nothing to install.' },
       { q: 'How do I turn photos into one PDF on iPhone?', a: 'Save the photos to the Files app, select them in order, tap the three-dot button and choose Create PDF. Each photo becomes one page.' },
+      { q: 'How do I make a PDF from a single photo on iPhone?', a: 'Save the photo to the Files app, then long-press it there and choose Quick Actions, then Create PDF. If the photo is still in Photos, tap Share and choose Save to Files first.' },
+      { q: 'How do I make a PDF from a screenshot on iPhone?', a: 'Take the screenshot, open it in Photos, tap Share and choose Save to Files, then long-press it in Files and choose Create PDF. A screenshot is an image like any other, so the same route works.' },
       { q: 'How do I scan a document to PDF on iPhone?', a: 'Open Files, tap the three-dot button at the top, choose Scan Documents, capture each page and tap Save. The result is a PDF in Files.' },
       { q: 'How do I save a web page as a PDF on iPhone?', a: 'In Safari tap Share, tap Options at the top and choose PDF, or use Print and pinch out on the preview, then save it to Files.' },
       { q: 'Where do PDFs go on my iPhone?', a: 'Into the Files app, in the folder you picked. Look under Recents if you are not sure where it went.' },
