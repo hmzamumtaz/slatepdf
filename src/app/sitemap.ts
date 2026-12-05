@@ -47,56 +47,73 @@ function translated(page: PageKey, priority: number, lastModified = I18N_DATE): 
   }));
 }
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const newest = posts[0]?.updated ?? posts[0]?.published;
+export async function generateSitemaps() {
+  return [{ id: 'static' }, { id: 'tools' }, { id: 'guides' }, { id: 'locales' }];
+}
 
-  return [
-    // Homepage - highest priority
-    {
-      url: SITE_URL,
-      lastModified: HOME_DATE,
-      changeFrequency: 'weekly',
-      priority: 1,
-      alternates: { languages: languageAlternates({ kind: 'home' }) },
-    },
-    // Blog index
-    {
-      url: `${SITE_URL}/blog`,
-      lastModified: newest ? new Date(newest) : SITE_LAUNCH,
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-    // All-tools hub
-    {
-      url: `${SITE_URL}/tools`,
-      lastModified: HUB_DATE,
-      changeFrequency: 'monthly',
-      priority: 0.9,
-      alternates: { languages: languageAlternates({ kind: 'hub' }) },
-    },
-    // Trust / entity pages
-    { url: `${SITE_URL}/about`, lastModified: SITE_LAUNCH, changeFrequency: 'monthly', priority: 0.6 },
-    { url: `${SITE_URL}/verify-no-upload`, lastModified: HUB_DATE, changeFrequency: 'monthly', priority: 0.7 },
-    { url: `${SITE_URL}/privacy`, lastModified: SITE_LAUNCH, changeFrequency: 'yearly', priority: 0.3 },
-    { url: `${SITE_URL}/terms`, lastModified: SITE_LAUNCH, changeFrequency: 'yearly', priority: 0.3 },
-    // Tool pages - these are the money pages
-    ...tools.map((tool) => ({
-      url: `${SITE_URL}/tools/${tool.slug}`,
-      lastModified: TOOL_DATE,
-      changeFrequency: 'monthly' as const,
-      priority: tool.featured ? 1 : 0.9,
-      alternates: { languages: languageAlternates({ kind: 'tool', slug: tool.slug }) },
-    })),
-    // Translated home, hub and tool pages
-    ...translated({ kind: 'home' }, 0.8),
-    ...translated({ kind: 'hub' }, 0.7),
-    ...tools.flatMap(tool => translated({ kind: 'tool', slug: tool.slug }, 0.8, TOOL_DATE)),
-    // Blog articles
-    ...posts.map((post) => ({
-      url: `${SITE_URL}/blog/${post.slug}`,
-      lastModified: postDate(post),
-      changeFrequency: 'monthly' as const,
-      priority: 0.7,
-    })),
-  ];
+export default function sitemap({ id }: { id: string }): MetadataRoute.Sitemap {
+  const newest = posts[0]?.updated ?? posts[0]?.published;
+  switch (id) {
+    case 'static':
+      return [
+        // Homepage - highest priority
+        {
+          url: SITE_URL,
+          lastModified: HOME_DATE,
+          changeFrequency: 'weekly',
+          priority: 1,
+          alternates: { languages: languageAlternates({ kind: 'home' }) },
+        },
+        // Blog index
+        {
+          url: `${SITE_URL}/blog`,
+          lastModified: newest ? new Date(newest) : SITE_LAUNCH,
+          changeFrequency: 'weekly',
+          priority: 0.8,
+        },
+        // All-tools hub
+        {
+          url: `${SITE_URL}/tools`,
+          lastModified: HUB_DATE,
+          changeFrequency: 'monthly',
+          priority: 0.9,
+          alternates: { languages: languageAlternates({ kind: 'hub' }) },
+        },
+        // Trust / entity pages
+        { url: `${SITE_URL}/about`, lastModified: SITE_LAUNCH, changeFrequency: 'monthly', priority: 0.6 },
+        { url: `${SITE_URL}/verify-no-upload`, lastModified: HUB_DATE, changeFrequency: 'monthly', priority: 0.7 },
+        { url: `${SITE_URL}/privacy`, lastModified: SITE_LAUNCH, changeFrequency: 'yearly', priority: 0.3 },
+        { url: `${SITE_URL}/terms`, lastModified: SITE_LAUNCH, changeFrequency: 'yearly', priority: 0.3 },
+      ];
+    case 'tools':
+      return [
+        // Tool pages - these are the money pages
+        ...tools.map((tool) => ({
+          url: `${SITE_URL}/tools/${tool.slug}`,
+          lastModified: TOOL_DATE,
+          changeFrequency: 'monthly' as const,
+          priority: tool.featured ? 1 : 0.9,
+          alternates: { languages: languageAlternates({ kind: 'tool', slug: tool.slug }) },
+        })),
+      ];
+    case 'guides':
+      return [
+        // Blog articles
+        ...posts.map((post) => ({
+          url: `${SITE_URL}/blog/${post.slug}`,
+          lastModified: postDate(post),
+          changeFrequency: 'monthly' as const,
+          priority: 0.7,
+        })),
+      ];
+    case 'locales':
+      return [
+        // Translated home, hub and tool pages
+        ...translated({ kind: 'home' }, 0.8),
+        ...translated({ kind: 'hub' }, 0.7),
+        ...tools.flatMap(tool => translated({ kind: 'tool', slug: tool.slug }, 0.8, TOOL_DATE)),
+      ];
+    default:
+      return [];
+  }
 }
