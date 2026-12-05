@@ -88,7 +88,7 @@ function safeScale(baseWidth: number, baseHeight: number, desiredScale: number, 
   return largest > maxDim ? desiredScale * (maxDim / largest) : desiredScale;
 }
 
-function canvasToJpgBytes(canvas: HTMLCanvasElement, quality: number): Uint8Array {
+function canvasToJpgBytes(canvas: HTMLCanvasElement, quality: number): Uint8Array<ArrayBuffer> {
   const dataUrl = canvas.toDataURL('image/jpeg', quality);
   return Uint8Array.from(atob(dataUrl.split(',')[1]), c => c.charCodeAt(0));
 }
