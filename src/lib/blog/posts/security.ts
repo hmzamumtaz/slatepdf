@@ -124,7 +124,7 @@ export const securityPosts: BlogPost[] = [
     keyword: 'how to redact a pdf',
     category: 'Security & Privacy',
     published: '2026-02-28',
-    updated: '2026-12-01',
+    updated: '2026-12-05',
     tool: 'redact-pdf',
     blocks: [
       { type: 'p', text: 'Failed redaction has exposed witness names, unredacted settlement figures and classified passages in court filings, and it happens the same way every time: someone drew a black rectangle over the text and saved the file.' },
@@ -192,6 +192,7 @@ export const securityPosts: BlogPost[] = [
       { q: 'Can I redact scanned pages, signatures and images?', a: 'Yes. The marked area is painted black in an image of the page, so handwriting, signatures and stamps are removed just as completely as typed text.' },
       { q: 'How do I verify a redaction?', a: 'Copy from the redacted area, and search the document for the removed term. Both should come back empty.' },
       { q: 'Can I redact a PDF online for free without uploading it?', a: 'Yes. Slate PDF redacts in your browser with no account, and the document never leaves your device.' },
+      { q: 'How can I black out text in a PDF?', a: 'Drag a box over the text in the Redact PDF tool and apply — every marked page is rebuilt without the text, so it cannot be copied back. Drawing a black rectangle on top is not enough: the words stay in the file underneath. Verify afterwards by copying from the blacked-out area.' },
     ],
     related: ['how-to-permanently-remove-text-from-a-pdf', 'how-to-remove-metadata-from-a-pdf', 'how-to-black-out-text-in-a-pdf', 'how-to-protect-a-pdf-from-copying'],
   },
