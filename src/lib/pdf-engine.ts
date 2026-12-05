@@ -1702,7 +1702,8 @@ export async function convertToPdfA(file: File): Promise<Blob> {
 }
 
 export async function pdfToMarkdown(file: File): Promise<string> {
-  const pages = await extractTextFromPdf(file);
+  const { pages, ocrErrorMessage } = await extractTextFromPdfWithOcr(file);
+  assertPagesHaveText(pages, ocrErrorMessage);
   return pages.map((text, i) => `## Page ${i + 1}\n\n${text}\n\n---\n\n`).join('');
 }
 
@@ -2406,7 +2407,7 @@ export async function extractTextFromPdf(file: File): Promise<string[]> {
  * an empty string and its friendly error is remembered; the caller decides
  * what an all-empty document means.
  */
-async function ocrPdfPages(file: File, pageNumbers: number[]): Promise<{ texts: string[]; errorMessage?: string }> {
+export async function ocrPdfPages(file: File, pageNumbers: number[]): Promise<{ texts: string[]; errorMessage?: string }> {
   const { recognizeImage, ocrErrorMessage } = await import('./scan-ocr');
   const pdfjsLib = await getPdfJs();
   const buf = await readFileAsArrayBuffer(file);
@@ -2439,6 +2440,40 @@ async function ocrPdfPages(file: File, pageNumbers: number[]): Promise<{ texts: 
     void pdf.cleanup();
   }
   return { texts, errorMessage };
+}
+
+/**
+ * Extract a PDF's text, OCRing just the pages that carry no extractable
+ * text (scanned / image-only pages) so callers never silently work with an
+ * empty document. Text PDFs never trigger OCR: zero extra cost, zero extra
+ * delay. Returns the per-page texts plus the friendly OCR error when
+ * recognition failed on some page; the caller decides what an all-empty
+ * document means.
+ */
+export async function extractTextFromPdfWithOcr(file: File): Promise<{ pages: string[]; ocrErrorMessage?: string }> {
+  const pages = await extractTextFromPdf(file);
+  const emptyPages = pages.map((p, i) => (p.trim() ? -1 : i)).filter(i => i >= 0);
+  let ocrErrorMessage: string | undefined;
+  if (emptyPages.length > 0) {
+    const ocr = await ocrPdfPages(file, emptyPages.map(i => i + 1));
+    ocrErrorMessage = ocr.errorMessage;
+    emptyPages.forEach((pageIdx, k) => { pages[pageIdx] = ocr.texts[k]; });
+  }
+  return { pages, ocrErrorMessage };
+}
+
+/**
+ * Throw instead of handing the user an empty download with no explanation.
+ * Prefers the friendly OCR error (e.g. the language model could not be
+ * downloaded) over the generic no-text message.
+ */
+export function assertPagesHaveText(pages: string[], ocrErrorMessage?: string): void {
+  if (pages.every(p => !p.trim())) {
+    throw new Error(
+      ocrErrorMessage ??
+        msg('This PDF has no readable text — it looks like a scanned image with no text in it. Try a PDF with selectable text instead.'),
+    );
+  }
 }
 
 export async function pdfToWord(file: File): Promise<Blob> {
@@ -2527,7 +2562,8 @@ export async function pdfToWord(file: File): Promise<Blob> {
 
 export async function pdfToExcel(file: File): Promise<Blob> {
   const ExcelJS = await import('exceljs');
-  const pages = await extractTextFromPdf(file);
+  const { pages, ocrErrorMessage } = await extractTextFromPdfWithOcr(file);
+  assertPagesHaveText(pages, ocrErrorMessage);
 
   const workbook = new ExcelJS.Workbook();
   workbook.creator = SITE_NAME;
@@ -2574,7 +2610,8 @@ export async function pdfToExcel(file: File): Promise<Blob> {
 
 export async function pdfToPowerpoint(file: File): Promise<Blob> {
   const PptxGenJS = (await import('pptxgenjs')).default;
-  const pages = await extractTextFromPdf(file);
+  const { pages, ocrErrorMessage } = await extractTextFromPdfWithOcr(file);
+  assertPagesHaveText(pages, ocrErrorMessage);
 
   const pptx = new PptxGenJS();
   pptx.author = SITE_NAME;

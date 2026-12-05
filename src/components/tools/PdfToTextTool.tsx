@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import ToolPage from '@/components/ToolPage';
-import { extractTextFromPdf } from '@/lib/pdf-engine';
+import { extractTextFromPdfWithOcr, assertPagesHaveText } from '@/lib/pdf-engine';
 import { useT } from '@/i18n/I18nProvider';
 
 export default function PdfToTextTool() {
@@ -27,11 +27,12 @@ export default function PdfToTextTool() {
             />
             {t('Add a heading for each page')}
           </label>
-          <p className="text-xs text-muted-foreground">{t('The text of every page is saved as one plain .txt file. Scanned pages with no text layer come out empty — run OCR PDF on those first.')}</p>
+          <p className="text-xs text-muted-foreground">{t('The text of every page is saved as one plain .txt file. Scanned pages with no text layer are read automatically.')}</p>
         </div>
       }
       onProcess={async (files) => {
-        const pages = await extractTextFromPdf(files[0]);
+        const { pages, ocrErrorMessage } = await extractTextFromPdfWithOcr(files[0]);
+        assertPagesHaveText(pages, ocrErrorMessage);
         const out = headings
           ? pages.map((p, i) => `--- Page ${i + 1} ---\n${p}`).join('\n\n')
           : pages.join('\n\n');

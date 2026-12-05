@@ -10,7 +10,7 @@
  * across continuation slides so nothing overflows.
  */
 import { msg } from '@/i18n/format';
-import { getPdfJs, readFileAsArrayBuffer } from './pdf-engine';
+import { getPdfJs, readFileAsArrayBuffer, ocrPdfPages } from './pdf-engine';
 import { SITE_NAME } from './site';
 
 export interface PdfToPptxResult {
@@ -122,6 +122,22 @@ function chunkBlocks(blocks: Block[]): Block[][] {
   return chunks.length > 0 ? chunks : [[]];
 }
 
+/**
+ * Turn OCR text into the Line[] shape the slide builder expects. OCR has no
+ * font sizes or positions, so every line is plain body text at the default
+ * size; the builder merges wrapped lines into paragraphs the same way it
+ * does for extracted lines, and no line is big enough to be mistaken for a
+ * heading, so the slide title falls back to the document name and page.
+ */
+function ocrTextToLines(text: string): Line[] {
+  const lines: Line[] = [];
+  text.split('\n').forEach((raw, i) => {
+    const t = raw.trim();
+    if (t) lines.push({ text: t, size: 10, x: 0, y: 1000 - i * 20, bold: false });
+  });
+  return lines;
+}
+
 export async function pdfToPowerpointStructured(
   file: File,
   onProgress?: (page: number, total: number) => void,
@@ -142,11 +158,31 @@ export async function pdfToPowerpointStructured(
   let slideCount = 0;
   let anyText = false;
 
+  // First pass: read each page's text lines. Pages with no text layer
+  // (scanned / image-only) come back empty and are OCRed below, so the
+  // slides carry the document's actual text instead of skipping the page.
+  const pageLines: Line[][] = [];
+  const emptyPages: number[] = [];
   for (let p = 1; p <= pdf.numPages; p++) {
     onProgress?.(p, pdf.numPages);
     const page = await pdf.getPage(p);
     const content = await page.getTextContent();
     const lines = buildLines(content.items as any[]);
+    pageLines.push(lines);
+    if (lines.length === 0) emptyPages.push(p);
+  }
+
+  let ocrErrorMessage: string | undefined;
+  if (emptyPages.length > 0) {
+    const ocr = await ocrPdfPages(file, emptyPages);
+    ocrErrorMessage = ocr.errorMessage;
+    emptyPages.forEach((pageNum, k) => {
+      pageLines[pageNum - 1] = ocrTextToLines(ocr.texts[k]);
+    });
+  }
+
+  for (let p = 1; p <= pdf.numPages; p++) {
+    const lines = pageLines[p - 1];
     if (lines.length === 0) continue;
     anyText = true;
 
@@ -205,7 +241,11 @@ export async function pdfToPowerpointStructured(
   }
 
   if (!anyText) {
-    throw new Error(msg('No selectable text found in this PDF — it looks like a scan. Run it through the OCR PDF tool first, then convert.'));
+    // Never hand the user an empty download with no explanation.
+    throw new Error(
+      ocrErrorMessage ??
+        msg('This PDF has no readable text — it looks like a scanned image with no text in it. Try a PDF with selectable text instead.'),
+    );
   }
 
   const buffer = (await pptx.write({ outputType: 'arraybuffer' })) as ArrayBuffer;
