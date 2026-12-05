@@ -31,7 +31,7 @@ export function ratingsConfigured(): boolean {
 }
 
 /** How often a tool page re-reads its rating (incremental static regeneration). */
-const PAGE_REVALIDATE_SECONDS = 60 * 60;
+const PAGE_REVALIDATE_SECONDS = 60 * 60 * 24;
 
 /**
  * Runs Redis commands in one round trip. Returns null on any failure.
@@ -82,7 +82,7 @@ export async function getRating(slug: string): Promise<Rating> {
 }
 
 /**
- * Rating for rendering a tool page: cached and refreshed hourly so the page
+ * Rating for rendering a tool page: cached and refreshed daily so the page
  * stays prerendered. The static (desktop) export has no server to refresh it,
  * so it skips ratings.
  */
