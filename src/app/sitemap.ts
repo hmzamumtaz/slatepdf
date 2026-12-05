@@ -51,9 +51,10 @@ export async function generateSitemaps() {
   return [{ id: 'static' }, { id: 'tools' }, { id: 'guides' }, { id: 'locales' }];
 }
 
-export default function sitemap({ id }: { id: string }): MetadataRoute.Sitemap {
+export default async function sitemap({ id }: { id: Promise<string> }): Promise<MetadataRoute.Sitemap> {
+  const sitemapId = await id;
   const newest = posts[0]?.updated ?? posts[0]?.published;
-  switch (id) {
+  switch (sitemapId) {
     case 'static':
       return [
         // Homepage - highest priority
