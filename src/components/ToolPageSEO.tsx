@@ -177,6 +177,7 @@ export default async function ToolPageSEO({ slug, guide, locale = DEFAULT_LOCALE
           <ToolGrid tools={nextTools} />
           <Link
             href={hubHref}
+            prefetch={false}
             className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-foreground hover:underline"
           >
             {fill(site.seeAllTools, { count: tools.length })} <ArrowRight className="w-4 h-4 rtl:rotate-180" />
