@@ -29,6 +29,7 @@ export default function Footer({ nav }: { nav: NavData }) {
               <li><Link href={nav.hubHref} prefetch={false} className="font-medium text-white hover:text-gray-200 transition-colors">{nav.labels.footerAllTools}</Link></li>
               <li><Link href={nav.workspace.href} prefetch={false} className="hover:text-white transition-colors">{nav.categories[0].tools[0].name}</Link></li>
               {english && <li><Link href="/verify-no-upload" prefetch={false} className="hover:text-white transition-colors">Verify we never upload your files</Link></li>}
+              {english && <li><Link href="/embed" prefetch={false} className="hover:text-white transition-colors">Add SlatePDF to your site</Link></li>}
             </ul>
           </div>
 
