@@ -65,7 +65,7 @@ export const newPosts19: BlogPost[] = [
     keyword: 'tell if a pdf is a scanned document',
     category: 'Troubleshooting',
     published: '2026-09-24',
-    updated: '2026-10-13',
+    updated: '2026-12-05',
     tool: 'ocr-pdf',
     blocks: [
       { type: 'p', text: 'A scanned PDF is a picture of a page. The letters on it are pixels, not characters, which is why you cannot select a word, copy a sentence or search with Ctrl+F. Two PDFs that look identical on screen can behave completely differently, so it pays to tell if a PDF is a scanned document before deciding what to do with it.' },
@@ -114,6 +114,7 @@ export const newPosts19: BlogPost[] = [
       { q: 'Can a scanned PDF pass the text test anyway?', a: 'Yes. Scans with an invisible OCR layer select and search like digital documents, but still pixelate when you zoom in.' },
       { q: 'Are some pages of my PDF scans and others not?', a: 'Mixed files are common, such as a digital report with scanned receipts at the end. Test a page from each section to map which pages are pictures.' },
       { q: 'Does OCR change how the scan looks?', a: 'No. OCR adds an invisible text layer to the page, so the document still looks exactly like the original scan.' },
+      { q: 'What does a scanned copy look like?', a: 'Like a photograph of a page: the letters are pixels, not characters. Zoom in to 300–400 percent and the text turns grainy and pixelated, while real text stays sharp at any size. You also cannot select individual words or find them with Ctrl+F.' },
     ],
     related: ['how-to-make-a-scanned-pdf-searchable', 'how-to-tell-if-a-pdf-has-been-edited', 'how-to-extract-text-from-scanned-pdf-without-software', 'how-to-copy-text-from-a-scanned-pdf'],
   },
