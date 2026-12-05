@@ -2398,9 +2398,71 @@ export async function extractTextFromPdf(file: File): Promise<string[]> {
   return pages;
 }
 
+/**
+ * OCR the pages of a PDF that carry no extractable text (scanned / image-only
+ * pages) and return one text string per requested page, in order. Each page is
+ * rendered to a JPEG and run through the same on-device Tesseract path the
+ * scanner uses, so nothing is uploaded. A page whose recognition fails keeps
+ * an empty string and its friendly error is remembered; the caller decides
+ * what an all-empty document means.
+ */
+async function ocrPdfPages(file: File, pageNumbers: number[]): Promise<{ texts: string[]; errorMessage?: string }> {
+  const { recognizeImage, ocrErrorMessage } = await import('./scan-ocr');
+  const pdfjsLib = await getPdfJs();
+  const buf = await readFileAsArrayBuffer(file);
+  const pdf = await pdfjsLib.getDocument({ data: new Uint8Array(buf) }).promise;
+  const texts: string[] = [];
+  let errorMessage: string | undefined;
+  try {
+    for (const n of pageNumbers) {
+      const page = await pdf.getPage(n);
+      const baseVp = page.getViewport({ scale: 1 });
+      const scale = safeScale(baseVp.width, baseVp.height, 3, 6000);
+      const viewport = page.getViewport({ scale });
+      const canvas = document.createElement('canvas');
+      canvas.width = Math.floor(viewport.width);
+      canvas.height = Math.floor(viewport.height);
+      const ctx = canvas.getContext('2d')!;
+      await page.render({ canvasContext: ctx, viewport, canvas }).promise;
+      const blob = new Blob([canvasToJpgBytes(canvas, 0.92)], { type: 'image/jpeg' });
+      try {
+        const res = await recognizeImage(blob, 'eng');
+        texts.push(res.text || '');
+      } catch (err) {
+        // One bad page (e.g. no network for the language model on first use)
+        // must not kill the pages that already converted.
+        if (errorMessage === undefined) errorMessage = ocrErrorMessage(err);
+        texts.push('');
+      }
+    }
+  } finally {
+    void pdf.cleanup();
+  }
+  return { texts, errorMessage };
+}
+
 export async function pdfToWord(file: File): Promise<Blob> {
   const { Document, Packer, Paragraph, TextRun, HeadingLevel, PageBreak } = await import('docx');
   const pages = await extractTextFromPdf(file);
+
+  // A scanned (image-only) PDF carries no text layer, so extraction comes
+  // back empty and the Word file would be blank. OCR just the empty pages so
+  // the download contains the document's actual text.
+  const emptyPages = pages.map((p, i) => (p.trim() ? -1 : i)).filter(i => i >= 0);
+  let ocrErrorMessage: string | undefined;
+  if (emptyPages.length > 0) {
+    const ocr = await ocrPdfPages(file, emptyPages.map(i => i + 1));
+    ocrErrorMessage = ocr.errorMessage;
+    emptyPages.forEach((pageIdx, k) => { pages[pageIdx] = ocr.texts[k]; });
+  }
+
+  if (pages.every(p => !p.trim())) {
+    // Never hand the user a blank download with no explanation.
+    throw new Error(
+      ocrErrorMessage ??
+        msg('This PDF has no readable text — it looks like a scanned image with no text in it. Try a PDF with selectable text instead.'),
+    );
+  }
 
   const children: any[] = [];
   pages.forEach((pageText, i) => {
@@ -3978,3 +4040,4 @@ export async function splitPdfByBookmarks(file: File): Promise<Blob[]> {
   const ranges = unique.map((s, i) => ({ start: s, end: i + 1 < unique.length ? unique[i + 1] - 1 : total }));
   return splitPdf(file, ranges);
 }
+
