@@ -10,9 +10,6 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "preview": "opennextjs-cloudflare preview",
-    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
-    "upload": "opennextjs-cloudflare build && opennextjs-cloudflare upload",
     "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts",
     "check:i18n": "node scripts/export-en-content.mjs --check && node scripts/check-i18n.mjs",
     "electron:dev": "STATIC_EXPORT=1 next build && electron .",
@@ -87,7 +84,6 @@
     "utif": "^3.1.0"
   },
   "devDependencies": {
-    "@opennextjs/cloudflare": "^1.20.0",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",

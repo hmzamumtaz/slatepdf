@@ -1,13 +1,12 @@
 import type { NextConfig } from "next";
-import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
 
-initOpenNextCloudflareForDev();
-
-// Cloudflare Workers build (see wrangler.jsonc + open-next.config.ts): the
-// app runs on Workers via the OpenNext adapter. Vercel builds a normal
+// Deployment (2026-12-05): the site is a fully static export served by
+// Cloudflare Workers Static Assets (see wrangler.jsonc). `next build` with
+// STATIC_EXPORT=1 writes plain files to out/ — no Worker code runs at
+// request time, so there is no startup limit to hit. Vercel builds a normal
 // Next.js app: every page is still prerendered at build time, but server
-// routes such as /api/rating can run. The Electron desktop app needs plain
-// files in out/, so its scripts set STATIC_EXPORT=1.
+// routes such as /api/rating can run. The Electron desktop app also needs
+// plain files in out/, so its scripts set STATIC_EXPORT=1.
 //
 // Server-only routes are named route.server.ts. In a static export that
 // extension is not a page extension, so those routes are simply left out
@@ -15,8 +14,10 @@ initOpenNextCloudflareForDev();
 //
 // Response headers and the 301s for retired blog URLs used to live only in
 // vercel.json (Vercel-only config). They are reproduced here in headers()
-// and redirects() so they apply on every host, including Cloudflare Workers.
-// vercel.json is kept as-is for the Vercel fallback deployment.
+// and redirects() so they apply on Vercel. They do NOT apply to a static
+// export: on Cloudflare they are carried by public/_headers and
+// public/_redirects instead (generated from these same lists — keep them
+// in sync). vercel.json is kept as-is for the Vercel fallback deployment.
 const staticExport = process.env.STATIC_EXPORT === '1';
 
 const nextConfig: NextConfig = {
