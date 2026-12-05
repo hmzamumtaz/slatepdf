@@ -1,25 +1,39 @@
-import { generateSitemaps } from '../sitemap';
+import type { MetadataRoute } from 'next';
 import { SITE_URL } from '@/lib/site';
 
-/**
- * Sitemap index for the split sitemaps.
- *
- * Next.js `generateSitemaps` builds the four section files
- * (/sitemap/static.xml, /sitemap/tools.xml, /sitemap/guides.xml,
- * /sitemap/locales.xml) but generates NO index file linking them,
- * so /sitemap.xml 404s. This route handler builds that index from
- * the same `generateSitemaps` list, so it always matches the sections.
- * robots.txt points at this URL (/sitemap-index.xml).
- */
 export const dynamic = 'force-static';
 
-export async function GET() {
-  const ids = await generateSitemaps();
-  const items = ids
-    .map(({ id }) => `<sitemap><loc>${SITE_URL}/sitemap/${id}.xml</loc></sitemap>`)
-    .join('');
-  return new Response(
-    `<?xml version="1.0" encoding="UTF-8"?><sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${items}</sitemapindex>`,
-    { headers: { 'Content-Type': 'application/xml' } },
-  );
+export default function robots(): MetadataRoute.Robots {
+  return {
+    rules: [
+      {
+        userAgent: '*',
+        allow: '/',
+        disallow: ['/api/', '/admin/'],
+      },
+      // AI search, assistant and training crawlers: explicitly welcome, so
+      // answer engines can read, cite and recommend the tools (GEO/AEO).
+      // /llms.txt and /llms-full.txt are the plain-text maps written for them.
+      {
+        userAgent: [
+          'OAI-SearchBot', 'ChatGPT-User', 'GPTBot',
+          'ClaudeBot', 'Claude-User', 'Claude-SearchBot', 'anthropic-ai',
+          'PerplexityBot', 'Perplexity-User',
+          'Google-Extended', 'GoogleOther', 'Applebot', 'Applebot-Extended',
+          'Bingbot', 'DuckAssistBot', 'YouBot', 'Amazonbot', 'meta-externalagent',
+          'MistralAI-User', 'cohere-ai', 'Bytespider', 'CCBot',
+        ],
+        allow: '/',
+        disallow: ['/api/'],
+      },
+      // Block aggressive crawlers from non-essential paths
+      {
+        userAgent: ['SemrushBot', 'AhrefsBot', 'MJ12bot'],
+        disallow: ['/api/'],
+        allow: '/',
+      },
+    ],
+    sitemap: `${SITE_URL}/sitemap-index.xml`,
+    host: SITE_URL,
+  };
 }
