@@ -224,7 +224,7 @@ export const newPosts21: BlogPost[] = [
     keyword: 'add a seal or stamp image to a pdf',
     category: 'Editing & Signing',
     published: '2026-09-24',
-    updated: '2026-12-01',
+    updated: '2026-12-05',
     tool: 'edit-pdf',
     blocks: [
       { type: 'p', text: 'A round official seal, a company stamp, an approval mark — learning how to add a stamp to a PDF is a common finishing step before a document goes out. It is a visual mark on the page, not a certificate-based digital signature, and getting it to look like real ink comes down to the image file more than the tool.' },
@@ -241,6 +241,8 @@ export const newPosts21: BlogPost[] = [
       { type: 'h2', text: 'What a stamp image actually is' },
       { type: 'p', text: 'An image stamp is a picture drawn over the page at the position and size you choose. It behaves like a rubber stamp laid on the paper — it covers what is below it, so place it over a clear area or make sure the background of the image is transparent so the text underneath shows through.' },
       { type: 'callout', title: 'A transparent PNG beats a JPEG here', text: 'A PNG with a transparent background lets the page show through around the seal, exactly like a real ink stamp. A JPEG is always a rectangle, so you get white corners floating over the document. If your stamp has a white background, cut it to a transparent PNG first.' },
+      { type: 'h2', text: 'What if the stamp overlaps words on the page?' },
+      { type: 'p', text: 'A stamp image covers whatever is beneath it, exactly like a rubber stamp on paper. If it lands on words, move it to a clear area — the signature block, the certification line or a corner of the page. A PNG with a transparent background also helps: the text underneath shows through around the seal, while a JPEG\'s white rectangle hides it. If the seal sits on top of a signature, move one of them.' },
       { type: 'h2', text: 'Preparing a clean stamp image' },
       { type: 'list', items: [
         'Use a PNG with transparency so only the seal itself covers the page.',
