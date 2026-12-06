@@ -10,9 +10,11 @@ export const newPosts25: BlogPost[] = [
     published: '2026-09-30',
     updated: '2026-12-06',
     tool: 'edit-pdf',
+    experience: 'I add logos to letters and invoices before sending them, and the habit I keep is using a PNG for anything with text or sharp edges. A JPEG logo looks fine in the gallery and soft on the page, and that is the difference between crisp and careless.',
     blocks: [
       { type: 'p', text: 'The request arrives in a few guises — "add image to pdf", "insert picture into pdf", "put a photo on a pdf", the German "bild in pdf einfügen" or the Spanish "agregar imagen a pdf". All of them mean the same useful thing: place a picture on a page of a PDF and be able to move it where it belongs. The [Edit PDF tool](/tools/edit-pdf) does exactly that in the browser, with nothing uploaded.' },
       { type: 'h2', text: 'How do I add image to PDF?' },
+      { type: 'h3', text: 'Logos, screenshots and photos' },
       { type: 'list', items: [
         'A company logo or stamp on a letter, invoice or quote before it is sent.',
         'A screenshot dropped into a report to illustrate a step or an error.',
@@ -20,6 +22,7 @@ export const newPosts25: BlogPost[] = [
         'A hand-drawn signature or mark saved as an image and placed where it signs the page.',
       ] },
       { type: 'h2', text: 'Add an image to your PDF, step by step' },
+      { type: 'h3', text: 'Add the image in three steps' },
       { type: 'steps', items: [
         'Open the Edit PDF tool and add your PDF document.',
         'Click Add image and choose a PNG or a JPEG picture from your files.',
@@ -28,6 +31,7 @@ export const newPosts25: BlogPost[] = [
       },
       { type: 'callout', title: 'PNG for sharp edges, JPEG for photos', text: 'PNG keeps crisp edges, which suits logos, stamps and text in a picture. JPEG is the everyday format for photographs. Both work; the choice is about how clean the edges need to be.' },
       { type: 'h2', text: 'Move and resize it freely' },
+      { type: 'h3', text: 'Drag, resize and nudge into place' },
       { type: 'p', text: 'Placing is not final. The image stays live until you download: drag it to any position on the page, pull the corner handle to grow or shrink it, and use the arrow keys for a pixel-precise nudge. Alignment guides appear while you drag, so lines up against the page edge or against neighbouring text line up neatly instead of by eye.' },
       { type: 'h2', text: 'The image, replaced or removed, anytime' },
       { type: 'p', text: 'Select the picture and the bar offers Replace, to swap in a different photo or logo at the same spot, and Remove, to drop it back off the page. A wrong picture is a two-second fix, not a redo of the document.' },

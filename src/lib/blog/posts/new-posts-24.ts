@@ -10,9 +10,11 @@ export const newPosts24: BlogPost[] = [
     published: '2026-09-30',
     updated: '2026-12-06',
     tool: 'word-to-pdf',
+    experience: 'I convert Word files to PDF online when a client has no Word installed, and the check I run is opening the finished PDF next to the original. Tables and images are the first things to drift, and catching that takes a minute.',
     blocks: [
       { type: 'p', text: 'Every phrasing of this request — "convert word to pdf online free", "convert word doc to pdf", "docx to pdf", "word file to pdf", or the German "word in pdf umwandeln" — points at one goal: hand in a Word document and get a PDF that looks exactly like it. A PDF locks the layout so fonts, spacing and page breaks survive when someone else opens it. The [Word to PDF tool](/tools/word-to-pdf) does the conversion in your browser with nothing uploaded.' },
       { type: 'h2', text: 'Why convert a Word document to PDF at all' },
+      { type: 'h3', text: 'A PDF opens everywhere, and stays put' },
       { type: 'list', items: [
         'Send the document to someone who does not have Word installed — a PDF opens everywhere.',
         'Stop the layout drifting: different Word versions and fonts render differently, a PDF does not.',
@@ -20,6 +22,7 @@ export const newPosts24: BlogPost[] = [
         'Keep your text and formatting when you print or share on a phone that lacks a Word app.',
       ] },
       { type: 'h2', text: 'How do I convert Word to PDF online free?' },
+      { type: 'h3', text: 'Drop in the .docx, download the PDF' },
       { type: 'steps', items: [
         'Open the Word to PDF tool and drop in your .docx document.',
         'The conversion renders the document to PDF exactly as arranged — headings, paragraphs, tables and images keep their places.',
@@ -29,6 +32,7 @@ export const newPosts24: BlogPost[] = [
       { type: 'p', text: 'Because the whole job happens on your device, a confidential letter or a draft under review converts without ever crossing a server. No software is installed — the tool is a browser tab.' },
       { type: 'callout', title: 'The font rule', text: 'A PDF stores how text is laid out, but reading it on a device that lacks a font is a separate problem. If someone reports a font substituting, that is a viewing-device issue, not a conversion one — the PDF itself is faithful to your document.' },
       { type: 'h2', text: 'Word to PDF vs print-to-PDF' },
+      { type: 'h3', text: 'Save As, print-to-PDF or converter' },
       { type: 'list', items: [
         'Word\'s own File > Save As > PDF is instant when the app is installed — a good default.',
         'Print > Save as PDF uses the printer driver and can clip margins or drop links; the converter renders directly.',
@@ -59,10 +63,12 @@ export const newPosts24: BlogPost[] = [
     published: '2026-09-30',
     updated: '2026-10-13',
     tool: 'excel-to-pdf',
+    experience: 'I convert spreadsheets to PDF for portals that only accept PDFs, and the sheet I check first is always the widest one. It decides the orientation, and if it comes out too small to read, the whole file needs another pass.',
     blocks: [
       { type: 'p', text: 'The search phrasing shifts — "convert excel to pdf online free", "excel file to pdf", "xlsx to pdf" — but the task is constant: a spreadsheet becomes a PDF that keeps its rows, columns and formatting for anyone to open. You can convert Excel to PDF online without Excel installed, and without sending the workbook to anyone\'s server.' },
       { type: 'h2', text: 'How do I convert Excel to PDF online for free?' },
       { type: 'p', text: 'To convert Excel to PDF online for free, open a browser converter, add the .xlsx or .csv file, convert, and download the PDF. A good converter fits each sheet to the page width and picks portrait or landscape for you. With a converter that runs in the browser, the spreadsheet never leaves your device.' },
+      { type: 'h3', text: 'Add the file, convert, check the widest sheet' },
       { type: 'steps', items: [
         'Open [Excel to PDF](/tools/excel-to-pdf) and add one or more .xlsx or .csv files.',
         'Click Convert to PDF.',
@@ -85,6 +91,7 @@ export const newPosts24: BlogPost[] = [
         'With several sheets, each starts with a small tab showing the sheet name.',
       ] },
       { type: 'h2', text: 'Formatting that carries over — and what does not' },
+      { type: 'h3', text: 'What carries over, and what does not' },
       { type: 'table', head: ['Carries over', 'Does not carry over'], rows: [
         ['Cell fills and borders', 'Charts, pictures and shapes'],
         ['Bold, italic, underline, strikethrough and font colour', 'Formulas — you get the last calculated value'],
@@ -96,6 +103,7 @@ export const newPosts24: BlogPost[] = [
       { type: 'h2', text: 'Watch out for column cut-off' },
       { type: 'p', text: 'The classic spreadsheet complaint is a wide sheet whose right-hand columns spill onto extra pages or get cut off. This converter fits the full width onto the page instead, so nothing is cut — but on a very wide sheet the text gets small, because fonts are only shrunk down to a readable floor before the layout scales. If a 30-column sheet comes out too small to read, hide the columns the reader does not need, or split the sheet in two, and convert again. [Excel to PDF without cutting off columns](/blog/how-to-convert-excel-to-pdf-without-cutting-off-columns) covers the Excel-side settings in detail.' },
       { type: 'h2', text: 'What goes wrong, and the fix' },
+      { type: 'h3', text: 'Unreadable files, blank formulas, cut-off columns' },
       { type: 'list', items: [
         '"Could not be read as an Excel workbook" → the file is .xls, password-protected or damaged; open it in a spreadsheet app and save a plain .xlsx.',
         'Formula cells are blank → the workbook was generated by software that did not store calculated values; open and re-save it in Excel, Google Sheets or LibreOffice.',

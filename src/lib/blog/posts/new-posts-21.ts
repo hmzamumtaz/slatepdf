@@ -10,10 +10,12 @@ export const newPosts21: BlogPost[] = [
     published: '2026-09-24',
     updated: '2026-10-13',
     tool: 'edit-pdf',
+    experience: 'I italicise a word or a title in PDFs I am tidying up, and the check I run is zooming to 200% on the changed line. If it sits a hair higher than its neighbours, it was redrawn in a substitute font, and I fix it in the source instead.',
     blocks: [
       { type: 'p', text: 'PDFs are built to look exactly the same everywhere, which is why you cannot just triple-click a line and restyle it like you would in a word processor. To italicize text in a PDF you need an editor that recognises the characters on the page, lets you switch on italic for the line you picked, and redraws it.' },
       { type: 'h2', text: 'How to italicize text in a PDF' },
       { type: 'p', text: 'To italicize text in a PDF, open it in a PDF editor, click the line you want to change, press the italic button in the format bar, check the redrawn page, and save. This works on real text, not scans. In Slate PDF it runs in your browser, so the file is never uploaded.' },
+      { type: 'h3', text: 'Click the line, press italic, save' },
       { type: 'steps', items: [
         'Open [Edit PDF](/tools/edit-pdf) and drop in your file.',
         'Click directly on the line of text you want to italicize.',
@@ -21,6 +23,7 @@ export const newPosts21: BlogPost[] = [
         'Wait for the page to update, check the line, adjust its position if the new style changes how it sits, then click Save edited PDF.',
       ] },
       { type: 'h2', text: 'What can be italicized in a PDF' },
+      { type: 'h3', text: 'Real text, scans and outlines' },
       { type: 'list', items: [
         'Real characters — the normal case for PDFs exported from Word, PowerPoint or a design tool — select cleanly and take the italic toggle.',
         'A scan, a photo or a page exported as an image is a picture with no characters inside, so there is nothing to italicize until you add a text layer with OCR.',
@@ -38,6 +41,7 @@ export const newPosts21: BlogPost[] = [
         'Slanted text can take slightly more or less horizontal room; if an italicized line pushes into the margin or a neighbour, drag it back or trim the wording.',
       ] },
       { type: 'h2', text: 'Italic in different tools' },
+      { type: 'h3', text: 'Editor, viewer or source file' },
       { type: 'table', head: ['Where', 'Can you italicize existing PDF text?', 'Notes'], rows: [
         ['Slate PDF Edit PDF', 'Yes, per line', 'Free, in the browser, nothing uploaded'],
         ['Browser PDF viewers', 'No', 'View, fill forms and sometimes annotate only'],
@@ -65,10 +69,12 @@ export const newPosts21: BlogPost[] = [
     published: '2026-09-24',
     updated: '2026-10-13',
     tool: 'edit-pdf',
+    experience: 'I move headings and labels in PDFs before sending them out, and the habit I keep is checking the space the line left behind. Nothing reflows in a PDF, so a moved line can leave an empty gap or overlap what sits below it.',
     blocks: [
       { type: 'p', text: 'A PDF is a fixed-layout document: every line has a stored position on the page, and a viewer draws it there every time. That is exactly why moving text in a PDF is an edit rather than a formatting change — you are changing the stored position of a real text line.' },
       { type: 'h2', text: 'How to move text in a PDF' },
       { type: 'p', text: 'To move text in a PDF, open it in a PDF editor, press on the line you want to reposition and drag it to its new spot, using the alignment guides to line it up, then save. The rest of the page does not reflow around it. In Slate PDF this happens in your browser; nothing is uploaded.' },
+      { type: 'h3', text: 'Drag the line, watch the guides' },
       { type: 'steps', items: [
         'Open [Edit PDF](/tools/edit-pdf) and drop in your file.',
         'Press on the line of text you want to reposition and drag it — guides appear as it lines up with other content on the page.',
@@ -80,6 +86,7 @@ export const newPosts21: BlogPost[] = [
       { type: 'p', text: 'Whoever created the PDF decided the layout once, at export time. Words, lines and images were placed on a virtual page and the viewer is told to keep them there forever. So there is no automatic re-layout: when you move a line, the other content does not flow around it the way it would in a Word document. The layout is yours to arrange, line by line.' },
       { type: 'callout', title: 'Moving a line leaves a gap', text: 'Because nothing reflows, the space the line used to occupy stays empty, and the moved text can overlap content beneath it. Plan the move so the line lands in blank space — shuffling several lines works, but it is a sequence of deliberate moves, not automatic re-layout.' },
       { type: 'h2', text: 'Aligning moved text precisely' },
+      { type: 'h3', text: 'Guides, alignment and arrow keys' },
       { type: 'list', items: [
         'Watch the alignment guides while dragging — they appear when your line lines up with headings, margins and other lines on the page.',
         'Centre or right-align a heading within its block using the alignment buttons, rather than nudging it by eye. [Centring text in a PDF](/blog/how-to-center-text-in-a-pdf) covers the details.',
@@ -89,6 +96,7 @@ export const newPosts21: BlogPost[] = [
       { type: 'h2', text: 'Can I move text to a different page?' },
       { type: 'p', text: 'Not by dragging: each line belongs to the page it is on. To get text onto another page, delete it where it is, go to the other page, click Add text, and type it again — then match the font and size. For whole pages in the wrong place, reorder the pages instead of moving their text.' },
       { type: 'h2', text: 'What can and cannot be moved' },
+      { type: 'h3', text: 'What drags, and what needs retyping' },
       { type: 'table', head: ['Content', 'Movable in Edit PDF?', 'How'], rows: [
         ['Lines of real text', 'Yes', 'Drag, or nudge with the arrow keys'],
         ['Text you added', 'Yes', 'Drag, or nudge with the arrow keys'],
@@ -117,10 +125,12 @@ export const newPosts21: BlogPost[] = [
     published: '2026-09-24',
     updated: '2026-10-13',
     tool: 'edit-pdf',
+    experience: 'I remove stale lines from PDFs I reuse, and the check I run afterwards is searching the saved file for a word from the deleted line. If the search finds nothing, the text is really gone.',
     blocks: [
       { type: 'p', text: 'Removing text from a PDF sounds harder than it is. Each real text line in the file is drawn by instructions in the page, and an editor that recognises those instructions can take out the ones for the line you pick, rather than painting a white box over it.' },
       { type: 'h2', text: 'How to remove text from a PDF' },
       { type: 'p', text: 'To remove text from a PDF, open it in a PDF editor, click the line you want gone, press Delete, check the redrawn page, and save. A good editor removes the text from the file itself rather than covering it. For confidential information, use a redaction tool instead, which also removes what lies underneath.' },
+      { type: 'h3', text: 'Click the line, press Delete, save' },
       { type: 'steps', items: [
         'Open [Edit PDF](/tools/edit-pdf) and drop in your file. It is processed in your browser; nothing is uploaded.',
         'Click the line of text you want to remove — it becomes a selected text block.',
@@ -131,6 +141,7 @@ export const newPosts21: BlogPost[] = [
       { type: 'p', text: 'Because each line is a separate object, removing several lines works one at a time, and you can delete just a headline while keeping the paragraph underneath it untouched. To remove one word rather than the line, click into the line and delete the word as you would in a word processor.' },
       { type: 'h2', text: 'Deleting text is cleanup, not redaction' },
       { type: 'p', text: 'There are two very different reasons to make text disappear, and they need different tools. Removing a stale phone number, a typo, or a leftover line of OCR junk is cleanup. Hiding a name or account number in a confidential document so that it cannot be recovered is redaction, and it needs its own careful workflow — see [how to redact a PDF properly](/blog/how-to-redact-a-pdf-properly).' },
+      { type: 'h3', text: 'Cleanup or redaction: pick the right one' },
       { type: 'list', items: [
         'Cleanup: delete a selected line of text; the page is saved without it.',
         'Redaction: mark the area with a redaction tool, which rebuilds the marked page as an image with the area burned out, so nothing underneath survives.',
@@ -141,6 +152,7 @@ export const newPosts21: BlogPost[] = [
       { type: 'h2', text: 'Removing text on a scan or photo' },
       { type: 'p', text: 'A scanned page has no text layer, so there are no characters to select — the letters are part of a picture. To remove words from a scan, black them out with Redact PDF, which works on the image itself. Running OCR and then deleting the recognised lines only removes the invisible text layer, not the visible letters in the picture.' },
       { type: 'h2', text: 'Which tool removes what?' },
+      { type: 'h3', text: 'Typo, secret or stamp: which tool' },
       { type: 'table', head: ['You want to remove', 'Use', 'Result'], rows: [
         ['A typo, label or stale line', 'Edit PDF, Delete', 'Line removed; rest of page untouched'],
         ['A name or number that must never be recovered', 'Redact PDF', 'Area burned out; marked page becomes an image'],
@@ -173,10 +185,12 @@ export const newPosts21: BlogPost[] = [
     published: '2026-09-24',
     updated: '2026-10-13',
     tool: 'sign-pdf',
+    experience: 'I initial multi-page agreements before signing, and the mistake I made once was reloading the original file halfway through. The first page’s initials vanished, so now I work in one session until every page is marked.',
     blocks: [
       { type: 'p', text: 'Contracts and forms routinely ask for your initials in small boxes or on short lines, alongside a full signature at the end. Your initials are a lightweight mark that says you reviewed that page. Here is how to add initials to a PDF neatly, page by page, without printing anything.' },
       { type: 'h2', text: 'How to add initials to a PDF' },
       { type: 'p', text: 'To add initials to a PDF, open it in a signing tool, create your initials by typing, drawing or uploading an image, click the page that needs them, position and size the mark on the initial line, and download. Repeat for every page that asks. In Slate PDF this happens in your browser; the contract is never uploaded.' },
+      { type: 'h3', text: 'Draw, type or upload, then place' },
       { type: 'steps', items: [
         'Open [Sign PDF](/tools/sign-pdf) and drop in your file.',
         'Create the mark: draw your initials, type them (they are set in a handwriting-style font, with a size and colour you choose), or upload a PNG or JPEG of your handwritten initials.',
@@ -188,6 +202,7 @@ export const newPosts21: BlogPost[] = [
       { type: 'h2', text: 'Are initials the same as a signature?' },
       { type: 'p', text: 'No. A signature means you agree to the whole document; initials confirm you saw and accepted a specific page, section or amendment. That is why multi-page agreements often want your initials on every page — it makes it harder for anyone to claim pages were added or swapped after the fact. For the document to be complete you still need your full signature on the signature page; [signing a PDF electronically](/blog/how-to-sign-a-pdf-electronically) covers that step.' },
       { type: 'h2', text: 'Typed, drawn or uploaded: which looks best?' },
+      { type: 'h3', text: 'Which mark looks best in a small box' },
       { type: 'table', head: ['Method', 'Looks like', 'Best for'], rows: [
         ['Typed', 'Neat handwriting-style lettering, identical every time', 'Speed and a uniform set across many pages'],
         ['Drawn', 'Your own hand, with mouse, touchpad or finger', 'Phones and tablets, where drawing is natural'],
@@ -196,6 +211,7 @@ export const newPosts21: BlogPost[] = [
       { type: 'p', text: 'Because initials sit in small spaces, short and compact wins. Typed initials are the most consistent option. A transparent PNG of your handwritten initials keeps the set looking personal — a JPEG works too, but carries a white rectangle that can cover box borders. The [handwritten signature guide](/blog/how-to-add-a-handwritten-signature-to-a-pdf) explains how to photograph and clean up your pen marks.' },
       { type: 'callout', title: 'Electronic initials can be valid', text: 'Under the US E-SIGN Act and UETA, and the EU\'s eIDAS rules for simple electronic signatures, an electronic mark made with the intent to sign can carry legal effect. The key is intent, not penmanship. Some documents — certain property deeds and wills, for example — have stricter requirements, so check if in doubt.' },
       { type: 'h2', text: 'Making the set look tidy' },
+      { type: 'h3', text: 'Same mark, same scale, every page' },
       { type: 'list', items: [
         'Use the same mark and the same scale on every page so the document looks uniform rather than patched together.',
         'Click precisely on the line in the large preview — at thumbnail size a small initial is easy to drop off it.',
@@ -226,10 +242,12 @@ export const newPosts21: BlogPost[] = [
     published: '2026-09-24',
     updated: '2026-12-05',
     tool: 'edit-pdf',
+    experience: 'I add a company stamp to certificates before they go out, and the check I run is opening the finished PDF at full size. A JPEG stamp leaves white corners floating over the page, and only a transparent PNG sits like real ink.',
     blocks: [
       { type: 'p', text: 'A round official seal, a company stamp, an approval mark — learning how to add a stamp to a PDF is a common finishing step before a document goes out. It is a visual mark on the page, not a certificate-based digital signature, and getting it to look like real ink comes down to the image file more than the tool.' },
       { type: 'h2', text: 'How to add a seal or stamp image to a PDF' },
       { type: 'p', text: 'To add a seal or stamp image to a PDF, open the document in a PDF editor, choose Add image, pick a transparent PNG of the seal, then drag it into position and resize it from the corner, keeping its proportions round. Save the edited PDF. In Slate PDF this happens in your browser, so the document is never uploaded.' },
+      { type: 'h3', text: 'Add image, pick the PNG, drag into place' },
       { type: 'steps', items: [
         'Open [Edit PDF](/tools/edit-pdf) and add your document, then go to the page that needs the seal.',
         'Click Add image and choose your seal or stamp. PNG and JPEG are accepted; the image appears in the middle of the page at its natural proportions.',
@@ -244,6 +262,7 @@ export const newPosts21: BlogPost[] = [
       { type: 'h2', text: 'What if the stamp overlaps words on the page?' },
       { type: 'p', text: 'A stamp image covers whatever is beneath it, exactly like a rubber stamp on paper. If it lands on words, move it to a clear area — the signature block, the certification line or a corner of the page. A PNG with a transparent background also helps: the text underneath shows through around the seal, while a JPEG\'s white rectangle hides it. If the seal sits on top of a signature, move one of them.' },
       { type: 'h2', text: 'Preparing a clean stamp image' },
+      { type: 'h3', text: 'Transparency, lighting and background removal' },
       { type: 'list', items: [
         'Use a PNG with transparency so only the seal itself covers the page.',
         'Scan or photograph a physical stamp on plain white paper in good light, then remove the background in an image editor.',
@@ -253,6 +272,7 @@ export const newPosts21: BlogPost[] = [
       { type: 'h2', text: 'Does a stamp image make a PDF official?' },
       { type: 'p', text: 'By itself, no. A placed image proves nothing about who added it — anyone with the image file can place it, which is why notaries, courts and many authorities rely on their own processes or on certificate-based digital signatures that detect later changes. A seal image is right for company approvals, internal sign-off, invoices and certificates you issue yourself.' },
       { type: 'h2', text: 'Seal, signature or watermark?' },
+      { type: 'h3', text: 'Seal, signature or watermark: which mark' },
       { type: 'table', head: ['Mark', 'Placed', 'Use it for'], rows: [
         ['Seal or stamp image', 'By hand, on chosen pages, any size', 'Approvals, certificates, company stamps'],
         ['Signature', 'By hand, on the signature line', 'Agreeing to the document — see the signing guide'],

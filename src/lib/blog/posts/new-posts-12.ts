@@ -17,6 +17,7 @@ export const newPosts12: BlogPost[] = [
       { type: 'p', text: 'A .docx needs to become a PDF for a resume, a report, or a document that has to open identically for everyone. On Windows you have built-in options, such as Word\u2019s export and the Print to PDF printer, and the [Word to PDF tool](/tools/word-to-pdf) covers the case where Office is not installed at all.' },
       { type: 'p', text: 'Here is how to convert a Word document to PDF on Windows for free.' },
       { type: 'h2', text: 'How do I convert Word to PDF on Windows?' },
+      { type: 'h3', text: 'Save As PDF in four clicks' },
       { type: 'steps', items: [
         'Open the document in Word on your Windows PC.',
         'Choose File > Save As, or Save a Copy if AutoSave is on.',
@@ -26,6 +27,7 @@ export const newPosts12: BlogPost[] = [
       { type: 'p', text: 'Word\u2019s own export is the cleanest conversion because the program that made the document does the job. File > Export > Create PDF/XPS produces the same result.' },
       { type: 'callout', title: 'No Word installed?', text: 'Word for the web can open the file and export a PDF for free, or you can convert the .docx directly in a browser tool, which needs no Office at all.' },
       { type: 'h2', text: 'Convert any file with Microsoft Print to PDF' },
+      { type: 'h3', text: 'Print to PDF from any program' },
       { type: 'steps', items: [
         'Open the document in any program that can print it, such as Word, Notepad, or your browser.',
         'Press Ctrl + P to open the print dialog.',
@@ -36,6 +38,7 @@ export const newPosts12: BlogPost[] = [
       { type: 'p', text: 'Print to PDF is built into Windows 10 and 11 and works from any application. It is the fastest option when the document is already open and you just need a PDF copy.' },
       { type: 'h2', text: 'Convert a DOCX in your browser without Office' },
       { type: 'p', text: 'When you receive a Word file but do not have Office, or you want a conversion that runs locally and keeps the formatting, a browser-based tool turns the .docx into a PDF with no install:' },
+      { type: 'h3', text: 'Convert without Office in three steps' },
       { type: 'steps', items: [
         'Open the Word to PDF tool in Chrome or Edge on your Windows PC.',
         'Drag the .docx file into the tool, or click to browse.',

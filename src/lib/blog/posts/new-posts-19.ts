@@ -10,10 +10,12 @@ export const newPosts19: BlogPost[] = [
     published: '2026-09-24',
     updated: '2026-12-06',
     tool: 'pdf-to-jpg',
+    experience: 'I render PDF pages to PNG for slides, and the choice I make first is the resolution. Standard is fine for a screen, but a chart that will be projected needs High, because a render cannot be sharpened afterwards.',
     blocks: [
       { type: 'p', text: 'A PDF page is drawn when it is displayed, so it is not stored as a picture you can drop into a slide, a design tool or a chat. To convert a PDF to a PNG image, you render each page to pixels — one PNG per page, in the same order as the document.' },
       { type: 'h2', text: 'How do I convert a PDF to a PNG image?' },
       { type: 'p', text: 'Open a PDF-to-image converter, add the PDF, choose PNG as the format and pick a resolution, then convert and download. Slate PDF renders every page in your browser at 144 or 216 DPI, so nothing is uploaded. One page gives one PNG; several pages download together as a ZIP.' },
+      { type: 'h3', text: 'Pick PNG, pick a resolution, convert' },
       { type: 'steps', items: [
         'Open [PDF to JPG](/tools/pdf-to-jpg) — it saves PNG as well as JPEG — and add your PDF.',
         'Set Format to PNG.',
@@ -30,6 +32,7 @@ export const newPosts19: BlogPost[] = [
       ] },
       { type: 'h2', text: 'What size will the PNG be?' },
       { type: 'p', text: 'The pixel size follows the page size and the resolution you pick:' },
+      { type: 'h3', text: 'Standard or High: what the pixels work out to' },
       { type: 'table', head: ['Page', 'Standard (144 DPI)', 'High (216 DPI)'], rows: [
         ['A4', 'about 1,190 × 1,683 px', 'about 1,785 × 2,525 px'],
         ['US Letter', '1,224 × 1,584 px', '1,836 × 2,376 px'],
@@ -40,6 +43,7 @@ export const newPosts19: BlogPost[] = [
       { type: 'h2', text: 'Converting just one page' },
       { type: 'p', text: 'The converter renders every page of the file. For a 60-page report where you need one chart, [extract that page](/tools/extract-pages) into its own PDF first and convert it — faster, and no ZIP to dig through. You can also convert several PDFs in one go; each one is rendered page by page.' },
       { type: 'h2', text: 'What goes wrong' },
+      { type: 'h3', text: 'Soft images and missing DPI' },
       { type: 'list', items: [
         'The PNG looks soft when enlarged: you used Standard. Convert again at High; a render cannot be sharpened afterwards.',
         'You need 300 DPI or more: the browser tool tops out at 216 DPI. Export from the original design file, or use the free command-line tool pdftoppm (pdftoppm -png -r 300 input.pdf page).',
@@ -67,10 +71,12 @@ export const newPosts19: BlogPost[] = [
     published: '2026-09-24',
     updated: '2026-12-06',
     tool: 'ocr-pdf',
+    experience: 'I check whether a PDF is a scan before I promise a client a text edit, and the test I trust is trying to select a single word. If nothing highlights, the page is a picture, and no amount of clicking will change that.',
     blocks: [
       { type: 'p', text: 'A scanned PDF is a picture of a page. The letters on it are pixels, not characters, which is why you cannot select a word, copy a sentence or search with Ctrl+F. Two PDFs that look identical on screen can behave completely differently, so it pays to tell if a PDF is a scanned document before deciding what to do with it.' },
       { type: 'h2', text: 'How can you tell if a PDF is a scanned document?' },
       { type: 'p', text: 'Try to select a single word and search for one you can see. If you cannot highlight individual words and the search finds nothing, the page is a scan — a picture with no text layer. Zooming in confirms it: scanned text turns grainy, while real text stays sharp at any size. Run all three on a few pages.' },
+      { type: 'h3', text: 'The two tests that settle it' },
       { type: 'list', items: [
         'Try to select a word. In a digital PDF, dragging across text highlights individual words. In a scan, nothing highlights, or a box is drawn over the whole page.',
         'Search with Ctrl+F or Cmd+F for a distinctive word you can see. A real text layer finds it instantly; a picture-only page returns nothing.',
@@ -86,6 +92,7 @@ export const newPosts19: BlogPost[] = [
         ['File size per page', 'Usually small', 'Usually much larger', 'Usually much larger'],
       ] },
       { type: 'h2', text: 'Two more clues' },
+      { type: 'h3', text: 'Check the document properties' },
       { type: 'list', items: [
         'Open the document properties (Ctrl+D in Acrobat Reader, or Tools > Show Inspector in Preview on a Mac). The Creator or Producer field often names the scanner or scanning app.',
         'Open the file in [Edit PDF](/tools/edit-pdf). Any page with no real text shows the message "No editable text on this page — it is probably a scan", which gives you a page-by-page verdict.',
@@ -100,6 +107,7 @@ export const newPosts19: BlogPost[] = [
       { type: 'h2', text: 'What a scan means for editing and copying' },
       { type: 'p', text: 'If a PDF is a scan, text tools around it fail for the same reason: there are no characters to read. Copying produces nothing, translation and summarising stop with a "no text found" message, and an editor cannot touch the letters. The fix in every case is the same — run OCR to add a real text layer.' },
       { type: 'h2', text: 'Make a scanned PDF searchable with OCR' },
+      { type: 'h3', text: 'Build a text layer with OCR' },
       { type: 'steps', items: [
         'Open [OCR PDF](/tools/ocr-pdf) and add your scanned PDF.',
         'Choose the document language — up to three for mixed-language files.',
@@ -132,6 +140,7 @@ export const newPosts19: BlogPost[] = [
       { type: 'p', text: 'Scanning in black and white collapses the page to dark ink on white paper. The payoff is cleaner text, a smaller file, no grey cast or yellowed paper, and scans that look like they came off an office copier. On a printer you often have to dig through driver settings to find the colour mode. To scan a document in black and white with your phone, it is one tap on the review screen.' },
       { type: 'h2', text: 'How do I scan a document in black and white?' },
       { type: 'p', text: 'Open the [Scan PDF tool](/tools/scan-pdf) on your phone and capture the page with the camera, or import a photo of it. On the review screen tap Filters and choose B&W. The page turns into black text on white paper, with shadows removed. Tap “Apply this filter to all” pages for a multi-page document, then Save PDF.' },
+      { type: 'h3', text: 'Capture, open Filters, choose B&W' },
       { type: 'steps', items: [
         'Open Scan PDF and capture or import the page.',
         'Tap the thumbnail to open the review screen.',
@@ -148,6 +157,7 @@ export const newPosts19: BlogPost[] = [
       ] },
       { type: 'h2', text: 'B&W, Grayscale or Light text?' },
       { type: 'p', text: 'The scanner has six filters, and three of them are “not colour”. They do different jobs:' },
+      { type: 'h3', text: 'Three not-colour filters, three jobs' },
       { type: 'table', head: ['Filter', 'What it does', 'Use it for'], rows: [
         ['B&W', 'Crisp black text on white paper; adapts to shadows across the page instead of using one global threshold', 'Printed text, contracts, letters, forms'],
         ['Grayscale', 'Cleans up the lighting and whitens the paper, but keeps the shades of grey', 'Pencil sketches, documents with photos, signatures you want to look natural'],
@@ -163,6 +173,7 @@ export const newPosts19: BlogPost[] = [
       { type: 'h2', text: 'Converting a PDF you already have to black and white' },
       { type: 'p', text: 'The scanner works on camera shots and images, not on existing PDF files. To turn a colour PDF scan into black and white: convert its pages to JPG images, import those images into the scanner, apply B&W to all pages, and save a new PDF. Tick Recognize text (OCR) when saving, because the old text layer does not carry over through images. For a PDF that was created digitally (not scanned), it is better to export it again from the original application in black and white or to print it in grayscale.' },
       { type: 'h2', text: 'Run this test before you commit' },
+      { type: 'h3', text: 'Check the smallest print before you commit' },
       { type: 'p', text: 'After applying B&W, pinch to zoom on the smallest print on the page (a footnote, a page number, a decimal point in an amount). If tiny characters have filled in or broken apart, the page needs Grayscale or a contrast tweak, not B&W. Big headings always look fine; it is the small print that tells you whether the filter is right for that page.' },
     ],
     faqs: [
@@ -188,6 +199,7 @@ export const newPosts19: BlogPost[] = [
       { type: 'p', text: 'An office printer with a duplex feeder scans both sides of a sheet in one pass. A phone camera sees one side at a time. You can still scan both sides of a document into one PDF without special hardware: capture the front, flip the sheet, capture the back, and keep the pages in front-back order. The result reads exactly like the paper original.' },
       { type: 'h2', text: 'How do I scan both sides of a document into one PDF?' },
       { type: 'p', text: 'Open the [Scan PDF tool](/tools/scan-pdf) on your phone and tap Open camera. Capture the front of the first sheet, flip it over in the same spot, and the scanner captures the back. Repeat sheet by sheet so every back follows its front, then tap Save PDF to get one PDF with all the pages in order.' },
+      { type: 'h3', text: 'Front, flip, back, repeat' },
       { type: 'steps', items: [
         'Open Scan PDF and tap Open camera.',
         'Capture the front of the sheet.',
@@ -196,6 +208,7 @@ export const newPosts19: BlogPost[] = [
         'Check the order, then Save PDF.',
       ] },
       { type: 'h2', text: 'The sheet-by-sheet method, step by step' },
+      { type: 'h3', text: 'One sheet at a time on a dark surface' },
       { type: 'steps', items: [
         'Open the Scan PDF tool in your phone’s browser, tap Open camera and leave the mode on Document.',
         'Lay the first sheet front side up on a dark surface. When the outline turns green, the front is captured automatically (or tap the shutter).',
@@ -208,6 +221,7 @@ export const newPosts19: BlogPost[] = [
       { type: 'callout', title: 'Why sheet by sheet beats two passes', text: 'With a phone there is no feeder to speed up, so scanning all the fronts first and all the backs later saves almost no time. It just creates a sorting job at the end. Flipping each sheet in place keeps every back next to its front, and that is the only rule that really matters in a two-sided scan.' },
       { type: 'h2', text: 'Fixing the order if pages end up out of place' },
       { type: 'p', text: 'Maybe you scanned all the fronts and then all the backs, or a page captured twice. Open Reorder on the review screen. Every page appears as a numbered thumbnail with a drag handle in the corner: drag the page by the handle to where it belongs. For a single page that needs to travel far, tap it and use First, Earlier, Later or Last. Delete duplicates with Delete, and if you move something by mistake, the undo button at the top puts it back.' },
+      { type: 'h3', text: 'Fronts first, backs later: how to fix it' },
       { type: 'table', head: ['What happened', 'Fix'], rows: [
         ['All fronts first, then all backs', 'In Reorder, drag each back to sit right after its front'],
         ['Backs scanned in reverse order', 'Work from the last back: move it after the first front, and so on'],
@@ -247,10 +261,12 @@ export const newPosts19: BlogPost[] = [
     published: '2026-09-24',
     updated: '2026-10-13',
     tool: 'ocr-pdf',
+    experience: 'I translate scanned letters by running OCR first, and the check I never skip is reading the recognised text before translating. A misread word becomes a confidently wrong translation, and a wrong digit stays wrong in every language.',
     blocks: [
       { type: 'p', text: 'Drag a scanned PDF into most translators and nothing useful happens: the file comes back untouched or with zero text. That is not a bug — a scan is a picture of a page, and translators can only read characters. So to translate a scanned PDF, you always take two steps: recognise the text, then translate it.' },
       { type: 'h2', text: 'How do I translate a scanned PDF?' },
       { type: 'p', text: 'Run OCR on the scanned PDF first, so the page images become real text, then put the recognised PDF through a translator. In Slate PDF that is OCR PDF, which runs on your device, followed by Translate PDF, which covers 42 languages. Check a paragraph of the recognised text before translating, because OCR errors carry straight through.' },
+      { type: 'h3', text: 'OCR first, then translate' },
       { type: 'steps', items: [
         'Open [OCR PDF](/tools/ocr-pdf), add the scan and choose the language it is written in — up to three for mixed documents.',
         'Click Start OCR, then download the searchable PDF.',
@@ -261,6 +277,7 @@ export const newPosts19: BlogPost[] = [
       { type: 'h2', text: 'Why translators reject scans' },
       { type: 'p', text: 'A translation tool works by extracting the text from the PDF and sending those words to a translation engine. When the PDF is a scan, the extraction step finds nothing, because the letters are pixels. Some services quietly return the original; Slate PDF stops with "No text found in the PDF. The file may be scanned/image-based." The fix is identical either way — give the file a real text layer first. If you are not sure what you have, [check whether the PDF is a scan](/blog/how-to-tell-if-a-pdf-is-a-scanned-document).' },
       { type: 'h2', text: 'Where each step runs' },
+      { type: 'h3', text: 'Where the OCR and translation run' },
       { type: 'table', head: ['Step', 'Runs where', 'What leaves your device'], rows: [
         ['OCR PDF', 'In your browser', 'Nothing. The language model downloads once, the first time'],
         ['Check the text', 'On your device', 'Nothing'],
@@ -276,6 +293,7 @@ export const newPosts19: BlogPost[] = [
         'For languages written in other scripts, such as Arabic, Chinese or Russian, the downloaded PDF draws the translation as an image of the text. Copy it from the screen if you need editable text.',
       ] },
       { type: 'h2', text: 'Tips for better recognition on difficult scans' },
+      { type: 'h3', text: 'Set the OCR language to the scan’s language' },
       { type: 'list', items: [
         'Set the OCR language to the language of the scan, not the language you want. The engine needs to know which letters to expect.',
         'A clean, flat, well-lit capture reads far better than a skewed or shadowed photo. Rescan if you can.',
