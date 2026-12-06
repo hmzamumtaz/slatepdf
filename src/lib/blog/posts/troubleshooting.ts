@@ -10,6 +10,7 @@ export const troubleshootingPosts: BlogPost[] = [
     published: '2026-03-01',
     updated: '2026-12-06',
     tool: 'repair-pdf',
+    experience: 'I have repaired PDFs that would not open after a download cut out halfway, and the first thing I check is whether another copy exists somewhere: the sent folder, the cloud drive, the original download link. Repair is a second resort, and a fresh download is faster when the file is still there to fetch.',
     blocks: [
       { type: 'p', text: 'A PDF that will not open is usually not as broken as the error message suggests. Most damage is to the index rather than the content, and an index can be rebuilt.' },
       { type: 'h2', text: 'How do I repair a corrupted PDF online?' },
@@ -30,6 +31,7 @@ export const troubleshootingPosts: BlogPost[] = [
         ['Wrong file type renamed .pdf', 'No — it was never a PDF'],
         ['Encrypted with an unknown password', 'Not damage; you need the password'],
       ] },
+      { type: 'h3', text: 'The cross-reference table is the map' },
       { type: 'p', text: 'The cross-reference table is a map of where every object lives in the file. Damage it and a reader cannot find anything, even though the content is entirely intact — which is why rebuilding the map so often restores the whole document.' },
       { type: 'callout', title: 'A truncated file is not repairable', text: 'If the download stopped halfway, the missing bytes do not exist anywhere. Repair can recover the pages that arrived. The rest requires downloading it again.' },
       { type: 'p', text: 'Password-protected files are a separate case. The Repair PDF tool cannot read an encrypted file, so it stops and asks you to [remove the password with Unlock PDF](/tools/unlock-pdf) first — you will need to know it — and then bring the unlocked copy back.' },
@@ -41,6 +43,7 @@ export const troubleshootingPosts: BlogPost[] = [
         'Check it is really a PDF — open it in a text editor and look for %PDF in the first line.',
         'Try it on another device, to rule out one broken installation.',
       ] },
+      { type: 'h3', text: 'Try another reader first' },
       { type: 'p', text: 'A surprising number of "corrupted" PDFs are simply files a particular reader dislikes.' },
       { type: 'h2', text: 'How PDFs get damaged' },
       { type: 'list', items: [
@@ -52,6 +55,7 @@ export const troubleshootingPosts: BlogPost[] = [
         'Email systems mangling an attachment in transit.',
       ] },
       { type: 'h2', text: 'If repair does not work' },
+      { type: 'h3', text: 'Look for another copy first' },
       { type: 'p', text: 'Check for other copies before doing anything drastic: your email sent folder, the cloud drive\'s version history, a backup, the person who sent it. Cloud storage keeps previous versions for weeks and this is exactly what that feature is for. An earlier copy that opens is worth more than any amount of forensic recovery. If the file opens but shows nothing, see [how to fix a PDF that opens blank](/blog/how-to-fix-a-pdf-that-opens-blank).' },
       { type: 'list', items: [
         'If you have the source Word, Excel or design file, export a fresh PDF from it rather than fighting the damaged one.',
@@ -87,6 +91,7 @@ export const troubleshootingPosts: BlogPost[] = [
     published: '2026-03-28',
     updated: '2026-12-06',
     tool: 'repair-pdf',
+    experience: 'I have chased a “corrupted” PDF that turned out to be an HTML error page saved with a .pdf extension, and the giveaway was the file size: a few kilobytes for a document that should have been megabytes. Now I open any stubborn file in a text editor first and look for %PDF- at the top.',
     blocks: [
       { type: 'p', text: 'A PDF that won\'t open has half a dozen possible causes, and they are quick to eliminate in the right order. Start with the cheapest checks and only reach for repair tools once the simple explanations are ruled out.' },
       { type: 'list', items: [
@@ -114,6 +119,7 @@ export const troubleshootingPosts: BlogPost[] = [
       ] },
       { type: 'callout', title: 'Check it is really a PDF', text: 'Open the file in a text editor. A real PDF starts with %PDF- followed by a version number. If you see HTML, you downloaded an error page. If you see something else entirely, the extension is wrong.' },
       { type: 'h2', text: 'The HTML error page trap' },
+      { type: 'h3', text: 'The server sent an error page, not a PDF' },
       { type: 'p', text: 'This is more common than it sounds. A download link expires or requires a login, the server returns an error page, and the browser saves it with the .pdf name you asked for. The file is a few kilobytes and contains a web page. No PDF tool will ever open it — you need a working link, usually by logging in to the site and downloading again.' },
       { type: 'h2', text: 'Fixes by device' },
       { type: 'table', head: ['Where', 'Quick fix'], rows: [
@@ -125,6 +131,7 @@ export const troubleshootingPosts: BlogPost[] = [
         ['Work laptop', 'Security software may block it — try a browser, then ask IT'],
       ] },
       { type: 'h2', text: 'Still inside a zip, or blocked by Windows' },
+      { type: 'h3', text: 'Still zipped, or blocked by Windows' },
       { type: 'p', text: 'Two Windows traps catch people often. First, a file still sitting inside a zipped folder: double-clicking it there hands your reader a temporary copy that some readers cannot open, so extract the file first with right-click → Extract All and open the extracted copy. Second, Windows marks files downloaded from the internet as blocked: right-click the file → Properties and, if there is an Unblock checkbox at the bottom, tick it and click Apply.' },
       { type: 'h2', text: 'Check the size against what you were sent' },
       { type: 'p', text: 'If the sender told you the file size, compare it with the copy on your disk. A file much smaller than stated means the download stopped partway — no reader can open a half-downloaded PDF, and no repair tool can complete it. Download it again, ideally from a cloud link rather than an attachment, and compare the sizes before trying anything else.' },
@@ -137,6 +144,7 @@ export const troubleshootingPosts: BlogPost[] = [
       { type: 'h2', text: 'When the file really is damaged' },
       { type: 'p', text: '[Repair PDF](/tools/repair-pdf) first tries a structural fix — rebuilding the cross-reference table, object numbering and trailer that tell a reader where everything is. If that is beyond saving, it re-renders every page it can still draw into a new PDF with a searchable text layer. The message after the run says which happened. A truncated download cannot be completed by any tool; repair recovers what arrived. [How to repair a corrupted PDF](/blog/how-to-repair-a-corrupted-pdf) covers the details.' },
       { type: 'h2', text: 'What I do before anything else' },
+      { type: 'h3', text: 'Download twice and compare' },
       { type: 'p', text: 'Download the file twice and compare the sizes. If they differ, the connection is cutting off and repair is the wrong tool. And never save over the only copy while experimenting — make a duplicate first, so a failed fix cannot make things worse. If the PDF opens but shows white pages, that is a different problem: see [how to fix a PDF that opens blank](/blog/how-to-fix-a-pdf-that-opens-blank).' },
       { type: 'h2', text: 'Before you give up' },
       { type: 'list', items: [
@@ -166,6 +174,7 @@ export const troubleshootingPosts: BlogPost[] = [
     published: '2026-04-16',
     updated: '2026-11-29',
     tool: 'pdf-to-jpg',
+    experience: 'I have diagnosed blurry PDFs by zooming to 400% on a single letter, and that one test settles it: sharp edges mean vector text and a viewer problem, soft edges mean the detail was never captured. I do that before I re-scan anything, because rescanning a file that was fine wastes an afternoon.',
     blocks: [
       { type: 'p', text: 'The first thing to establish is whether the blur is in the file or in how you are looking at it. That takes one test, and it decides whether the fix takes seconds or is impossible. If the problem is not softness but pictures missing entirely, [why PDF images are not showing](/blog/why-are-my-pdf-images-not-showing) covers that separately.' },
       { type: 'h2', text: 'Why is my PDF blurry?' },
@@ -223,6 +232,7 @@ export const troubleshootingPosts: BlogPost[] = [
     published: '2026-05-14',
     updated: '2026-12-06',
     tool: 'ocr-pdf',
+    experience: 'I have opened a document where every heading had changed into a different typeface, and the cause was a font the file named but never embedded. My fix now is to check the embedded fonts before I send anything important, because substitution changes line breaks and page counts, not just the look.',
     blocks: [
       { type: 'p', text: 'A PDF can either carry its fonts inside it or simply name them and hope the reader has them. Almost every PDF font problem you will ever see comes from the second case. Colours and layout can shift too, even when the fonts are right — screens interpret the same file differently, and that side is covered below. If the missing pieces are pictures rather than letters, [why PDF images are not showing](/blog/why-are-my-pdf-images-not-showing) covers that separately — the causes are different.' },
       { type: 'h2', text: 'What you see, and which side it is' },
@@ -301,6 +311,7 @@ export const troubleshootingPosts: BlogPost[] = [
     published: '2026-04-01',
     updated: '2026-12-06',
     tool: 'ocr-pdf',
+    experience: 'I have OCRed a stack of old scans so I could search them, and the habit that pays off is doing it before compressing, not after. Recognition needs the cleanest image you have, and I test the result with Ctrl+F on a word I can see before I file the document away.',
     blocks: [
       { type: 'p', text: 'An unsearchable archive is a filing cabinet. Everything is in there and finding anything requires knowing where you put it. OCR is what makes a scanned PDF searchable, turning a pile of page images into something you can actually query.' },
       { type: 'h2', text: 'How do you make scanned PDF searchable?' },
@@ -313,6 +324,7 @@ export const troubleshootingPosts: BlogPost[] = [
         'Spot-check the recognition on a page with numbers or names.',
       ] },
       { type: 'h2', text: 'What the text layer is' },
+      { type: 'h3', text: 'How the text layer is built' },
       { type: 'p', text: 'Each page is re-rendered as a high-quality image (about 216 DPI) and the recognised words are placed on top, near-invisibly, each positioned over the word it was read from. The page looks the same; selecting text highlights in the right place; searching finds words; a screen reader can read it. Because the page is rebuilt, links and form fields from the original are not carried over — keep the original file.' },
       { type: 'p', text: 'Recognition happens on your own device. The language model downloads once the first time it is needed; the scan itself never leaves your computer.' },
       { type: 'h2', text: 'Getting good accuracy' },
@@ -325,10 +337,12 @@ export const troubleshootingPosts: BlogPost[] = [
       ] },
       { type: 'p', text: 'Crooked phone photos are the most common cause of poor results. [Straighten the scan first](/blog/how-to-straighten-a-crooked-scan-or-photo), then run OCR.' },
       { type: 'h2', text: 'Should I OCR before or after compressing?' },
+      { type: 'h3', text: 'OCR first, compress second' },
       { type: 'p', text: 'Before. Recognition accuracy depends on image quality, so OCR the clean scan first. Then compress gently and test: with [Compress PDF](/tools/compress-pdf), very small targets turn pages into plain images, which throws the text layer away along with the detail. After compressing, search for a word again — if it is no longer found, use a larger target. More in [how to compress a scanned PDF](/blog/how-to-compress-a-scanned-pdf).' },
       { type: 'h2', text: 'Is my PDF already searchable?' },
       { type: 'p', text: 'Check before you run OCR. Press Ctrl+F or Cmd+F and search for a word you can see on the page. If it is found and highlighted, the PDF already has text and OCR is not needed — running it anyway would replace crisp real text with a page image plus a recognised layer, which is a step backwards. Only scans and image-only pages need it.' },
       { type: 'h2', text: 'What it will get wrong' },
+      { type: 'h3', text: 'What OCR still gets wrong' },
       { type: 'p', text: 'Confusions between similar shapes — 0 and O, 1 and l, 5 and S, rn and m. In prose these are visible and harmless; in a column of figures or a reference number they are invisible and consequential. Check anything numeric against the image.' },
       { type: 'h2', text: 'My routine for a batch of scans' },
       { type: 'p', text: 'The tool processes one PDF at a time, so for a stack of related scans I merge them into one file first and run OCR once. Then I search for three things: a word from the first page, one from the last, and a number from somewhere in the middle. If all three are found, the run worked end to end. If a single page fails, it is almost always that page\'s scan quality, not the software.' },

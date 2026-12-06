@@ -10,6 +10,7 @@ export const troubleshootingPosts4: BlogPost[] = [
     published: '2026-08-21',
     updated: '2026-12-06',
     tool: 'repair-pdf',
+    experience: 'I have opened a PDF to find every page white and assumed the file was empty, when the viewer was the problem all along. My first step now is opening the same file in a browser: if the pages appear there, the document is fine and the reader is at fault.',
     blocks: [
       { type: 'p', text: 'A PDF that opens blank — the right number of pages, every one of them white — is usually better news than a PDF that will not open at all. The file structure is sound enough for the reader to count the pages, which means the content is very often still inside the file and simply is not being drawn.' },
       { type: 'h2', text: 'Why does my PDF open blank?' },
@@ -84,6 +85,7 @@ export const troubleshootingPosts4: BlogPost[] = [
     published: '2026-08-18',
     updated: '2026-12-06',
     tool: 'optimize-pdf',
+    experience: 'I have sent a PDF with the wrong version attached and only noticed when the recipient quoted the old figures back at me. Now I run the same five checks every time: version, order, redactions, metadata and rendering, and I open the finished file from my downloads folder, not from the editor.',
     blocks: [
       { type: 'p', text: 'Almost every PDF incident — the leaked name, the blank form, the wrong version, the reviewer comment left in a client file — would have been caught by two minutes of checking before sending. Here is what to look at, in the order that catches the most problems fastest.' },
       { type: 'h2', text: 'Check PDF before sending: what should you look for?' },
@@ -103,6 +105,7 @@ export const troubleshootingPosts4: BlogPost[] = [
         'Check nothing internal survived — draft watermarks, working columns, reviewer comments.',
         'Confirm this is the final version, not the draft with a similar filename.',
       ] },
+      { type: 'h3', text: 'Compare the two near-identical files' },
       { type: 'p', text: 'If you are not sure which of two near-identical files is the final one, run both through [Compare PDF](/tools/compare-pdf). It reports whether they match, how similar they are and which pages differ — faster than reading twenty pages side by side.' },
       { type: 'h2', text: 'Anything you removed' },
       { type: 'steps', items: [
@@ -120,6 +123,7 @@ export const troubleshootingPosts4: BlogPost[] = [
         'Check the filename itself does not disclose something.',
       ] },
       { type: 'callout', title: 'The Title field is the one that catches people', text: 'It usually holds the original filename. "offer-v3-final-lowball.docx" sitting in the properties of a document you carefully redacted is a bad way to end a negotiation.' },
+      { type: 'h3', text: 'Clear metadata with Optimize PDF' },
       { type: 'p', text: 'To clear those fields, run the file through [Optimize PDF](/tools/optimize-pdf) with "Remove document metadata" ticked. It blanks the title, author, subject, keywords, creator and producer fields and repacks the file without touching the pages, all in your browser. It does not delete comments or attachments, so check those separately. For the wider picture, see [how to remove metadata from a PDF](/blog/how-to-remove-metadata-from-a-pdf).' },
       { type: 'h2', text: 'Rendering' },
       { type: 'steps', items: [
@@ -147,6 +151,7 @@ export const troubleshootingPosts4: BlogPost[] = [
       { type: 'p', text: 'Run the full list on anything going outside your organisation, anything with legal effect, anything you have redacted, and anything being published. For an internal draft to a colleague, the content checks are enough.' },
       { type: 'h2', text: 'Build the checks into how you work' },
       { type: 'p', text: 'A checklist you have to remember is a checklist you will skip on the day you are busy. The checks that survive are the ones attached to a step you already take: renaming the file, attaching it, writing the covering message.' },
+      { type: 'h3', text: 'Two habits that carry most of the value' },
       { type: 'p', text: 'Two habits carry most of the value. Always open the finished file from your downloads folder before attaching it — that one action catches wrong versions, blank forms and failed exports. And always write the covering message before attaching, so you are forced to describe what you are sending and notice when the description does not match the file.' },
       { type: 'callout', title: 'Never skip the paste test on a redaction', text: 'If I redact anything, I copy the whole page, paste it into a plain text editor and search for the name I removed. It takes ten seconds. Skipping it is how redaction failures end up in the news.' },
       { type: 'p', text: 'For teams, agree a short standard: naming convention, metadata cleared, second reader check on anything external. Written down once, it stops being something each person decides individually under time pressure.' },
@@ -170,6 +175,7 @@ export const troubleshootingPosts4: BlogPost[] = [
     published: '2026-08-12',
     updated: '2026-10-13',
     tool: 'ocr-pdf',
+    experience: 'I have run OCR on a scanned report and assumed it was accessible, then watched a screen reader announce nothing but page numbers. OCR gives a document text; it does not give it headings or reading order, and that distinction is what I check first now.',
     blocks: [
       { type: 'p', text: 'A PDF describes where marks go on a page. A screen reader needs to know what those marks mean — this is a heading, this is a table cell, this image shows a chart. Bridging that gap is what accessibility work on a PDF consists of, and knowing how to make a PDF accessible mostly means knowing which gap to close first.' },
       { type: 'h2', text: 'How do you make a PDF accessible?' },
@@ -193,11 +199,13 @@ export const troubleshootingPosts4: BlogPost[] = [
         'Sufficient colour contrast — WCAG asks for at least 4.5:1 for normal body text — and meaning not carried by colour alone.',
       ] },
       { type: 'h2', text: 'The single biggest problem: scanned pages' },
+      { type: 'h3', text: 'Scans have no text for a screen reader' },
       { type: 'p', text: 'Scanned documents. A screen reader encountering a scan finds no text at all and announces nothing. The user has an empty document. Running OCR is the single highest-impact accessibility improvement available for most archives, and it takes one pass. If you are unsure whether a file is a scan, [this quick test](/blog/how-to-tell-if-a-pdf-is-a-scanned-document) tells you in seconds.' },
       { type: 'p', text: '[OCR PDF](/tools/ocr-pdf) recognises the text on each page in your browser — you can pick up to three document languages from 44 — and lays an invisible, selectable text layer over the page image. The file is not uploaded. The language model is downloaded once the first time you use a language, then cached.' },
       { type: 'callout', title: 'OCR is the floor, not the ceiling', text: 'OCR makes text available. It does not create heading structure, tags or reading order, and the OCR tool here does not add them. It moves a document from unusable to readable, which is a large step and not the whole journey. See [making a scanned PDF searchable](/blog/how-to-make-a-scanned-pdf-searchable) for getting the cleanest recognition.' },
       { type: 'h2', text: 'Fix it at the source' },
       { type: 'p', text: 'Tagging is far easier to get right in the authoring tool than to add afterwards. In Word, use the built-in heading styles rather than manually formatting large bold text, use real lists and real tables, add alt text to images, run Review → Check Accessibility, and export with "Document structure tags for accessibility" enabled in the PDF options. The tags carry through into the PDF automatically.' },
+      { type: 'h3', text: 'Retro-fitting tags is laborious work' },
       { type: 'p', text: 'Retro-fitting tags to an untagged PDF is genuinely laborious work, which is why doing it in the source is worth insisting on. Browser tools — including Slate PDF — cannot add tags, alt text or a document language to an existing PDF; that needs a dedicated accessibility editor such as Acrobat Pro.' },
       { type: 'h2', text: 'Which fix helps which reader' },
       { type: 'table', head: ['Problem', 'Who it blocks', 'Where to fix it'], rows: [
@@ -217,6 +225,7 @@ export const troubleshootingPosts4: BlogPost[] = [
         'Test with an actual screen reader rather than only a checker.',
       ] },
       { type: 'h2', text: 'Test it the way a user would' },
+      { type: 'h3', text: 'Automated checkers catch the basics' },
       { type: 'p', text: 'Automated checkers such as the free PDF Accessibility Checker (PAC) catch missing tags, titles and alt text, but they cannot tell you whether the experience makes sense. A screen reader can. NVDA is free on Windows, and VoiceOver is built into every Mac and iPhone.' },
       { type: 'callout', title: 'Do this once and you will never skip it', text: 'Turn on a screen reader, close your eyes and try to find the second heading of your document. If you hear "image" or nothing at all, the file is not accessible, whatever the checker says. Five minutes of listening teaches more than an hour of checklist reading.' },
       { type: 'h2', text: 'Consider whether it should be a PDF' },
