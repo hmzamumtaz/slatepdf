@@ -10,7 +10,8 @@ export type Block =
   | { type: 'steps'; items: string[] }
   | { type: 'list'; items: string[] }
   | { type: 'table'; head: string[]; rows: string[][] }
-  | { type: 'callout'; title: string; text: string };
+  | { type: 'callout'; title: string; text: string }
+  | { type: 'image'; src: string; alt: string; width: number; height: number; caption?: string };
 
 export interface Faq {
   q: string;
@@ -88,6 +89,10 @@ export function postText(post: BlogPost): string {
         break;
       case 'callout':
         parts.push(b.title, b.text);
+        break;
+      case 'image':
+        parts.push(b.alt);
+        if (b.caption) parts.push(b.caption);
         break;
     }
   }

@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import type { Block } from '@/lib/blog';
 import { parseInline } from '@/lib/blog/inline';
@@ -94,6 +95,22 @@ export default function BlogBody({ blocks }: { blocks: Block[] }) {
                 <p className="font-semibold text-foreground mb-1">{block.title}</p>
                 <p className="text-[16px] leading-relaxed text-gray-700"><Inline text={block.text} /></p>
               </aside>
+            );
+          case 'image':
+            return (
+              <figure key={i} className="my-6">
+                <Image
+                  src={block.src}
+                  alt={block.alt}
+                  width={block.width}
+                  height={block.height}
+                  loading="lazy"
+                  className="w-full h-auto rounded-xl border border-border"
+                />
+                {block.caption ? (
+                  <figcaption className="mt-2 text-center text-sm text-gray-500">{block.caption}</figcaption>
+                ) : null}
+              </figure>
             );
         }
       })}

@@ -187,6 +187,7 @@ export const troubleshootingPosts3: BlogPost[] = [
         'If the pictures appear there, the document is intact. Fix the viewer (below) or simply send the recipient the downloaded file.',
         'If they are missing in the browser too, open it in one more reader (Acrobat, Preview on Mac). Missing everywhere means the file itself needs repair or re-export.',
       ] },
+      { type: 'image', src: '/blog/why-are-my-pdf-images-not-showing/30-second-test.svg', alt: 'Flowchart of the 30-second test. Download the PDF and open it in a browser. If the images appear, the PDF is fine and the viewer is the problem. If they are still missing, the file itself needs repair or re-export.', width: 1200, height: 630, caption: 'The 30-second test: open the PDF in a browser. Images there means the file is fine.' },
       { type: 'callout', title: 'Run this test before anything else', text: 'I have watched people re-export a 40-page report three times because Outlook\'s preview pane showed blank boxes. The file was fine every time. Thirty seconds in a second viewer saves the afternoon.' },
       { type: 'h2', text: 'Match your symptom to the cause' },
       { type: 'table', head: ['Symptom', 'Likely cause', 'Fix'], rows: [
