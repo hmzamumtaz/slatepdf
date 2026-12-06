@@ -8,7 +8,7 @@ export const site = {
   homeTitle: 'Free PDF Tools That Run in Your Browser',
   homeDescription: 'Merge, split, compress, convert, sign and edit PDFs right in your browser. Free, no sign-up, and your files are never uploaded.',
   heroBadge: 'Files never leave your device',
-  heroTitle: 'Every PDF tool you need,',
+  heroTitle: 'All the free PDF tools you need,',
   heroHighlight: 'free and private.',
   heroSubtitle: 'Merge, split, compress, convert, edit and sign documents in your browser. No uploads, no sign-up and no watermarks.',
   heroCta: 'See all PDF tools',

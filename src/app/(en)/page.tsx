@@ -139,7 +139,7 @@ export default function Home() {
           </div>
 
           <h1 className="mt-6 text-[2.6rem] sm:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.04] text-foreground text-balance">
-            Every PDF tool you need.
+            All the free PDF tools you need.
             <span className="block bg-gradient-to-r from-gray-400 via-gray-500 to-gray-400 bg-clip-text text-transparent pb-1">
               Zero uploads.
             </span>
