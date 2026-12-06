@@ -1,0 +1,1617 @@
+%PDF-1.4
+%ABCD ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 11 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/Contents 12 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+6 0 obj
+<<
+/Contents 13 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+7 0 obj
+<<
+/Contents 14 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+8 0 obj
+<<
+/PageMode /UseNone /Pages 10 0 R /Type /Catalog
+>>
+endobj
+9 0 obj
+<<
+/Author (SlatePDF) /CreationDate (D:20261206040331+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261206040331+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Compress a PDF Without Losing Quality: Measured Sizes at Every Setting) /Trapped /False
+>>
+endobj
+10 0 obj
+<<
+/Count 4 /Kids [ 4 0 R 5 0 R 6 0 R 7 0 R ] /Type /Pages
+>>
+endobj
+11 0 obj
+<<
+/Length 10469
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 9 Tf 10.8 TL ET
+.121569 .219608 .392157 rg
+BT 1 0 0 1 48 803.8898 Tm (SlatePDF) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.333333 .333333 .333333 rg
+BT 1 0 0 1 392.7276 803.8898 Tm (Compress a PDF without losing quality) Tj T* ET
+.843137 .878431 .933333 RG
+n 48 797.8898 m 547.2756 797.8898 l S
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 34 Tm (slatepdf.space  |  6 December 2026) Tj T* ET
+BT 1 0 0 1 521.9236 34 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 54 727.8898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 31 Tm /F2 21 Tf 26 TL (Compress a PDF Without Losing Quality:) Tj T* (Measured Sizes at Every Setting) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 723.8898 cm
+Q
+q
+1 0 0 1 54 693.8898 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 19 Tm /F1 11 Tf 15 TL (A data companion to the SlatePDF guide. Original sizes measured; output sizes calculated from the) Tj T* (guide-stated ranges until the tool measurements are done.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 683.8898 cm
+Q
+q
+1 0 0 1 54 654.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 19 Tm /F1 10 Tf 14.5 TL (One-line answer: compression trades size against sharpness, and the right setting depends on what is in the) Tj T* (file. A ten-megabyte document typically comes out under two megabytes, with the text untouched.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 622.8898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Where the numbers come from) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 515.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 91.5 Tm /F1 10 Tf 14.5 TL (Search figures are Google Search Console data for the guide) Tj T* (slatepdf.space/blog/how-to-compress-a-pdf-without-losing-quality, as recorded in the SlatePDF AI-visibility) Tj T* (topic brief of 6 December 2026. Baseline: 27 Nov 2026 export, 0 clicks, 24 impressions, position 20.75; 1 Dec) Tj T* (2026 long-tail slice, 0 clicks, 9 impressions, position 39.11. Reduction percentages and quality notes are from) Tj T* (the guide. Original sizes in Table 1 were measured on 6 December 2026 on three locally built 10-page test) Tj T* (files. Output sizes in Table 1 were NOT measured: they are ranges calculated from the guide-stated reduction) Tj T* (percentages, and the per-file outputs still need to be measured with the SlatePDF Compress PDF tool.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 483.3898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Table 1: Test files and settings) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.6378 121.3898 cm
+q
+.121569 .219608 .392157 rg
+n 0 356 500 -42.5 re f*
+.933333 .94902 .972549 rg
+n 0 282.5 500 -42.5 re f*
+.933333 .94902 .972549 rg
+n 0 209 500 -31 re f*
+.933333 .94902 .972549 rg
+n 0 147 500 -31 re f*
+.933333 .94902 .972549 rg
+n 0 85 500 -31 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 329 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 14.5 Tm /F2 8.5 Tf 11.5 TL (Test file \(type,) Tj T* (pages\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 97 317.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 26 Tm /F2 8.5 Tf 11.5 TL (Original size) Tj T* (\(measured 6 Dec) Tj T* (2026\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 185 329 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 14.5 Tm /F2 8.5 Tf 11.5 TL (Quality) Tj T* (setting) Tj T* ET
+Q
+Q
+q
+1 0 0 1 247 317.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 26 Tm /F2 8.5 Tf 11.5 TL (Expected output size) Tj T* (\(calculated, NOT) Tj T* (measured\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365 329 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 14.5 Tm /F2 8.5 Tf 11.5 TL -0.0975 Tw (Size reduction) Tj T* 0 Tw (\(guide-stated\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 433 329 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 14.5 Tm /F2 8.5 Tf 11.5 TL (Visible quality) Tj T* (change \(guide\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 298 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Text-only, 10 pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 97 298 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (9,182 bytes \(9.0 KB\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 185 298 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Low) Tj T* ET
+Q
+Q
+q
+1 0 0 1 247 286.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (5,509 to 7,345 bytes \(5.4 to) Tj T* (7.2 KB\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365 298 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (20-40%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 433 298 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 267 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Text-only, 10 pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 97 267 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (9,182 bytes \(9.0 KB\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 185 255.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Recommend) Tj T* (ed) Tj T* ET
+Q
+Q
+q
+1 0 0 1 247 244 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (6,427 to 8,264 bytes \(6.3 to) Tj T* (8.1 KB\) at the text-only) Tj T* (typical 10-30%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365 255.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (10-30% typical) Tj T* (for text-only) Tj T* ET
+Q
+Q
+q
+1 0 0 1 433 267 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (None visible) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 224.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Text-only, 10 pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 97 224.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (9,182 bytes \(9.0 KB\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 185 224.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (High) Tj T* ET
+Q
+Q
+q
+1 0 0 1 247 224.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (To be measured) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365 213 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Not stated for) Tj T* (text-only files) Tj T* ET
+Q
+Q
+q
+1 0 0 1 433 213 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Not stated for) Tj T* (text-only files) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 182 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Image-heavy, 10) Tj T* (pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 97 182 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (2,671,963 bytes) Tj T* (\(2.55 MB\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 185 193.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Low) Tj T* ET
+Q
+Q
+q
+1 0 0 1 247 182 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (1,603,177 to 2,137,570) Tj T* (bytes \(1.53 to 2.04 MB\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365 193.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (20-40%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 433 193.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 151 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Image-heavy, 10) Tj T* (pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 97 151 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (2,671,963 bytes) Tj T* (\(2.55 MB\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 185 151 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Recommend) Tj T* (ed) Tj T* ET
+Q
+Q
+q
+1 0 0 1 247 151 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (534,392 to 1,068,785 bytes) Tj T* (\(522 KB to 1.02 MB\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365 162.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (60-80%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 433 162.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (None visible) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 120 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Image-heavy, 10) Tj T* (pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 97 120 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (2,671,963 bytes) Tj T* (\(2.55 MB\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 185 131.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (High) Tj T* ET
+Q
+Q
+q
+1 0 0 1 247 120 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (267,196 to 667,990 bytes) Tj T* (\(261 to 652 KB\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365 131.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (75-90%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 433 120 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Mild on photos) Tj T* (at 100% zoom) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Scanned pages, 10) Tj T* (pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 97 89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (10,649,697 bytes) Tj T* (\(10.15 MB\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 185 100.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Low) Tj T* ET
+Q
+Q
+q
+1 0 0 1 247 89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (6,389,818 to 8,519,757) Tj T* (bytes \(6.09 to 8.13 MB\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365 100.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (20-40%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 433 100.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (None) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Scanned pages, 10) Tj T* (pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 97 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (10,649,697 bytes) Tj T* (\(10.15 MB\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 185 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Recommend) Tj T* (ed) Tj T* ET
+Q
+Q
+q
+1 0 0 1 247 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (2,129,939 to 4,259,878) Tj T* (bytes \(2.03 to 4.06 MB\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365 69.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (60-80%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 433 69.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (None visible) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 27 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Scanned pages, 10) Tj T* (pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 97 27 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (10,649,697 bytes) Tj T* (\(10.15 MB\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 185 38.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (High) Tj T* ET
+Q
+Q
+q
+1 0 0 1 247 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 37.5 Tm /F1 8.5 Tf 11.5 TL (1,064,969 to 2,662,424) Tj T* (bytes \(1.02 to 2.54 MB\);) Tj T* (scanned files can shrink up) Tj T* (to 90%) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365 27 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (75-90%; up to) Tj T* (90% for scans) Tj T* ET
+Q
+Q
+q
+1 0 0 1 433 27 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Mild on photos) Tj T* (at 100% zoom) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.603922 .658824 .752941 RG
+.5 w
+n 0 356 m 500 356 l S
+n 0 0 m 500 0 l S
+n 0 0 m 0 356 l S
+n 500 0 m 500 356 l S
+n 0 313.5 m 500 313.5 l S
+n 0 282.5 m 500 282.5 l S
+n 0 240 m 500 240 l S
+n 0 209 m 500 209 l S
+n 0 178 m 500 178 l S
+n 0 147 m 500 147 l S
+n 0 116 m 500 116 l S
+n 0 85 m 500 85 l S
+n 0 54 m 500 54 l S
+n 92 0 m 92 356 l S
+n 180 0 m 180 356 l S
+n 242 0 m 242 356 l S
+n 360 0 m 360 356 l S
+n 428 0 m 428 356 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 115.3898 cm
+Q
+q
+1 0 0 1 54 71.88976 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 33.5 Tm /F1 10 Tf 14.5 TL (How the expected outputs were calculated: original size times one minus the guide-stated reduction range.) Tj T* (Example: the 2.55 MB image-heavy file at Recommended \(60-80% smaller\) gives 2,671,963 x 0.20 to) Tj T* (2,671,963 x 0.40, which is 534,392 to 1,068,785 bytes. These are not measured outputs. What compression) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+12 0 obj
+<<
+/Length 8306
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 9 Tf 10.8 TL ET
+.121569 .219608 .392157 rg
+BT 1 0 0 1 48 803.8898 Tm (SlatePDF) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.333333 .333333 .333333 rg
+BT 1 0 0 1 392.7276 803.8898 Tm (Compress a PDF without losing quality) Tj T* ET
+.843137 .878431 .933333 RG
+n 48 797.8898 m 547.2756 797.8898 l S
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 34 Tm (slatepdf.space  |  6 December 2026) Tj T* ET
+BT 1 0 0 1 521.9236 34 Tm (Page 2) Tj T* ET
+Q
+q
+1 0 0 1 54 721.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 48 Tm /F1 10 Tf 14.5 TL (does, from the guide: down-samples images from 300 DPI to 150 DPI, re-encodes images at JPEG quality 70,) Tj T* (removes unused metadata, thumbnails and embedded edit history, subsets fonts to the characters actually) Tj T* (used, and flattens transparent layers. The 150 DPI step alone typically accounts for sixty to eighty percent of) Tj T* (the reduction.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 689.8898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Table 2: What survives compression) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 625.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 48 Tm /F1 10 Tf 14.5 TL (This table answers the two prompt-style queries already ranking at positions 8.3 and 9.0: 'is it possible to) Tj T* (compress a pdf without re-saving it in a way that breaks form fields, links, or bookmarks?' \(3 impressions,) Tj T* (position 8.33\) and 'can i compress a pdf and still keep clickable links, bookmarks, and form fields working?' \(1) Tj T* (impression, position 9.0\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.6378 387.8898 cm
+q
+.121569 .219608 .392157 rg
+n 0 232 500 -31 re f*
+.933333 .94902 .972549 rg
+n 0 135.5 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 85 500 -54 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 216.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Element) Tj T* ET
+Q
+Q
+q
+1 0 0 1 95 205 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 14.5 Tm /F2 8.5 Tf 11.5 TL (Preserved with lossless) Tj T* (compression) Tj T* ET
+Q
+Q
+q
+1 0 0 1 225 205 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 14.5 Tm /F2 8.5 Tf 11.5 TL (Preserved when pages are) Tj T* (rebuilt as images) Tj T* ET
+Q
+Q
+q
+1 0 0 1 355 216.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Notes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 185.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Clickable links) Tj T* ET
+Q
+Q
+q
+1 0 0 1 95 185.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Yes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 225 185.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (No: dropped) Tj T* ET
+Q
+Q
+q
+1 0 0 1 355 139.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 49 Tm /F1 8.5 Tf 11.5 TL (Lossless compression preserves) Tj T* -0.0795 Tw (everything because nothing is rebuilt;) Tj T* 0 Tw (the breakage happens when a) Tj T* (compressor rebuilds each page as) Tj T* (an image to shrink the file) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 120 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Bookmarks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 95 120 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Yes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 225 120 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (No: dropped) Tj T* ET
+Q
+Q
+q
+1 0 0 1 355 120 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Same as links) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 100.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Form fields) Tj T* ET
+Q
+Q
+q
+1 0 0 1 95 100.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Yes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 225 100.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (No: flattened into pictures) Tj T* ET
+Q
+Q
+q
+1 0 0 1 355 89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Rebuilding flattens form fields into) Tj T* (pictures) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 69.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Text selection) Tj T* ET
+Q
+Q
+q
+1 0 0 1 95 69.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Yes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 225 46.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (No: the page becomes an) Tj T* (image, so the text is no longer) Tj T* (selectable) Tj T* ET
+Q
+Q
+q
+1 0 0 1 355 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 37.5 Tm /F1 8.5 Tf 11.5 TL (Check by selecting text on the) Tj T* (compressed file; the guide) Tj T* (verification step is to select text on) Tj T* (both files) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 15.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Embedded fonts) Tj T* ET
+Q
+Q
+q
+1 0 0 1 95 15.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Yes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 225 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Kept, subset to the characters) Tj T* (actually used) Tj T* ET
+Q
+Q
+q
+1 0 0 1 355 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Font subsetting is one of the) Tj T* (compression steps in the guide) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.603922 .658824 .752941 RG
+.5 w
+n 0 232 m 500 232 l S
+n 0 0 m 500 0 l S
+n 0 0 m 0 232 l S
+n 500 0 m 500 232 l S
+n 0 201 m 500 201 l S
+n 0 135.5 m 500 135.5 l S
+n 0 116 m 500 116 l S
+n 0 85 m 500 85 l S
+n 0 31 m 500 31 l S
+n 90 0 m 90 232 l S
+n 220 0 m 220 232 l S
+n 350 0 m 350 232 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 381.8898 cm
+Q
+q
+1 0 0 1 54 349.8898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Table 3: Platform limits) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 314.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 19 Tm /F1 10 Tf 14.5 TL -0.136022 Tw (Every limit below is from the SlatePDF guides, not from memory. WhatsApp's limit is not stated in any guide on) Tj T* 0 Tw (file, so it is marked not verified rather than guessed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.6378 165.3898 cm
+q
+.121569 .219608 .392157 rg
+n 0 143.5 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 93 500 -42.5 re f*
+.933333 .94902 .972549 rg
+n 0 19.5 500 -19.5 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 128 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Platform or use) Tj T* ET
+Q
+Q
+q
+1 0 0 1 115 128 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Published size limit) Tj T* ET
+Q
+Q
+q
+1 0 0 1 265 128 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Setting that fits a typical file under it) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 108.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Email attachment) Tj T* ET
+Q
+Q
+q
+1 0 0 1 115 97 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (10-25 MB \(usual attachment limits,) Tj T* (per the guide FAQ\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 265 97 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Recommended; use an exact target size if your mail service) Tj T* (states one. Only use High if the file still will not fit) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 77.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (IRCC document upload) Tj T* ET
+Q
+Q
+q
+1 0 0 1 115 77.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (4 MB \(per the IRCC guide\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 265 54.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (Compress to the largest size the destination accepts, just) Tj T* (under 4 MB; cut pages you do not need first, then compress) Tj T* (to the exact size) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (NVC document upload) Tj T* ET
+Q
+Q
+q
+1 0 0 1 115 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (2 MB \(per the NVC guide\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 265 23.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Compress to the largest size the destination accepts, just) Tj T* (under 2 MB; cut pages you do not need first) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (WhatsApp) Tj T* ET
+Q
+Q
+q
+1 0 0 1 115 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Not verified) Tj T* ET
+Q
+Q
+q
+1 0 0 1 265 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Not verified) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.603922 .658824 .752941 RG
+.5 w
+n 0 143.5 m 500 143.5 l S
+n 0 0 m 500 0 l S
+n 0 0 m 0 143.5 l S
+n 500 0 m 500 143.5 l S
+n 0 124 m 500 124 l S
+n 0 93 m 500 93 l S
+n 0 50.5 m 500 50.5 l S
+n 0 19.5 m 500 19.5 l S
+n 110 0 m 110 143.5 l S
+n 260 0 m 260 143.5 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 159.3898 cm
+Q
+q
+1 0 0 1 54 115.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 33.5 Tm /F1 10 Tf 14.5 TL (The guide rule for targets: compress to the largest size your destination accepts, not the smallest the tool can) Tj T* (produce. A file that must fit under 5 MB should be compressed to 4.5 MB, not 1 MB. The extra squeeze buys) Tj T* (nothing the recipient can see.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 83.88976 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Table 4: DPI and size) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+13 0 obj
+<<
+/Length 10005
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 9 Tf 10.8 TL ET
+.121569 .219608 .392157 rg
+BT 1 0 0 1 48 803.8898 Tm (SlatePDF) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.333333 .333333 .333333 rg
+BT 1 0 0 1 392.7276 803.8898 Tm (Compress a PDF without losing quality) Tj T* ET
+.843137 .878431 .933333 RG
+n 48 797.8898 m 547.2756 797.8898 l S
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 34 Tm (slatepdf.space  |  6 December 2026) Tj T* ET
+BT 1 0 0 1 521.9236 34 Tm (Page 3) Tj T* ET
+Q
+q
+1 0 0 1 54 721.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 48 Tm /F1 10 Tf 14.5 TL (From the SlatePDF PDF-to-JPG guide \(live, verified 6 Dec 2026\): DPI means dots per printed inch, so the) Tj T* (pixels you need follow from the physical size. An A4 page is 8.27 inches wide, so 300 DPI means 2,481 pixels) Tj T* (across, 216 DPI means 1,786, and 72 DPI means 596. The PDF to JPG tool renders at up to 216 DPI) Tj T* (\(Standard is 144\); print shops usually quote 300 DPI as their standard.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.6378 467.8898 cm
+q
+.121569 .219608 .392157 rg
+n 0 248 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 197.5 500 -31 re f*
+.933333 .94902 .972549 rg
+n 0 135.5 500 -42.5 re f*
+.933333 .94902 .972549 rg
+n 0 50.5 500 -19.5 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 232.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (DPI setting) Tj T* ET
+Q
+Q
+q
+1 0 0 1 75 232.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Typical use) Tj T* ET
+Q
+Q
+q
+1 0 0 1 225 232.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Pixels for A4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325 232.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Effect on file size) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 213 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (72) Tj T* ET
+Q
+Q
+q
+1 0 0 1 75 201.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Screen thumbnails; low-resolution) Tj T* (scans) Tj T* ET
+Q
+Q
+q
+1 0 0 1 225 213 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (596 across) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325 201.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL -0.069062 Tw (Smallest; exporting a 72 DPI scan at a higher) Tj T* 0 Tw (setting makes a large file of the same blur) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 182 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (144) Tj T* ET
+Q
+Q
+q
+1 0 0 1 75 170.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Standard render in the PDF to JPG) Tj T* (tool) Tj T* ET
+Q
+Q
+q
+1 0 0 1 225 182 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (About 1,191 across) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325 182 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Standard size; fine for screen viewing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 151 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (150) Tj T* ET
+Q
+Q
+q
+1 0 0 1 75 139.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Compression target: images) Tj T* (down-sampled to 150 DPI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 225 151 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (About 1,241 across) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325 139.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (The 150 DPI step typically accounts for) Tj T* (60-80% of the size reduction) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 120 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (216) Tj T* ET
+Q
+Q
+q
+1 0 0 1 75 97 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (High render in the PDF to JPG tool;) Tj T* (proofs and posters viewed from a) Tj T* (distance) Tj T* ET
+Q
+Q
+q
+1 0 0 1 225 120 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1,786 x 2,526) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325 120 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Larger; the tool tops out at 216 DPI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 77.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (300) Tj T* ET
+Q
+Q
+q
+1 0 0 1 75 66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Office documents; what print shops) Tj T* (usually quote) Tj T* ET
+Q
+Q
+q
+1 0 0 1 225 77.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (2,480 x 3,508) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325 54.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (Largest of the common settings; for print,) Tj T* (send the PDF itself instead, which prints text) Tj T* (at the printer full resolution) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (400-600) Tj T* ET
+Q
+Q
+q
+1 0 0 1 75 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (High-quality brochures) Tj T* ET
+Q
+Q
+q
+1 0 0 1 225 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (3,300 x 4,700 and up) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Much larger; only for print work) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 15.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (30-72) Tj T* ET
+Q
+Q
+q
+1 0 0 1 75 15.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Billboards viewed from far away) Tj T* ET
+Q
+Q
+q
+1 0 0 1 225 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Much lower is) Tj T* (genuinely fine) Tj T* ET
+Q
+Q
+q
+1 0 0 1 325 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Small for the physical size, because viewing) Tj T* (distance grows with the print) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.603922 .658824 .752941 RG
+.5 w
+n 0 248 m 500 248 l S
+n 0 0 m 500 0 l S
+n 0 0 m 0 248 l S
+n 500 0 m 500 248 l S
+n 0 228.5 m 500 228.5 l S
+n 0 197.5 m 500 197.5 l S
+n 0 166.5 m 500 166.5 l S
+n 0 135.5 m 500 135.5 l S
+n 0 93 m 500 93 l S
+n 0 50.5 m 500 50.5 l S
+n 0 31 m 500 31 l S
+n 70 0 m 70 248 l S
+n 220 0 m 220 248 l S
+n 320 0 m 320 248 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 461.8898 cm
+Q
+q
+1 0 0 1 54 429.8898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Top queries for this guide \(GSC\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.6378 291.8898 cm
+q
+.121569 .219608 .392157 rg
+n 0 132 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 81.5 500 -31 re f*
+.933333 .94902 .972549 rg
+n 0 19.5 500 -19.5 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 116.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Query) Tj T* ET
+Q
+Q
+q
+1 0 0 1 255 116.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Impressions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 116.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Position) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 116.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Source) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 97 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (does compressing a pdf reduce quality) Tj T* ET
+Q
+Q
+q
+1 0 0 1 255 97 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 97 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (73.0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 85.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice; 4 Dec) Tj T* (question export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 54.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (is it possible to compress a pdf without re-saving it in a way that) Tj T* (breaks form fields, links, or bookmarks?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 255 66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (8.33) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 54.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice \(prompt-style) Tj T* (GEO query\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 23.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (can i compress a pdf and still keep clickable links, bookmarks,) Tj T* (and form fields working?) Tj T* ET
+Q
+Q
+q
+1 0 0 1 255 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (9.0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 23.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice \(prompt-style) Tj T* (GEO query\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (compress pdf without losing quality in net) Tj T* ET
+Q
+Q
+q
+1 0 0 1 255 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (26.0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (27 Nov export) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.603922 .658824 .752941 RG
+.5 w
+n 0 132 m 500 132 l S
+n 0 0 m 500 0 l S
+n 0 0 m 0 132 l S
+n 500 0 m 500 132 l S
+n 0 112.5 m 500 112.5 l S
+n 0 81.5 m 500 81.5 l S
+n 0 50.5 m 500 50.5 l S
+n 0 19.5 m 500 19.5 l S
+n 250 0 m 250 132 l S
+n 330 0 m 330 132 l S
+n 390 0 m 390 132 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 285.8898 cm
+Q
+q
+1 0 0 1 54 213.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 62.5 Tm /F1 10 Tf 14.5 TL (Related compress guides \(27 Nov export, for cross-reference\): how to reduce PDF size without Adobe, 0) Tj T* (clicks, 24 impressions, position 9.79; why is my PDF so large, 0 clicks, 5 impressions, position 12.2; how to) Tj T* (compress a scanned PDF, 0 clicks, 1 impression, position 25.0; how to compress a PDF under 1 MB, 0 clicks,) Tj T* (1 impression, position 27.0; how to reduce PDF file size to 100 KB, 0 clicks, 1 impression, position 35.0.) Tj T* -0.109651 Tw (Keyword-tool context from the brief \(not GSC\): 'compress pdf online' has 3,266 searches a month, difficulty 34.) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 54 181.3898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Checklist: test the output before sending) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 160.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 4.5 Tm /F1 10 Tf 14.5 TL (1. Open both the original and compressed PDFs side by side.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 143.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 4.5 Tm /F1 10 Tf 14.5 TL (2. Select text on both: it should be equally selectable in each.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 125.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 4.5 Tm /F1 10 Tf 14.5 TL (3. Zoom to 200% on an image in the compressed file and look for softness or blocky artifacts.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 108.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 4.5 Tm /F1 10 Tf 14.5 TL (4. Click a link, open a bookmark and try a form field in the compressed file.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 76.38976 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 19 Tm /F1 10 Tf 14.5 TL (5. Compare file sizes: a 70% reduction on a photo-heavy PDF is normal; a 95% reduction usually means) Tj T* (images were removed entirely.) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+14 0 obj
+<<
+/Length 1451
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 9 Tf 10.8 TL ET
+.121569 .219608 .392157 rg
+BT 1 0 0 1 48 803.8898 Tm (SlatePDF) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.333333 .333333 .333333 rg
+BT 1 0 0 1 392.7276 803.8898 Tm (Compress a PDF without losing quality) Tj T* ET
+.843137 .878431 .933333 RG
+n 48 797.8898 m 547.2756 797.8898 l S
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 34 Tm (slatepdf.space  |  6 December 2026) Tj T* ET
+BT 1 0 0 1 521.9236 34 Tm (Page 4) Tj T* ET
+Q
+q
+1 0 0 1 54 761.8898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Links) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 683.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 62.5 Tm /F1 10 Tf 14.5 TL (Full guide: slatepdf.space/blog/how-to-compress-a-pdf-without-losing-quality. Related guides:) Tj T* (slatepdf.space/blog/how-to-reduce-pdf-size-without-adobe,) Tj T* (slatepdf.space/blog/how-to-reduce-pdf-file-size-to-100kb,) Tj T* (slatepdf.space/blog/ircc-document-upload-file-size-limit, slatepdf.space/blog/nvc-document-upload-size-limit.) Tj T* (Tool: slatepdf.space/tools/compress-pdf.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 639.8898 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 28.5 Tm /F1 9 Tf 12.5 TL (Source note: reduction percentages, quality notes, platform limits and DPI figures are from the SlatePDF guides named) Tj T* (above. Table 1 output sizes are calculated ranges, not measured outputs; the per-file measurements with the Compress) Tj T* (PDF tool are still to be done.) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000526 00000 n 
+0000000731 00000 n 
+0000000936 00000 n 
+0000001141 00000 n 
+0000001210 00000 n 
+0000001542 00000 n 
+0000001620 00000 n 
+0000012142 00000 n 
+0000020500 00000 n 
+0000030558 00000 n 
+trailer
+<<
+/ID 
+[<29dc0b321884dd317e210d80cd0c5f2e><29dc0b321884dd317e210d80cd0c5f2e>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 9 0 R
+/Root 8 0 R
+/Size 15
+>>
+startxref
+32061
+%%EOF

@@ -1,0 +1,1437 @@
+%PDF-1.4
+%ABCD ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 10 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/Contents 11 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+6 0 obj
+<<
+/Contents 12 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+7 0 obj
+<<
+/PageMode /UseNone /Pages 9 0 R /Type /Catalog
+>>
+endobj
+8 0 obj
+<<
+/Author (SlatePDF) /CreationDate (D:20261206040331+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261206040331+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Redact a PDF Properly: What Each Method Really Removes) /Trapped /False
+>>
+endobj
+9 0 obj
+<<
+/Count 3 /Kids [ 4 0 R 5 0 R 6 0 R ] /Type /Pages
+>>
+endobj
+10 0 obj
+<<
+/Length 7153
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 9 Tf 10.8 TL ET
+.121569 .219608 .392157 rg
+BT 1 0 0 1 48 803.8898 Tm (SlatePDF) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.333333 .333333 .333333 rg
+BT 1 0 0 1 490.7556 803.8898 Tm (Redact a PDF) Tj T* ET
+.843137 .878431 .933333 RG
+n 48 797.8898 m 547.2756 797.8898 l S
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 34 Tm (slatepdf.space  |  6 December 2026) Tj T* ET
+BT 1 0 0 1 521.9236 34 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 54 727.8898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 31 Tm /F2 21 Tf 26 TL (Redact a PDF Properly: What Each Method) Tj T* (Really Removes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 723.8898 cm
+Q
+q
+1 0 0 1 54 693.8898 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 19 Tm /F1 11 Tf 15 TL (A data companion to the SlatePDF guide. Only true redaction removes the text from the file; the) Tj T* (other methods hide it.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 683.8898 cm
+Q
+q
+1 0 0 1 54 640.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 33.5 Tm /F1 10 Tf 14.5 TL (One-line answer: only true redaction removes the text from the file; the other methods hide it. Failed redaction) Tj T* (has exposed witness names, unredacted settlement figures and classified passages in court filings, and it) Tj T* (happens the same way every time: someone drew a black rectangle over the text and saved the file.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 608.3898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Where the numbers come from) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 529.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 62.5 Tm /F1 10 Tf 14.5 TL (Search figures are Google Search Console data as recorded in the SlatePDF AI-visibility topic brief of 6) Tj T* (December 2026. The guide slatepdf.space/blog/how-to-redact-a-pdf-properly has no recorded impressions in) Tj T* (any export on file, so its baseline is 'not on file', not zero. For context, the tool page /tools/redact-pdf had 0) Tj T* (clicks, 492 impressions, position 73.28 in the 27 Nov 2026 export, and 402 impressions, position 73.2 in the 5) Tj T* (Dec 2026 read.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 497.8898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Table 1: What each method really removes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 448.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 33.5 Tm /F1 10 Tf 14.5 TL (Every cell is verified against the SlatePDF redact guide or explicitly marked Untested. Flattening and cropping) Tj T* (were not tested for this document and do not appear in the guide text used here, so their cells say Untested.) Tj T* (The guide rule behind the table: a black box is not redaction unless the text underneath is actually removed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.6378 137.8898 cm
+q
+.121569 .219608 .392157 rg
+n 0 304.5 500 -42.5 re f*
+.933333 .94902 .972549 rg
+n 0 185 500 -77 re f*
+.933333 .94902 .972549 rg
+n 0 54 500 -54 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 289 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Method) Tj T* ET
+Q
+Q
+q
+1 0 0 1 97 289 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Text removed from file) Tj T* ET
+Q
+Q
+q
+1 0 0 1 205 277.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 14.5 Tm /F2 8.5 Tf 11.5 TL (Recoverable) Tj T* (by copy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 277 277.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 14.5 Tm /F2 8.5 Tf 11.5 TL (Recoverable) Tj T* (by search) Tj T* ET
+Q
+Q
+q
+1 0 0 1 349 266 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 26 Tm /F2 8.5 Tf 11.5 TL (Recoverable by) Tj T* (resetting the) Tj T* (crop) Tj T* ET
+Q
+Q
+q
+1 0 0 1 427 289 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Safe to send) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 223.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (True redaction) Tj T* (\(SlatePDF Redact) Tj T* (PDF\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 97 189 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 60.5 Tm /F1 8.5 Tf 11.5 TL (Yes: every redacted page) Tj T* (is redrawn as an image) Tj T* (with the black boxes) Tj T* -0.06925 Tw (burned in, and the original) Tj T* 0 Tw (page, text, fonts and all,) Tj T* (is thrown away) Tj T* ET
+Q
+Q
+q
+1 0 0 1 205 246.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (No) Tj T* ET
+Q
+Q
+q
+1 0 0 1 277 246.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (No) Tj T* ET
+Q
+Q
+q
+1 0 0 1 349 223.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (No: there is no) Tj T* (crop to reset; the) Tj T* (page was rebuilt) Tj T* ET
+Q
+Q
+q
+1 0 0 1 427 223.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (Yes, after running) Tj T* (the verification) Tj T* (checklist below) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 158 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Black box drawn over) Tj T* (text) Tj T* ET
+Q
+Q
+q
+1 0 0 1 97 123.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 49 Tm /F1 8.5 Tf 11.5 TL (No: adding a filled) Tj T* (rectangle adds one more) Tj T* (drawing instruction on) Tj T* (top; the text instruction) Tj T* (underneath is untouched) Tj T* ET
+Q
+Q
+q
+1 0 0 1 205 112 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 60.5 Tm /F1 8.5 Tf 11.5 TL (Yes: select the) Tj T* (area and copy) Tj T* (it, and the) Tj T* (clipboard) Tj T* (contains the) Tj T* (words) Tj T* ET
+Q
+Q
+q
+1 0 0 1 277 135 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 37.5 Tm /F1 8.5 Tf 11.5 TL (Yes: extract the) Tj T* (text and the) Tj T* (words are all) Tj T* (there) Tj T* ET
+Q
+Q
+q
+1 0 0 1 349 123.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 49 Tm /F1 8.5 Tf 11.5 TL (No crop involved:) Tj T* (delete the) Tj T* (rectangle and the) Tj T* (page reads) Tj T* (normally again) Tj T* ET
+Q
+Q
+q
+1 0 0 1 427 169.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (No) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 92.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Flattening) Tj T* ET
+Q
+Q
+q
+1 0 0 1 97 92.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Untested) Tj T* ET
+Q
+Q
+q
+1 0 0 1 205 92.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Untested) Tj T* ET
+Q
+Q
+q
+1 0 0 1 277 92.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Untested) Tj T* ET
+Q
+Q
+q
+1 0 0 1 349 92.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Untested) Tj T* ET
+Q
+Q
+q
+1 0 0 1 427 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 37.5 Tm /F1 8.5 Tf 11.5 TL (Untested: do not) Tj T* (rely on it;) Tj T* (covering text is) Tj T* (not redaction) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 38.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Cropping) Tj T* ET
+Q
+Q
+q
+1 0 0 1 97 38.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Untested) Tj T* ET
+Q
+Q
+q
+1 0 0 1 205 38.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Untested) Tj T* ET
+Q
+Q
+q
+1 0 0 1 277 38.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Untested) Tj T* ET
+Q
+Q
+q
+1 0 0 1 349 38.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Untested) Tj T* ET
+Q
+Q
+q
+1 0 0 1 427 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 37.5 Tm /F1 8.5 Tf 11.5 TL (Untested: do not) Tj T* (rely on it;) Tj T* (covering text is) Tj T* (not redaction) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.603922 .658824 .752941 RG
+.5 w
+n 0 304.5 m 500 304.5 l S
+n 0 0 m 500 0 l S
+n 0 0 m 0 304.5 l S
+n 500 0 m 500 304.5 l S
+n 0 262 m 500 262 l S
+n 0 185 m 500 185 l S
+n 0 108 m 500 108 l S
+n 0 54 m 500 54 l S
+n 92 0 m 92 304.5 l S
+n 200 0 m 200 304.5 l S
+n 272 0 m 272 304.5 l S
+n 344 0 m 344 304.5 l S
+n 422 0 m 422 304.5 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 131.8898 cm
+Q
+q
+1 0 0 1 54 99.88976 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Table 2: What to redact) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+11 0 obj
+<<
+/Length 10132
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 9 Tf 10.8 TL ET
+.121569 .219608 .392157 rg
+BT 1 0 0 1 48 803.8898 Tm (SlatePDF) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.333333 .333333 .333333 rg
+BT 1 0 0 1 490.7556 803.8898 Tm (Redact a PDF) Tj T* ET
+.843137 .878431 .933333 RG
+n 48 797.8898 m 547.2756 797.8898 l S
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 34 Tm (slatepdf.space  |  6 December 2026) Tj T* ET
+BT 1 0 0 1 521.9236 34 Tm (Page 2) Tj T* ET
+Q
+q
+1 0 0 1 47.6378 547.8898 cm
+q
+.121569 .219608 .392157 rg
+n 0 232 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 170 500 -42.5 re f*
+.933333 .94902 .972549 rg
+n 0 85 500 -42.5 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 216.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Item type) Tj T* ET
+Q
+Q
+q
+1 0 0 1 110 216.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Method that removes it) Tj T* ET
+Q
+Q
+q
+1 0 0 1 305 216.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Check after redacting) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 185.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Name or number in) Tj T* (typed text) Tj T* ET
+Q
+Q
+q
+1 0 0 1 110 174 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (True redaction: drag a box over the passage and) Tj T* (apply; the text instructions inside the marked) Tj T* (area are deleted) Tj T* ET
+Q
+Q
+q
+1 0 0 1 305 174 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (Copy from the redacted area and search the) Tj T* (document for the removed word; both should) Tj T* (come back empty) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 143 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Signature, stamp, photo) Tj T* (or logo) Tj T* ET
+Q
+Q
+q
+1 0 0 1 110 131.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (True redaction: draw a box around it; on a) Tj T* (redacted page the marked pixels are painted) Tj T* (black in the new image) Tj T* ET
+Q
+Q
+q
+1 0 0 1 305 143 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Check the area visually in the output; the image is) Tj T* (gone, not covered) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 112 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Text on a scanned page) Tj T* ET
+Q
+Q
+q
+1 0 0 1 110 89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (True redaction: a scanned page has no text) Tj T* (objects to remove, so the box itself destroys the) Tj T* (information) Tj T* ET
+Q
+Q
+q
+1 0 0 1 305 100.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Check the area visually; the marked pixels are) Tj T* (black in the new image) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 69.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Invisible OCR text layer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 110 46.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (True redaction on that page: the layer is) Tj T* (discarded along with everything else on a) Tj T* (redacted page) Tj T* ET
+Q
+Q
+q
+1 0 0 1 305 46.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL -0.108438 Tw (Search the whole file for the removed name before) Tj T* 0 Tw (sending; pages you did not redact keep their text) Tj T* (layer) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 27 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Metadata \(title, author\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 110 15.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Build the file as a new document: SlatePDF does) Tj T* (not copy the original title and author fields across) Tj T* ET
+Q
+Q
+q
+1 0 0 1 305 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (Open the document properties on the result) Tj T* (anyway and strip anything left as a separate step;) Tj T* (metadata is not reliably removed in general) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.603922 .658824 .752941 RG
+.5 w
+n 0 232 m 500 232 l S
+n 0 0 m 500 0 l S
+n 0 0 m 0 232 l S
+n 500 0 m 500 232 l S
+n 0 212.5 m 500 212.5 l S
+n 0 170 m 500 170 l S
+n 0 127.5 m 500 127.5 l S
+n 0 85 m 500 85 l S
+n 0 42.5 m 500 42.5 l S
+n 105 0 m 105 232 l S
+n 300 0 m 300 232 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 541.8898 cm
+Q
+q
+1 0 0 1 54 509.8898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Table 3: Free routes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.6378 368.3898 cm
+q
+.121569 .219608 .392157 rg
+n 0 135.5 500 -31 re f*
+.933333 .94902 .972549 rg
+n 0 73.5 500 -42.5 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Route) Tj T* ET
+Q
+Q
+q
+1 0 0 1 175 108.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 14.5 Tm /F2 8.5 Tf 11.5 TL (Needs an) Tj T* (account) Tj T* ET
+Q
+Q
+q
+1 0 0 1 255 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Needs Adobe) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 120 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Removes the text or only hides it) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 77.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (SlatePDF Redact PDF \(drag a box, apply,) Tj T* (download\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 175 89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (No) Tj T* ET
+Q
+Q
+q
+1 0 0 1 255 89 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (No) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 77.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Removes it: redacted pages are rebuilt) Tj T* (without the text) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 46.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Black out text with the SlatePDF black-out) Tj T* (guide route) Tj T* ET
+Q
+Q
+q
+1 0 0 1 175 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (No) Tj T* ET
+Q
+Q
+q
+1 0 0 1 255 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (No) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (Removes it: every marked page is rebuilt) Tj T* (without the text, so it cannot be copied) Tj T* (back) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Drawing a black rectangle over text in any) Tj T* (editor) Tj T* ET
+Q
+Q
+q
+1 0 0 1 175 15.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (No) Tj T* ET
+Q
+Q
+q
+1 0 0 1 255 15.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (No) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Only hides it: the words stay in the file) Tj T* (underneath) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.603922 .658824 .752941 RG
+.5 w
+n 0 135.5 m 500 135.5 l S
+n 0 0 m 500 0 l S
+n 0 0 m 0 135.5 l S
+n 500 0 m 500 135.5 l S
+n 0 104.5 m 500 104.5 l S
+n 0 73.5 m 500 73.5 l S
+n 0 31 m 500 31 l S
+n 170 0 m 170 135.5 l S
+n 250 0 m 250 135.5 l S
+n 330 0 m 330 135.5 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 362.3898 cm
+Q
+q
+1 0 0 1 54 330.3898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Checklist: verify the redaction before sending) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 309.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 4.5 Tm /F1 10 Tf 14.5 TL (1. Copy from the redacted area: the clipboard should come back empty.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 292.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 4.5 Tm /F1 10 Tf 14.5 TL (2. Search the document for the removed word: the search should find nothing.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 274.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 4.5 Tm /F1 10 Tf 14.5 TL (3. Search the whole file, not just the redacted pages: unredacted pages keep their OCR text layer.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 257.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 4.5 Tm /F1 10 Tf 14.5 TL (4. Check metadata: open the document properties on the result and strip anything left.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 239.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 4.5 Tm /F1 10 Tf 14.5 TL (5. Keep the original somewhere safe if you need it: proper redaction cannot be undone.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 207.8898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Top queries for this topic \(GSC, 27 Nov 2026 export and 1 Dec 2026 slice\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 172.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 19 Tm /F1 10 Tf 14.5 TL (All had 0 clicks. Keyword-tool context from the brief \(not GSC\): 'redact pdf online' has 198 searches a month,) Tj T* (difficulty 26, the easiest win in its tier.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.6378 69.38976 cm
+q
+.121569 .219608 .392157 rg
+n 0 97.5 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 58.5 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 19.5 500 -19.5 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 82 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Query) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 82 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Impressions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 82 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Position) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 82 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Source) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 62.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (redact pdf) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 62.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (164) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 62.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (71.82) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 62.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (27 Nov export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (redact pdf free) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (101) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (63.8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (27 Nov export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 23.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (pdf redact) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 23.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (28) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 23.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (70.64) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 23.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (27 Nov export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (black out pdf) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (24) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (84.46) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (27 Nov export) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.603922 .658824 .752941 RG
+.5 w
+n 0 97.5 m 500 97.5 l S
+n 0 0 m 0 97.5 l S
+n 500 0 m 500 97.5 l S
+n 0 0 m 500 0 l S
+n 0 78 m 500 78 l S
+n 0 58.5 m 500 58.5 l S
+n 0 39 m 500 39 l S
+n 0 19.5 m 500 19.5 l S
+n 230 0 m 230 97.5 l S
+n 310 0 m 310 97.5 l S
+n 380 0 m 380 97.5 l S
+Q
+Q
+Q
+ 
+endstream
+endobj
+12 0 obj
+<<
+/Length 7410
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 9 Tf 10.8 TL ET
+.121569 .219608 .392157 rg
+BT 1 0 0 1 48 803.8898 Tm (SlatePDF) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.333333 .333333 .333333 rg
+BT 1 0 0 1 490.7556 803.8898 Tm (Redact a PDF) Tj T* ET
+.843137 .878431 .933333 RG
+n 48 797.8898 m 547.2756 797.8898 l S
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 34 Tm (slatepdf.space  |  6 December 2026) Tj T* ET
+BT 1 0 0 1 521.9236 34 Tm (Page 3) Tj T* ET
+Q
+q
+1 0 0 1 47.6378 491.8898 cm
+q
+.121569 .219608 .392157 rg
+n 0 288 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 249 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 210 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 171 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 132 500 -31 re f*
+.933333 .94902 .972549 rg
+n 0 81.5 500 -31 re f*
+.933333 .94902 .972549 rg
+n 0 31 500 -31 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 272.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Query) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 272.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Impressions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 272.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Position) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 272.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Source) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 253 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (redact information in pdf) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 253 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (23) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 253 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (85.09) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 253 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (27 Nov export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 233.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (redact a pdf) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 233.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (13) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 233.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (72.54) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 233.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (27 Nov export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 214 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (redact pdf file) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 214 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 214 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (77.3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 214 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (27 Nov export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 194.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (free redact pdf) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 194.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 194.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (83.3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 194.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (27 Nov export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 175 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (redact tool pdf) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 175 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 175 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (71.86) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 175 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (27 Nov export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 155.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (pdf redaction tool) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 155.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 155.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (85.14) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 155.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (27 Nov export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 136 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (redact confidential information pdf free) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 136 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 136 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (85.25) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 136 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 116.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (how to redact pdf free) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 116.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 116.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (90.0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 105 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice; 4 Dec question) Tj T* (export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 85.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (free app to redact pdf) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 85.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 85.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (80.0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 85.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (how can i black out text in a pdf) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (52.0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 54.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice; 4 Dec question) Tj T* (export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (can i black out text in a pdf) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (78.0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 15.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (how to blackout text in pdf free) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 15.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 15.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (75.0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice; 4 Dec question) Tj T* (export) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.603922 .658824 .752941 RG
+.5 w
+n 0 288 m 500 288 l S
+n 0 268.5 m 0 288 l S
+n 0 0 m 0 268.5 l S
+n 500 268.5 m 500 288 l S
+n 500 0 m 500 268.5 l S
+n 0 0 m 500 0 l S
+n 0 268.5 m 500 268.5 l S
+n 230 268.5 m 230 288 l S
+n 310 268.5 m 310 288 l S
+n 380 268.5 m 380 288 l S
+n 0 249 m 500 249 l S
+n 0 229.5 m 500 229.5 l S
+n 0 210 m 500 210 l S
+n 0 190.5 m 500 190.5 l S
+n 0 171 m 500 171 l S
+n 0 151.5 m 500 151.5 l S
+n 0 132 m 500 132 l S
+n 0 101 m 500 101 l S
+n 0 81.5 m 500 81.5 l S
+n 0 50.5 m 500 50.5 l S
+n 0 31 m 500 31 l S
+n 230 0 m 230 268.5 l S
+n 310 0 m 310 268.5 l S
+n 380 0 m 380 268.5 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 485.8898 cm
+Q
+q
+1 0 0 1 54 453.8898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Links) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 404.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 33.5 Tm /F1 10 Tf 14.5 TL (Full guide: slatepdf.space/blog/how-to-redact-a-pdf-properly. Black-out guide:) Tj T* (slatepdf.space/blog/how-to-black-out-text-in-a-pdf. Flatten guide: slatepdf.space/blog/how-to-flatten-a-pdf.) Tj T* (Crop guide: slatepdf.space/blog/how-to-crop-a-pdf. Tool: slatepdf.space/tools/redact-pdf.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 360.8898 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 28.5 Tm /F1 9 Tf 12.5 TL (Source note: the true-redaction and black-box rows of Table 1 and all of Table 2 are from the SlatePDF guide above.) Tj T* (Flattening and cropping cells are marked Untested because they were not verified against the guide or by testing for this) Tj T* (document.) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000525 00000 n 
+0000000729 00000 n 
+0000000933 00000 n 
+0000001001 00000 n 
+0000001317 00000 n 
+0000001388 00000 n 
+0000008593 00000 n 
+0000018778 00000 n 
+trailer
+<<
+/ID 
+[<955a2b3af741a116bcbb5b9408e23734><955a2b3af741a116bcbb5b9408e23734>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 8 0 R
+/Root 7 0 R
+/Size 13
+>>
+startxref
+26240
+%%EOF

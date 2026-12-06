@@ -1,0 +1,1961 @@
+%PDF-1.4
+%ABCD ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 11 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/Contents 12 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+6 0 obj
+<<
+/Contents 13 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+7 0 obj
+<<
+/Contents 14 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 10 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+8 0 obj
+<<
+/PageMode /UseNone /Pages 10 0 R /Type /Catalog
+>>
+endobj
+9 0 obj
+<<
+/Author (SlatePDF) /CreationDate (D:20261206040331+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261206040331+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Split a PDF Into Separate Pages: Every Method Compared) /Trapped /False
+>>
+endobj
+10 0 obj
+<<
+/Count 4 /Kids [ 4 0 R 5 0 R 6 0 R 7 0 R ] /Type /Pages
+>>
+endobj
+11 0 obj
+<<
+/Length 8055
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 9 Tf 10.8 TL ET
+.121569 .219608 .392157 rg
+BT 1 0 0 1 48 803.8898 Tm (SlatePDF) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.333333 .333333 .333333 rg
+BT 1 0 0 1 420.2136 803.8898 Tm (Split a PDF into separate pages) Tj T* ET
+.843137 .878431 .933333 RG
+n 48 797.8898 m 547.2756 797.8898 l S
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 34 Tm (slatepdf.space  |  6 December 2026) Tj T* ET
+BT 1 0 0 1 521.9236 34 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 54 727.8898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 31 Tm /F2 21 Tf 26 TL (Split a PDF Into Separate Pages: Every Method) Tj T* (Compared) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 723.8898 cm
+Q
+q
+1 0 0 1 54 708.8898 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 4 Tm /F1 11 Tf 15 TL (A data companion to the SlatePDF guide. Pick the split rule first, then the method follows.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 698.8898 cm
+Q
+q
+1 0 0 1 54 655.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 33.5 Tm /F1 10 Tf 14.5 TL (One-line answer: pick the split rule first, then the method follows. Splitting copies whole page objects into new) Tj T* (documents, so the content is untouched: selectable text stays selectable and images keep their original) Tj T* (resolution.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 623.3898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Where the numbers come from) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 530.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 77 Tm /F1 10 Tf 14.5 TL (Search figures are Google Search Console data for the guide) Tj T* (slatepdf.space/blog/how-to-split-a-pdf-into-separate-pages, as recorded in the SlatePDF AI-visibility topic brief) Tj T* (of 6 December 2026. Baseline: 27 Nov 2026 export, 0 clicks, 372 impressions, position 77.11; 1 Dec 2026) Tj T* (long-tail slice, 0 clicks, 98 impressions, position 76.35. File-size figures in Table 2 were measured on 6) Tj T* (December 2026 by splitting a locally built 30-page test PDF \(text plus one image per page, 8,013,253 bytes,) Tj T* (7.64 MB\) with pypdf, and are labelled as measured examples, not universal results.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 498.3898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Table 1: Every method compared) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.6378 102.8898 cm
+q
+.121569 .219608 .392157 rg
+n 0 389.5 500 -31 re f*
+.933333 .94902 .972549 rg
+n 0 293 500 -65.5 re f*
+.933333 .94902 .972549 rg
+n 0 173.5 500 -54 re f*
+.933333 .94902 .972549 rg
+n 0 42.5 500 -42.5 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 374 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Split rule) Tj T* ET
+Q
+Q
+q
+1 0 0 1 83 374 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Method) Tj T* ET
+Q
+Q
+q
+1 0 0 1 201 374 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Output) Tj T* ET
+Q
+Q
+q
+1 0 0 1 293 362.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 14.5 Tm /F2 8.5 Tf 11.5 TL (Keeps bookmarks / links /) Tj T* (form fields) Tj T* ET
+Q
+Q
+q
+1 0 0 1 411 374 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Best for) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 331.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Every page into) Tj T* (its own file) Tj T* ET
+Q
+Q
+q
+1 0 0 1 83 320 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (List every page as its own) Tj T* (range: 1, 2, 3, 4, up to the) Tj T* (last page) Tj T* ET
+Q
+Q
+q
+1 0 0 1 201 297 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 49 Tm /F1 8.5 Tf 11.5 TL (One file per page;) Tj T* (files come back) Tj T* (numbered in the) Tj T* (order the ranges) Tj T* (were written) Tj T* ET
+Q
+Q
+q
+1 0 0 1 293 297 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 49 Tm /F1 8.5 Tf 11.5 TL (Page content, text selection) Tj T* (and image resolution: yes) Tj T* (\(guide\). Bookmarks, links,) Tj T* (form fields: not stated in the) Tj T* (guide) Tj T* ET
+Q
+Q
+q
+1 0 0 1 411 308.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 37.5 Tm /F1 8.5 Tf 11.5 TL (Emailing one page of) Tj T* (a long agreement;) Tj T* (giving every chapter) Tj T* (its own file) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 277.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (By page range) Tj T* ET
+Q
+Q
+q
+1 0 0 1 83 243 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 37.5 Tm /F1 8.5 Tf 11.5 TL (Type comma-separated) Tj T* (ranges, e.g. 1-4, 5, 6-12;) Tj T* -0.047 Tw (each range becomes its own) Tj T* 0 Tw (file) Tj T* ET
+Q
+Q
+q
+1 0 0 1 201 277.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (One file per range) Tj T* ET
+Q
+Q
+q
+1 0 0 1 293 231.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 49 Tm /F1 8.5 Tf 11.5 TL (Page content, text selection) Tj T* (and image resolution: yes) Tj T* (\(guide\). Bookmarks, links,) Tj T* (form fields: not stated in the) Tj T* (guide) Tj T* ET
+Q
+Q
+q
+1 0 0 1 411 243 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 37.5 Tm /F1 8.5 Tf 11.5 TL (Pulling a cover letter,) Tj T* (a report and an) Tj T* (appendix out of one) Tj T* (scanned batch) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 212 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Odd pages only) Tj T* ET
+Q
+Q
+q
+1 0 0 1 83 200.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Extract the odd pages \(see) Tj T* (the odd/even pages guide\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 201 200.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (One file with pages 1,) Tj T* (3, 5 and so on) Tj T* ET
+Q
+Q
+q
+1 0 0 1 293 189 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (Page content: yes \(guide\).) Tj T* (Bookmarks, links, form) Tj T* -0.041 Tw (fields: not stated in the guide) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 411 177.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 37.5 Tm /F1 8.5 Tf 11.5 TL (Separating) Tj T* (interleaved) Tj T* (documents from a) Tj T* (sheet-feeder scan) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 158 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Even pages only) Tj T* ET
+Q
+Q
+q
+1 0 0 1 83 146.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Extract the even pages \(see) Tj T* (the odd/even pages guide\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 201 146.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (One file with pages 2,) Tj T* (4, 6 and so on) Tj T* ET
+Q
+Q
+q
+1 0 0 1 293 135 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (Page content: yes \(guide\).) Tj T* (Bookmarks, links, form) Tj T* -0.041 Tw (fields: not stated in the guide) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 411 123.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 37.5 Tm /F1 8.5 Tf 11.5 TL (Separating) Tj T* (interleaved) Tj T* (documents from a) Tj T* (sheet-feeder scan) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 104 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (By file size) Tj T* ET
+Q
+Q
+q
+1 0 0 1 83 69.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 37.5 Tm /F1 8.5 Tf 11.5 TL (Choose By file size mode,) Tj T* (type the largest size each) Tj T* (part may be \(e.g. 10 MB for) Tj T* (email, 5 MB for a portal\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 201 46.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 60.5 Tm /F1 8.5 Tf 11.5 TL (Files grouped so) Tj T* (every part stays) Tj T* (under the limit; a) Tj T* (single page bigger) Tj T* (than the limit goes in) Tj T* (a file on its own) Tj T* ET
+Q
+Q
+q
+1 0 0 1 293 81 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (Page content: yes \(guide\).) Tj T* (Bookmarks, links, form) Tj T* -0.041 Tw (fields: not stated in the guide) Tj T* 0 Tw ET
+Q
+Q
+q
+1 0 0 1 411 81 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (A limit stated in) Tj T* (megabytes rather) Tj T* (than pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 15.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (One page split in) Tj T* (half) Tj T* ET
+Q
+Q
+q
+1 0 0 1 83 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (Not covered in the SlatePDF) Tj T* (guide; no verified method on) Tj T* (file) Tj T* ET
+Q
+Q
+q
+1 0 0 1 201 27 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Not verified) Tj T* ET
+Q
+Q
+q
+1 0 0 1 293 27 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Not verified) Tj T* ET
+Q
+Q
+q
+1 0 0 1 411 27 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Not verified) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.603922 .658824 .752941 RG
+.5 w
+n 0 389.5 m 500 389.5 l S
+n 0 0 m 0 389.5 l S
+n 500 0 m 500 389.5 l S
+n 0 0 m 500 0 l S
+n 0 358.5 m 500 358.5 l S
+n 0 293 m 500 293 l S
+n 0 227.5 m 500 227.5 l S
+n 0 173.5 m 500 173.5 l S
+n 0 119.5 m 500 119.5 l S
+n 0 42.5 m 500 42.5 l S
+n 78 0 m 78 389.5 l S
+n 196 0 m 196 389.5 l S
+n 288 0 m 288 389.5 l S
+n 406 0 m 406 389.5 l S
+Q
+Q
+Q
+ 
+endstream
+endobj
+12 0 obj
+<<
+/Length 9950
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 9 Tf 10.8 TL ET
+.121569 .219608 .392157 rg
+BT 1 0 0 1 48 803.8898 Tm (SlatePDF) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.333333 .333333 .333333 rg
+BT 1 0 0 1 420.2136 803.8898 Tm (Split a PDF into separate pages) Tj T* ET
+.843137 .878431 .933333 RG
+n 48 797.8898 m 547.2756 797.8898 l S
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 34 Tm (slatepdf.space  |  6 December 2026) Tj T* ET
+BT 1 0 0 1 521.9236 34 Tm (Page 2) Tj T* ET
+Q
+q
+1 0 0 1 47.6378 683.3898 cm
+q
+.121569 .219608 .392157 rg
+n 0 96.5 500 -31 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 81 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Split rule) Tj T* ET
+Q
+Q
+q
+1 0 0 1 83 81 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Method) Tj T* ET
+Q
+Q
+q
+1 0 0 1 201 81 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Output) Tj T* ET
+Q
+Q
+q
+1 0 0 1 293 69.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 14.5 Tm /F2 8.5 Tf 11.5 TL (Keeps bookmarks / links /) Tj T* (form fields) Tj T* ET
+Q
+Q
+q
+1 0 0 1 411 81 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Best for) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 50 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (On Mac) Tj T* ET
+Q
+Q
+q
+1 0 0 1 83 15.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 37.5 Tm /F1 8.5 Tf 11.5 TL (Same browser tool: open) Tj T* (Split PDF in Safari or) Tj T* (Chrome on the Mac, no) Tj T* (install and no upload) Tj T* ET
+Q
+Q
+q
+1 0 0 1 201 38.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Same outputs as the) Tj T* (rules above) Tj T* ET
+Q
+Q
+q
+1 0 0 1 293 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 49 Tm /F1 8.5 Tf 11.5 TL (Page content, text selection) Tj T* (and image resolution: yes) Tj T* (\(guide\). Bookmarks, links,) Tj T* (form fields: not stated in the) Tj T* (guide) Tj T* ET
+Q
+Q
+q
+1 0 0 1 411 27 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (Mac users who need) Tj T* (a split without) Tj T* (installing software) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.603922 .658824 .752941 RG
+.5 w
+n 0 96.5 m 500 96.5 l S
+n 0 65.5 m 0 96.5 l S
+n 0 0 m 0 65.5 l S
+n 500 65.5 m 500 96.5 l S
+n 500 0 m 500 65.5 l S
+n 0 0 m 500 0 l S
+n 0 65.5 m 500 65.5 l S
+n 78 65.5 m 78 96.5 l S
+n 196 65.5 m 196 96.5 l S
+n 288 65.5 m 288 96.5 l S
+n 406 65.5 m 406 96.5 l S
+n 78 0 m 78 65.5 l S
+n 196 0 m 196 65.5 l S
+n 288 0 m 288 65.5 l S
+n 406 0 m 406 65.5 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 677.3898 cm
+Q
+q
+1 0 0 1 54 645.3898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Table 2: By file size, measured on a real 30-page test file) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 595.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 33.5 Tm /F1 10 Tf 14.5 TL (Test file: 30 pages, text plus one image per page, 8,013,253 bytes \(7.64 MB\), built locally and split with pypdf) Tj T* (on 6 December 2026. Measured examples, not universal results: your sizes will differ because each output file) Tj T* (carries its own copy of the fonts its pages use.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.6378 318.8898 cm
+q
+.121569 .219608 .392157 rg
+n 0 271 500 -31 re f*
+.933333 .94902 .972549 rg
+n 0 197.5 500 -31 re f*
+.933333 .94902 .972549 rg
+n 0 135.5 500 -42.5 re f*
+.933333 .94902 .972549 rg
+n 0 62 500 -31 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 255.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Target size per part) Tj T* ET
+Q
+Q
+q
+1 0 0 1 110 244 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 14.5 Tm /F2 8.5 Tf 11.5 TL (Number of) Tj T* (parts) Tj T* ET
+Q
+Q
+q
+1 0 0 1 180 255.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (What the parts measured) Tj T* ET
+Q
+Q
+q
+1 0 0 1 345 255.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (What to check after splitting) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 213 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (No target \(every page) Tj T* (alone\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 110 224.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (30 files) Tj T* ET
+Q
+Q
+q
+1 0 0 1 180 213 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Total 8,030,906 bytes; smallest part) Tj T* (255,529 bytes, largest 274,627 bytes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 345 201.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (30 files, one per page, in order; total is) Tj T* (17,653 bytes MORE than the original,) Tj T* (which the guide says is expected) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 170.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (No target \(ranges 1-10,) Tj T* (11-20, 21-30\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 110 182 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (3 files) Tj T* ET
+Q
+Q
+q
+1 0 0 1 180 170.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (2,671,531 / 2,677,065 / 2,665,306 bytes) Tj T* (\(about 2.55 MB each\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 345 170.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Each file holds exactly its 10 pages, in) Tj T* (order) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 139.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (No target \(every 5) Tj T* (pages\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 110 151 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (6 files) Tj T* ET
+Q
+Q
+q
+1 0 0 1 180 139.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (About 1.33 MB each \(1,322,932 to) Tj T* (1,343,004 bytes\); total 8,015,792 bytes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 345 139.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (6 files of 5 pages; last chunk the same) Tj T* (size as the rest) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 120 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (100 KB per part) Tj T* ET
+Q
+Q
+q
+1 0 0 1 110 120 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (30 files) Tj T* ET
+Q
+Q
+q
+1 0 0 1 180 97 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (One page per file \(each page is about) Tj T* (260 KB, over the limit\); parts 255,529 to) Tj T* (274,627 bytes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 345 97 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (A single page bigger than the limit goes) Tj T* (in a file on its own, so a 100 KB target) Tj T* (cannot be met for this file) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 77.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1 MB per part) Tj T* ET
+Q
+Q
+q
+1 0 0 1 110 77.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (10 files) Tj T* ET
+Q
+Q
+q
+1 0 0 1 180 66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (3 pages per file; parts 793,341 to) Tj T* (809,190 bytes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 345 66 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (10 files, each under 1 MB; check no) Tj T* (page is missing at a part boundary) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 46.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Odd pages only) Tj T* ET
+Q
+Q
+q
+1 0 0 1 110 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (1 file \(15) Tj T* (pages\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 180 46.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (3,993,579 bytes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 345 46.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Pages 1, 3, 5 to 29 only, in order) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 15.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Even pages only) Tj T* ET
+Q
+Q
+q
+1 0 0 1 110 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (1 file \(15) Tj T* (pages\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 180 15.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (4,019,691 bytes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 345 15.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Pages 2, 4, 6 to 30 only, in order) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.603922 .658824 .752941 RG
+.5 w
+n 0 271 m 500 271 l S
+n 0 0 m 500 0 l S
+n 0 0 m 0 271 l S
+n 500 0 m 500 271 l S
+n 0 240 m 500 240 l S
+n 0 197.5 m 500 197.5 l S
+n 0 166.5 m 500 166.5 l S
+n 0 135.5 m 500 135.5 l S
+n 0 93 m 500 93 l S
+n 0 62 m 500 62 l S
+n 0 31 m 500 31 l S
+n 105 0 m 105 271 l S
+n 175 0 m 175 271 l S
+n 340 0 m 340 271 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 312.8898 cm
+Q
+q
+1 0 0 1 54 280.8898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Range syntax, from the guide) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.6378 138.3898 cm
+q
+.121569 .219608 .392157 rg
+n 0 136.5 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 97.5 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 58.5 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 19.5 500 -19.5 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 121 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (You type) Tj T* ET
+Q
+Q
+q
+1 0 0 1 205 121 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (You get) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 101.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 205 101.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (One file containing just page 5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 82 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1-10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 205 82 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (One file with pages 1 through 10, inclusive of both ends) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 62.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1-3, 7, 10-12) Tj T* ET
+Q
+Q
+q
+1 0 0 1 205 62.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Three separate files) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1-6, 7-12) Tj T* ET
+Q
+Q
+q
+1 0 0 1 205 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (A 12-page PDF split into two halves) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 23.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1, 2, 3, 4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 205 23.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Four one-page files) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1-5, 6-10, 11-15, 16-20, 21-25, 26-30) Tj T* ET
+Q
+Q
+q
+1 0 0 1 205 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (A 30-page file split every 5 pages: six files, each five pages) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.603922 .658824 .752941 RG
+.5 w
+n 0 136.5 m 500 136.5 l S
+n 0 0 m 500 0 l S
+n 0 0 m 0 136.5 l S
+n 500 0 m 500 136.5 l S
+n 0 117 m 500 117 l S
+n 0 97.5 m 500 97.5 l S
+n 0 78 m 500 78 l S
+n 0 58.5 m 500 58.5 l S
+n 0 39 m 500 39 l S
+n 0 19.5 m 500 19.5 l S
+n 200 0 m 200 136.5 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 132.3898 cm
+Q
+q
+1 0 0 1 54 100.3898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Table 3: Wording map - what people type, and which row answers it) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+13 0 obj
+<<
+/Length 11064
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 9 Tf 10.8 TL ET
+.121569 .219608 .392157 rg
+BT 1 0 0 1 48 803.8898 Tm (SlatePDF) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.333333 .333333 .333333 rg
+BT 1 0 0 1 420.2136 803.8898 Tm (Split a PDF into separate pages) Tj T* ET
+.843137 .878431 .933333 RG
+n 48 797.8898 m 547.2756 797.8898 l S
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 34 Tm (slatepdf.space  |  6 December 2026) Tj T* ET
+BT 1 0 0 1 521.9236 34 Tm (Page 3) Tj T* ET
+Q
+q
+1 0 0 1 47.6378 507.8898 cm
+q
+.121569 .219608 .392157 rg
+n 0 272 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 221.5 500 -31 re f*
+.933333 .94902 .972549 rg
+n 0 159.5 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 109 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 70 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 19.5 500 -19.5 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 256.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (What the user types) Tj T* ET
+Q
+Q
+q
+1 0 0 1 185 256.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (What they mean) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 256.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Which row of Table 1 answers it) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 225.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (split pdf into single pages; split pdf into) Tj T* (individual pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 185 237 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (One file per page) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 237 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Every page into its own file) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 194.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (how to separate pages in a pdf; how to) Tj T* (separate pdf pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 185 206 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Break the file into parts) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 206 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (By page range) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 163.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (split pdf into individual files; divide pdf into) Tj T* (separate files) Tj T* ET
+Q
+Q
+q
+1 0 0 1 185 175 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Several files from one) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 175 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (By page range) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 144 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (how to break up pdf file pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 185 144 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Break the file into parts) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 144 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (By page range) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 113 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (split pdf page into 2 pages; how to split a pdf) Tj T* (page into multiple pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 185 113 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Cut one page into two, or split a) Tj T* (file in two) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 113 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (One page split in half \(not verified\); or By page) Tj T* (range for two halves) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 93.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (how to split large pdf into multiple pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 185 93.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (A big file into smaller files) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 93.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (By file size) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 74 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (split pdf into pages mac) Tj T* ET
+Q
+Q
+q
+1 0 0 1 185 74 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Split on a Mac) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 74 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (On Mac) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 54.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (split pdf by page range) Tj T* ET
+Q
+Q
+q
+1 0 0 1 185 54.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Choose which pages go where) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 54.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (By page range) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 23.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (extract pdf pages as separate pdfs; how to) Tj T* (save each page of a pdf separately) Tj T* ET
+Q
+Q
+q
+1 0 0 1 185 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (One file per page) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 35 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Every page into its own file) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (can i split a pdf into two documents) Tj T* ET
+Q
+Q
+q
+1 0 0 1 185 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Two files from one) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (By page range) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.603922 .658824 .752941 RG
+.5 w
+n 0 272 m 500 272 l S
+n 0 0 m 500 0 l S
+n 0 0 m 0 272 l S
+n 500 0 m 500 272 l S
+n 0 252.5 m 500 252.5 l S
+n 0 221.5 m 500 221.5 l S
+n 0 190.5 m 500 190.5 l S
+n 0 159.5 m 500 159.5 l S
+n 0 140 m 500 140 l S
+n 0 109 m 500 109 l S
+n 0 89.5 m 500 89.5 l S
+n 0 70 m 500 70 l S
+n 0 50.5 m 500 50.5 l S
+n 0 19.5 m 500 19.5 l S
+n 180 0 m 180 272 l S
+n 310 0 m 310 272 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 501.8898 cm
+Q
+q
+1 0 0 1 54 469.8898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Checklist: verify the split output) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 449.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 4.5 Tm /F1 10 Tf 14.5 TL (1. Page count: the parts together hold every page of the original, none missing, none doubled.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 431.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 4.5 Tm /F1 10 Tf 14.5 TL (2. Order: pages run in the original order inside each part, and parts are numbered in range order.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 414.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 4.5 Tm /F1 10 Tf 14.5 TL (3. File names: rename files as you unpack them, while you still remember which is which.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 382.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 19 Tm /F1 10 Tf 14.5 TL -0.12672 Tw (4. Size: expect the parts to add up to slightly more than the original, because each part embeds the fonts its) Tj T* 0 Tw (pages need.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 364.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 4.5 Tm /F1 10 Tf 14.5 TL (5. Content: open a part and check text is still selectable and images are at full resolution.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 332.8898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Top queries for this guide \(GSC\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 254.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 62.5 Tm /F1 10 Tf 14.5 TL (From the 1 Dec 2026 long-tail slice and the 27 Nov 2026 export, as recorded in the brief. All had 0 clicks.) Tj T* (About 40 further split queries at 1 to 2 impressions each appear in the 27 Nov export at positions 62 to 95,) Tj T* (including: split pdf into pages mac, split pdf by page range, split pdf into 3 pages, divide pdf into separate files,) Tj T* (extract pdf pages as separate pdfs, how to save each page of a pdf separately, can i split a pdf into two) Tj T* (documents.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.6378 72.88976 cm
+q
+.121569 .219608 .392157 rg
+n 0 175.5 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 136.5 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 97.5 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 58.5 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 19.5 500 -19.5 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 160 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Query) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 160 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Impressions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 160 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Position) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 160 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Source) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 140.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (split pdf pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 140.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 140.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (92.0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 140.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (27 Nov export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 121 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (how to separate pages in a pdf) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 121 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 121 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (68.4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 121 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 101.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (how to split pdf) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 101.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 101.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (78.4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 101.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (27 Nov export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 82 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (split pdf into single pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 82 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 82 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (75.25) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 82 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 62.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (how to split pdf pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 62.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 62.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (81.5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 62.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (split a pdf) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (86.25) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (27 Nov export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 23.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (how to separate pdf pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 23.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 23.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (79.0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 23.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (split pdf into individual files) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (79.67) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.603922 .658824 .752941 RG
+.5 w
+n 0 175.5 m 500 175.5 l S
+n 0 0 m 0 175.5 l S
+n 500 0 m 500 175.5 l S
+n 0 0 m 500 0 l S
+n 0 156 m 500 156 l S
+n 0 136.5 m 500 136.5 l S
+n 0 117 m 500 117 l S
+n 0 97.5 m 500 97.5 l S
+n 0 78 m 500 78 l S
+n 0 58.5 m 500 58.5 l S
+n 0 39 m 500 39 l S
+n 0 19.5 m 500 19.5 l S
+n 230 0 m 230 175.5 l S
+n 310 0 m 310 175.5 l S
+n 380 0 m 380 175.5 l S
+Q
+Q
+Q
+ 
+endstream
+endobj
+14 0 obj
+<<
+/Length 5362
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 9 Tf 10.8 TL ET
+.121569 .219608 .392157 rg
+BT 1 0 0 1 48 803.8898 Tm (SlatePDF) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.333333 .333333 .333333 rg
+BT 1 0 0 1 420.2136 803.8898 Tm (Split a PDF into separate pages) Tj T* ET
+.843137 .878431 .933333 RG
+n 48 797.8898 m 547.2756 797.8898 l S
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 34 Tm (slatepdf.space  |  6 December 2026) Tj T* ET
+BT 1 0 0 1 521.9236 34 Tm (Page 4) Tj T* ET
+Q
+q
+1 0 0 1 47.6378 612.3898 cm
+q
+.121569 .219608 .392157 rg
+n 0 167.5 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 128.5 500 -31 re f*
+.933333 .94902 .972549 rg
+n 0 78 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 39 500 -19.5 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 152 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Query) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 152 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Impressions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 152 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Position) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 152 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Source) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 132.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (split pdf into individual pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 132.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 132.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (80.33) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 132.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 113 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (how to break up pdf file pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 113 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 113 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (60.5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 101.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice; 4 Dec question) Tj T* (export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 82 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (how to split pdf files) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 82 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 82 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (73.0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 82 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 62.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (how to split pdf into multiple pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 62.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 62.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (74.5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 62.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (split pdf page into 2 pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (76.5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 23.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (how to split a pdf page into multiple pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 23.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 23.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (70.0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 23.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (how to split large pdf into multiple pages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 235 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 315 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (71.0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 385 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.603922 .658824 .752941 RG
+.5 w
+n 0 167.5 m 500 167.5 l S
+n 0 148 m 0 167.5 l S
+n 0 0 m 0 148 l S
+n 500 148 m 500 167.5 l S
+n 500 0 m 500 148 l S
+n 0 0 m 500 0 l S
+n 0 148 m 500 148 l S
+n 230 148 m 230 167.5 l S
+n 310 148 m 310 167.5 l S
+n 380 148 m 380 167.5 l S
+n 0 128.5 m 500 128.5 l S
+n 0 97.5 m 500 97.5 l S
+n 0 78 m 500 78 l S
+n 0 58.5 m 500 58.5 l S
+n 0 39 m 500 39 l S
+n 0 19.5 m 500 19.5 l S
+n 230 0 m 230 148 l S
+n 310 0 m 310 148 l S
+n 380 0 m 380 148 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 606.3898 cm
+Q
+q
+1 0 0 1 54 577.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 19 Tm /F1 10 Tf 14.5 TL (Keyword-tool context from the brief \(not GSC\): 'split pdf pages' has 1,320 searches a month, difficulty 28, the) Tj T* (lowest difficulty in its tier.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 545.3898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Links) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 495.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 33.5 Tm /F1 10 Tf 14.5 TL (Full guide: slatepdf.space/blog/how-to-split-a-pdf-into-separate-pages. By file size guide:) Tj T* (slatepdf.space/blog/how-to-split-a-pdf-by-file-size \(1 click, 21 impressions, position 9.14 in the 27 Nov export\).) Tj T* (Tool: slatepdf.space/tools/split-pdf.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 464.8898 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 16 Tm /F1 9 Tf 12.5 TL (Source note: methods and range syntax are from the SlatePDF guide above. Table 2 sizes were measured on 6) Tj T* (December 2026 as described. Search figures are from the GSC exports named in each row.) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000526 00000 n 
+0000000731 00000 n 
+0000000936 00000 n 
+0000001141 00000 n 
+0000001210 00000 n 
+0000001526 00000 n 
+0000001604 00000 n 
+0000009711 00000 n 
+0000019713 00000 n 
+0000030830 00000 n 
+trailer
+<<
+/ID 
+[<68876f4108af733dffdf10b9ff99375d><68876f4108af733dffdf10b9ff99375d>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 9 0 R
+/Root 8 0 R
+/Size 15
+>>
+startxref
+36244
+%%EOF

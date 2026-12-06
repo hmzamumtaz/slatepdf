@@ -1,0 +1,1410 @@
+%PDF-1.4
+%ABCD ReportLab Generated PDF document (opensource)
+1 0 obj
+<<
+/F1 2 0 R /F2 3 0 R
+>>
+endobj
+2 0 obj
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
+endobj
+3 0 obj
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
+endobj
+4 0 obj
+<<
+/Contents 10 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+5 0 obj
+<<
+/Contents 11 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+6 0 obj
+<<
+/Contents 12 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 9 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
+>>
+endobj
+7 0 obj
+<<
+/PageMode /UseNone /Pages 9 0 R /Type /Catalog
+>>
+endobj
+8 0 obj
+<<
+/Author (SlatePDF) /CreationDate (D:20261206040331+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261206040331+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (PDF Images Not Showing: Causes and Fixes by Conversion Direction) /Trapped /False
+>>
+endobj
+9 0 obj
+<<
+/Count 3 /Kids [ 4 0 R 5 0 R 6 0 R ] /Type /Pages
+>>
+endobj
+10 0 obj
+<<
+/Length 7082
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 9 Tf 10.8 TL ET
+.121569 .219608 .392157 rg
+BT 1 0 0 1 48 803.8898 Tm (SlatePDF) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.333333 .333333 .333333 rg
+BT 1 0 0 1 447.2406 803.8898 Tm (PDF images not showing) Tj T* ET
+.843137 .878431 .933333 RG
+n 48 797.8898 m 547.2756 797.8898 l S
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 34 Tm (slatepdf.space  |  6 December 2026) Tj T* ET
+BT 1 0 0 1 521.9236 34 Tm (Page 1) Tj T* ET
+Q
+q
+1 0 0 1 54 727.8898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 31 Tm /F2 21 Tf 26 TL (PDF Images Not Showing: Causes and Fixes by) Tj T* (Conversion Direction) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 723.8898 cm
+Q
+q
+1 0 0 1 54 693.8898 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 19 Tm /F1 11 Tf 15 TL (A data companion to the SlatePDF guide. The same symptom has a different cause in each) Tj T* (direction.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 683.8898 cm
+Q
+q
+1 0 0 1 54 640.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 33.5 Tm /F1 10 Tf 14.5 TL (One-line answer: images go missing for a different reason in each direction, and the fix depends on the) Tj T* (direction. Open the file in a browser first: if the images appear there, the PDF is fine and the viewer is the) Tj T* (problem.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 608.3898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Where the numbers come from) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 515.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 77 Tm /F1 10 Tf 14.5 TL (Search figures below are Google Search Console data for the guide) Tj T* (slatepdf.space/blog/why-are-my-pdf-images-not-showing, as recorded in the SlatePDF AI-visibility topic brief) Tj T* (of 6 December 2026. Baseline: 5 Dec 2026 read, last 3 months, 1,106 impressions, position 8.9 \(clicks not on) Tj T* (file\); 27 Nov 2026 export, 12 clicks, 1,094 impressions, CTR 1.1%, position 8.53. Warning from the brief: the) Tj T* (same 5 Dec read records this guide falling to position 39.6 in the last 28 days, down from position 8.9 over 3) Tj T* (months. Confirm on the next GSC read whether that drop held before judging this topic.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 483.3898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Table 1: Causes and fixes by conversion direction) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.6378 133.8898 cm
+q
+.121569 .219608 .392157 rg
+n 0 343.5 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 281.5 500 -65.5 re f*
+.933333 .94902 .972549 rg
+n 0 162 500 -42.5 re f*
+.933333 .94902 .972549 rg
+n 0 54 500 -54 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 328 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Direction) Tj T* ET
+Q
+Q
+q
+1 0 0 1 87 328 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Symptom) Tj T* ET
+Q
+Q
+q
+1 0 0 1 205 328 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Cause) Tj T* ET
+Q
+Q
+q
+1 0 0 1 323 328 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Fix) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 308.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (HTML to PDF) Tj T* ET
+Q
+Q
+q
+1 0 0 1 87 297 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Images missing in the) Tj T* (finished PDF) Tj T* ET
+Q
+Q
+q
+1 0 0 1 205 285.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (Broken image path in the) Tj T* (HTML; the generator never) Tj T* (found the file) Tj T* ET
+Q
+Q
+q
+1 0 0 1 323 285.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (Use absolute paths or URLs, check the) Tj T* (generator log, test with one tiny JPEG, then) Tj T* (re-export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 266 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (PDF to HTML) Tj T* ET
+Q
+Q
+q
+1 0 0 1 87 243 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (Images missing from the) Tj T* (converted page; fonts also) Tj T* (wrong) Tj T* ET
+Q
+Q
+q
+1 0 0 1 205 220 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 49 Tm /F1 8.5 Tf 11.5 TL (Conversion carries the) Tj T* (words, not the pictures;) Tj T* (linked \(not embedded\)) Tj T* (images and fonts are) Tj T* (dropped) Tj T* ET
+Q
+Q
+q
+1 0 0 1 323 243 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (Open the original PDF first; if the pictures) Tj T* (show there, re-export it with images and fonts) Tj T* (embedded) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 200.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Markdown to PDF) Tj T* ET
+Q
+Q
+q
+1 0 0 1 87 189 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Gap where a picture should) Tj T* (be) Tj T* ET
+Q
+Q
+q
+1 0 0 1 205 166 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 37.5 Tm /F1 8.5 Tf 11.5 TL (Image path resolved relative) Tj T* (to the Markdown file is) Tj T* -0.0359 Tw (wrong, or the file was moved) Tj T* 0 Tw (without its images) Tj T* ET
+Q
+Q
+q
+1 0 0 1 323 177.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (Check every image path, use an absolute) Tj T* (path or embed the image in the Markdown,) Tj T* (then convert again) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 146.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (After repair) Tj T* ET
+Q
+Q
+q
+1 0 0 1 87 135 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Images still missing after a) Tj T* (repair) Tj T* ET
+Q
+Q
+q
+1 0 0 1 205 123.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (The picture bytes were) Tj T* (corrupted or lost, so there is) Tj T* (nothing to recover) Tj T* ET
+Q
+Q
+q
+1 0 0 1 323 123.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (Re-download the file first, then run Repair) Tj T* (PDF; if the image is still missing, get the) Tj T* (original from the sender) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 104 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (In Adobe Acrobat) Tj T* ET
+Q
+Q
+q
+1 0 0 1 87 81 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (Blank boxes; large photos) Tj T* (missing while small icons) Tj T* (draw) Tj T* ET
+Q
+Q
+q
+1 0 0 1 205 81 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (Reader setting hides) Tj T* (images, or a malformed) Tj T* (image Acrobat rejects) Tj T* ET
+Q
+Q
+q
+1 0 0 1 323 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 49 Tm /F1 8.5 Tf 11.5 TL (Turn on 'Show large images' \(Preferences,) Tj T* (Page Display\); turn off 'Replace Document) Tj T* (Colors' \(Preferences, Accessibility\); for) Tj T* (malformed images, view in a browser,) Tj T* (regenerate, or print to a new PDF) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 38.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (In AutoCAD export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 87 27 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Empty frames in the plotted) Tj T* (PDF) Tj T* ET
+Q
+Q
+q
+1 0 0 1 205 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 37.5 Tm /F1 8.5 Tf 11.5 TL (Raster images are attached) Tj T* (as external references and) Tj T* (the reference path is broken) Tj T* (at plot time) Tj T* ET
+Q
+Q
+q
+1 0 0 1 323 27 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Check the External References palette first,) Tj T* (fix the broken path, then plot again) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.603922 .658824 .752941 RG
+.5 w
+n 0 343.5 m 500 343.5 l S
+n 0 0 m 0 343.5 l S
+n 500 0 m 500 343.5 l S
+n 0 0 m 500 0 l S
+n 0 324 m 500 324 l S
+n 0 281.5 m 500 281.5 l S
+n 0 216 m 500 216 l S
+n 0 162 m 500 162 l S
+n 0 119.5 m 500 119.5 l S
+n 0 54 m 500 54 l S
+n 82 0 m 82 343.5 l S
+n 200 0 m 200 343.5 l S
+n 318 0 m 318 343.5 l S
+Q
+Q
+Q
+ 
+endstream
+endobj
+11 0 obj
+<<
+/Length 8045
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 9 Tf 10.8 TL ET
+.121569 .219608 .392157 rg
+BT 1 0 0 1 48 803.8898 Tm (SlatePDF) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.333333 .333333 .333333 rg
+BT 1 0 0 1 447.2406 803.8898 Tm (PDF images not showing) Tj T* ET
+.843137 .878431 .933333 RG
+n 48 797.8898 m 547.2756 797.8898 l S
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 34 Tm (slatepdf.space  |  6 December 2026) Tj T* ET
+BT 1 0 0 1 521.9236 34 Tm (Page 2) Tj T* ET
+Q
+q
+1 0 0 1 47.6378 683.3898 cm
+q
+.121569 .219608 .392157 rg
+n 0 96.5 500 -19.5 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 81 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Direction) Tj T* ET
+Q
+Q
+q
+1 0 0 1 87 81 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Symptom) Tj T* ET
+Q
+Q
+q
+1 0 0 1 205 81 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Cause) Tj T* ET
+Q
+Q
+q
+1 0 0 1 323 81 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Fix) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 61.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (In dompdf output) Tj T* ET
+Q
+Q
+q
+1 0 0 1 87 50 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Images missing from PDFs) Tj T* (generated by code) Tj T* ET
+Q
+Q
+q
+1 0 0 1 205 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 60.5 Tm /F1 8.5 Tf 11.5 TL (dompdf ignores remote) Tj T* (image URLs unless) Tj T* (isRemoteEnabled is on, and) Tj T* (only reads local files inside) Tj T* (its chroot; PNGs need PHP) Tj T* (GD) Tj T* ET
+Q
+Q
+q
+1 0 0 1 323 27 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 37.5 Tm /F1 8.5 Tf 11.5 TL (Turn on isRemoteEnabled for remote URLs,) Tj T* (keep local files inside the chroot, check GD is) Tj T* (installed; wkhtmltopdf needs) Tj T* (--enable-local-file-access for local files) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.603922 .658824 .752941 RG
+.5 w
+n 0 96.5 m 500 96.5 l S
+n 0 77 m 0 96.5 l S
+n 0 0 m 0 77 l S
+n 500 77 m 500 96.5 l S
+n 500 0 m 500 77 l S
+n 0 0 m 500 0 l S
+n 0 77 m 500 77 l S
+n 82 77 m 82 96.5 l S
+n 200 77 m 200 96.5 l S
+n 318 77 m 318 96.5 l S
+n 82 0 m 82 77 l S
+n 200 0 m 200 77 l S
+n 318 0 m 318 77 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 677.3898 cm
+Q
+q
+1 0 0 1 54 645.3898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Table 2: Exact error messages) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 610.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 19 Tm /F1 10 Tf 14.5 TL (Only the two error texts below appear in the guide. No other error text is listed here, because none other is) Tj T* (verified in the guide or the named tools.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.6378 453.8898 cm
+q
+.121569 .219608 .392157 rg
+n 0 150.5 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 77 500 -77 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 135 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Exact error text) Tj T* ET
+Q
+Q
+q
+1 0 0 1 115 135 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Where it appears) Tj T* ET
+Q
+Q
+q
+1 0 0 1 225 135 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (What it means) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365 135 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Fix) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 115.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (\(image unavailable\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 115 81 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 37.5 Tm /F1 8.5 Tf 11.5 TL (Email, chat and phone) Tj T* (previews \(Outlook,) Tj T* (Teams, SharePoint,) Tj T* (Gmail\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 225 92.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (A lightweight preview renderer) Tj T* (skipped the image; it is a) Tj T* (placeholder, not file damage) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365 81 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 37.5 Tm /F1 8.5 Tf 11.5 TL (Download the file and open it in a) Tj T* (full reader or browser; senders) Tj T* (should keep images to standard) Tj T* (JPEG or PNG) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 50 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Insufficient data for an) Tj T* (image) Tj T* ET
+Q
+Q
+q
+1 0 0 1 115 61.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (Adobe Acrobat) Tj T* ET
+Q
+Q
+q
+1 0 0 1 225 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 60.5 Tm /F1 8.5 Tf 11.5 TL (An embedded image's data is) Tj T* (shorter or differently structured) Tj T* (than its header promises, often a) Tj T* (malformed JPEG from a) Tj T* (third-party generator; Acrobat is) Tj T* (stricter than browsers) Tj T* ET
+Q
+Q
+q
+1 0 0 1 365 15.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 49 Tm /F1 8.5 Tf 11.5 TL (Read it in a browser now; ask the) Tj T* (sender to regenerate with a) Tj T* (different tool or setting; or print to) Tj T* (a new PDF from a viewer that) Tj T* (displays it correctly) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.603922 .658824 .752941 RG
+.5 w
+n 0 150.5 m 500 150.5 l S
+n 0 0 m 500 0 l S
+n 0 0 m 0 150.5 l S
+n 500 0 m 500 150.5 l S
+n 0 131 m 500 131 l S
+n 0 77 m 500 77 l S
+n 110 0 m 110 150.5 l S
+n 220 0 m 220 150.5 l S
+n 360 0 m 360 150.5 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 447.8898 cm
+Q
+q
+1 0 0 1 54 415.8898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Table 3: Fonts) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.6378 305.3898 cm
+q
+.121569 .219608 .392157 rg
+n 0 104.5 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 42.5 500 -42.5 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 89 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Symptom) Tj T* ET
+Q
+Q
+q
+1 0 0 1 155 89 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Cause) Tj T* ET
+Q
+Q
+q
+1 0 0 1 305 89 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Fix) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 58 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (Converted page shows fonts) Tj T* (incorrect or substituted) Tj T* ET
+Q
+Q
+q
+1 0 0 1 155 46.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (The converter dropped the) Tj T* (embedded fonts along with the) Tj T* (images) Tj T* ET
+Q
+Q
+q
+1 0 0 1 305 46.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (Re-export the original PDF with fonts embedded,) Tj T* (or use the original PDF instead of the converted) Tj T* (page) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 15.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (PDF looks different on another) Tj T* (device) Tj T* ET
+Q
+Q
+q
+1 0 0 1 155 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 26 Tm /F1 8.5 Tf 11.5 TL (The reader substitutes a missing font) Tj T* (\(see the guide on why a PDF looks) Tj T* (different on another device\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 305 15.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL -0.108438 Tw (Embed fonts when creating the PDF; check the file) Tj T* 0 Tw (in a second reader before sending) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.603922 .658824 .752941 RG
+.5 w
+n 0 104.5 m 500 104.5 l S
+n 0 0 m 500 0 l S
+n 0 0 m 0 104.5 l S
+n 500 0 m 500 104.5 l S
+n 0 85 m 500 85 l S
+n 0 42.5 m 500 42.5 l S
+n 150 0 m 150 104.5 l S
+n 300 0 m 300 104.5 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 299.3898 cm
+Q
+q
+1 0 0 1 54 267.3898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (The 5 checks, in order) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 232.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 19 Tm /F1 10 Tf 14.5 TL (1. Viewer: open the file in a browser. Expected result: images appear, so the PDF is fine and the first) Tj T* (viewer was the problem.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 200.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 19 Tm /F1 10 Tf 14.5 TL (2. File path: for HTML and Markdown sources, check every image path. Expected result: each path points) Tj T* (at a file that exists.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 168.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 19 Tm /F1 10 Tf 14.5 TL (3. Embedding: check the image is embedded in the PDF, not linked to the author's machine or a web) Tj T* (address. Expected result: the file shows the image on a machine that never had the source.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 136.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 19 Tm /F1 10 Tf 14.5 TL (4. Format: keep shared images to standard JPEG or PNG. Expected result: the image draws in browsers,) Tj T* (Acrobat and phone viewers alike.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 104.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 14 19 Tm /F1 10 Tf 14.5 TL (5. Fonts: check the converted page for substituted fonts. Expected result: text matches the original; if not,) Tj T* (re-export with fonts embedded.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 72.38976 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Top queries for this guide \(GSC\)) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+12 0 obj
+<<
+/Length 10211
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+BT /F2 9 Tf 10.8 TL ET
+.121569 .219608 .392157 rg
+BT 1 0 0 1 48 803.8898 Tm (SlatePDF) Tj T* ET
+BT /F1 9 Tf 10.8 TL ET
+.333333 .333333 .333333 rg
+BT 1 0 0 1 447.2406 803.8898 Tm (PDF images not showing) Tj T* ET
+.843137 .878431 .933333 RG
+n 48 797.8898 m 547.2756 797.8898 l S
+BT /F1 8 Tf 9.6 TL ET
+BT 1 0 0 1 48 34 Tm (slatepdf.space  |  6 December 2026) Tj T* ET
+BT 1 0 0 1 521.9236 34 Tm (Page 3) Tj T* ET
+Q
+q
+1 0 0 1 54 754.8898 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 16 Tm /F1 9 Tf 12.5 TL (Impressions and positions from the 1 Dec 2026 long-tail slice and the 27 Nov 2026 unfiltered export, as recorded in the) Tj T* (brief. All listed queries had 0 clicks except where noted.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 47.6378 364.3898 cm
+q
+.121569 .219608 .392157 rg
+n 0 384.5 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 345.5 500 -31 re f*
+.933333 .94902 .972549 rg
+n 0 283.5 500 -31 re f*
+.933333 .94902 .972549 rg
+n 0 221.5 500 -31 re f*
+.933333 .94902 .972549 rg
+n 0 159.5 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 109 500 -31 re f*
+.933333 .94902 .972549 rg
+n 0 58.5 500 -19.5 re f*
+.933333 .94902 .972549 rg
+n 0 19.5 500 -19.5 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 5 369 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Query) Tj T* ET
+Q
+Q
+q
+1 0 0 1 220 369 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Impressions) Tj T* ET
+Q
+Q
+q
+1 0 0 1 290 369 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Clicks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 369 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Position) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 369 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3 Tm /F2 8.5 Tf 11.5 TL (Source) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 349.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (pdf \(image unavailable\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 220 349.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (25) Tj T* ET
+Q
+Q
+q
+1 0 0 1 290 349.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 349.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (6.2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 349.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (27 Nov export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 330 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (html to pdf images not showing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 220 330 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (11) Tj T* ET
+Q
+Q
+q
+1 0 0 1 290 330 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 330 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (39.45) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 318.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice \(5 in 27 Nov,) Tj T* (pos 36.0\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 299 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (pdf to html images missing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 220 299 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (11) Tj T* ET
+Q
+Q
+q
+1 0 0 1 290 299 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 299 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (41.91) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 287.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice \(9 in 27 Nov,) Tj T* (pos 43.11\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 268 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (how to fix html to pdf images not showing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 220 268 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (9) Tj T* ET
+Q
+Q
+q
+1 0 0 1 290 268 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 268 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (40.89) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 256.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice; 4 Dec) Tj T* (question export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 237 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (how to fix pdf to html images missing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 220 237 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 290 237 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 237 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (44.17) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 225.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice; 4 Dec) Tj T* (question export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 206 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (how to fix pdf images missing after repair) Tj T* ET
+Q
+Q
+q
+1 0 0 1 220 206 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 290 206 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 206 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (25.6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 194.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice; 4 Dec) Tj T* (question export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 175 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (pdf to html fonts incorrect) Tj T* ET
+Q
+Q
+q
+1 0 0 1 220 175 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 290 175 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 175 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (48.33) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 163.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice \(2 in 4 Dec,) Tj T* (pos 56.5\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 144 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (pdf images missing after repair) Tj T* ET
+Q
+Q
+q
+1 0 0 1 220 144 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 290 144 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 144 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (39.5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 144 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 124.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (how to fix pdf to html fonts incorrect) Tj T* ET
+Q
+Q
+q
+1 0 0 1 220 124.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 290 124.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 124.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (56.5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 113 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice; 4 Dec) Tj T* (question export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 93.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (how to fix markdown to pdf images not showing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 220 93.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 290 93.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 93.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (54.0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 82 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14.5 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice; 4 Dec) Tj T* (question export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 62.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (markdown to pdf images not showing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 220 62.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 290 62.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 62.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (86.0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 62.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1 Dec slice) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (dompdf image not showing) Tj T* ET
+Q
+Q
+q
+1 0 0 1 220 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 290 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (5.0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 43 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (27 Nov export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 23.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (adobe insufficient data for an image) Tj T* ET
+Q
+Q
+q
+1 0 0 1 220 23.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 290 23.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 23.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (3.0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 23.5 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (27 Nov export) Tj T* ET
+Q
+Q
+q
+1 0 0 1 5 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (autocad image not showing in pdf) Tj T* ET
+Q
+Q
+q
+1 0 0 1 220 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 290 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 335 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (3.0) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 4 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 3 Tm /F1 8.5 Tf 11.5 TL (27 Nov export) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.603922 .658824 .752941 RG
+.5 w
+n 0 384.5 m 500 384.5 l S
+n 0 0 m 500 0 l S
+n 0 0 m 0 384.5 l S
+n 500 0 m 500 384.5 l S
+n 0 365 m 500 365 l S
+n 0 345.5 m 500 345.5 l S
+n 0 314.5 m 500 314.5 l S
+n 0 283.5 m 500 283.5 l S
+n 0 252.5 m 500 252.5 l S
+n 0 221.5 m 500 221.5 l S
+n 0 190.5 m 500 190.5 l S
+n 0 159.5 m 500 159.5 l S
+n 0 140 m 500 140 l S
+n 0 109 m 500 109 l S
+n 0 78 m 500 78 l S
+n 0 58.5 m 500 58.5 l S
+n 0 39 m 500 39 l S
+n 0 19.5 m 500 19.5 l S
+n 215 0 m 215 384.5 l S
+n 285 0 m 285 384.5 l S
+n 330 0 m 330 384.5 l S
+n 390 0 m 390 384.5 l S
+Q
+Q
+Q
+q
+1 0 0 1 54 358.3898 cm
+Q
+q
+1 0 0 1 54 329.3898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 19 Tm /F1 10 Tf 14.5 TL (Cluster note from the brief: the HTML/PDF images-missing cluster is about 45 impressions at positions 25 to) Tj T* (48, the closest big cluster to page 1 on the site.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 297.3898 cm
+q
+.121569 .219608 .392157 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Links) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 247.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 33.5 Tm /F1 10 Tf 14.5 TL (Full guide: slatepdf.space/blog/why-are-my-pdf-images-not-showing. Tools: slatepdf.space/tools/jpg-to-pdf) Tj T* (and slatepdf.space/tools/pdf-to-jpg. Also relevant: slatepdf.space/tools/repair-pdf and) Tj T* (slatepdf.space/tools/pdf-to-html.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 54 216.8898 cm
+q
+.333333 .333333 .333333 rg
+BT 1 0 0 1 0 16 Tm /F1 9 Tf 12.5 TL (Source note: causes, symptoms and fixes are from the SlatePDF guide above. Search figures are from the GSC exports) Tj T* (named in each row. Nothing in this document goes beyond the guide.) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000525 00000 n 
+0000000729 00000 n 
+0000000933 00000 n 
+0000001001 00000 n 
+0000001327 00000 n 
+0000001398 00000 n 
+0000008532 00000 n 
+0000016629 00000 n 
+trailer
+<<
+/ID 
+[<b348e947cef5a323272859897529d104><b348e947cef5a323272859897529d104>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 8 0 R
+/Root 7 0 R
+/Size 13
+>>
+startxref
+26893
+%%EOF
