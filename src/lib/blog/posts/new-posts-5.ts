@@ -12,6 +12,7 @@ export const newPosts5: BlogPost[] = [
     published: '2026-09-12',
     updated: '2026-12-06',
     tool: 'redact-pdf',
+    experience: 'I have tried the watermark remover tools that promise a clean page, and every one of them blurred the page or uploaded my document. Now I crop a margin watermark out or cover it with redaction, and I only touch watermarks I am allowed to remove.',
     blocks: [
       { type: 'p', text: 'Automatic \u201cwatermark remover\u201d tools usually make a promise they cannot keep. Most real-world watermarks are flattened into the page as a permanent image or text, so there is no invisible layer to delete. The honest answer depends on what kind of watermark you are looking at, and what you are allowed to do with the document. If you want to add one rather than remove one, see [how to add a watermark to a PDF](/blog/how-to-add-a-watermark-to-a-pdf).' },
       { type: 'p', text: 'Here is what actually works, what does not, and how to handle a watermarked PDF without breaking the file.' },
@@ -65,6 +66,7 @@ export const newPosts5: BlogPost[] = [
     published: '2026-09-12',
     updated: '2026-12-06',
     tool: 'ocr-pdf',
+    experience: 'I make scanned contracts searchable with OCR before I do anything else with them. On a clean typed scan the text comes back accurate enough to copy whole paragraphs, and I proofread every number and name against the original page.',
     blocks: [
       { type: 'p', text: 'That 30-page scan of a signed contract is a picture of a document, not a document. You can click every word from here to breakfast and select nothing, because scanning a paper page produces an image, and an image cannot be searched, copied, or typed over. OCR \u2014 optical character recognition \u2014 is the step that turns those pictures of letters back into real, editable text.' },
       { type: 'p', text: 'Here is how to make a scanned PDF editable for free in your browser, and what to expect from the result.' },

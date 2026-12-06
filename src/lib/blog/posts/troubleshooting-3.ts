@@ -11,6 +11,7 @@ export const troubleshootingPosts3: BlogPost[] = [
     published: '2026-08-15',
     updated: '2026-10-13',
     tool: 'merge-pdf',
+    experience: 'I prepare for flights by opening the PDF tools I will need in separate tabs and running each one once on a small test file. The rule I never break is not to reload a tab offline, because the page cannot fetch itself again.',
     blocks: [
       { type: 'p', text: 'Working offline is sometimes a constraint and sometimes a choice. On a plane it is imposed; on a secure network it is policy; with a client file it is a decision you make deliberately. Either way, you can work with PDFs offline far more than most people expect — as long as you prepare while you still have a connection.' },
       { type: 'h2', text: 'Can you work with PDFs offline?' },
@@ -23,6 +24,7 @@ export const troubleshootingPosts3: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Why browser tools keep working offline' },
       { type: 'p', text: 'A tool that processes files in your browser needs the network only to deliver its code. After that, the code is running on your machine and the work is local. Slate PDF works this way: tools such as [Merge PDF](/tools/merge-pdf) read your file, build the result and save it straight back to your device, and the PDF engine they use is shipped with the site rather than fetched from a third party.' },
+      { type: 'h3', text: 'Offline work proves nothing is uploaded' },
       { type: 'p', text: 'This is also the cleanest proof that nothing is being uploaded: a tool that completes the job with the network off could not have transmitted your file. The [no-upload verification guide](/verify-no-upload) shows how to watch it happen in your browser\'s Network tab.' },
       { type: 'h2', text: 'Preparing for a flight' },
       { type: 'steps', items: [
@@ -34,6 +36,7 @@ export const troubleshootingPosts3: BlogPost[] = [
       { type: 'callout', title: 'Run each tool once before you disconnect', text: 'Some tools load extra code only when you first press the button — the Word converter, the spreadsheet reader, OCR. If the first run happens at 35,000 feet, that code cannot arrive. I learned this with a Word file on a train: the tab was open, the converter had never run, and the tunnel won. A ten-second test run while online prevents it.' },
       { type: 'callout', title: 'Do not reload the tab', text: 'Reloading fetches the page again, which fails without a connection. Switching from one tool to another inside the site also needs the network. Leave the tabs as they are and they will keep working.' },
       { type: 'h2', text: 'What works offline and what does not' },
+      { type: 'h3', text: 'Offline support by task' },
       { type: 'table', head: ['Task', 'Offline in Slate PDF?', 'Notes'], rows: [
         ['Merge, split, extract, reorder, rotate', 'Yes', 'Once the tab is loaded'],
         ['Compress and optimise', 'Yes', 'Large files use your device\'s memory'],
@@ -47,6 +50,7 @@ export const troubleshootingPosts3: BlogPost[] = [
       { type: 'h2', text: 'On restricted networks' },
       { type: 'p', text: 'Corporate policies frequently forbid uploading documents to external services, which rules out most online PDF tools. Local processing sidesteps the objection entirely — nothing crosses the network boundary. If you need to make that case to a security team, a Network tab recording showing zero uploads during an operation is the evidence to bring. For the broader question of which online tools are safe, see [is it safe to use online PDF tools](/blog/is-it-safe-to-use-online-pdf-tools).' },
       { type: 'h2', text: 'What can go wrong offline' },
+      { type: 'h3', text: 'Closed tabs and unloaded code' },
       { type: 'list', items: [
         'The tab was closed or reloaded — reopen it next time you have a connection.',
         'A tool was opened but never run, so part of its code never loaded.',
@@ -76,10 +80,12 @@ export const troubleshootingPosts3: BlogPost[] = [
     published: '2026-07-29',
     updated: '2026-12-06',
     tool: 'unlock-pdf',
+    experience: 'I fix PDFs that refuse to print by working through the causes in order, and the first test is always the same: print a different document. If nothing prints, the printer is the problem and no amount of work on the file will help.',
     blocks: [
       { type: 'p', text: 'A PDF that opens fine and refuses to print has a small number of causes. Work through them in order and one of them is the answer — usually within five minutes, and usually without touching the file at all.' },
       { type: 'h2', text: 'Why won\'t my PDF print?' },
       { type: 'p', text: 'A PDF usually won\'t print for one of four reasons: the printer or queue is stuck, the file restricts printing, the printer cannot interpret something on a page, or the file is damaged. Print another document first; if that works, the problem is this PDF, and printing it as an image usually gets it out.' },
+      { type: 'h3', text: 'Four causes, one symptom each' },
       { type: 'list', items: [
         'Nothing prints at all → printer, driver or queue.',
         'Print is greyed out → a permission restriction in the file.',
@@ -97,6 +103,7 @@ export const troubleshootingPosts3: BlogPost[] = [
       ] },
       { type: 'h2', text: 'If nothing prints from any app' },
       { type: 'p', text: 'If no document prints from any app, the problem is the printer, not the PDF — stop working on the file and work through the printer itself.' },
+      { type: 'h3', text: 'Test the printer itself' },
       { type: 'steps', items: [
         'Print a test page from the printer itself, using its own buttons or menu. If that fails, the printer is the problem.',
         'Check the printer is on, connected (cable or Wi-Fi), has paper and ink or toner, and is set as the default printer.',
@@ -112,6 +119,7 @@ export const troubleshootingPosts3: BlogPost[] = [
       { type: 'p', text: 'It renders each page to a bitmap on your computer and sends that to the printer, instead of sending the page description for the printer to interpret. It is slower and slightly lower quality, and it works when the printer\'s own interpreter is choking on something — a complex transparency, an unusual font, a malformed object. In Adobe Reader it sits under Print → Advanced.' },
       { type: 'callout', title: 'One bad page, whole job fails', text: 'A single problematic page can stop an entire print job with no useful error. Printing page by page finds it quickly, and you can then handle that one page differently. On a 60-page file, print 1–30, then 31–60, and halve again — six attempts find the culprit.' },
       { type: 'h2', text: 'Symptom and fix at a glance' },
+      { type: 'h3', text: 'Match the symptom to the fix' },
       { type: 'table', head: ['Symptom', 'Likely cause', 'Fix'], rows: [
         ['Print option greyed out', 'Printing restricted in the file', 'Ask the sender, or remove the restriction from a file you may print'],
         ['Job sits in the queue forever', 'Stuck job or spooler', 'Cancel all jobs, restart the spooler or the printer'],
@@ -161,6 +169,7 @@ export const troubleshootingPosts3: BlogPost[] = [
     published: '2026-08-19',
     updated: '2026-12-05',
     tool: 'repair-pdf',
+    experience: 'I have watched people re-export a 40-page report three times because a preview pane showed blank boxes, when the file itself was fine. My first step is always to download the file and open it in a real browser or reader before I blame the document.',
     blocks: [
       { type: 'p', text: 'PDF images not showing — blank boxes, grey rectangles, a missing logo, or the words "image unavailable" — almost never means the file is ruined. In most cases the viewer is the problem, not the document. The test below tells you which in under a minute, and the sections after it fix each cause. If the problem is softness rather than missing pictures, [why your PDF is blurry](/blog/why-is-my-pdf-blurry) covers that separately.' },
       { type: 'h2', text: 'Why are images not showing in my PDF?' },
@@ -170,6 +179,7 @@ export const troubleshootingPosts3: BlogPost[] = [
         'Images missing in every viewer → the file was exported without them or is damaged (causes 5–7).',
         'Only one logo or graphic is a black or white box → transparency (cause 4).',
       ] },
+      { type: 'p', text: 'You can also download the [PDF images not showing data PDF](/resources/pdf-images-not-showing-data.pdf) for this guide.' },
       { type: 'h2', text: 'The 30-second test: file or viewer?' },
       { type: 'steps', items: [
         'Download the PDF to your device — do not judge it from an email, Teams, SharePoint or Drive preview.',
