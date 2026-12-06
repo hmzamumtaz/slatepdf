@@ -14,6 +14,7 @@ export const newPosts28: BlogPost[] = [
     keyword: 'smallpdf alternative free no limit',
     category: 'Security & Privacy',
     published: '2026-10-12',
+    updated: '2026-12-06',
     tool: 'pdf-workspace',
     blocks: [
       { type: 'p', text: 'If you are looking for a Smallpdf alternative because you hit the free limit halfway through a job, you are not alone: the most common reason people switch is the daily cap on free tasks. This page compares the two honestly — including the things Smallpdf does better — so you can pick the right tool for the job in front of you.' },
@@ -42,10 +43,10 @@ export const newPosts28: BlogPost[] = [
       { type: 'callout', title: 'Don’t take our word for it — test it', text: 'Open your browser’s developer tools (F12), switch to the Network tab and run any Slate PDF tool. You will not see a request the size of your file. Or load the page, turn on airplane mode and run the tool: it still works. Our verification guide lists every request the site makes.' },
       { type: 'h2', text: 'How to switch: the same jobs, step by step' },
       { type: 'steps', items: [
-        'Merge: open Merge PDF, add up to 20 PDFs in the order you want them, click Merge PDFs and download.',
-        'Compress: open Compress PDF, type the size you need (for example 2 MB for an email limit) or pick a preset, then download.',
+        'Merge: open [Merge PDF](/tools/merge-pdf), add up to 20 PDFs in the order you want them, click Merge PDFs and download.',
+        'Compress: open [Compress PDF](/tools/compress-pdf), type the size you need (for example 2 MB for an email limit) or pick a preset, then download.',
         'Convert: Word, Excel, PowerPoint and image files go to PDF with the matching tool; PDF to Word, Excel, PowerPoint and JPG go the other way.',
-        'Several jobs on one document: open the PDF Workspace to edit, redact, sign, stamp and password-protect without downloading in between.',
+        'Several jobs on one document: open the [PDF Workspace](/tools/pdf-workspace) to edit, redact, sign, stamp and password-protect without downloading in between.',
       ] },
       { type: 'h2', text: 'Where Smallpdf is the better choice' },
       { type: 'p', text: 'An honest comparison has to say this part out loud. Smallpdf is the better fit if you need any of the following:' },
@@ -78,6 +79,7 @@ export const newPosts28: BlogPost[] = [
     keyword: 'ilovepdf alternative no upload',
     category: 'Security & Privacy',
     published: '2026-10-12',
+    updated: '2026-12-06',
     tool: 'merge-pdf',
     blocks: [
       { type: 'p', text: 'iLovePDF is one of the best-known PDF sites in the world, and for good reason: it is fast, it covers almost every PDF job, and it is available in 25 languages. The trade-off is that every file you process is uploaded to its servers. If that is the part that bothers you, this is the iLovePDF alternative to look at.' },
@@ -117,10 +119,10 @@ export const newPosts28: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Common iLovePDF jobs, done without uploading' },
       { type: 'list', items: [
-        'Merge PDF: combine up to 20 PDFs at once, losslessly.',
-        'Compress PDF: set a target size in MB or KB — handy for upload forms with a hard limit.',
+        '[Merge PDF](/tools/merge-pdf): combine up to 20 PDFs at once, losslessly.',
+        '[Compress PDF](/tools/compress-pdf): set a target size in MB or KB — handy for upload forms with a hard limit.',
         'JPG to PDF, Word to PDF, Excel to PDF and PowerPoint to PDF.',
-        'Sign PDF: draw, type or upload your signature and place it on any page.',
+        '[Sign PDF](/tools/sign-pdf): draw, type or upload your signature and place it on any page.',
         'Redact PDF: black out text or whole pages permanently.',
       ] },
     ],

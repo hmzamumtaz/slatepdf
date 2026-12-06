@@ -9,6 +9,7 @@ export const newPosts6: BlogPost[] = [
     keyword: 'how to convert word to pdf on mac',
     category: 'Converting',
     published: '2026-09-01',
+    updated: '2026-12-06',
     tool: 'word-to-pdf',
     blocks: [
       { type: 'p', text: 'A résumé, a contract, or a report written in Microsoft Word needs to be sent as a PDF so the formatting holds up on every device. On a Mac you have a few good ways to convert a Word document to PDF, and only one of them needs Microsoft Word at all.' },
@@ -22,7 +23,7 @@ export const newPosts6: BlogPost[] = [
         'Set the image quality and whether to include a password, then click Next.',
         'Name the file, choose where to save it, and click Export.',
       ] },
-      { type: 'p', text: 'Pages handles most Word documents cleanly, but complex layouts — tracked changes, macros, or unusual fonts — can shift. In that case, a dedicated converter is the safer choice.' },
+      { type: 'p', text: 'Pages handles most Word documents cleanly, but complex layouts — tracked changes, macros, or unusual fonts — can shift. In that case, a dedicated converter is the safer choice; see [how to convert Word to PDF without losing formatting](/blog/how-to-convert-word-to-pdf-without-losing-formatting).' },
       { type: 'h2', text: 'Convert a Word file to PDF in Google Docs' },
       { type: 'p', text: 'If you use Google Drive, you can convert a Word file to PDF without any local software:' },
       { type: 'steps', items: [
@@ -32,7 +33,7 @@ export const newPosts6: BlogPost[] = [
         'The browser downloads the PDF to your Mac.',
       ] },
       { type: 'p', text: 'Google Docs is free, but it re-renders the document with its own fonts, so the result is not always pixel-identical to the original Word layout.' },
-      { type: 'callout', title: 'The most reliable formatting route', text: 'When a document must look exactly as you designed it — in Word, with the fonts you used — a dedicated Word-to-PDF converter reproduces the layout more faithfully than Pages or Google Docs, and it works right in your browser with no office app installed.' },
+      { type: 'callout', title: 'The most reliable formatting route', text: 'When a document must look exactly as you designed it — in Word, with the fonts you used — a dedicated [Word to PDF converter](/tools/word-to-pdf) reproduces the layout more faithfully than Pages or Google Docs, and it works right in your browser with no office app installed.' },
       { type: 'h2', text: 'Convert a Word file to PDF in your browser' },
       { type: 'p', text: 'A browser-based converter needs no Microsoft Word, no Pages setup, and no Google account. It opens your .docx and builds the PDF to match the source layout:' },
       { type: 'steps', items: [
@@ -43,7 +44,7 @@ export const newPosts6: BlogPost[] = [
       ] },
       { type: 'p', text: 'Because the conversion runs locally in the browser tab, a sensitive document — a resume, a signed agreement, a bank letter — never has to be uploaded to a server.' },
       { type: 'h2', text: 'Why send a PDF instead of the original Word file?' },
-      { type: 'p', text: 'A PDF locks in your formatting so the recipient sees exactly what you designed rather than a rearranged version in their own word processor. It is also safer for documents you do not want edited, and nearly every portal, application form, and client prefers PDF.' },
+      { type: 'p', text: 'A PDF locks in your formatting so the recipient sees exactly what you designed rather than a rearranged version in their own word processor. It is also safer for documents you do not want edited, and nearly every portal, application form, and client prefers PDF. On an iPhone the same conversion works in Safari; see [how to convert Word to PDF on iPhone](/blog/how-to-convert-word-to-pdf-on-iphone).' },
     ],
     faqs: [
       { q: 'Can I convert a Word document to PDF on a Mac for free?', a: 'Yes. Use Pages (built into macOS), Google Docs, or a browser-based Word to PDF converter — none of them require a paid Microsoft Office subscription.' },

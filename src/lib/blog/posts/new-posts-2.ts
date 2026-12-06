@@ -9,6 +9,7 @@ export const newPosts2: BlogPost[] = [
     keyword: 'how to convert google docs to pdf',
     category: 'Converting',
     published: '2026-08-26',
+    updated: '2026-12-06',
     tool: 'word-to-pdf',
     blocks: [
       { type: 'p', text: 'A Google Doc looks great in the browser, but the moment you need to email it, print it, or hand it to someone who does not use Google, you need a PDF. The conversion is built into Google Docs — but there are several ways to do it, and they do not all produce the same result.' },
@@ -69,7 +70,7 @@ export const newPosts2: BlogPost[] = [
       { type: 'h2', text: 'Converting Google Docs that contain tables and charts' },
       { type: 'p', text: 'Tables and charts in Google Docs export cleanly to PDF. Embedded Google Sheets charts maintain their visual appearance. However, interactive elements like dropdowns, checkboxes, and smart chips are flattened into static content — which is usually what you want in a PDF.' },
       { type: 'h2', text: 'Using a PDF tool for further processing' },
-      { type: 'p', text: 'Once your Google Doc is a PDF, you can use additional tools to compress it for email, password-protect it for sharing, merge it with other PDFs, or add page numbers for a professional presentation. These steps take seconds and require no software installation.' },
+      { type: 'p', text: 'Once your Google Doc is a PDF, you can [compress it for email](/blog/how-to-compress-a-pdf-without-losing-quality), password-protect it for sharing, merge it with other PDFs, or add page numbers for a professional presentation. These steps take seconds and require no software installation. If the file you need to convert is a Word document rather than a Google Doc, run it through the [Word to PDF tool](/tools/word-to-pdf) instead.' },
     ],
     faqs: [
       { q: 'Can I convert a Google Doc to PDF without a Google account?', a: 'No. You need to be signed in to access and export the document. However, the person viewing a shared link does not need an account.' },

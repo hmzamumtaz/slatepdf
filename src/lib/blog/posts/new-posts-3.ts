@@ -127,7 +127,7 @@ export const newPosts3: BlogPost[] = [
     keyword: 'how to convert epub to pdf',
     category: 'Converting',
     published: '2026-08-27',
-    updated: '2026-10-04',
+    updated: '2026-12-06',
     tool: 'epub-to-pdf',
     blocks: [
       { type: 'p', text: "EPUB is the standard format for ebooks — Kobo, Apple Books, Google Play Books and most other reading apps use it. Its great strength is that it reflows: text adjusts automatically to any screen size. That same strength becomes a weakness when you want a fixed, print-ready document where the pages look the same for everyone." },
@@ -136,7 +136,7 @@ export const newPosts3: BlogPost[] = [
       { type: 'list', items: [
         'A PDF keeps the exact same page layout on every device, so page numbers and references stay consistent',
         'PDFs print predictably — perfect for a thesis, manual, or report you need on paper',
-        'You can combine the converted book with other PDF pages later',
+        'You can combine the converted book with other PDF pages later. See [how to create a PDF from multiple file types](/blog/how-to-create-a-pdf-from-multiple-file-types)',
         'Most people can open and read a PDF without any ebook app',
         'Some archives, filing systems and clients only accept documents as PDF',
       ] },
@@ -144,7 +144,7 @@ export const newPosts3: BlogPost[] = [
       { type: 'h2', text: 'Convert EPUB to PDF online, free, in your browser' },
       { type: 'p', text: 'You can convert an EPUB to PDF without installing a reader or converter:' },
       { type: 'steps', items: [
-        'Open the EPUB to PDF tool.',
+        'Open the [EPUB to PDF tool](/tools/epub-to-pdf).',
         'Click Upload .epub file and choose the book from your device.',
         'Choose the PDF output: Exact design (renders the pages as the book looks) or Selectable text (clean, searchable pages).',
         'Click Convert to PDF.',
@@ -162,7 +162,7 @@ export const newPosts3: BlogPost[] = [
       { type: 'h2', text: 'Converting EPUB with built-in tools' },
       { type: 'p', text: 'If you prefer not to use a website, your operating system or a reading app may do the job. On many devices you can open the EPUB in a reader and choose print, then Save as PDF using the system print dialog. However, this relies on the reader handling pagination well and is often clunkier than a dedicated converter for a clean result.' },
       { type: 'h2', text: 'After converting, what next?' },
-      { type: 'p', text: 'Once your ebook is a PDF, you can merge it with other documents, rotate pages, add page numbers, or compress it to fit in an email. Everything is done in your browser with no sign-up; a very long, image-heavy book simply takes longer, because your own device is doing the work.' },
+      { type: 'p', text: 'Once your ebook is a PDF, you can [merge it with other documents](/blog/how-to-merge-pdf-files), rotate pages, add page numbers, or compress it to fit in an email. Everything is done in your browser with no sign-up; a very long, image-heavy book simply takes longer, because your own device is doing the work.' },
     ],
     faqs: [
       { q: 'What is the difference between EPUB and PDF?', a: 'EPUB reflows text to fit any screen, while PDF keeps a fixed page layout. That makes PDF better for printing and for keeping page numbers consistent.' },

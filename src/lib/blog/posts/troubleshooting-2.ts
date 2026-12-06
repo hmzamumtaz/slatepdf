@@ -9,13 +9,13 @@ export const troubleshootingPosts2: BlogPost[] = [
     keyword: 'how to compare two pdfs',
     category: 'Troubleshooting',
     published: '2026-07-25',
-    updated: '2026-10-04',
+    updated: '2026-12-06',
     tool: 'compare-pdf',
     blocks: [
       { type: 'p', text: 'Someone returns a contract "with a few small changes". Reading forty pages twice to find them is a poor use of an afternoon, and it is exactly the kind of task where the eye reliably skips the one change that matters.' },
       { type: 'h2', text: 'How to find differences between two PDF files' },
       { type: 'steps', items: [
-        'Open the Compare PDF tool and add both versions.',
+        'Open the [Compare PDF tool](/tools/compare-pdf) and add both versions.',
         'Put them in order — the original first, the revised second.',
         'Run the comparison. Differences are reported page by page.',
         'Open the flagged pages in both files side by side, and decide whether each change was expected.',
@@ -32,7 +32,7 @@ export const troubleshootingPosts2: BlogPost[] = [
       { type: 'callout', title: 'Watch for the small changes', text: 'The dangerous edit is never a rewritten clause — you would notice. It is "30 days" becoming "60 days", "shall" becoming "may", or a decimal point moving. Read every reported difference, however trivial it looks.' },
       { type: 'h2', text: 'When to compare two versions' },
       { type: 'list', items: [
-        'A contract changed between the draft you reviewed and the final you were sent.',
+        'A contract changed between the draft you reviewed and the final you were sent. See [how to tell if a PDF has been edited](/blog/how-to-tell-if-a-pdf-has-been-edited).',
         'A colleague edited a report and you want to confirm nothing went in besides the announced changes.',
         'A long document was regenerated and you need to know which pages were actually touched.',
         'Just before you sign or send: compare the file in front of you against the version you approved.',
@@ -47,7 +47,7 @@ export const troubleshootingPosts2: BlogPost[] = [
       ] },
       { type: 'p', text: 'That reflow problem causes a lot of noise. If a font was substituted, the text wraps differently and the comparison reports differences on every page. Convert both files consistently before comparing, or use a text-based comparison that ignores position.' },
       { type: 'h2', text: 'Comparing scans' },
-      { type: 'p', text: 'Two scans of the same document are never pixel-identical — the paper sat differently, the exposure varied. Visual comparison reports differences everywhere. Run both through OCR PDF and compare the text instead, accepting that recognition errors will produce some false positives of their own.' },
+      { type: 'p', text: 'Two scans of the same document are never pixel-identical — the paper sat differently, the exposure varied. Visual comparison reports differences everywhere. Run both through [OCR PDF](/tools/ocr-pdf) and compare the text instead, accepting that recognition errors will produce some false positives of their own.' },
       { type: 'callout', title: 'Two blank text layers look identical', text: 'A scan without OCR has no text for a text comparison to read. Compare two of them and every page holds the same nothing, so they can be reported as identical even when the pages differ completely. If either file is a scan, OCR it first.' },
       { type: 'h2', text: 'Doing it properly on an important document' },
       { type: 'steps', items: [

@@ -8,9 +8,10 @@ export const newPosts25: BlogPost[] = [
     keyword: 'add image to pdf',
     category: 'Editing & Signing',
     published: '2026-09-30',
+    updated: '2026-12-06',
     tool: 'edit-pdf',
     blocks: [
-      { type: 'p', text: 'The request arrives in a few guises — "add image to pdf", "insert picture into pdf", "put a photo on a pdf", the German "bild in pdf einfügen" or the Spanish "agregar imagen a pdf". All of them mean the same useful thing: place a picture on a page of a PDF and be able to move it where it belongs. The Edit PDF tool does exactly that in the browser, with nothing uploaded.' },
+      { type: 'p', text: 'The request arrives in a few guises — "add image to pdf", "insert picture into pdf", "put a photo on a pdf", the German "bild in pdf einfügen" or the Spanish "agregar imagen a pdf". All of them mean the same useful thing: place a picture on a page of a PDF and be able to move it where it belongs. The [Edit PDF tool](/tools/edit-pdf) does exactly that in the browser, with nothing uploaded.' },
       { type: 'h2', text: 'Why add a picture to a PDF' },
       { type: 'list', items: [
         'A company logo or stamp on a letter, invoice or quote before it is sent.',
@@ -31,9 +32,9 @@ export const newPosts25: BlogPost[] = [
       { type: 'h2', text: 'The image, replaced or removed, anytime' },
       { type: 'p', text: 'Select the picture and the bar offers Replace, to swap in a different photo or logo at the same spot, and Remove, to drop it back off the page. A wrong picture is a two-second fix, not a redo of the document.' },
       { type: 'h2', text: 'Pictures and text on the same page' },
-      { type: 'p', text: 'The editor stacks its capabilities: click any line of the document to edit that text, click Add text to write new lines, and add or move images on the same page. A letter that needs a logo, body copy and a signature line can be finished in one pass and downloaded as one PDF.' },
+      { type: 'p', text: 'The editor stacks its capabilities: click any line of the document to edit that text, [add text](/blog/how-to-add-text-to-a-pdf) to write new lines, and add or move images on the same page. A letter that needs a logo, body copy and a signature line can be finished in one pass and downloaded as one PDF.' },
       { type: 'h2', text: 'Free, private and everywhere' },
-      { type: 'p', text: 'Everything runs in your browser, so the PDF and the picture never leave your device. It is free, requires no account, and works from Windows, Mac, iPhone and Android — the German "bild in pdf einfügen" search reaches the same tool as the English one.' },
+      { type: 'p', text: 'Everything runs in your browser, so the PDF and the picture never leave your device. It is free, requires no account, and works from Windows, Mac, iPhone and Android — the German "bild in pdf einfügen" search reaches the same tool as the English one. For the full editing walkthrough, see [how to edit a PDF without Adobe](/blog/how-to-edit-a-pdf-without-adobe).' },
     ],
     faqs: [
       { q: 'Can I move a picture anywhere on the PDF page?', a: 'Yes. After adding the image it is live: drag it to any position on the page, and alignment guides help it sit neatly against the edges or next to text.' },

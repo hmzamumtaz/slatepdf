@@ -141,7 +141,7 @@ export const editingPosts2: BlogPost[] = [
     keyword: 'how to edit a pdf without adobe',
     category: 'Editing & Signing',
     published: '2026-05-06',
-    updated: '2026-10-04',
+    updated: '2026-12-06',
     tool: 'organize-pdf',
     blocks: [
       { type: 'p', text: '"Editing a PDF" covers a dozen unrelated tasks. Most of them are straightforward with free tools; a couple genuinely need professional software; and one — rewriting body text — is difficult by the nature of the format rather than by anyone\'s choice. Even that one, editing PDF text without Acrobat, is possible in a browser for the short fixes most people need.' },
@@ -149,7 +149,7 @@ export const editingPosts2: BlogPost[] = [
       { type: 'table', head: ['Task', 'Tool'], rows: [
         ['Change existing text, add text or images', 'Edit PDF'],
         ['Merge or split', 'Merge PDF, Split PDF'],
-        ['Delete, extract or reorder pages', 'Remove Pages, Extract Pages, Organize PDF'],
+        ['Delete, extract or reorder pages', 'Remove Pages, Extract Pages, [Organize PDF](/tools/organize-pdf)'],
         ['Rotate pages', 'Rotate PDF'],
         ['Add a signature', 'Sign PDF'],
         ['Add page numbers or a watermark', 'Add Page Numbers, Add Watermark'],
@@ -163,7 +163,7 @@ export const editingPosts2: BlogPost[] = [
       { type: 'h2', text: 'How to edit PDF text without Acrobat' },
       { type: 'p', text: 'To edit PDF text without Acrobat, open the file in a browser-based PDF editor, click the line you want to change, type the correction, and download. This works on PDFs exported from Word, Google Docs or similar — where the text is real text — and is best for short fixes such as a date, a name or a figure.' },
       { type: 'steps', items: [
-        'Open the Edit PDF tool and add your file. It is processed in your browser — nothing is uploaded.',
+        'Open the [Edit PDF tool](/tools/edit-pdf) and add your file. It is processed in your browser — nothing is uploaded.',
         'Click any line of text on the page and type your change.',
         'Check the page preview, which is rendered from the edited PDF itself.',
         'Download the edited PDF, saving it under a new name so the original survives.',
@@ -176,7 +176,7 @@ export const editingPosts2: BlogPost[] = [
       { type: 'steps', items: [
         'Edit the original document — the Word file, the InDesign file — and export again. Always the best answer when it exists.',
         'Edit the text directly in a PDF editor. Ideal for a corrected date, name or number; longer rewrites break the layout.',
-        'Convert to Word, edit there, and export back to PDF. Good for text-led documents; expect layout drift on designed ones.',
+        'Convert the PDF to Word, edit there, and export back to PDF. Good for text-led documents; expect layout drift on designed ones. The guide to [converting a PDF to Word without losing formatting](/blog/how-to-convert-pdf-to-word-without-losing-formatting) covers the settings that matter most.',
         'Cover and replace: white box over the old text, new text on top. Crude, and it leaves the original text underneath, where search and copy-paste still find it — which matters if the content is sensitive.',
       ] },
       { type: 'table', head: ['Method', 'Keeps the layout', 'Works on scans', 'Best for'], rows: [

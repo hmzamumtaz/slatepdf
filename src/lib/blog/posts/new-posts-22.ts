@@ -8,9 +8,10 @@ export const newPosts22: BlogPost[] = [
     keyword: 'sign a pdf on iphone',
     category: 'Editing & Signing',
     published: '2026-09-24',
+    updated: '2026-12-06',
     tool: 'sign-pdf',
     blocks: [
-      { type: 'p', text: 'Signing a PDF on an iPhone is a thing "in the moment" — a contract that has to go back at lunchtime, a permission form before the school run. You can do it with no app and no account: the Sign PDF tool runs in Safari, uploads nothing, and lets you draw your signature with a finger, then save the signed file straight back to your iPhone.' },
+      { type: 'p', text: 'Signing a PDF on an iPhone is a thing "in the moment" — a contract that has to go back at lunchtime, a permission form before the school run. You can do it with no app and no account: the [Sign PDF tool](/tools/sign-pdf) runs in Safari, uploads nothing, and lets you draw your signature with a finger, then save the signed file straight back to your iPhone.' },
       { type: 'h2', text: 'The built-in option: Markup' },
       { type: 'p', text: 'Before anything else, the free option you already own: open the PDF in the Files app, tap the Markup icon (a pen tip in a circle), tap the plus button, choose Signature, draw it, then drag it into place and tap Done. Markup stores your signature for reuse. It is extremely fast for a one-off — and that is also its limit. There is no typed signature, no choice of signature style, no initials workflow, and no control over placement beyond dragging the mark around.' },
       { type: 'h2', text: 'Sign a PDF in Safari, step by step' },
@@ -21,7 +22,7 @@ export const newPosts22: BlogPost[] = [
         'Draw your signature with your finger on the pad (or switch to typing your name, or uploading an image), place it on the line, and download the signed PDF back to Files.', ],
       },
       { type: 'p', text: 'Everything happens in the browser tab. The file is processed on your iPhone rather than sent somewhere, so an NDA or a mortgage amendment does not cross a third-party server before it is signed.' },
-      { type: 'callout', title: 'When you only need a quick tick', text: 'For a single signature with nothing else to add, Markup in Files is the fastest route — two taps. For a document with initials, a typed signature, or careful placement on several pages, use the Sign flow in Safari instead, which gives you each of those options properly.' },
+      { type: 'callout', title: 'When you only need a quick tick', text: 'For a single signature with nothing else to add, Markup in Files is the fastest route — two taps. For a document with [initials](/blog/how-to-add-initials-to-a-pdf), a typed signature, or careful placement on several pages, use the Sign flow in Safari instead, which gives you each of those options properly.' },
       { type: 'h2', text: 'Signatures that stick' },
       { type: 'list', items: [
         'A finger-drawn signature looks natural; a typed one looks tidy and consistent if your penmanship is a wobble.',
@@ -29,7 +30,7 @@ export const newPosts22: BlogPost[] = [
         'Once you download, sign and send the file back through the same app it arrived in — reply with the attachment attached.',
       ] },
       { type: 'h2', text: 'Is an on-screen signature legally valid?' },
-      { type: 'p', text: 'Yes, for the everyday "I agree" that most documents need. Under the US E-SIGN Act, UETA and the EU\'s eIDAS regulation, an electronic signature made with intent to sign is treated like a handwritten one. If a document specifically demands a digital signature backed by a verified certificate, a dedicated signing service is required — an image of your pen marks on the page will not substitute for that.' },
+      { type: 'p', text: 'Yes, for the everyday "I agree" that most documents need. Under the US E-SIGN Act, UETA and the EU\'s eIDAS regulation, an electronic signature made with intent to sign is treated like a handwritten one. If a document specifically demands a digital signature backed by a verified certificate, see [how to sign a PDF electronically](/blog/how-to-sign-a-pdf-electronically). An image of your pen marks on the page will not substitute for that.' },
     ],
     faqs: [
       { q: 'Do I need to install an app to sign a PDF on my iPhone?', a: 'No. The Sign PDF tool runs in Safari — nothing to install, no account, no App Store access needed. It uses the standard file picker to open your PDF and can save the signed result back to Files.' },
@@ -117,11 +118,11 @@ export const newPosts22: BlogPost[] = [
     keyword: 'scan an id card to pdf',
     category: 'Converting',
     published: '2026-09-24',
-    updated: '2026-10-04',
+    updated: '2026-12-06',
     tool: 'scan-pdf',
     experience: 'I have sent ID copies to landlords, banks and new employers more times than I can count. The submissions that bounced were never about resolution; they were a missing back side, a glare stripe across the photo, or two loose image files when the form wanted one page. That is what this guide is built around.',
     blocks: [
-      { type: 'p', text: 'Tenancy applications, bank onboarding, employer right-to-work checks, KYC portals: almost all of them want a copy of your ID with the front and the back, usually on a single page that looks like a photocopy. You can scan an ID card to PDF in exactly that format with your phone. The Scan PDF tool has an ID card mode that captures the front, then the back, and lays both sides on one A4 page. It runs in the browser and nothing is uploaded.' },
+      { type: 'p', text: 'Tenancy applications, bank onboarding, employer right-to-work checks, KYC portals: almost all of them want a copy of your ID with the front and the back, usually on a single page that looks like a photocopy. You can scan an ID card to PDF in exactly that format with your phone. The [Scan PDF tool](/tools/scan-pdf) has an ID card mode that captures the front, then the back, and lays both sides on one A4 page. It runs in the browser and nothing is uploaded.' },
       { type: 'h2', text: 'How to scan the front and back of an ID card on one page' },
       { type: 'p', text: 'Open the Scan PDF tool on your phone, switch the camera to ID card mode, and capture the front of the card. When the screen says to turn the card over, capture the back. Both sides are placed one above the other on a single A4 page, which you save as a one-page PDF.' },
       { type: 'steps', items: [
@@ -143,7 +144,7 @@ export const newPosts22: BlogPost[] = [
       ] },
       { type: 'callout', title: 'Only need the front?', text: 'Some cards, like a membership card or a driving licence where the portal only asks for the photo side, have nothing useful on the back. After the front is captured, tap “Front only — skip the back” and the page is saved with just the front, still laid out on an A4 sheet.' },
       { type: 'h2', text: 'One page or two pages: which do they want?' },
-      { type: 'p', text: 'Read the form before you scan. “A copy of both sides” on a paper form or a printed application usually means the photocopy look: both sides on one sheet. Upload portals that have separate “front” and “back” boxes want two separate files or two pages. The tool can do either.' },
+      { type: 'p', text: 'Read the form before you scan. “A copy of both sides” on a paper form or a printed application usually means the photocopy look: both sides on one sheet. Upload portals that have separate “front” and “back” boxes want two separate files or two pages. The tool can do either. For the two-page version, see [how to scan both sides of a document into one PDF](/blog/how-to-scan-both-sides-of-a-document-into-one-pdf).' },
       { type: 'table', head: ['What the form asks for', 'Mode to use', 'What you get'], rows: [
         ['Copy of both sides on one page', 'ID card', 'One A4 page, front above back'],
         ['Front and back as two pages of one PDF', 'Document', 'Capture the front, then the back: a two-page PDF'],
@@ -169,7 +170,7 @@ export const newPosts22: BlogPost[] = [
       { type: 'p', text: 'ID card mode starts with the Auto color filter, which evens out lighting and whitens the background while keeping the card in colour. That is the right choice for almost every verification process. Avoid B&W for IDs: some checks reject copies where the photo has been reduced to black and white, and the holograms and security colours are part of what the reviewer looks at. If a portal complains that the image looks processed, switch the page to Original.' },
       { type: 'p', text: 'Everything happens on your phone: the camera feed, the cropping, the layout and the PDF. Nothing is uploaded. If you are emailing the copy, tick “Protect with a password” on the save screen so the attachment cannot be opened without it, and send the password by a different channel. One honest note: the finished PDF is also kept in Recent scans in this browser on this device. On a shared or borrowed phone, delete it from Recent scans when you are done.' },
       { type: 'h2', text: 'Already have photos of both sides?' },
-      { type: 'p', text: 'Photos from your gallery can be imported, and each one gets the same automatic edge detection and straightening. But imported photos come in as normal pages, one per photo, not as a combined ID layout. That gives you a two-page PDF, which many portals accept. If the form needs both sides on one page, scan the physical card again in ID card mode.' },
+      { type: 'p', text: 'Photos from your gallery can be imported, and each one gets the same automatic edge detection and straightening. But imported photos come in as normal pages, one per photo, not as a combined ID layout. That gives you a two-page PDF, which many portals accept. If the form needs both sides on one page, scan the physical card again in ID card mode. To combine photos into a single PDF another way, see [how to combine images into one PDF](/blog/how-to-combine-images-into-one-pdf).' },
     ],
     faqs: [
       { q: 'How do I scan both sides of my ID card on one page?', a: 'Open the Scan PDF tool on your phone, choose ID card mode, scan the front, turn the card over and scan the back. Both sides are placed on one A4 page, which you save as a one-page PDF.' },
@@ -254,6 +255,7 @@ export const newPosts22: BlogPost[] = [
     keyword: 'keep slides from getting cut off when converting powerpoint to pdf',
     category: 'Converting',
     published: '2026-09-24',
+    updated: '2026-12-06',
     tool: 'powerpoint-to-pdf',
     blocks: [
       { type: 'p', text: 'A slide that reaches the top or bottom edge of the export is the classic PowerPoint-to-PDF headache: you designed to the edge, the PDF crops it, and footer text vanishes. The usual culprit is not the file — it is a printer driver. PowerPoint\'s export sends slides through the print pipeline, and printer drivers add their own unremovable margins, clipping anything that extends into them. The fix is a renderer that draws each slide on a page the size of the slide itself, edge and all.' },
@@ -265,11 +267,11 @@ export const newPosts22: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Convert without cut-off, step by step' },
       { type: 'steps', items: [
-        'Open the PowerPoint to PDF tool and drop in your .pptx file.',
+        'Open the [PowerPoint to PDF tool](/tools/powerpoint-to-pdf) and drop in your .pptx file.',
         'Watch the render progress as each slide is drawn onto its own page.',
         'Download the PDF and check the first and last slides — the edges that used to disappear now stay on the page.', ],
       },
-      { type: 'p', text: 'Instead of running through a printer, the converter builds the PDF directly: each slide becomes a page matching the slide\'s own size and shape, with text drawn in its real position and automatically tightened inside its box when a line would overflow — the same behaviour PowerPoint calls Autofit. Because there is no printer driver in the loop, there are no margins to clip against and nothing to cut off at the boundary.' },
+      { type: 'p', text: 'Instead of running through a printer, the converter builds the PDF directly: each slide becomes a page matching the slide\'s own size and shape, with text drawn in its real position and automatically tightened inside its box when a line would overflow — the same behaviour PowerPoint calls Autofit. Because there is no printer driver in the loop, there are no margins to clip against and nothing to cut off at the boundary. If the finished PDF still needs a different paper size, see [how to change the page size of a PDF](/blog/how-to-change-the-page-size-of-a-pdf).' },
       { type: 'callout', title: 'The honest limits of a re-render', text: 'The converter redraws the slide\'s text and shapes rather than photographing PowerPoint, so it is clean for standard decks. Strikingly custom effects, video embeds or exotic transitions are not part of a PDF anyway — the static slide still comes through, but check one page before you trust the whole deck. Animations and sound are never preserved in PDF export by any tool.' },
       { type: 'h2', text: 'Checks that catch cut-off before it bites' },
       { type: 'list', items: [
@@ -278,7 +280,7 @@ export const newPosts22: BlogPost[] = [
         'If a specific shape still clips after conversion, pull it slightly inside the slide edge in the original file and re-export.',
       ] },
       { type: 'h2', text: 'If you must export from PowerPoint itself' },
-      { type: 'p', text: 'When PowerPoint is the only option: use File > Export > Create PDF/XPS and set Slide Size to "Actual size", uncheck Frame slides, and make sure any printer picked is a zero-margin virtual printer such as Print to PDF rather than a physical driver. Those settings exist precisely to fight the margins described above.' },
+      { type: 'p', text: 'When PowerPoint is the only option: use File > Export > Create PDF/XPS and set Slide Size to "Actual size", uncheck Frame slides, and make sure any printer picked is a zero-margin virtual printer such as Print to PDF rather than a physical driver. Those settings exist precisely to fight the margins described above. If the printed result still misbehaves, see [how to fix a PDF that will not print](/blog/how-to-fix-a-pdf-that-wont-print).' },
     ],
     faqs: [
       { q: 'Why is the bottom of my PowerPoint slide missing in the PDF?', a: 'PowerPoint exports through the print pipeline, and printer drivers add unremovable margins that clip content near the slide edge. A converter that renders each slide on a slide-sized page has no such margins to crop against.' },

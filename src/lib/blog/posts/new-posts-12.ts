@@ -10,10 +10,11 @@ export const newPosts12: BlogPost[] = [
     keyword: 'how to convert word to pdf on windows',
     category: 'Converting',
     published: '2026-09-15',
+    updated: '2026-12-06',
     tool: 'word-to-pdf',
     experience: 'I convert Word files to PDF on Windows all the time, usually for documents that arrive when Office is not installed. Word\u2019s own export is cleanest when you have it, and a browser tool covers every other case for free.',
     blocks: [
-      { type: 'p', text: 'A .docx needs to become a PDF for a resume, a report, or a document that has to open identically for everyone. On Windows you have built-in options, such as Word\u2019s export and the Print to PDF printer, and a browser tool covers the case where Office is not installed at all.' },
+      { type: 'p', text: 'A .docx needs to become a PDF for a resume, a report, or a document that has to open identically for everyone. On Windows you have built-in options, such as Word\u2019s export and the Print to PDF printer, and the [Word to PDF tool](/tools/word-to-pdf) covers the case where Office is not installed at all.' },
       { type: 'p', text: 'Here is how to convert a Word document to PDF on Windows for free.' },
       { type: 'h2', text: 'Convert with Word (built in)' },
       { type: 'steps', items: [
@@ -51,11 +52,11 @@ export const newPosts12: BlogPost[] = [
       { type: 'h2', text: 'Check the result before you send' },
       { type: 'list', items: [
         'Open the PDF and compare it with the original Word document',
-        'Confirm tables, images, and headings stayed in place',
+        'Confirm tables, images, and headings stayed in place. If anything moved, see [how to convert Word to PDF without losing formatting](/blog/how-to-convert-word-to-pdf-without-losing-formatting)',
         'Check that fonts render the way you set them',
         'Send the PDF, not the .docx, when the layout must not change',
       ] },
-      { type: 'p', text: 'Converting Word to PDF on Windows never requires Adobe or an install. Word exports the file when you have it, Print to PDF handles any document, and a browser tool covers the rest, keeping the whole workflow free.' },
+      { type: 'p', text: 'Converting Word to PDF on Windows never requires Adobe or an install. Word exports the file when you have it, Print to PDF handles any document, and a browser tool covers the rest, keeping the whole workflow free. On a Mac the steps are different, so see [how to convert Word to PDF on Mac](/blog/how-to-convert-word-to-pdf-on-mac) if you switch machines.' },
     ],
     faqs: [
       { q: 'How do I convert a Word document to PDF on Windows for free?', a: 'Open it in Word and use File > Save As with the PDF type, or press Ctrl + P and choose Microsoft Print to PDF. If you have no Office, convert the .docx in a browser tool.' },

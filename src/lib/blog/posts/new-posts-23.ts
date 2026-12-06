@@ -8,6 +8,7 @@ export const newPosts23: BlogPost[] = [
     keyword: 'convert pdf to word adobe acrobat',
     category: 'Converting',
     published: '2026-09-30',
+    updated: '2026-12-06',
     tool: 'pdf-to-word',
     blocks: [
       { type: 'p', text: '"Convert pdf to word adobe acrobat" usually means one of two people: someone who already owns Acrobat and wants the exact menu path, or someone deciding whether to buy it. Both are answered here. Adobe Acrobat can genuinely convert a PDF to an editable Word document, and there is a free route that does the same job in a browser — so you can convert now and decide on the subscription later.' },
@@ -26,20 +27,20 @@ export const newPosts23: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Free alternative: PDF to Word in your browser' },
       { type: 'steps', items: [
-        'Open the PDF to Word tool in any browser.',
+        'Open the [PDF to Word tool](/tools/pdf-to-word) in any browser.',
         'Drop in the PDF — it is processed on your device.',
         'Download the editable Word (.docx) document.',
         'Open it in Word, Google Docs or LibreOffice and edit normally.', ],
       },
       { type: 'p', text: 'No account, no watermark, nothing uploaded. For a one-off contract, a draft needing review, or a document you want to rewrite from your PDF, this is the fastest way to get an editable Word format out of a PDF.' },
-      { type: 'callout', title: 'Scanned pages are pictures first', text: 'Neither Acrobat nor a free converter can pull text out of a photograph of a page by itself. If the PDF is a scan with no text layer, run OCR first so there is real text to convert — the same rule applies to both routes.' },
+      { type: 'callout', title: 'Scanned pages are pictures first', text: 'Neither Acrobat nor a free converter can pull text out of a photograph of a page by itself. If the PDF is a scan with no text layer, run OCR first so there is real text to convert. See [how to convert a scanned PDF to a Word document](/blog/how-to-convert-a-scanned-pdf-to-a-word-document). The same rule applies to both routes.' },
       { type: 'h2', text: 'Adobe Acrobat: convert Word to PDF the other way' },
       { type: 'steps', items: [
         'Open the Word document in Adobe Acrobat.',
         'Choose Create PDF from the tools.',
         'Save the generated PDF next to the original document.',
       ] },
-      { type: 'p', text: 'So the same app answers both directions: if someone searches "adobe acrobat convert word to pdf", the Create PDF route is the one; if they search "convert pdf to word adobe acrobat", it is the Export PDF route above. Either way, though, you can skip Acrobat entirely: most Word apps export straight to PDF under File > Save As > PDF without any converter involved, and the Word to PDF tool offers the same in a browser if no Word app is installed.' },
+      { type: 'p', text: 'So the same app answers both directions: if someone searches "adobe acrobat convert word to pdf", the Create PDF route is the one; if they search "convert pdf to word adobe acrobat", it is the Export PDF route above. Either way, though, you can skip Acrobat entirely: most Word apps export straight to PDF under File > Save As > PDF without any converter involved, and the [Word to PDF tool](/tools/word-to-pdf) offers the same in a browser if no Word app is installed.' },
       { type: 'h2', text: 'Which route should you take?' },
       { type: 'list', items: [
         'Already subscribed to Acrobat and inside the Adobe workflow: use Export PDF — it is right there and the formatting bridge is solid.',

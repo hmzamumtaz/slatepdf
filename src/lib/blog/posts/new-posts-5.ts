@@ -10,9 +10,10 @@ export const newPosts5: BlogPost[] = [
     keyword: 'remove watermark from pdf',
     category: 'Security & Privacy',
     published: '2026-09-12',
+    updated: '2026-12-06',
     tool: 'redact-pdf',
     blocks: [
-      { type: 'p', text: 'Automatic \u201cwatermark remover\u201d tools usually make a promise they cannot keep. Most real-world watermarks are flattened into the page as a permanent image or text, so there is no invisible layer to delete. The honest answer depends on what kind of watermark you are looking at, and what you are allowed to do with the document.' },
+      { type: 'p', text: 'Automatic \u201cwatermark remover\u201d tools usually make a promise they cannot keep. Most real-world watermarks are flattened into the page as a permanent image or text, so there is no invisible layer to delete. The honest answer depends on what kind of watermark you are looking at, and what you are allowed to do with the document. If you want to add one rather than remove one, see [how to add a watermark to a PDF](/blog/how-to-add-a-watermark-to-a-pdf).' },
       { type: 'p', text: 'Here is what actually works, what does not, and how to handle a watermarked PDF without breaking the file.' },
       { type: 'h2', text: 'First: what kind of watermark is it?' },
       { type: 'list', items: [
@@ -33,7 +34,7 @@ export const newPosts5: BlogPost[] = [
       { type: 'p', text: 'When the watermark crosses the middle of the page, the practical free answer is to completely erase the affected area by painting over it. Redacting \u2014 which the site\u2019s Redact PDF tool does, leaving the covered rectangles truly gone from the file \u2014 removes not only the watermark but anything hiding under it.' },
       { type: 'h2', text: 'How to cover a watermark for free' },
       { type: 'steps', items: [
-        'Open the Redact PDF tool in your browser.',
+        'Open the [Redact PDF tool](/tools/redact-pdf) in your browser.',
         'Upload the watermarked PDF.',
         'Draw a rectangle over each watermark, covering it fully.',
         'Apply the redaction so the covered areas are permanently removed.',
@@ -42,7 +43,7 @@ export const newPosts5: BlogPost[] = [
       { type: 'p', text: 'Redacting works and, unlike blur-based \u201cremovers\u201d, it removes the pixels entirely so the result is clean and the protected part cannot be recovered from the file. The trade-off is real: anything beneath the rectangle goes with it.' },
       { type: 'h2', text: 'Avoid \u201cwatermark remover\u201d apps' },
       { type: 'p', text: 'Tools that promise to undo flattened watermarks usually upload your document to their servers, then deliver a blurred, low-quality page. That combination \u2014 your file leaving the machine, and the result being useless \u2014 is the worst of both worlds. If you are entitled to a clean copy, the original is the only good outcome; if you are not, no tool should be doing this for you.' },
-      { type: 'p', text: 'Handle the watermarks you are allowed to handle by cropping or redacting locally in the browser, and skip any service that claims to reverse flattening.' },
+      { type: 'p', text: 'Handle the watermarks you are allowed to handle by cropping or [redacting](/blog/how-to-redact-a-pdf-properly) locally in the browser, and skip any service that claims to reverse flattening.' },
     ],
     faqs: [
       { q: 'Can a watermark actually be removed from a PDF?', a: 'Only if it is still a floating object the editor can select, which is rare. Most watermarks are flattened into the page image, so they can only be cropped out or covered \u2014 not peeled off.' },
@@ -62,6 +63,7 @@ export const newPosts5: BlogPost[] = [
     keyword: 'make scanned pdf editable',
     category: 'Converting',
     published: '2026-09-12',
+    updated: '2026-12-06',
     tool: 'ocr-pdf',
     blocks: [
       { type: 'p', text: 'That 30-page scan of a signed contract is a picture of a document, not a document. You can click every word from here to breakfast and select nothing, because scanning a paper page produces an image, and an image cannot be searched, copied, or typed over. OCR \u2014 optical character recognition \u2014 is the step that turns those pictures of letters back into real, editable text.' },
@@ -73,7 +75,7 @@ export const newPosts5: BlogPost[] = [
       { type: 'callout', title: 'Private by default', text: 'The best free OCR runs directly in your browser \u2014 the scan never leaves your machine, which matters when the text includes names, numbers, or anything confidential. Desktop-installed OCR is just as private; absolutely avoid free online OCR services that demand an upload.' },
       { type: 'h2', text: 'Make a scanned PDF editable in your browser' },
       { type: 'steps', items: [
-        'Open the OCR PDF tool in your browser.',
+        'Open the [OCR PDF tool](/tools/ocr-pdf) in your browser.',
         'Upload your scanned PDF.',
         'Choose the document language, run OCR, and let the tool recognize the text.',
         'Download the result \u2014 a version with searchable, selectable text overlaid on your scan.',
@@ -84,7 +86,7 @@ export const newPosts5: BlogPost[] = [
       { type: 'h3', text: 'Searchable (invisible text layer)' },
       { type: 'p', text: 'This is what OCR typically delivers: the scan stays as an image, but a text layer lets you search, select, and copy. It is ideal for archives and long contracts, because the original page still looks exactly like the paper.' },
       { type: 'h3', text: 'Truly editable (rebuilt text)' },
-      { type: 'p', text: 'To change the actual words \u2014 fix a typo, reword a sentence, restructure a paragraph \u2014 export the recognized text into a word processor or an editable PDF editor. You are now working with text, not pixels, so formatting can shift and needs a once-over.' },
+      { type: 'p', text: 'To change the actual words \u2014 fix a typo, reword a sentence, restructure a paragraph \u2014 export the recognized text into a word processor; see [how to convert a scanned PDF to a Word document](/blog/how-to-convert-a-scanned-pdf-to-a-word-document), or an editable PDF editor. You are now working with text, not pixels, so formatting can shift and needs a once-over.' },
       { type: 'h2', text: 'Tips for cleaner OCR results' },
       { type: 'list', items: [
         'Scan at 300 dpi or higher \u2014 more pixels per letter means fewer misreads',
@@ -93,7 +95,7 @@ export const newPosts5: BlogPost[] = [
         'Tell the tool the language \u2014 accented characters and scripts recognize far better when specified',
       ] },
       { type: 'h2', text: 'When OCR is not enough' },
-      { type: 'p', text: 'Handwriting, dense tables, and faint carbon copies defeat most OCR. If the output is a mess of wrong words, do not fight it \u2014 a fresh scan at higher quality beats tweaking recognition settings. And if what you really need is a spreadsheet, skip the middle step and convert the tables directly once the text layer exists.' },
+      { type: 'p', text: 'Handwriting, dense tables, and faint carbon copies defeat most OCR. If the output is a mess of wrong words, do not fight it \u2014 a fresh scan at higher quality beats tweaking recognition settings. And if what you really need is a spreadsheet, skip the middle step and [convert the tables directly](/blog/how-to-convert-a-scanned-pdf-to-an-excel-spreadsheet) once the text layer exists.' },
       { type: 'p', text: 'Scan first, OCR second, edit third. Recognize the pixels once, and your scan becomes another searchable, workable document in your library.' },
     ],
     faqs: [

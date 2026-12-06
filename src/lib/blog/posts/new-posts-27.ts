@@ -8,11 +8,12 @@ export const newPosts27: BlogPost[] = [
     keyword: 'scan whiteboard to pdf',
     category: 'Converting',
     published: '2026-10-04',
+    updated: '2026-12-06',
     tool: 'scan-pdf',
     blocks: [
       { type: 'p', text: 'To scan a whiteboard to PDF, you need more than a photo. A photo of a whiteboard is grey, shiny and shot at an angle, and that is why it is hard to read later. A whiteboard scan fixes all three: it straightens the board into a rectangle, turns the grey glare back into white, and makes the marker strokes dark and saturated. You can do it on your phone in the browser — no app, no account — and keep the result as a PDF you can share with everyone who was in the room.' },
       { type: 'h2', text: 'How to scan a whiteboard to PDF' },
-      { type: 'p', text: 'Open the Scan PDF tool on your phone, switch the camera to Whiteboard mode and point it at the board. Hold steady until the outline turns green, or tap the shutter. In Review, drag the corners onto the board edges if needed, keep the Whiteboard filter, and save as a PDF.' },
+      { type: 'p', text: 'Open the [Scan PDF tool](/tools/scan-pdf) on your phone, switch the camera to Whiteboard mode and point it at the board. Hold steady until the outline turns green, or tap the shutter. In Review, drag the corners onto the board edges if needed, keep the Whiteboard filter, and save as a PDF.' },
       { type: 'steps', items: [
         'Open Scan PDF on your phone and tap Open camera (allow camera access when the browser asks).',
         'Choose Whiteboard in the mode bar above the shutter.',
@@ -29,7 +30,7 @@ export const newPosts27: BlogPost[] = [
         'Stand square to the board. The scanner corrects angle, but a straight-on shot keeps letters on the far side as sharp as the near side.',
         'Move until reflections slide off the writing. A hot spot from a ceiling light can wipe out a word; a small step sideways usually moves it onto blank board.',
         'Turn the flash off. On a glossy board the flash creates exactly the glare you are trying to remove.',
-        'For a long board, scan it in sections from left to right, then use Reorder in Review if one ends up out of place.',
+        'For a long board, scan it in sections from left to right (see [how to scan multiple pages into one PDF](/blog/how-to-scan-multiple-pages-into-one-pdf)), then use Reorder in Review if one ends up out of place.',
         'Capture before anyone erases — you can fix the crop, filter and order later, but you cannot rescan a wiped board.', ],
       },
       { type: 'h2', text: 'What if the board edges are not detected?' },
@@ -45,7 +46,7 @@ export const newPosts27: BlogPost[] = [
       ] },
       { type: 'p', text: 'If your team already lives in an app that files board photos into shared notes, that workflow may suit you. For a one-off — "can someone send round what was on the board?" — opening a page and sending a PDF is quicker than getting everyone to install the same app.' },
       { type: 'h2', text: 'Make the notes searchable' },
-      { type: 'p', text: 'When you save, leave "Recognize text (OCR)" switched on. The recognised text is laid invisibly over each page, so you can search the PDF for a word you remember from the meeting and copy it out. Handwriting is the hard case for any OCR: neat block capitals are usually recognised, while fast joined-up writing often is not. The page image is always kept, so nothing is lost when recognition misses a word.' },
+      { type: 'p', text: 'When you save, leave "Recognize text (OCR)" switched on. See [how to make a scanned PDF searchable](/blog/how-to-make-a-scanned-pdf-searchable) for what the text layer gives you. The recognised text is laid invisibly over each page, so you can search the PDF for a word you remember from the meeting and copy it out. Handwriting is the hard case for any OCR: neat block capitals are usually recognised, while fast joined-up writing often is not. The page image is always kept, so nothing is lost when recognition misses a word.' },
       { type: 'p', text: 'To add a decision, an owner or a date before you share the file, open Markup on the page and type it in or highlight the line that matters. If you only need the text, Copy text reads the page and gives you editable text to paste into an email or a ticket.' },
     ],
     faqs: [

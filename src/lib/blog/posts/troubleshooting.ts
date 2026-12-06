@@ -8,13 +8,13 @@ export const troubleshootingPosts: BlogPost[] = [
     keyword: 'how to repair a corrupted pdf',
     category: 'Troubleshooting',
     published: '2026-03-01',
-    updated: '2026-10-04',
+    updated: '2026-12-06',
     tool: 'repair-pdf',
     blocks: [
       { type: 'p', text: 'A PDF that will not open is usually not as broken as the error message suggests. Most damage is to the index rather than the content, and an index can be rebuilt.' },
       { type: 'h2', text: 'Repair a corrupted PDF online, step by step' },
       { type: 'steps', items: [
-        'Open the Repair PDF tool and add the file.',
+        'Open the [Repair PDF tool](/tools/repair-pdf) and add the file.',
         'Run the repair. The document structure is rebuilt from whatever objects can be located.',
         'Open the result and check the page count against what you expect.',
         'Page through it — partial recovery is common and worth knowing about before you rely on it.',
@@ -32,7 +32,7 @@ export const troubleshootingPosts: BlogPost[] = [
       ] },
       { type: 'p', text: 'The cross-reference table is a map of where every object lives in the file. Damage it and a reader cannot find anything, even though the content is entirely intact — which is why rebuilding the map so often restores the whole document.' },
       { type: 'callout', title: 'A truncated file is not repairable', text: 'If the download stopped halfway, the missing bytes do not exist anywhere. Repair can recover the pages that arrived. The rest requires downloading it again.' },
-      { type: 'p', text: 'Password-protected files are a separate case. The Repair PDF tool cannot read an encrypted file, so it stops and asks you to remove the password with Unlock PDF first — you will need to know it — and then bring the unlocked copy back.' },
+      { type: 'p', text: 'Password-protected files are a separate case. The Repair PDF tool cannot read an encrypted file, so it stops and asks you to [remove the password with Unlock PDF](/tools/unlock-pdf) first — you will need to know it — and then bring the unlocked copy back.' },
       { type: 'h2', text: 'Before assuming corruption' },
       { type: 'steps', items: [
         'Try a different reader — Chrome, Firefox and Preview are all more tolerant than some desktop applications.',
@@ -52,7 +52,7 @@ export const troubleshootingPosts: BlogPost[] = [
         'Email systems mangling an attachment in transit.',
       ] },
       { type: 'h2', text: 'If repair does not work' },
-      { type: 'p', text: 'Check for other copies before doing anything drastic: your email sent folder, the cloud drive\'s version history, a backup, the person who sent it. Cloud storage keeps previous versions for weeks and this is exactly what that feature is for. An earlier copy that opens is worth more than any amount of forensic recovery.' },
+      { type: 'p', text: 'Check for other copies before doing anything drastic: your email sent folder, the cloud drive\'s version history, a backup, the person who sent it. Cloud storage keeps previous versions for weeks and this is exactly what that feature is for. An earlier copy that opens is worth more than any amount of forensic recovery. If the file opens but shows nothing, see [how to fix a PDF that opens blank](/blog/how-to-fix-a-pdf-that-opens-blank).' },
       { type: 'list', items: [
         'If you have the source Word, Excel or design file, export a fresh PDF from it rather than fighting the damaged one.',
         'If the "PDF" turns out to be another kind of file with the wrong extension, open it in the program that made it and export it properly.',

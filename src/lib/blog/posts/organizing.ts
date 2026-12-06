@@ -71,7 +71,7 @@ export const organizingPosts: BlogPost[] = [
     keyword: 'how to rotate a pdf and save it',
     category: 'Merging & Organizing',
     published: '2026-04-08',
-    updated: '2026-10-04',
+    updated: '2026-12-06',
     tool: 'rotate-pdf',
     blocks: [
       { type: 'p', text: 'Almost everyone has hit this: you rotate a sideways page in your PDF reader, it looks right, you close the file, and the next time you open it the page is sideways again.' },
@@ -81,9 +81,9 @@ export const organizingPosts: BlogPost[] = [
       { type: 'p', text: 'If you are fixing a page for your own benefit, view rotation is fine. If you are sending the file to anyone, you need the saved kind.' },
       { type: 'h2', text: 'How to rotate and actually save it' },
       { type: 'steps', items: [
-        'Open the Rotate PDF tool and add your file. Nothing is uploaded; the rotation runs in your browser.',
+        'Open the [Rotate PDF tool](/tools/rotate-pdf) and add your file. Nothing is uploaded; the rotation runs in your browser.',
         'Pick the angle: 90°, 180° or 270°.',
-        'Choose All pages, or Specific pages and type the ones that are wrong, such as 2 or 1, 3, 5-8.',
+        'Choose All pages, or Specific pages and type the ones that are wrong, such as 2 or 1, 3, 5-8. For a single sideways page, see [how to rotate a single page in a PDF](/blog/how-to-rotate-a-single-page-in-a-pdf).',
         'Download the rotated PDF. The rotation is now part of the document.',
         'Re-open the downloaded file to confirm the pages come up the right way.',
       ] },
@@ -111,7 +111,7 @@ export const organizingPosts: BlogPost[] = [
       { type: 'p', text: 'No. Rotation is a number stored on the page — 90, 180 or 270 degrees. Nothing is re-rendered, so quality is identical and the file size barely changes.' },
       { type: 'p', text: 'It also means the page turns as one unit. Text, images and tables rotate together exactly as they stood; nothing is re-flowed or re-wrapped to suit the new orientation.' },
       { type: 'h2', text: 'After the rotation: tidy the rest of the document' },
-      { type: 'p', text: 'Rotating is often one step in a longer clean-up. Once the pages are upright, fix their sequence with Organize PDF, or split the corrected file into separate sections — the rotated PDF behaves like any other in the next step.' },
+      { type: 'p', text: 'Rotating is often one step in a longer clean-up. Once the pages are upright, fix their sequence; see [how to reorder pages in a PDF](/blog/how-to-reorder-pages-in-a-pdf), or split the corrected file into separate sections — the rotated PDF behaves like any other in the next step.' },
     ],
     faqs: [
       { q: 'Why does my PDF keep opening sideways after I rotate it?', a: 'You rotated the view rather than the document. The view rotation is not written to the file. Use a tool that saves the rotation into the PDF and download the result.' },

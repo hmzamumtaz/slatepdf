@@ -68,13 +68,13 @@ export const securityPosts: BlogPost[] = [
     keyword: 'remove password from pdf',
     category: 'Security & Privacy',
     published: '2026-03-12',
-    updated: '2026-10-04',
+    updated: '2026-12-06',
     tool: 'unlock-pdf',
     blocks: [
       { type: 'p', text: 'Bank statements, payslips and insurance documents commonly arrive encrypted. Once you have opened one and want to file it, merge it or search it, retyping the password every single time becomes a genuine nuisance.' },
       { type: 'h2', text: 'Remove the password' },
       { type: 'steps', items: [
-        'Open the Unlock PDF tool and add the file.',
+        'Open the [Unlock PDF tool](/tools/unlock-pdf) and add the file.',
         'Enter the password you already use to open it. If the file opens without one and only printing or copying is blocked, leave the field empty.',
         'Download the unprotected copy.',
         'Store it somewhere appropriately secure — it is now readable by anyone who has it.',
@@ -104,7 +104,7 @@ export const securityPosts: BlogPost[] = [
       { type: 'callout', title: 'Unlock last if the file has a form', text: 'If you still need to fill in a form inside the PDF, fill it in your PDF reader first, if the protection allows it, and remove the password afterwards. Unlocking first leaves you with pages you can read but no fields to type into.' },
       { type: 'h2', text: 'Afterwards' },
       { type: 'p', text: 'The unlocked copy has no protection at all. If it is going into cloud storage or a shared drive, make sure that location is itself secured — you have moved the protection from the file to wherever you put it.' },
-      { type: 'p', text: 'Unlocking is often half of a workflow: remove the password, merge or tidy the file, then lock the finished version again with the Protect PDF tool and a fresh password of your choosing.' },
+      { type: 'p', text: 'Unlocking is often half of a workflow: remove the password, merge or tidy the file, then lock the finished version again with the [Protect PDF tool](/tools/protect-pdf) and a fresh password of your choosing. See [how to password protect a PDF](/blog/how-to-password-protect-a-pdf) for the settings.' },
     ],
     faqs: [
       { q: 'Can I remove a password I do not know?', a: 'Not from an encrypted PDF that asks for a password to open. Permissions restrictions on a file that opens freely are a different matter and can be cleared without one.' },

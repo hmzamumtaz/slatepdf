@@ -8,9 +8,10 @@ export const newPosts24: BlogPost[] = [
     keyword: 'convert word to pdf online free',
     category: 'Converting',
     published: '2026-09-30',
+    updated: '2026-12-06',
     tool: 'word-to-pdf',
     blocks: [
-      { type: 'p', text: 'Every phrasing of this request — "convert word to pdf online free", "convert word doc to pdf", "docx to pdf", "word file to pdf", or the German "word in pdf umwandeln" — points at one goal: hand in a Word document and get a PDF that looks exactly like it. A PDF locks the layout so fonts, spacing and page breaks survive when someone else opens it. The Word to PDF tool does the conversion in your browser with nothing uploaded.' },
+      { type: 'p', text: 'Every phrasing of this request — "convert word to pdf online free", "convert word doc to pdf", "docx to pdf", "word file to pdf", or the German "word in pdf umwandeln" — points at one goal: hand in a Word document and get a PDF that looks exactly like it. A PDF locks the layout so fonts, spacing and page breaks survive when someone else opens it. The [Word to PDF tool](/tools/word-to-pdf) does the conversion in your browser with nothing uploaded.' },
       { type: 'h2', text: 'Why convert a Word document to PDF at all' },
       { type: 'list', items: [
         'Send the document to someone who does not have Word installed — a PDF opens everywhere.',
@@ -35,7 +36,7 @@ export const newPosts24: BlogPost[] = [
       ] },
       { type: 'p', text: 'All three produce a PDF; the converter simply needs no Word app at all, which is its advantage the moment Word is missing.' },
       { type: 'h2', text: 'The reverse direction and other office files' },
-      { type: 'p', text: 'Need the other way? The PDF to Word tool turns a PDF back into an editable .docx. And the same one-step idea covers the rest of the office suite: an Excel spreadsheet becomes a PDF through Excel to PDF, and a deck of slides through PowerPoint to PDF — every route free and in-browser.' },
+      { type: 'p', text: 'Need the other way? The [PDF to Word tool](/tools/pdf-to-word) turns a PDF back into an editable .docx. And the same one-step idea covers the rest of the office suite; see [how to create a PDF from multiple file types](/blog/how-to-create-a-pdf-from-multiple-file-types).' },
       { type: 'h2', text: 'Same on every device, in any language' },
       { type: 'p', text: 'Whether you search in English or with "word in pdf umwandeln", the tool behaves the same, and an English or German .docx converts identically. It works on Windows, Mac, iPhone and Android, leaving you with the PDF you came for.' },
     ],
