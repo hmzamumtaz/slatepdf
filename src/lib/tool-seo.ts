@@ -7,12 +7,14 @@ import { toolOgImage } from '@/i18n/og';
 /** SEO data for every tool, keyed by slug. Only overrides where we need something specific. */
 const toolSeo: Record<string, {
   title: string;
+  h1: string;
   description: string;
   keywords: string[];
   faqs: { q: string; a: string }[];
 }> = {
   'pdf-workspace': {
     title: 'PDF Workspace — Edit, Sign, Redact & Secure PDFs Online',
+    h1: 'PDF Workspace: Edit, Sign and Secure PDFs Online',
     description: 'One PDF workspace to edit text, redact sensitive info, add signatures, stamp watermarks and password-protect documents. Everything runs in your browser.',
     keywords: ['pdf workspace', 'edit pdf online', 'pdf editor free', 'sign pdf online', 'redact pdf'],
     faqs: [
@@ -23,6 +25,7 @@ const toolSeo: Record<string, {
   },
   'merge-pdf': {
     title: 'Merge PDF — Combine Multiple PDFs Into One (Free Online)',
+    h1: 'Merge PDF Files Online Free',
     description: 'Combine two or more PDF files into a single document. Free, no sign-up, no watermarks. Merging happens in your browser — files are never uploaded.',
     keywords: ['merge pdf', 'combine pdf', 'join pdf', 'merge pdf files free', 'combine pdf online'],
     faqs: [
@@ -33,6 +36,7 @@ const toolSeo: Record<string, {
   },
   'split-pdf': {
     title: 'Split PDF — Separate a PDF Into Individual Pages',
+    h1: 'Split PDF Into Separate Pages Free',
     description: 'Break a PDF into single pages or custom page ranges. Free, browser-based, no upload required. Download individual pages or groups instantly.',
     keywords: ['split pdf', 'separate pdf', 'split pdf into pages', 'extract pdf pages', 'divide pdf'],
     faqs: [
@@ -43,6 +47,7 @@ const toolSeo: Record<string, {
   },
   'remove-pages': {
     title: 'Remove Pages From PDF — Delete Unwanted Pages Free',
+    h1: 'Remove Pages From PDF Online Free',
     description: 'Delete specific pages from a PDF document. Select the pages you want to remove and download the updated file. Free, no sign-up.',
     keywords: ['remove pages from pdf', 'delete pdf pages', 'erase pdf pages', 'remove pdf pages free'],
     faqs: [
@@ -53,6 +58,7 @@ const toolSeo: Record<string, {
   },
   'extract-pages': {
     title: 'Extract Pages From PDF — Pull Out Specific Pages',
+    h1: 'Extract Pages From PDF Online Free',
     description: 'Extract specific pages from a PDF into a new document. Choose individual pages, ranges, or a mix. The original PDF stays unchanged.',
     keywords: ['extract pages from pdf', 'pull pdf pages', 'get pages from pdf', 'extract pdf'],
     faqs: [
@@ -63,6 +69,7 @@ const toolSeo: Record<string, {
   },
   'organize-pdf': {
     title: 'Organize PDF — Reorder & Remove Pages Free',
+    h1: 'Organize PDF Pages Online Free',
     description: 'Put the pages of a PDF in any order and drop the ones you do not need, in one step. Free, no sign-up, and the file never leaves your browser.',
     keywords: ['organize pdf', 'reorder pdf pages', 'rotate pdf pages', 'rearrange pdf'],
     faqs: [
@@ -73,6 +80,7 @@ const toolSeo: Record<string, {
   },
   'compress-pdf': {
     title: 'Compress PDF — Shrink a PDF to the Size You Need (Free)',
+    h1: 'Compress PDF Online Free',
     description: 'Shrink a PDF to a target size in MB or KB. A lossless rebuild is tried first; pages become images only when needed. Free, no upload, no sign-up.',
     keywords: ['compress pdf', 'reduce pdf size', 'shrink pdf', 'pdf compressor free', 'compress pdf without losing quality'],
     faqs: [
@@ -83,6 +91,7 @@ const toolSeo: Record<string, {
   },
   'optimize-pdf': {
     title: 'Optimize PDF — Losslessly Repack a PDF (Free, No Upload)',
+    h1: 'Optimize PDF Online Free',
     description: 'Repack a PDF losslessly: compressed object streams, unused objects and old revisions dropped, metadata optionally cleared. Text and images untouched.',
     keywords: ['optimize pdf', 'speed up pdf', 'pdf web optimization', 'pdf load faster'],
     faqs: [
@@ -93,6 +102,7 @@ const toolSeo: Record<string, {
   },
   'repair-pdf': {
     title: 'Repair PDF — Fix Corrupted or Damaged PDF Files',
+    h1: 'Repair PDF Online Free',
     description: 'Repair corrupted or damaged PDF files: rebuild the cross-reference table and structure, or recover the pages of badly damaged files. Free, no upload.',
     keywords: ['repair pdf', 'fix corrupted pdf', 'recover pdf', 'damaged pdf fix'],
     faqs: [
@@ -103,6 +113,7 @@ const toolSeo: Record<string, {
   },
   'ocr-pdf': {
     title: 'OCR PDF — Extract Text From Scanned Documents',
+    h1: 'OCR PDF: Extract Text From Scanned PDFs Free',
     description: 'Make scanned PDFs searchable with OCR: an invisible text layer you can search, select and copy. Pick up to 3 of 44 languages. Free, no upload.',
     keywords: ['ocr pdf', 'extract text from scanned pdf', 'scanned pdf to text', 'pdf ocr free'],
     faqs: [
@@ -113,6 +124,7 @@ const toolSeo: Record<string, {
   },
   'jpg-to-pdf': {
     title: 'JPG to PDF — Convert Images to PDF Documents Free',
+    h1: 'JPG to PDF: Convert Images to PDF Free',
     description: 'Convert JPG images to PDF documents. Maintain original image quality. Combine multiple images into one PDF. Free, no sign-up required.',
     keywords: ['jpg to pdf', 'image to pdf', 'jpeg to pdf', 'photos to pdf', 'jpg to pdf converter'],
     faqs: [
@@ -123,6 +135,7 @@ const toolSeo: Record<string, {
   },
   'scan-pdf': {
     title: 'Scan to PDF Online Free — Camera Scanner, No App',
+    h1: 'Scan to PDF Online Free',
     description: 'Scan documents to PDF online with your phone camera: auto edge detection, crop, filters, OCR, ID and book modes. Free, no app, no sign-up, no upload.',
     keywords: ['scan to pdf online', 'scan document to pdf free', 'online camera scanner', 'scan to pdf no app', 'document scanner online', 'scan pdf'],
     faqs: [
@@ -137,6 +150,7 @@ const toolSeo: Record<string, {
   },
   'word-to-pdf': {
     title: 'Word to PDF — Convert DOCX to PDF Free Online',
+    h1: 'Word to PDF: Convert DOCX to PDF Free',
     description: 'Convert Word documents (DOCX) to PDF in your browser. Keeps your text, headings, lists and tables. Free, no sign-up, and no upload.',
     keywords: ['word to pdf', 'docx to pdf', 'convert word to pdf', 'word to pdf free'],
     faqs: [
@@ -147,6 +161,7 @@ const toolSeo: Record<string, {
   },
   'powerpoint-to-pdf': {
     title: 'PowerPoint to PDF — Convert PPTX to PDF Free',
+    h1: 'PowerPoint to PDF: Convert PPTX to PDF Free',
     description: 'Convert PowerPoint presentations (PPTX) to PDF, one page per slide, with text, pictures and tables. Free, no sign-up, and no upload.',
     keywords: ['powerpoint to pdf', 'pptx to pdf', 'convert powerpoint to pdf', 'slides to pdf'],
     faqs: [
@@ -157,6 +172,7 @@ const toolSeo: Record<string, {
   },
   'excel-to-pdf': {
     title: 'Excel to PDF — Convert Spreadsheets to PDF Free',
+    h1: 'Excel to PDF: Convert Spreadsheets to PDF Free',
     description: 'Convert Excel spreadsheets (XLSX or CSV) to PDF, each sheet fitted to the page width. Free, browser-based, no sign-up and no upload.',
     keywords: ['excel to pdf', 'xlsx to pdf', 'spreadsheet to pdf', 'convert excel to pdf'],
     faqs: [
@@ -167,6 +183,7 @@ const toolSeo: Record<string, {
   },
   'html-to-pdf': {
     title: 'HTML to PDF — Convert Web Pages to PDF Free',
+    h1: 'HTML to PDF: Convert Web Pages to PDF Free',
     description: 'Convert pasted HTML or an .html file to PDF, as an exact-design copy or with selectable text. Free, runs in your browser, no installation.',
     keywords: ['html to pdf', 'web page to pdf', 'convert html to pdf', 'save webpage as pdf'],
     faqs: [
@@ -177,6 +194,7 @@ const toolSeo: Record<string, {
   },
   'pdf-to-jpg': {
     title: 'PDF to JPG — Convert PDF Pages to Images Free',
+    h1: 'PDF to JPG: Convert PDF Pages to Images Free',
     description: 'Convert every page of a PDF to a JPG or PNG image at 144 or 216 DPI. Free, no sign-up, no watermarks, and the PDF never leaves your browser.',
     keywords: ['pdf to jpg', 'pdf to image', 'pdf to jpeg', 'convert pdf to jpg', 'pdf pages to images'],
     faqs: [
@@ -187,6 +205,7 @@ const toolSeo: Record<string, {
   },
   'pdf-to-word': {
     title: 'PDF to Word — Convert PDF to Editable DOCX Free',
+    h1: 'PDF to Word: Convert PDF to Editable DOCX Free',
     description: 'Turn the text of a PDF into an editable Word file (DOCX), page by page. Free, runs in your browser, no sign-up and no upload.',
     keywords: ['pdf to word', 'pdf to docx', 'convert pdf to word', 'pdf to editable'],
     faqs: [
@@ -197,6 +216,7 @@ const toolSeo: Record<string, {
   },
   'pdf-to-powerpoint': {
     title: 'PDF to PowerPoint — Convert PDF to Editable PPTX',
+    h1: 'PDF to PowerPoint: Convert PDF to Editable PPTX Free',
     description: 'Turn a PDF into editable PowerPoint slides (PPTX): headings become titles, paragraphs become bullets. Free, no sign-up, no upload.',
     keywords: ['pdf to powerpoint', 'pdf to pptx', 'convert pdf to powerpoint', 'pdf to slides'],
     faqs: [
@@ -207,6 +227,7 @@ const toolSeo: Record<string, {
   },
   'pdf-to-excel': {
     title: 'PDF to Excel — Export PDF Text to a Spreadsheet',
+    h1: 'PDF to Excel: Convert PDF Tables to Spreadsheets Free',
     description: 'Export the text of a PDF into an Excel workbook (XLSX): one sheet per page, one line of text per row. Free, in-browser, no sign-up.',
     keywords: ['pdf to excel', 'pdf table to excel', 'convert pdf to excel', 'pdf to spreadsheet'],
     faqs: [
@@ -217,6 +238,7 @@ const toolSeo: Record<string, {
   },
   'pdf-to-pdfa': {
     title: 'PDF to PDF/A — Convert to Archival PDF Format',
+    h1: 'PDF to PDF/A: Convert PDF to Archival Format Free',
     description: 'Turn a PDF into an archival copy tagged as PDF/A-2b in its metadata. Check strict compliance with a validator. Free, in your browser, no upload.',
     keywords: ['pdf to pdfa', 'convert to pdf/a', 'archival pdf', 'pdf/a conversion'],
     faqs: [
@@ -227,6 +249,7 @@ const toolSeo: Record<string, {
   },
   'pdf-to-markdown': {
     title: 'PDF to Markdown — Convert PDF Content to Markdown Text',
+    h1: 'PDF to Markdown: Convert PDF Content to Markdown Free',
     description: 'Convert the text of a PDF into a clean Markdown (.md) file for notes, docs and AI tools. Free, browser-based, no sign-up required.',
     keywords: ['pdf to markdown', 'convert pdf to markdown', 'pdf to md', 'pdf to text markdown'],
     faqs: [
@@ -237,6 +260,7 @@ const toolSeo: Record<string, {
   },
   'edit-pdf': {
     title: 'Edit PDF — Change Text, Headings & Numbers Free',
+    h1: 'Edit PDF Online Free',
     description: 'Edit text, headings, and numbers in a PDF directly in your browser. Fix typos, update dates, restyle with bold, italic, underline, strikethrough, colour and highlight, and add new text, images, shapes, whiteout and freehand drawings — without converting to Word.',
     keywords: ['edit pdf', 'pdf editor free', 'change pdf text', 'modify pdf', 'edit pdf online'],
     faqs: [
@@ -247,6 +271,7 @@ const toolSeo: Record<string, {
   },
   'rotate-pdf': {
     title: 'Rotate PDF — Rotate Pages 90°, 180° or 270° Free',
+    h1: 'Rotate PDF Pages Online Free',
     description: 'Rotate individual pages or all pages in a PDF. Fix sideways scans, correct orientation, and adjust page angles. Free, no sign-up.',
     keywords: ['rotate pdf', 'rotate pdf pages', 'turn pdf', 'fix pdf orientation'],
     faqs: [
@@ -257,6 +282,7 @@ const toolSeo: Record<string, {
   },
   'add-page-numbers': {
     title: 'Add Page Numbers to PDF — Insert Page Numbers Free',
+    h1: 'Add Page Numbers to PDF Free',
     description: 'Add page numbers to your PDF in one of six positions. Choose the format (1, Page 1 or 1 of N) and the starting number. Free, no upload required.',
     keywords: ['add page numbers to pdf', 'number pdf pages', 'page numbering pdf', 'insert page numbers'],
     faqs: [
@@ -267,6 +293,7 @@ const toolSeo: Record<string, {
   },
   'add-watermark': {
     title: 'Add Watermark to PDF — Free Text Watermark Tool',
+    h1: 'Add Watermark to PDF Free',
     description: 'Stamp a text watermark such as CONFIDENTIAL or DRAFT on every page of a PDF. Set opacity and size. Free, no sign-up, and no upload.',
     keywords: ['add watermark to pdf', 'pdf watermark', 'stamp pdf', 'watermark pdf free'],
     faqs: [
@@ -277,6 +304,7 @@ const toolSeo: Record<string, {
   },
   'crop-pdf': {
     title: 'Crop PDF Online Free — Trim Margins, No Upload',
+    h1: 'Crop PDF Online Free',
     description: 'Crop a PDF online free: trim margins, cut white space and scanner borders from every page. Your file never leaves your browser — no upload, no account.',
     keywords: ['crop pdf', 'resize pdf', 'trim pdf', 'crop pdf pages'],
     faqs: [
@@ -287,6 +315,7 @@ const toolSeo: Record<string, {
   },
   'sign-pdf': {
     title: 'Sign PDF — Add Electronic Signatures Free Online',
+    h1: 'Sign PDF Online Free',
     description: 'Sign a PDF online: draw, type or upload your signature and place it on any page. Free, no sign-up, and your signature is never uploaded.',
     keywords: ['sign pdf', 'electronic signature pdf', 'sign pdf online free', 'add signature to pdf'],
     faqs: [
@@ -297,6 +326,7 @@ const toolSeo: Record<string, {
   },
   'redact-pdf': {
     title: 'Redact PDF Free — Black Out Text, No Upload',
+    h1: 'Redact PDF Online Free',
     description: 'Redact a PDF free in your browser: black out or censor names, numbers and signatures so they are permanently removed. No upload, no account, no watermark.',
     keywords: ['redact pdf', 'redact pdf free', 'black out pdf', 'censor pdf', 'pdf redaction tool', 'redact pdf without uploading'],
     faqs: [
@@ -310,6 +340,7 @@ const toolSeo: Record<string, {
   },
   'unlock-pdf': {
     title: 'Unlock PDF — Remove Password Protection Free',
+    h1: 'Unlock PDF: Remove Password Protection Free',
     description: 'Remove the password and the print, copy or edit restrictions from a PDF you have the right to unlock. Free, no sign-up, runs in your browser.',
     keywords: ['unlock pdf', 'remove pdf password', 'decrypt pdf', 'unlock pdf free'],
     faqs: [
@@ -320,6 +351,7 @@ const toolSeo: Record<string, {
   },
   'protect-pdf': {
     title: 'Protect PDF — Add Password Protection Free',
+    h1: 'Protect PDF With a Password Free',
     description: 'Add a password to a PDF so it can\'t be opened without it. Standard 128-bit PDF encryption, applied in your browser. Free, no sign-up, no upload required.',
     keywords: ['protect pdf', 'password protect pdf', 'encrypt pdf', 'lock pdf', 'pdf password protection'],
     faqs: [
@@ -330,6 +362,7 @@ const toolSeo: Record<string, {
   },
   'compare-pdf': {
     title: 'Compare PDF — Find Differences Between Two PDFs',
+    h1: 'Compare PDF Files: Find Differences Between Two PDFs',
     description: 'Check whether two PDFs match: get a similarity score and the exact pages that differ. Free, browser-based, no upload required.',
     keywords: ['compare pdf', 'pdf diff', 'compare pdf files', 'find differences pdf'],
     faqs: [
@@ -340,6 +373,7 @@ const toolSeo: Record<string, {
   },
   'ai-summarizer': {
     title: 'PDF Summarizer — Summarize a PDF Free, No Upload',
+    h1: 'PDF Summarizer: Summarize Any PDF Free',
     description: 'Get the key points and top topics of a PDF in seconds. The summary is worked out on your device, so the document is never uploaded. Free.',
     keywords: ['pdf summarizer', 'ai pdf summary', 'summarize pdf', 'pdf summary tool'],
     faqs: [
@@ -350,6 +384,7 @@ const toolSeo: Record<string, {
   },
   'translate-pdf': {
     title: 'Translate PDF — Translate PDF Text Into 42 Languages',
+    h1: 'Translate PDF Into 42 Languages Free',
     description: 'Translate the text of a PDF into 42 languages and download it as a new PDF. Free, no sign-up. Text is sent to a translation service.',
     keywords: ['translate pdf', 'pdf translation', 'translate pdf to english', 'pdf language translation'],
     faqs: [
@@ -360,6 +395,7 @@ const toolSeo: Record<string, {
   },
   'heic-to-pdf': {
     title: 'HEIC to PDF — Convert Apple HEIC Images to PDF Free',
+    h1: 'HEIC to PDF: Convert Apple Photos to PDF Free',
     description: 'Convert HEIC and HEIF photos from iPhone and iPad to PDF, one PDF per photo at full resolution. Free, browser-based, no upload required.',
     keywords: ['heic to pdf', 'convert heic to pdf', 'heif to pdf', 'iphone photo to pdf', 'heic converter', 'convert heic to pdf mac', 'heic to pdf on mac', 'convert heic to pdf on mac'],
     faqs: [
@@ -370,6 +406,7 @@ const toolSeo: Record<string, {
   },
   'webp-to-pdf': {
     title: 'WebP to PDF — Convert WebP Images to PDF Free Online',
+    h1: 'WebP to PDF: Convert WebP Images to PDF Free',
     description: 'Convert WebP images to PDF documents in your browser. Free, no sign-up, no watermarks. Supports batch conversion with original quality preservation.',
     keywords: ['webp to pdf', 'convert webp to pdf', 'webp to pdf converter', 'webp image to pdf', 'convert webp to pdf free'],
     faqs: [
@@ -380,6 +417,7 @@ const toolSeo: Record<string, {
   },
   'tiff-to-pdf': {
     title: 'TIFF to PDF — Convert TIFF Images to PDF Free Online',
+    h1: 'TIFF to PDF: Convert TIFF Images to PDF Free',
     description: 'Convert TIFF and TIF images from scanners and fax machines to PDF documents. Multi-page TIFFs become multi-page PDFs. Free, no upload.',
     keywords: ['tiff to pdf', 'convert tiff to pdf', 'tif to pdf', 'tiff to pdf converter', 'multi-page tiff to pdf'],
     faqs: [
@@ -392,6 +430,7 @@ const toolSeo: Record<string, {
   },
   'svg-to-pdf': {
     title: 'SVG to PDF — Convert SVG Vector Images to PDF Free',
+    h1: 'SVG to PDF: Convert Vector Images to PDF Free',
     description: 'Convert SVG vector images to PDF in your browser — logos, icons and diagrams stay sharp at any size. Free, no upload, no sign-up.',
     keywords: ['svg to pdf', 'convert svg to pdf', 'svg to pdf converter', 'svg image to pdf', 'vector to pdf'],
     faqs: [
@@ -403,6 +442,7 @@ const toolSeo: Record<string, {
   },
   'epub-to-pdf': {
     title: 'EPUB to PDF — Convert EPUB Ebooks to PDF Free Online',
+    h1: 'EPUB to PDF: Convert Ebooks to PDF Free',
     description: 'Convert EPUB ebooks to PDF documents in your browser. Choose between an image-based layout or a selectable-text output. Free, no software installation.',
     keywords: ['epub to pdf', 'convert epub to pdf', 'epub to pdf converter', 'ebook to pdf', 'epub to pdf free'],
     faqs: [
@@ -413,6 +453,7 @@ const toolSeo: Record<string, {
   },
   'pdf-to-text': {
     title: 'PDF to Text — Extract Text from PDF Free',
+    h1: 'PDF to Text: Extract Text From PDF Free',
     description: 'Extract all the text from a PDF into a plain .txt file, with an optional heading per page. Free, no sign-up, no upload.',
     keywords: ['pdf to text', 'extract text from pdf', 'pdf to txt', 'convert pdf to text', 'pdf text extractor'],
     faqs: [
@@ -423,6 +464,7 @@ const toolSeo: Record<string, {
   },
   'extract-images': {
     title: 'Extract Images from PDF — Save Photos as PNG Free',
+    h1: 'Extract Images From PDF Free',
     description: 'Pull the photos, logos and figures out of a PDF and save them as PNG files. Free, no sign-up, the PDF never leaves your browser.',
     keywords: ['extract images from pdf', 'pdf image extractor', 'save images from pdf', 'extract photos from pdf'],
     faqs: [
@@ -433,6 +475,7 @@ const toolSeo: Record<string, {
   },
   'pdf-to-html': {
     title: 'PDF to HTML — Convert PDF to a Web Page Free',
+    h1: 'PDF to HTML: Convert PDF to a Web Page Free',
     description: 'Turn a PDF into a plain HTML page, one section per PDF page. Free, no sign-up, no upload — the text never leaves your browser.',
     keywords: ['pdf to html', 'convert pdf to html', 'pdf to webpage', 'pdf to html converter'],
     faqs: [
@@ -443,6 +486,7 @@ const toolSeo: Record<string, {
   },
   'pdf-to-epub': {
     title: 'PDF to EPUB — Convert PDF to EPUB Free, No Upload',
+    h1: 'PDF to EPUB: Convert PDF to EPUB Ebooks Free',
     description: 'Convert a PDF to EPUB free in your browser: a reflowable ebook for Kindle, Kobo and Apple Books, with chapters and a table of contents. No upload, no sign-up.',
     keywords: ['pdf to epub', 'convert pdf to epub', 'pdf to epub free', 'pdf to ebook', 'pdf to epub converter'],
     faqs: [
@@ -453,6 +497,7 @@ const toolSeo: Record<string, {
   },
   'edit-metadata': {
     title: 'Edit PDF Metadata — Change Title, Author & Keywords',
+    h1: 'Edit PDF Metadata: Change Title, Author and Keywords',
     description: 'Change a PDF title, author, subject and keywords in your browser. Free, no sign-up, no upload.',
     keywords: ['edit pdf metadata', 'change pdf title', 'pdf metadata editor', 'edit pdf properties'],
     faqs: [
@@ -463,6 +508,7 @@ const toolSeo: Record<string, {
   },
   'flatten-pdf': {
     title: 'Flatten PDF — Make Form Fields Permanent Free',
+    h1: 'Flatten PDF: Make Form Fields Permanent Free',
     description: 'Bake a PDF\'s form fields permanently into the page and strip annotations, so answers can no longer be changed. Free, no upload.',
     keywords: ['flatten pdf', 'flatten pdf form', 'make pdf non editable', 'flatten pdf online'],
     faqs: [
@@ -473,6 +519,7 @@ const toolSeo: Record<string, {
   },
   'fill-pdf-form': {
     title: 'Fill PDF Form — Fill In a PDF Form Online Free',
+    h1: 'Fill PDF Form Online Free',
     description: 'Fill in a PDF form in your browser — text fields, tick boxes and dropdowns — and save the completed copy. Free, no sign-up, no upload.',
     keywords: ['fill pdf form', 'fill out pdf form online', 'pdf form filler', 'complete pdf form'],
     faqs: [
@@ -483,6 +530,7 @@ const toolSeo: Record<string, {
   },
   'create-fillable-pdf': {
     title: 'Create a Fillable PDF Form Online Free — No Upload',
+    h1: 'Create Fillable PDF Forms Online Free',
     description: 'Turn any PDF into a fillable form online free: add text fields, tick boxes, dropdowns and radio buttons in your browser. No upload, no account.',
     keywords: ['create fillable pdf', 'create a fillable pdf form', 'make pdf fillable', 'add form fields to pdf'],
     faqs: [
@@ -493,6 +541,7 @@ const toolSeo: Record<string, {
   },
   'annotate-pdf': {
     title: 'Annotate PDF Online Free — Highlight & Comment, No Upload',
+    h1: 'Annotate PDF Online Free',
     description: 'Annotate a PDF online free: highlight, underline, strike through, add comments and draw. Real PDF annotations, made in your browser — no upload.',
     keywords: ['annotate pdf', 'annotate pdf online', 'pdf annotator', 'highlight pdf', 'comment on pdf', 'mark up pdf'],
     faqs: [
@@ -504,6 +553,7 @@ const toolSeo: Record<string, {
   },
   'text-to-pdf': {
     title: 'Text to PDF — Turn Plain Text into a PDF Free',
+    h1: 'Text to PDF: Turn Plain Text Into a PDF Free',
     description: 'Type or paste plain text and turn it into a PDF document in your browser. Free, no sign-up, no upload, no watermark.',
     keywords: ['text to pdf', 'txt to pdf', 'convert text to pdf', 'plain text to pdf'],
     faqs: [
@@ -514,6 +564,7 @@ const toolSeo: Record<string, {
   },
   'header-footer': {
     title: 'Add Header & Footer to PDF Free, No Upload',
+    h1: 'Add Header and Footer to PDF Free',
     description: 'Stamp a header and footer line — with optional page numbers — on every page of a PDF. Free, no sign-up, no upload.',
     keywords: ['add header footer pdf', 'header footer pdf', 'add footer to pdf', 'stamp header pdf'],
     faqs: [
@@ -524,6 +575,7 @@ const toolSeo: Record<string, {
   },
   'bates-numbering': {
     title: 'Bates Numbering — Stamp Sequential Numbers on PDF',
+    h1: 'Bates Numbering: Stamp Sequential Numbers on PDF',
     description: 'Bates-stamp every page of a PDF with a prefix and a zero-padded running number. Free, no sign-up, no upload.',
     keywords: ['bates numbering', 'bates stamp pdf', 'bates numbers pdf', 'number pdf pages sequentially'],
     faqs: [
@@ -534,6 +586,7 @@ const toolSeo: Record<string, {
   },
   'alternate-mix': {
     title: 'Alternate & Mix PDF — Interleave Two PDFs Free',
+    h1: 'Alternate Mix PDF: Interleave Two PDFs Free',
     description: 'Interleave the pages of two PDFs — page 1 of each, then page 2 of each — into one file. Free, no sign-up, no upload.',
     keywords: ['alternate mix pdf', 'interleave pdf pages', 'mix pdf pages', 'merge pdf alternating'],
     faqs: [
@@ -544,6 +597,7 @@ const toolSeo: Record<string, {
   },
   'pdf-to-png': {
     title: 'PDF to PNG — Convert PDF Pages to PNG Free',
+    h1: 'PDF to PNG: Convert PDF Pages to PNG Free',
     description: 'Convert every page of a PDF to a PNG image at 144 or 216 DPI. Free, no sign-up, no watermarks, and the PDF never leaves your browser.',
     keywords: ['pdf to png', 'convert pdf to png', 'pdf to png free', 'pdf pages to png images'],
     faqs: [
@@ -554,6 +608,7 @@ const toolSeo: Record<string, {
   },
   'grayscale-pdf': {
     title: 'Grayscale PDF — Convert PDF to Black & White Free',
+    h1: 'Grayscale PDF: Convert PDF to Black and White Free',
     description: 'Turn a colour PDF black and white, page by page. Free, no sign-up, no upload — the file never leaves your browser.',
     keywords: ['grayscale pdf', 'convert pdf to black and white', 'pdf to grayscale', 'make pdf black and white'],
     faqs: [
@@ -564,6 +619,7 @@ const toolSeo: Record<string, {
   },
   'invert-pdf': {
     title: 'Invert PDF Online Free — Invert PDF Colours, No Upload',
+    h1: 'Invert PDF Colours Online Free',
     description: 'Invert a PDF online free: flip every page’s colours — dark pages turn light, light pages turn dark. Your file never leaves your browser — no upload, no account.',
     keywords: ['invert pdf', 'invert pdf colours', 'invert pdf colors', 'reverse pdf colours'],
     faqs: [
@@ -574,6 +630,7 @@ const toolSeo: Record<string, {
   },
   'resize-pdf': {
     title: 'Resize PDF Online Free — A4, Letter, A3, Custom Size',
+    h1: 'Resize PDF Pages Online Free',
     description: 'Resize a PDF online free: change every page to A4, Letter, A3, A5 or a custom size. Content is scaled to fit, centred. No upload, no sign-up.',
     keywords: ['resize pdf', 'change pdf page size', 'pdf to a4', 'pdf to letter size', 'resize pdf pages'],
     faqs: [
@@ -584,6 +641,7 @@ const toolSeo: Record<string, {
   },
   'deskew-pdf': {
     title: 'Deskew PDF — Straighten Tilted Scanned Pages Free',
+    h1: 'Deskew PDF: Straighten Tilted Scanned Pages Free',
     description: 'Straighten tilted scanned pages. The tilt is detected automatically, or set it by hand with the slider. Free, no upload, no sign-up.',
     keywords: ['deskew pdf', 'straighten pdf', 'fix skewed pdf', 'deskew scanned pdf', 'rotate pdf pages straight'],
     faqs: [
@@ -594,6 +652,7 @@ const toolSeo: Record<string, {
   },
   'remove-blank-pages': {
     title: 'Remove Blank Pages — Delete Blank PDF Pages Free',
+    h1: 'Remove Blank Pages From PDF Free',
     description: 'Find and delete the blank pages in a PDF — the ones scanners add by mistake. Free, no sign-up, no upload.',
     keywords: ['remove blank pages pdf', 'delete blank pages pdf', 'remove blank pages from pdf', 'clean scanned pdf'],
     faqs: [
@@ -604,6 +663,7 @@ const toolSeo: Record<string, {
   },
   'n-up-pdf': {
     title: 'N-up PDF — Put Multiple Pages on One Sheet Free',
+    h1: 'N-up PDF: Multiple Pages on One Sheet Free',
     description: 'Put 2, 4, 6 or 9 PDF pages on each sheet, for booklets and handouts. Free, no sign-up, no upload.',
     keywords: ['n-up pdf', '2-up pdf', '4-up pdf', 'multiple pages per sheet pdf', 'pdf booklet'],
     faqs: [
@@ -614,6 +674,7 @@ const toolSeo: Record<string, {
   },
   'add-blank-page': {
     title: 'Add Blank Page — Insert Pages into a PDF Free',
+    h1: 'Add Blank Page to PDF Free',
     description: 'Insert blank pages — or every page of another PDF — into a PDF, at the start, the end, after every page, or after a chosen page. Free, no upload.',
     keywords: ['add blank page pdf', 'insert page pdf', 'insert blank page into pdf', 'add pages to pdf'],
     faqs: [
@@ -679,4 +740,9 @@ export function getRelatedTools(slug: string, count = 4): { slug: string; name: 
 /** Raw SEO record for a tool (title, description, keywords, FAQs). */
 export function getToolSeo(slug: string) {
   return toolSeo[slug];
+}
+
+/** Descriptive keyword-first H1 for a tool page, or undefined when unset. */
+export function getToolH1(slug: string): string | undefined {
+  return toolSeo[slug]?.h1;
 }

@@ -5,6 +5,7 @@ import { ArrowLeft, Download, Loader2, Check, AlertCircle, FileText, Trash2, Fil
 import { toolIcon } from '@/components/tool-icons';
 import Link from 'next/link';
 import { getNextTools, getToolBySlug } from '@/lib/tools-data';
+import { getToolH1 } from '@/lib/tool-seo';
 import { trackGaEvent } from '@/lib/analytics';
 import { recordRecentTool } from '@/lib/recent-tools';
 import FileUpload from './FileUpload';
@@ -471,7 +472,7 @@ export default function ToolPage({
               <IconComponent className="w-7 h-7" style={{ color: tool.color }} />
             </div>
             <div className="min-w-0">
-              <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground">{t(tool.name)}</h1>
+              <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground">{t(getToolH1(slug) ?? tool.name)}</h1>
               <p className="text-muted-foreground text-sm sm:text-base mt-1">{t(tool.description)}</p>
             </div>
           </div>
