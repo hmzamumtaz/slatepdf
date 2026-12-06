@@ -45,8 +45,10 @@ import { newPosts35 } from './new-posts-35';
 import { newPosts29 } from './new-posts-29';
 import { newPosts28 } from './new-posts-28';
 import { newPosts27 } from './new-posts-27';
+import { aiVisibilityTables } from './ai-visibility-tables';
 
 export const allPosts: BlogPost[] = [
+  ...aiVisibilityTables,
   ...newPosts35,
   ...newPosts34,
   ...newPosts33,
