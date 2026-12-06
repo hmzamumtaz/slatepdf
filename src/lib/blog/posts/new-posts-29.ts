@@ -154,7 +154,7 @@ export const newPosts29: BlogPost[] = [
       { q: 'Does OCR work for Arabic, Chinese or Japanese PDFs?', a: 'Yes for printed horizontal text in clear scans. Vertical Japanese or Chinese text is not supported, and small characters need a high-resolution scan to be recognised accurately.' },
       { q: 'Why is my multilingual OCR output full of errors?', a: 'Usually because a language was missing from the selection, too many languages were selected, or the scan is blurry or skewed. Select exactly the languages present, put the main one first, and rescan sharply if needed.' },
     ],
-    related: ['how-to-make-a-scanned-pdf-searchable', 'how-to-translate-a-scanned-pdf', 'how-to-copy-text-from-a-scanned-pdf'],
+    related: ['how-to-make-a-scanned-pdf-searchable', 'how-to-translate-a-scanned-pdf', 'how-to-copy-text-from-a-scanned-pdf', 'how-to-translate-a-pdf'],
   },
   {
     slug: 'pdf-to-excel-all-data-in-one-column',

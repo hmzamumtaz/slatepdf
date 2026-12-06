@@ -93,7 +93,7 @@ export const newPosts35: BlogPost[] = [
       { q: 'Can I stamp several PDFs in one continuous sequence?', a: 'Not in one run: the tool stamps one file at a time. Merge the files first and stamp the merged copy, or stamp each file in turn and set each start number to continue where the last file ended.' },
       { q: 'Does Bates numbering change my original file?', a: 'No. The tool downloads a new stamped copy, and your original file stays exactly as it was. Keep the original until you have checked the stamped pages.' },
     ],
-    related: ['how-to-add-page-numbers-to-a-pdf', 'how-to-add-a-header-and-footer-to-a-pdf', 'how-to-flatten-a-pdf'],
+    related: ['how-to-add-page-numbers-to-a-pdf', 'how-to-add-a-header-and-footer-to-a-pdf', 'how-to-flatten-a-pdf', 'pdf-requirements-for-court-e-filing'],
   },
   {
     slug: 'how-to-combine-front-and-back-scans-into-one-pdf',
@@ -137,7 +137,7 @@ export const newPosts35: BlogPost[] = [
       { q: 'Does interleaving change the quality of my scans?', a: 'No. The pages are copied into the new file, not re-rendered, so the text stays selectable and the images keep their full quality.' },
       { q: 'Can I mix more than two PDFs at once?', a: 'No. The tool takes exactly two files. To mix three or more, mix the first two, then mix the result with the third, and so on.' },
     ],
-    related: ['how-to-combine-scanned-documents-into-one-pdf', 'how-to-merge-pdf-files', 'how-to-reorder-pages-in-a-pdf'],
+    related: ['how-to-combine-scanned-documents-into-one-pdf', 'how-to-merge-pdf-files', 'how-to-reorder-pages-in-a-pdf', 'how-to-scan-an-id-card-to-pdf'],
   },
   {
     slug: 'how-to-deskew-a-pdf',
@@ -229,7 +229,7 @@ export const newPosts35: BlogPost[] = [
       { q: 'Is grayscale the same as black and white?', a: 'Not quite. Grayscale keeps 256 shades of grey, so photos keep their tones. True black and white has only two tones, black and white, which suits line art and signatures but ruins photos.' },
       { q: 'Will converting to grayscale make my file smaller?', a: 'Not necessarily. Grayscale is about appearance, not size: the pages are rebuilt as images, and the file can end up larger or smaller. To shrink a file, compress the PDF instead.' },
     ],
-    related: ['how-to-print-a-pdf-correctly', 'how-to-scan-a-document-in-black-and-white', 'how-to-convert-a-pdf-to-a-png-image'],
+    related: ['how-to-print-a-pdf-correctly', 'how-to-scan-a-document-in-black-and-white', 'how-to-convert-a-pdf-to-a-png-image', 'how-to-invert-a-pdf'],
   },
   {
     slug: 'how-to-convert-text-to-pdf',

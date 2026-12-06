@@ -65,7 +65,7 @@ export const newPosts3: BlogPost[] = [
       { q: 'Can I put multiple HEIC photos in one PDF?', a: 'Yes. Convert them together, then combine the resulting PDFs with Merge PDF in the order you want.' },
       { q: 'Are my HEIC photos uploaded anywhere?', a: 'No. The conversion runs locally in your browser, so your photos never leave your device.' },
     ],
-    related: ['how-to-convert-jpg-to-pdf', 'how-to-merge-pdf-files', 'how-to-convert-a-photo-to-pdf-on-your-phone'],
+    related: ['how-to-convert-jpg-to-pdf', 'how-to-merge-pdf-files', 'how-to-convert-a-photo-to-pdf-on-your-phone', 'how-to-convert-webp-to-pdf'],
   },
 
   // Article 2: How to Convert WebP to PDF
@@ -124,7 +124,7 @@ export const newPosts3: BlogPost[] = [
       { q: 'Why does my WebP image not open in some programs?', a: 'WebP is newer than JPG and PNG, so older programs and some upload forms do not support it. Converting it to PDF makes it universally readable.' },
       { q: 'Is a browser-based WebP to PDF converter safe?', a: 'It is when the conversion runs locally. Slate PDF processes the images in your browser, so nothing is uploaded to a server.' },
     ],
-    related: ['how-to-combine-images-into-one-pdf', 'how-to-convert-png-to-pdf', 'how-to-convert-jpg-to-pdf'],
+    related: ['how-to-combine-images-into-one-pdf', 'how-to-convert-png-to-pdf', 'how-to-convert-jpg-to-pdf', 'how-to-convert-svg-to-pdf'],
   },
 
   // Article 3: How to Convert EPUB to PDF
@@ -184,7 +184,7 @@ export const newPosts3: BlogPost[] = [
       { q: 'Do I need a special reader to open the result?', a: 'No. The output is a standard PDF that opens in any PDF reader, on any device.' },
       { q: 'Is my EPUB uploaded to a server?', a: 'No. The EPUB is processed on your device in the browser and never uploaded.' },
     ],
-    related: ['how-to-create-a-pdf-from-multiple-file-types', 'how-to-merge-pdf-files', 'how-to-convert-a-word-document-to-pdf-online', 'how-to-convert-word-to-pdf-on-mac', 'how-to-convert-a-pdf-into-editable-text'],
+    related: ['how-to-create-a-pdf-from-multiple-file-types', 'how-to-merge-pdf-files', 'how-to-convert-a-word-document-to-pdf-online', 'how-to-convert-word-to-pdf-on-mac', 'how-to-convert-a-pdf-into-editable-text', 'how-to-convert-pdf-to-epub'],
   },
 
   // Article 4: How to Convert SVG to PDF

@@ -192,7 +192,7 @@ export const organizingPosts: BlogPost[] = [
       { q: 'My scanned PDF is 80 MB. Is that normal?', a: 'For colour scans at high DPI, yes. Compress the finished file — scanned documents typically shrink dramatically with no visible difference on printed text.' },
       { q: 'Can I fix a crooked scan?', a: 'Rotation corrects 90-degree steps, not the two-degree skew of a page that went through the feeder at an angle. Rescanning, or recapturing with a camera scanner that straightens the page, fixes skew.' },
     ],
-    related: ['how-to-merge-pdf-files', 'how-to-make-a-scanned-pdf-searchable', 'how-to-compress-a-scanned-pdf'],
+    related: ['how-to-merge-pdf-files', 'how-to-make-a-scanned-pdf-searchable', 'how-to-compress-a-scanned-pdf', 'how-to-scan-a-book-into-a-pdf'],
   },
 
   {
@@ -365,6 +365,6 @@ export const organizingPosts: BlogPost[] = [
       { q: 'Do the split parts add up to the original size?', a: 'They often total slightly more, because each part carries its own copy of the fonts its pages use.' },
       { q: 'Does splitting reduce quality?', a: 'No. Splitting copies pages into new files without re-rendering them, so text and images are identical to the original.' },
     ],
-    related: ['how-to-compress-pdf-for-email-attachment', 'how-to-split-a-pdf-into-separate-pages', 'how-to-compress-a-pdf-without-losing-quality'],
+    related: ['how-to-compress-pdf-for-email-attachment', 'how-to-split-a-pdf-into-separate-pages', 'how-to-compress-a-pdf-without-losing-quality', 'split-pdf-into-separate-pages-methods'],
   },
 ];

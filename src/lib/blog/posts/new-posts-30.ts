@@ -235,6 +235,7 @@ export const newPosts30: BlogPost[] = [
       'password-protected-pdf-upload-error',
       'how-to-split-a-pdf-by-file-size',
       'how-to-redact-a-pdf-properly',
+      'how-to-add-bates-numbering-to-a-pdf',
     ],
   },
   {
