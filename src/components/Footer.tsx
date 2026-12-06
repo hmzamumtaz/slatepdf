@@ -117,8 +117,23 @@ export default function Footer({ nav }: { nav: NavData }) {
               </a>
             </li>
             <li>
+              <a href="https://tooldirs.com" target="_blank" rel="noopener" className="inline-flex items-center rounded-full border border-gray-700 px-3 py-1.5 text-xs text-gray-300 hover:text-white hover:border-gray-500 transition-colors">
+                ToolDirs
+              </a>
+            </li>
+            <li>
               <a href="https://tools.cafe" target="_blank" rel="noopener noreferrer" aria-label="Listed on tools.cafe">
                 <img src="https://tools.cafe/b/light.svg" alt="Listed on tools.cafe" width={220} height={54} className="h-7 w-auto" />
+              </a>
+            </li>
+            <li>
+              <a href="https://tooldirs.com" target="_blank" rel="noopener" aria-label="Featured on ToolDirs">
+                <img src="https://tooldirs.com/badge/badge_dark.svg" alt="Featured on ToolDirs" width={200} height={54} className="h-7 w-auto" />
+              </a>
+            </li>
+            <li>
+              <a href="https://thesaasdir.com/product/slatepdf?ref=badge" target="_blank" rel="dofollow" aria-label="Featured on TheSaaSDir">
+                <img src="https://thesaasdir.com/badge/slatepdf.svg" alt="Featured on TheSaaSDir" width={160} height={44} className="h-7 w-auto" />
               </a>
             </li>
           </ul>
