@@ -11,6 +11,7 @@ export const compressingPosts2: BlogPost[] = [
     published: '2026-05-30',
     updated: '2026-12-05',
     tool: 'optimize-pdf',
+    experience: 'I have flattened filled forms with Print to PDF in Chrome more times than I can count, and the check that matters is always the same: open the new copy and click a field. If nothing is editable, it worked. I keep the original, because there is no unflatten.',
     blocks: [
       { type: 'p', text: 'Flattening takes everything sitting on top of a PDF page — filled form fields, comments, highlights, stamps, layers — and bakes it into the page content itself. After that there is nothing left to edit, toggle or fail to render: the page looks the same in every viewer.' },
       { type: 'h2', text: 'How do you flatten a PDF for free?' },
@@ -29,6 +30,7 @@ export const compressingPosts2: BlogPost[] = [
         'Layers that display differently depending on the viewer.',
         'Documents that must look identical everywhere, with no interactive parts.',
       ] },
+      { type: 'h3', text: 'The filled form that arrives blank' },
       { type: 'p', text: 'The classic case is a filled-in form: you complete it, send it, and the recipient sees an empty form. Flattening fixes that permanently, because the values become part of the page rather than the contents of a field. If you are on the receiving end of that blank form, see [how to fix a PDF that opens blank](/blog/how-to-fix-a-pdf-that-opens-blank).' },
       { type: 'h2', text: 'Other ways to flatten' },
       { type: 'table', head: ['Method', 'Cost', 'What to watch'], rows: [
@@ -38,6 +40,7 @@ export const compressingPosts2: BlogPost[] = [
         ['Acrobat Pro: Print Production → Flatteners, or Preflight', 'Paid', 'The most control, and the only one of these with fine-grained options'],
       ] },
       { type: 'h2', text: 'Can Slate PDF flatten a PDF?' },
+      { type: 'h3', text: 'What Optimize PDF does instead' },
       { type: 'p', text: 'Not as a dedicated feature, and it is better to be plain about that. [Optimize PDF](/tools/optimize-pdf) repacks the file structure losslessly and can clear metadata, but it does not touch form fields, comments or layers. Text, signatures and stamps that you add with Slate\'s own tools are drawn straight into the page content, so they are already flat — nothing in them can be dragged around or edited as a field.' },
       { type: 'p', text: 'Some Slate tools re-render pages as images — compressing to a small target size, OCR, and the fallback mode of Repair PDF — which flattens whatever the PDF engine draws on screen. Do not rely on them for forms: interactive form fields are drawn separately from the page, so their answers may not make it into the image. For a filled form, use Print to PDF and check the result.' },
       { type: 'callout', title: 'Flattening is one-way', text: 'Once a field is drawn into the page it is no longer a field. There is no unflatten. Keep the editable version if there is any chance you will need to change an answer.' },
@@ -56,6 +59,7 @@ export const compressingPosts2: BlogPost[] = [
       { type: 'p', text: 'Sometimes, if the document carried a lot of annotations or a large form definition. On a document with a few filled fields, the difference is negligible, and printing to PDF can even make a file larger. Flatten for reliability, not for size.' },
       { type: 'h2', text: 'When to flatten in a workflow' },
       { type: 'p', text: 'Flatten at the point the document stops being worked on and starts being distributed. Before that, the interactive parts are doing useful work — fields can be corrected, comments can be replied to. After it, they are a liability, because they can change or fail to render for someone else.' },
+      { type: 'h3', text: 'Keep an unflattened copy' },
       { type: 'p', text: 'For a form you complete and return, flatten immediately before sending. For a document under review, flatten only when the review closes. Keeping an unflattened copy in both cases costs nothing and saves the re-do when something needs changing.' },
       { type: 'h2', text: 'Flattening a batch' },
       { type: 'p', text: 'Printing to PDF is one file at a time. For a folder of completed forms, check one output before doing the rest, particularly if the forms came from different sources and may not all render their fields the same way. Large recurring batches are a job for a desktop tool with a flattening preset rather than a print dialog.' },
@@ -79,6 +83,7 @@ export const compressingPosts2: BlogPost[] = [
     published: '2026-06-27',
     updated: '2026-12-06',
     tool: 'compress-pdf',
+    experience: 'I have squeezed PDFs under portal limits more times than I can count, and the habit that saves me is aiming for the largest target that still fits. Pushing a file to 1 MB when the portal accepts 5 MB only buys softer pages, and I check the result at 100% zoom before I send it.',
     blocks: [
       { type: 'p', text: 'Acrobat is not required to compress a PDF, and for a one-off job it is the slowest option available — you have to install it and sign in before it will do anything. Below are four free ways to reduce PDF size without Adobe, starting with the quickest: compressing the PDF to a smaller size in your browser.' },
       { type: 'h2', text: 'How do I reduce PDF size without Adobe?' },

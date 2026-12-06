@@ -10,6 +10,7 @@ export const newPosts20: BlogPost[] = [
     published: '2026-09-24',
     updated: '2026-10-13',
     tool: 'edit-pdf',
+    experience: 'I have recoloured headings to match a brand palette more than once, and the check I always run is opening the result on my phone in a second viewer before touching thirty more lines. One line first catches font fallbacks early, and it is the step that saves a re-do.',
     blocks: [
       { type: 'p', text: 'PDFs intentionally resist editing — the text on a page could have been drawn by any tool, which is why a PDF viewer never lets you retype it or recolor it. To change the text color in a PDF you need an editor that recognises the characters on the page as editable lines, lets you pick a color, and redraws the line. That is how the [Edit PDF tool](/tools/edit-pdf) works, and it all happens in your browser.' },
       { type: 'h2', text: 'How do you change the text color in a PDF?' },
@@ -20,6 +21,7 @@ export const newPosts20: BlogPost[] = [
         'In the format bar, pick one of the eight preset swatches or open the custom color picker for any shade.',
         'Repeat for other lines, check the preview, then click Save edited PDF.',
       ] },
+      { type: 'h3', text: 'Eight presets, or any hex value' },
       { type: 'p', text: 'The eight presets are black, dark grey, red, orange, green, blue, purple and white; the custom picker covers every other hex value, so you can match a brand color exactly. The page preview is drawn from the edited PDF itself, so what you see is what downloads.' },
       { type: 'h2', text: 'What you can recolour — and what you cannot' },
       { type: 'list', items: [
@@ -29,6 +31,7 @@ export const newPosts20: BlogPost[] = [
         'Logos, chart labels and text converted to outlines are shapes, not characters, so the text tools cannot touch them.',
       ] },
       { type: 'h2', text: 'What happens inside the file' },
+      { type: 'h3', text: 'A real edit, not a painted box' },
       { type: 'p', text: 'This is a real edit rather than a colored box painted over the old words. The editor removes the drawing instructions behind the original line and redraws it in the new color, reusing the document\'s own embedded font wherever it can so the line still matches its neighbours. If the font cannot be reused — typically because you also typed characters the embedded subset never contained — that line falls back to a standard font and a note under the page tells you. Pages you did not touch are copied through unchanged.' },
       { type: 'callout', title: 'When a line will not select', text: 'If clicking a line does nothing and the editor says the page has no editable text, it is a scan or a picture. Run [OCR](/tools/ocr-pdf) first to add a text layer — but be aware that recognised text is an invisible layer over the image, so recoloring it does not change the visible letters. For scans, the honest options are retyping the line with Add text or leaving the color alone.' },
       { type: 'h2', text: 'Troubleshooting color changes' },
@@ -40,6 +43,7 @@ export const newPosts20: BlogPost[] = [
         ['A heading inside a logo will not change', 'It is vector artwork or an image', 'Replace the image, or edit the original artwork'],
       ] },
       { type: 'h2', text: 'Recolouring versus highlighting' },
+      { type: 'h3', text: 'Text colour vs highlight' },
       { type: 'p', text: 'The same format bar also offers five highlighter colors, drawn as a translucent band behind the line. Both a new text color and a highlight are written into the page when you save; until then, Clear highlight and Revert undo them. If you only need marks for a reviewer rather than a permanent change, read [how to highlight text in a PDF](/blog/how-to-highlight-text-in-a-pdf) before you commit.' },
       { type: 'h2', text: 'What I do before recolouring a whole document' },
       { type: 'p', text: 'Recolour one line, download, and open the result in a second viewer — your phone is fine — before you touch thirty more. It takes a minute and catches font fallbacks early. And never set long body text in saturated red or light grey for a document that might be printed in black and white: red prints as a muddy mid-grey and light grey can vanish entirely.' },
@@ -68,6 +72,7 @@ export const newPosts20: BlogPost[] = [
     published: '2026-09-24',
     updated: '2026-10-13',
     tool: 'edit-pdf',
+    experience: 'I have enlarged headings on handouts that had to be readable from the back of a room, and the trap is always the same: the bigger line runs past the margin instead of wrapping. My test is opening the download on a phone at full page width, where any overlap shows up before a reader sees it.',
     blocks: [
       { type: 'p', text: 'Zooming a PDF in your viewer only makes the on-screen view bigger — the file itself is unchanged, so anyone you send it to still sees tiny text. To make text bigger in a PDF for good, you have to change the font size stored in the file, which needs an editor that recognises the characters and redraws them at a new size. The [Edit PDF tool](/tools/edit-pdf) does exactly that in the browser.' },
       { type: 'h2', text: 'How do you make text bigger in a PDF?' },
@@ -81,6 +86,7 @@ export const newPosts20: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Zooming is not the same as resizing' },
       { type: 'list', items: [
+      { type: 'h3', text: 'Zoom changes your view, not the file' },
         'Ctrl+ or Cmd+ zooms your view. Anyone opening the file later still sees the original tiny text.',
         'Editing the font size changes the stored document, so the bigger text travels with the file and prints bigger too.',
         'Resizing applies line by line, not to whole pages or every paragraph at once.',
@@ -93,6 +99,7 @@ export const newPosts20: BlogPost[] = [
         ['Section headings', 'A few points above the body text'],
         ['Titles and signs', 'Whatever fits — the field tops out at 96 pt'],
       ] },
+      { type: 'h3', text: 'Judge the size in the preview, not the number' },
       { type: 'p', text: 'Treat these as working ranges rather than rules. The same point size looks larger in a font with a tall x-height, so judge the result in the preview rather than trusting the number.' },
       { type: 'h2', text: 'What goes wrong when you enlarge text' },
       { type: 'list', items: [
@@ -103,6 +110,7 @@ export const newPosts20: BlogPost[] = [
       ] },
       { type: 'callout', title: 'Big text on a scanned page', text: 'A scan is a picture, so there are no characters to enlarge, and running OCR only adds an invisible text layer — it does not make the visible letters editable. The workable route is to cover the area and retype it with Add text, or to fix the original document and scan again.' },
       { type: 'h2', text: 'When the whole document is too small' },
+      { type: 'h3', text: 'Print it larger instead of resizing three hundred lines' },
       { type: 'p', text: 'Editing line by line is right for a heading or a handful of lines. If every page is too small to read, do not resize three hundred lines. Print it larger instead: printing an A5 or letter-half document onto a full sheet with Fit to page enlarges everything in one go, and [printing a PDF correctly](/blog/how-to-print-a-pdf-correctly) covers the scaling options. For a document you will keep revising, change the size in the original Word or presentation file and export again.' },
       { type: 'h2', text: 'My test before sending an enlarged PDF' },
       { type: 'p', text: 'After resizing, open the download on a phone and pinch to the full page width. If any line now runs off the page edge or sits on top of another, you will see it there before your reader does. I also check that nothing changed font unexpectedly — if a line fell back to a standard face, re-check the wording, or apply the same size to its neighbours so the mismatch looks deliberate. More on fonts in [how to change the font of a PDF](/blog/how-to-change-the-font-of-a-pdf).' },
@@ -125,6 +133,7 @@ export const newPosts20: BlogPost[] = [
     published: '2026-09-24',
     updated: '2026-10-13',
     tool: 'edit-pdf',
+    experience: 'I bold client names and totals on quotes before sending them, and the rule I keep is one bold thing per paragraph at most. When bold does not take because the file only embeds the regular weight, I retype the words with Add text and switch bold on there.',
     blocks: [
       { type: 'p', text: 'Bolding is the fastest way to make a phrase leap off a page — a client name, a price, a warning. To bold text in a PDF you cannot simply select-and-bold like in Word, because the file is built to be read, not edited. The [Edit PDF tool](/tools/edit-pdf) lets you select a line, switch bold on, and download a document where the emphasis is part of the file.' },
       { type: 'h2', text: 'How do you bold text in a PDF?' },
@@ -137,11 +146,13 @@ export const newPosts20: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Bold works on real text, not pictures' },
       { type: 'list', items: [
+      { type: 'h3', text: 'Real text bolds, scans do not' },
         'Any line stored as characters can be switched to bold or back to regular.',
         'A scanned page or flattened export has no characters, so there is nothing for bold to act on. OCR adds an invisible text layer for searching, not visible letters you can restyle.',
         'A word already in a different style inside a line is often its own block, so you may be able to bold or un-bold just that word.',
       ] },
       { type: 'h2', text: 'Why does bold sometimes not stick?' },
+      { type: 'h3', text: 'Only the weights the file embeds are available' },
       { type: 'p', text: 'When it redraws a line, the editor reuses the font the document already embeds, so the edited words match the words beside them. Most PDFs embed only the weights they actually use, often as a subset. If a line is set in a regular font the editor can reuse, the bold switch has no bold design in the file to draw with, and the saved line can come out at the same weight. Because the preview is rendered from the edited PDF, you will see this before you download.' },
       { type: 'callout', title: 'The fix when bold looks unchanged', text: 'Delete the line, then use Add text to type the same words in the same spot and switch bold on. Added text is set in the standard Sans, Serif or Mono families, which all have a true bold. Drag it into place — it snaps to the edges and centres of nearby lines — and save.' },
       { type: 'h2', text: 'Bold, italic, color or highlight?' },
@@ -153,6 +164,7 @@ export const newPosts20: BlogPost[] = [
         ['Larger size', 'Titles and section starts', 'Lines do not reflow, so check spacing'],
       ] },
       { type: 'h2', text: 'Emphasis that survives sharing' },
+      { type: 'h3', text: 'Bold is written into the page, not a display setting' },
       { type: 'p', text: 'Because bold is written into the page content rather than applied as a display setting, it survives being emailed, printed, and opened on any device or viewer. If you later need to change the wording, select the line again; the editor treats it like any other line of text.' },
       { type: 'h2', text: 'Bolding a whole document' },
       { type: 'p', text: 'Bold applies line by line, which is right for a phrase or a heading but slow for an entire report. If you have the source Word or Google Docs file, change the styles there and export a new PDF. If you only have the PDF, [PDF to Word](/tools/pdf-to-word) gets the text into an editable .docx — but it moves text, not layout, so expect to rebuild the design around it.' },
@@ -177,6 +189,7 @@ export const newPosts20: BlogPost[] = [
     published: '2026-09-24',
     updated: '2026-10-13',
     tool: 'edit-pdf',
+    experience: 'I centre chapter titles on reports, and the snap guide is what makes it quick: drag until the vertical guide appears through the middle of the page. The position readout in the format bar is how I repeat the same placement on the next title.',
     blocks: [
       { type: 'p', text: 'Titles, section headings and short statements are meant to sit in the middle of the page, but PDFs arrive from every source with text glued to the left edge. To center text in a PDF you move the line itself so it sits mid-page, and sometimes also centre the letters inside the line. The [Edit PDF tool](/tools/edit-pdf) does both live in the browser.' },
       { type: 'h2', text: 'How do you center text in a PDF?' },
@@ -228,11 +241,13 @@ export const newPosts20: BlogPost[] = [
     published: '2026-09-24',
     updated: '2026-10-13',
     tool: 'edit-pdf',
+    experience: 'I have cleaned page numbers off a report before sending it to a client, and the difference that matters is whether the numbers are real text or part of a scan. Text numbers delete cleanly from search as well as sight; scan numbers only hide behind a crop, so I always search the result for a removed number before sending.',
     blocks: [
       { type: 'p', text: 'Page numbers arrive baked into files from every source — a downloaded report, a scanned contract, an exported deck — and you often need a clean version without them. How you remove page numbers from a PDF depends on one thing: whether the numbers are real text or part of a scanned picture. Both cases are solvable in the browser with no upload.' },
       { type: 'h2', text: 'How do you remove page numbers from a PDF?' },
       { type: 'p', text: 'If the page numbers are real text, open the PDF in an editor, click each number, delete it and save — the characters are removed from the page, not covered over. If the numbers are part of a scanned image, crop away the strip of margin that holds them instead, which hides them on every page at once.' },
       { type: 'list', items: [
+      { type: 'h3', text: 'Text numbers delete, scan numbers crop' },
         'Numbers you can select with the cursor: delete them in [Edit PDF](/tools/edit-pdf).',
         'Numbers that are part of a scan: trim the margin with [Crop PDF](/tools/crop-pdf).',
         'Numbers in the wrong style or place: remove them, then add new ones.',
@@ -244,6 +259,7 @@ export const newPosts20: BlogPost[] = [
         'Click Delete in the format bar. If the number shares a line with other footer text, edit the line instead and erase just the digits.',
         'Move to the next page and repeat, then click Save edited PDF.',
       ] },
+      { type: 'h3', text: 'Deleted means gone from search too' },
       { type: 'p', text: 'The editor removes the drawing instructions for the deleted text rather than painting a white box over it, so the number is gone from search and copy-paste too. In the rare case where text lives inside an embedded sub-drawing the editor cannot rewrite, it covers the line with the page\'s own sampled paper color instead — invisible on a plain page, possibly faint on a patterned footer.' },
       { type: 'h2', text: 'Method 2 — numbers burned into a scan' },
       { type: 'steps', items: [
@@ -262,6 +278,7 @@ export const newPosts20: BlogPost[] = [
         ['Hundreds of pages of text numbers', 'Crop is far faster, if nothing else sits in that margin'],
       ] },
       { type: 'h2', text: 'Removing numbers from only some pages' },
+      { type: 'h3', text: 'Cropping is all-or-nothing, editing is page by page' },
       { type: 'p', text: 'The editor works page by page, so you can delete the number on the cover alone and leave the rest. Cropping is all-or-nothing across the file, so for selected pages of a scan, split them off, crop that part, and merge the pieces back in order. Measure first: if body text runs close to the footer on any page, a crop deep enough to catch the number will clip it.' },
       { type: 'h2', text: 'Add fresh numbering afterwards' },
       { type: 'p', text: 'Once the old numbers are gone, [Add Page Numbers](/tools/add-page-numbers) puts clean new ones on every page: six positions (top or bottom; left, centre or right), three formats (1, Page 1, or 1 of N), and any starting number — useful when the PDF is chapter two of something larger.' },

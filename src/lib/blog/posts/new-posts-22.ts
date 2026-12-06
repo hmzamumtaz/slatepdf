@@ -10,6 +10,7 @@ export const newPosts22: BlogPost[] = [
     published: '2026-09-24',
     updated: '2026-12-06',
     tool: 'sign-pdf',
+    experience: 'I have signed permission forms and contracts from my phone in the middle of the day, and the step that trips people up is the file itself: save the attachment to Files first, or the picker cannot find it. Once it is in Files, drawing a signature and sending it back takes a couple of minutes.',
     blocks: [
       { type: 'p', text: 'Signing a PDF on an iPhone is a thing "in the moment" — a contract that has to go back at lunchtime, a permission form before the school run. You can do it with no app and no account: the [Sign PDF tool](/tools/sign-pdf) runs in Safari, uploads nothing, and lets you draw your signature with a finger, then save the signed file straight back to your iPhone.' },
       { type: 'h2', text: 'The built-in option: Markup' },
@@ -22,14 +23,17 @@ export const newPosts22: BlogPost[] = [
         'Draw your signature with your finger on the pad (or switch to typing your name, or uploading an image), place it on the line, and download the signed PDF back to Files.', ],
       },
       { type: 'p', text: 'Everything happens in the browser tab. The file is processed on your iPhone rather than sent somewhere, so an NDA or a mortgage amendment does not cross a third-party server before it is signed.' },
+      { type: 'h3', text: 'Markup for a quick tick, the Sign flow for more' },
       { type: 'callout', title: 'When you only need a quick tick', text: 'For a single signature with nothing else to add, Markup in Files is the fastest route — two taps. For a document with [initials](/blog/how-to-add-initials-to-a-pdf), a typed signature, or careful placement on several pages, use the Sign flow in Safari instead, which gives you each of those options properly.' },
       { type: 'h2', text: 'Signatures that stick' },
       { type: 'list', items: [
+      { type: 'h3', text: 'Drawn looks natural, typed looks tidy' },
         'A finger-drawn signature looks natural; a typed one looks tidy and consistent if your penmanship is a wobble.',
         'Place the signature on the line, then pinch to resize so it sits in proportion to the page.',
         'Once you download, sign and send the file back through the same app it arrived in — reply with the attachment attached.',
       ] },
       { type: 'h2', text: 'Is an on-screen signature legally valid?' },
+      { type: 'h3', text: 'Everyday signatures count, certificate-backed ones are different' },
       { type: 'p', text: 'Yes, for the everyday "I agree" that most documents need. Under the US E-SIGN Act, UETA and the EU\'s eIDAS regulation, an electronic signature made with intent to sign is treated like a handwritten one. If a document specifically demands a digital signature backed by a verified certificate, see [how to sign a PDF electronically](/blog/how-to-sign-a-pdf-electronically). An image of your pen marks on the page will not substitute for that.' },
     ],
     faqs: [
@@ -50,6 +54,7 @@ export const newPosts22: BlogPost[] = [
     published: '2026-09-24',
     updated: '2026-10-13',
     tool: 'add-page-numbers',
+    experience: 'I have numbered appendices that continue a main report, and the mistake I made once was counting the cover page. Now I number one file first and check the first and last pages before running the whole bundle, a one-minute check that saves re-sending forty files.',
     blocks: [
       { type: 'p', text: 'Not every document starts its numbering at page 1. An appendix continues where the main report left off, a section of a manual resumes at a page someone else already claimed, and a file split into parts keeps one running sequence across all of them. To start page numbers at a specific number in a PDF you need one setting — the starting value — and, for a cover page, one extra step.' },
       { type: 'h2', text: 'How do I start page numbers at a specific number in a PDF?' },
@@ -62,6 +67,7 @@ export const newPosts22: BlogPost[] = [
       ] },
       { type: 'h2', text: 'When a starting number matters' },
       { type: 'list', items: [
+      { type: 'h3', text: 'Appendices, bundles and split reports' },
         'A multi-section report where each section is a separate PDF file but the page count runs across the whole document.',
         'An appendix or annex that continues the numbering of the main body rather than restarting at 1.',
         'A set of merged files for a client who expects one continuous sequence from the first page to the last.',
@@ -69,6 +75,7 @@ export const newPosts22: BlogPost[] = [
       ] },
       { type: 'h2', text: 'What the result looks like' },
       { type: 'p', text: 'The sequence begins on the first page of the file with the value you entered and counts steadily from there, so page 1 displays 26, page 2 displays 27, and so on across the whole document. The numbers are drawn into the page in 12-point Helvetica, in black, and they follow the way each page is displayed — a page rotated to landscape gets its number in the corner you see, not the corner of the underlying page.' },
+      { type: 'h3', text: 'What each format shows with a start of 26' },
       { type: 'table', head: ['Format', 'Start at 26, 9-page file', 'Notes'], rows: [
         ['1', '26, 27 … 34', 'Just the number'],
         ['Page 1', 'Page 26 … Page 34', 'Adds the word Page'],
@@ -84,6 +91,7 @@ export const newPosts22: BlogPost[] = [
       ] },
       { type: 'p', text: 'The same pattern skips a table of contents or any other front matter: split off however many opening pages you want unnumbered, number the rest, and merge.' },
       { type: 'h2', text: 'Continuing a sequence across several files' },
+      { type: 'h3', text: 'Merge first, or start the next file where the last ended' },
       { type: 'p', text: 'You have two options. If the files will travel together, merge them first and number the combined file once — one pass, one consistent footer. If they must stay separate, note where each one ends and start the next one from the following number: a first file that ends on page 25 means the second starts at 26.' },
       { type: 'h2', text: 'What this cannot do' },
       { type: 'list', items: [
@@ -135,6 +143,7 @@ export const newPosts22: BlogPost[] = [
       { type: 'h2', text: 'Scan an ID card to PDF, step by step' },
       { type: 'p', text: 'Here is the full walk-through, with the details that decide whether a verification desk accepts the copy on the first try.' },
       { type: 'steps', items: [
+      { type: 'h3', text: 'The full walk-through' },
         'Open the Scan PDF tool in your phone’s browser (Safari, Chrome or any modern browser) and tap Open camera. Allow camera access when the browser asks.',
         'In the mode bar above the shutter, tap ID card. A dashed card-shaped frame appears and the status line reads “Scan the front of the card”.',
         'Lay the card flat on a dark, plain surface and hold the phone over it. The outline turns amber when the card is found and green when it is steady; with Auto capture on, the shot is taken by itself. You can also tap the shutter.',
@@ -145,6 +154,7 @@ export const newPosts22: BlogPost[] = [
       { type: 'callout', title: 'Only need the front?', text: 'Some cards, like a membership card or a driving licence where the portal only asks for the photo side, have nothing useful on the back. After the front is captured, tap “Front only — skip the back” and the page is saved with just the front, still laid out on an A4 sheet.' },
       { type: 'h2', text: 'One page or two pages: which do they want?' },
       { type: 'p', text: 'Read the form before you scan. “A copy of both sides” on a paper form or a printed application usually means the photocopy look: both sides on one sheet. Upload portals that have separate “front” and “back” boxes want two separate files or two pages. The tool can do either. For the two-page version, see [how to scan both sides of a document into one PDF](/blog/how-to-scan-both-sides-of-a-document-into-one-pdf).' },
+      { type: 'h3', text: 'Match the mode to what the form asks for' },
       { type: 'table', head: ['What the form asks for', 'Mode to use', 'What you get'], rows: [
         ['Copy of both sides on one page', 'ID card', 'One A4 page, front above back'],
         ['Front and back as two pages of one PDF', 'Document', 'Capture the front, then the back: a two-page PDF'],
@@ -167,6 +177,7 @@ export const newPosts22: BlogPost[] = [
       { type: 'h2', text: 'Fixing one side without starting over' },
       { type: 'p', text: 'If the back came out crooked, open Crop on the review screen. For an ID page the crop editor has Front and Back tabs, so you can drag the corners of just one side; a magnifier shows exactly where your finger is, and Auto-detect finds the card edges again. If a side is unusable, tap Retake: on an ID page it reopens the camera in ID card mode and asks for the front and then the back again, replacing the page in place.' },
       { type: 'h2', text: 'Colour, filters and privacy' },
+      { type: 'h3', text: 'Keep the card in colour, and protect the file' },
       { type: 'p', text: 'ID card mode starts with the Auto color filter, which evens out lighting and whitens the background while keeping the card in colour. That is the right choice for almost every verification process. Avoid B&W for IDs: some checks reject copies where the photo has been reduced to black and white, and the holograms and security colours are part of what the reviewer looks at. If a portal complains that the image looks processed, switch the page to Original.' },
       { type: 'p', text: 'Everything happens on your phone: the camera feed, the cropping, the layout and the PDF. Nothing is uploaded. If you are emailing the copy, tick “Protect with a password” on the save screen so the attachment cannot be opened without it, and send the password by a different channel. One honest note: the finished PDF is also kept in Recent scans in this browser on this device. On a shared or borrowed phone, delete it from Recent scans when you are done.' },
       { type: 'h2', text: 'Already have photos of both sides?' },
@@ -190,6 +201,7 @@ export const newPosts22: BlogPost[] = [
     published: '2026-09-24',
     updated: '2026-12-06',
     tool: 'extract-pages',
+    experience: 'I have rebuilt two-sided scans where all the fronts came out in one file and all the backs in another, and the interleaved page list is the fix: 1, 6, 2, 7, 3, 8 and so on. I always check the page count before downloading, because a skipped number in a long list is easy to type and hard to spot in thumbnails.',
     blocks: [
       { type: 'p', text: 'Odd and even pages get separated for one of two reasons: a printer that only does one side at a time (print the odd pages, flip the paper, print the even pages), or a scanner without a two-sided feeder that grabbed all the fronts in one pass and all the backs in another. To extract odd or even pages from a PDF you only need a page list — and to put a split scan back together, one extra step.' },
       { type: 'h2', text: 'How do I extract odd or even pages from a PDF?' },
@@ -201,10 +213,12 @@ export const newPosts22: BlogPost[] = [
         'Add the same PDF again, type 2, 4, 6, 8, 10, and download the even file.',
       ] },
       { type: 'h2', text: 'How odd and even are counted' },
+      { type: 'h3', text: 'Position in the file, not the printed number' },
       { type: 'p', text: 'Pages are numbered by physical order in the file: page 1 is odd, page 2 is even, and so on. If the document starts with a cover, the cover is page 1 — which shifts what counts as odd from that point on. The numbers printed in the footer do not matter; only the position in the file does.' },
       { type: 'h2', text: 'Typing the list' },
       { type: 'p', text: 'There is no "odd pages" button: the page box takes the exact pages you type, separated by commas, and also accepts ranges such as 1-20. It shows how many pages it will extract and a preview of each one, so a typo shows up before you download. A few tips:' },
       { type: 'list', items: [
+      { type: 'h3', text: 'Tips for typing long page lists' },
         'Check the total page count shown when the file loads. If it is odd, the odd list ends on the last page and the even list ends one page earlier.',
         'Pages are always written out in their original order, whatever order you type them in, so the odd file reads 1, 3, 5 even if you typed 5, 3, 1.',
         'To work on one section only, note its range first, then type the odd and even positions inside that range.',
@@ -214,6 +228,7 @@ export const newPosts22: BlogPost[] = [
       { type: 'h2', text: 'Reassembling a two-sided scan' },
       { type: 'p', text: 'This is the reverse job, and the one people search for most: a flatbed or single-sided feeder scanned all the fronts into one PDF and all the backs into another. You want one file that reads front, back, front, back.' },
       { type: 'steps', items: [
+      { type: 'h3', text: 'Merge, then interleave in Organize PDF' },
         'Merge the two files with [Merge PDF](/tools/merge-pdf), fronts first. With five sheets, pages 1–5 are now fronts and 6–10 are backs.',
         'Open the merged file in Organize PDF, which rebuilds a document in the page order you type.',
         'Type the interleaved order: 1, 6, 2, 7, 3, 8, 4, 9, 5, 10.',
@@ -257,10 +272,12 @@ export const newPosts22: BlogPost[] = [
     published: '2026-09-24',
     updated: '2026-12-06',
     tool: 'powerpoint-to-pdf',
+    experience: 'I have converted decks where the footer date vanished in PowerPoint’s own export, and the cause was always the print pipeline adding margins the slide never had. Rendering each slide onto a page the size of the slide itself is what keeps the edges on the page, and I still check the first and last slides of the result before trusting the whole deck.',
     blocks: [
       { type: 'p', text: 'A slide that reaches the top or bottom edge of the export is the classic PowerPoint-to-PDF headache: you designed to the edge, the PDF crops it, and footer text vanishes. The usual culprit is not the file — it is a printer driver. PowerPoint\'s export sends slides through the print pipeline, and printer drivers add their own unremovable margins, clipping anything that extends into them. The fix is a renderer that draws each slide on a page the size of the slide itself, edge and all.' },
       { type: 'h2', text: 'Why PowerPoint\'s own export crops slides' },
       { type: 'list', items: [
+      { type: 'h3', text: 'Printer drivers add margins you cannot remove' },
         'PowerPoint exports via the system printer driver, and most printers have hardware margins (roughly a quarter to half an inch) that cannot be removed.',
         'A widescreen slide scaled down onto letter paper can leave content clipped at the sides after the fit.',
         '"Scale to fit paper" and "Frame slides" options in the export dialog each contribute their own rounding and clipping.',
@@ -271,10 +288,12 @@ export const newPosts22: BlogPost[] = [
         'Watch the render progress as each slide is drawn onto its own page.',
         'Download the PDF and check the first and last slides — the edges that used to disappear now stay on the page.', ],
       },
+      { type: 'h3', text: 'Each slide becomes a page the size of the slide' },
       { type: 'p', text: 'Instead of running through a printer, the converter builds the PDF directly: each slide becomes a page matching the slide\'s own size and shape, with text drawn in its real position and automatically tightened inside its box when a line would overflow — the same behaviour PowerPoint calls Autofit. Because there is no printer driver in the loop, there are no margins to clip against and nothing to cut off at the boundary. If the finished PDF still needs a different paper size, see [how to change the page size of a PDF](/blog/how-to-change-the-page-size-of-a-pdf).' },
       { type: 'callout', title: 'The honest limits of a re-render', text: 'The converter redraws the slide\'s text and shapes rather than photographing PowerPoint, so it is clean for standard decks. Strikingly custom effects, video embeds or exotic transitions are not part of a PDF anyway — the static slide still comes through, but check one page before you trust the whole deck. Animations and sound are never preserved in PDF export by any tool.' },
       { type: 'h2', text: 'Checks that catch cut-off before it bites' },
       { type: 'list', items: [
+      { type: 'h3', text: 'Check the footer slide first' },
         'Fold a ruler of your PDF to the slide edge in your viewer and confirm text at the boundary is visible.',
         'Look at the slide where the footer or date used to vanish — that is the page that fails first.',
         'If a specific shape still clips after conversion, pull it slightly inside the slide edge in the original file and re-export.',
