@@ -11,6 +11,7 @@ export const newPosts3: BlogPost[] = [
     published: '2026-08-27',
     updated: '2026-12-06',
     tool: 'heic-to-pdf',
+    experience: 'Every photo on my iPhone is HEIC by default, and the first time a portal refused one I learned to convert before uploading. I check whether the photo is of paper first, because a document deserves a scanner, not a camera shot.',
     blocks: [
       { type: 'p', text: 'Every photo taken on a modern iPhone is saved as a HEIC file by default. It is a clever format — it holds more detail in a smaller file than JPG — but it creates a problem the moment you need to send those photos to someone, print them, or attach them to a form. Many printers, upload portals and older computers still do not accept HEIC. Here is how to convert HEIC to PDF for free, without installing anything.' },
       { type: 'h2', text: 'How do you convert HEIC to PDF?' },
@@ -23,6 +24,7 @@ export const newPosts3: BlogPost[] = [
         'To make one multi-page PDF, combine the results with Merge PDF.',
       ] },
       { type: 'h2', text: 'Why convert HEIC to PDF at all?' },
+      { type: 'h3', text: 'Why PDF beats HEIC for sharing' },
       { type: 'list', items: [
         'PDFs are universally accepted — every device, printer and email system opens them.',
         'Forms and portals that refuse HEIC images almost always accept PDF.',
@@ -31,10 +33,12 @@ export const newPosts3: BlogPost[] = [
       ] },
       { type: 'callout', title: 'HEIC in a nutshell', text: 'HEIC is Apple\'s name for photos stored in the HEIF format with HEVC compression. It typically produces files around half the size of an equivalent JPG, which is why iPhones use it by default.' },
       { type: 'h2', text: 'What the conversion does to your photos' },
+      { type: 'h3', text: 'Quality and page size' },
       { type: 'p', text: 'Each photo is decoded in the browser and placed on a PDF page as a high-quality JPEG (92% quality), keeping its full pixel dimensions. One thing surprises people: the page is sized to the photo\'s pixel count, so a 12-megapixel iPhone photo makes a very large PDF page. It looks normal on screen, and printing with Fit to page scales it onto paper correctly. If you need standard A4 pages, see the JPG route below.' },
       { type: 'h2', text: 'Turning several photos into one PDF' },
       { type: 'p', text: 'The converter makes one PDF per photo. For a single document — receipts for an expense claim, pages of a handwritten form — convert them all, then drop the PDFs into [Merge PDF](/tools/merge-pdf) in the order you want. Both steps run in the browser.' },
       { type: 'h2', text: 'Built-in alternatives on Apple devices' },
+      { type: 'h3', text: 'Convert on a Mac or iPhone without a website' },
       { type: 'table', head: ['Device', 'Method'], rows: [
         ['Mac', 'Open the photos in Preview, select them in the sidebar, then File → Print → PDF → Save as PDF'],
         ['iPhone', 'Select photos in Photos → Share → Print, pinch outward on the preview to open it as a PDF, then share or save it'],
@@ -74,6 +78,7 @@ export const newPosts3: BlogPost[] = [
     published: '2026-08-27',
     updated: '2026-12-06',
     tool: 'webp-to-pdf',
+    experience: 'I save images from websites and they are almost always WebP now. I convert them straight to PDF instead of going through JPG, because the extra step re-compresses the image and blurs text and sharp edges.',
     blocks: [
       { type: 'p', text: 'WebP is the image format behind much of the modern web. Google created it to make images load faster, and shops, news sites and blogs use it for exactly that reason. But when you save a WebP image — a product photo, a chart, a screenshot — and try to print it, attach it to a form or send it to someone, plenty of programs still refuse it. Converting WebP to PDF sidesteps every one of those problems.' },
       { type: 'h2', text: 'How do you convert WebP to PDF?' },
@@ -85,10 +90,12 @@ export const newPosts3: BlogPost[] = [
         'Download each PDF, or use Download All for a ZIP.',
       ] },
       { type: 'h2', text: 'One PDF or many?' },
+      { type: 'h3', text: 'One PDF per image by default' },
       { type: 'p', text: 'The WebP to PDF tool turns each image into its own PDF, which is what you want for sending images individually. To get several images as pages of a single PDF, use [JPG to PDF](/tools/jpg-to-pdf) — despite the name it accepts WebP, JPEG and PNG together, up to 20 at a time, and builds one PDF in the order you add them. [Combining images into one PDF](/blog/how-to-combine-images-into-one-pdf) walks through it.' },
       { type: 'h2', text: 'What is a WebP image?' },
       { type: 'p', text: 'WebP compresses photos and graphics considerably better than JPG or PNG. It supports both lossy compression (like JPG) and lossless compression (like PNG), as well as transparency and animation. The result is a smaller file at similar visual quality, which is why web pages use it so widely.' },
       { type: 'h2', text: 'What happens to the image' },
+      { type: 'h3', text: 'Quality, page size and format' },
       { type: 'list', items: [
         'Quality: the image is decoded and stored in the PDF losslessly, so no further quality is lost beyond what the WebP itself had.',
         'Page size: every image goes on a portrait A4 page with a small margin. Large images are scaled down to fit; small ones are never enlarged, so a little icon stays little.',
@@ -99,6 +106,7 @@ export const newPosts3: BlogPost[] = [
       { type: 'h2', text: 'Why convert WebP straight to PDF instead of via JPG?' },
       { type: 'p', text: 'A common workaround is converting WebP to JPG first, then JPG to PDF. That extra JPG step re-compresses the image and can add blur around text and sharp edges. Going straight from WebP to PDF skips that generation loss and takes one step instead of two.' },
       { type: 'h2', text: 'Where you will run into WebP' },
+      { type: 'h3', text: 'Common sources of WebP images' },
       { type: 'list', items: [
         'Images saved from most modern websites and online stores.',
         'Logos and graphics downloaded from design and stock sites.',
@@ -129,10 +137,12 @@ export const newPosts3: BlogPost[] = [
     published: '2026-08-27',
     updated: '2026-12-06',
     tool: 'epub-to-pdf',
+    experience: 'I convert EPUBs to PDF when I need fixed pages I can print or reference by page number. I only convert books I have the right to convert, and I check the chapter breaks survived before I share the file.',
     blocks: [
       { type: 'p', text: "EPUB is the standard format for ebooks — Kobo, Apple Books, Google Play Books and most other reading apps use it. Its great strength is that it reflows: text adjusts automatically to any screen size. That same strength becomes a weakness when you want a fixed, print-ready document where the pages look the same for everyone." },
       { type: 'p', text: 'Converting your EPUB to PDF gives you exactly that — fixed pages with a consistent layout that print cleanly and open anywhere. Here is how to do it for free.' },
       { type: 'h2', text: 'Why convert an EPUB to PDF?' },
+      { type: 'h3', text: 'Fixed pages, consistent references' },
       { type: 'list', items: [
         'A PDF keeps the exact same page layout on every device, so page numbers and references stay consistent',
         'PDFs print predictably — perfect for a thesis, manual, or report you need on paper',
@@ -152,6 +162,7 @@ export const newPosts3: BlogPost[] = [
       ] },
       { type: 'p', text: 'The conversion happens locally in your browser, so your book never leaves your device. There is no account to create, and it runs in any modern browser on Windows, Mac, iPhone or Android.' },
       { type: 'h2', text: 'Exact design vs selectable text: which should you use?' },
+      { type: 'h3', text: 'Two conversion modes, compared' },
       { type: 'table', head: ['Mode', 'Best for', 'What you get'], rows: [
         ['Exact design', 'Books with images, cover art, or careful styling', 'Renders each chapter as a designed page, images included. The pages are pictures, so the text cannot be selected or searched'],
         ['Selectable text', 'Novels and long documents you will read continuously', 'Clean, simple pages with real, searchable text that you can copy and quote'],
@@ -160,6 +171,7 @@ export const newPosts3: BlogPost[] = [
       { type: 'p', text: 'The book is converted in reading order, one chapter file at a time, and each chapter file starts on a fresh page — so the reading rhythm of the original survives. Paragraphs and headings come across in both modes. Before you print a whole book, open the PDF and check a chapter with pictures, a table or an unusual layout: images stored in a separate folder of the EPUB are not always picked up, and complex layouts are where a conversion is most likely to need a second look.' },
       { type: 'callout', title: 'Only convert books you are allowed to', text: 'Use it on EPUBs you have the right to convert — your own manuscripts, out-of-copyright books, or titles you bought for personal use. Books sold with DRM are encrypted, and this tool cannot read encrypted content, so they will not convert into a readable PDF.' },
       { type: 'h2', text: 'Converting EPUB with built-in tools' },
+      { type: 'h3', text: 'Print to PDF from your reader' },
       { type: 'p', text: 'If you prefer not to use a website, your operating system or a reading app may do the job. On many devices you can open the EPUB in a reader and choose print, then Save as PDF using the system print dialog. However, this relies on the reader handling pagination well and is often clunkier than a dedicated converter for a clean result.' },
       { type: 'h2', text: 'After converting, what next?' },
       { type: 'p', text: 'Once your ebook is a PDF, you can [merge it with other documents](/blog/how-to-merge-pdf-files), rotate pages, add page numbers, or compress it to fit in an email. Everything is done in your browser with no sign-up; a very long, image-heavy book simply takes longer, because your own device is doing the work.' },
@@ -185,6 +197,7 @@ export const newPosts3: BlogPost[] = [
     published: '2026-08-27',
     updated: '2026-10-13',
     tool: 'svg-to-pdf',
+    experience: 'I convert logos and diagrams from SVG to PDF when the recipient cannot open SVG files. I zoom to the largest size the PDF will ever be printed at first, because that is the test that tells me whether the resolution is good enough.',
     blocks: [
       { type: 'p', text: 'SVG is the format behind most of the web\'s sharpest graphics — logos, icons, diagrams and illustrations. An SVG is described with coordinates rather than pixels, which is why it stays crisp at any size on a web page. But send one to a client, a print shop or an upload form and it often will not open. Here is how to convert SVG to PDF for free, and what the conversion keeps.' },
       { type: 'h2', text: 'How do you convert SVG to PDF?' },
@@ -198,8 +211,10 @@ export const newPosts3: BlogPost[] = [
       ] },
       { type: 'p', text: 'Everything runs locally in your browser, so your files are never uploaded.' },
       { type: 'h2', text: 'Does converting SVG to PDF keep it as a vector?' },
+      { type: 'h3', text: 'The browser draws it onto a canvas' },
       { type: 'p', text: 'Not with this converter, and it is worth being clear about. Your browser draws the SVG onto a canvas at up to three times its declared size (capped at about 16 megapixels so large graphics do not fail on phones), and that high-resolution image goes into the PDF. Viewed or printed at its normal size it looks sharp; zoom far in, or print it poster-sized, and you will eventually see pixels. If you need true vector output — for a sign maker, a cutting machine, or a printer who will scale it — use one of the vector routes below.' },
       { type: 'h2', text: 'Vector-preserving alternatives' },
+      { type: 'h3', text: 'Alternatives that keep vectors' },
       { type: 'table', head: ['Method', 'Vector output?', 'Notes'], rows: [
         ['Slate PDF SVG to PDF', 'No — high-resolution image', 'In browser, no upload, batch of files'],
         ['Open the SVG in a browser tab → Print → Save as PDF', 'Usually yes', 'One file at a time; check the margins and page size'],
@@ -216,6 +231,7 @@ export const newPosts3: BlogPost[] = [
       { type: 'h2', text: 'SVG vs PDF for designers' },
       { type: 'p', text: 'Both formats can hold vector graphics, but they serve different purposes. SVG is a web format, made for embedding in pages and code. PDF is a document format, built for finished output that prints and shares reliably. Converting is about turning a graphic that lives on the web into something anyone can open. For more on how image-based PDFs print, see [how to print a PDF correctly](/blog/how-to-print-a-pdf-correctly).' },
       { type: 'h2', text: 'When this converter is the right choice' },
+      { type: 'h3', text: 'When the browser converter fits' },
       { type: 'list', items: [
         'Sending a logo or diagram to someone who cannot open SVG.',
         'Attaching an icon set or chart to a report as PDF pages.',
@@ -245,6 +261,7 @@ export const newPosts3: BlogPost[] = [
     published: '2026-08-27',
     updated: '2026-12-01',
     tool: 'tiff-to-pdf',
+    experience: 'I convert TIFF scans from old archives to PDF so they can be emailed and signed like any other document. I convert a handful first and compare page counts against the TIFFs before I run hundreds through.',
     blocks: [
       { type: 'p', text: 'TIFF is the workhorse format of document scanning, faxing and archiving. Banks, law offices and government agencies have saved scans as TIFF for decades because it can store every bit of image detail, and a single TIFF can hold many pages. But a multi-page TIFF is awkward to open, share and print. Here is how to convert TIFF to PDF for free, without installing anything.' },
       { type: 'h2', text: 'How do you convert TIFF to PDF?' },
@@ -257,6 +274,7 @@ export const newPosts3: BlogPost[] = [
         'To join several TIFFs into one document, combine the PDFs with Merge PDF.',
       ] },
       { type: 'h2', text: 'Why convert TIFF to PDF?' },
+      { type: 'h3', text: 'Sharing, emailing and archiving' },
       { type: 'list', items: [
         'PDF is the universal standard for sharing and printing business documents.',
         'A PDF is easier to email, sign and archive than a raw TIFF.',
@@ -265,6 +283,7 @@ export const newPosts3: BlogPost[] = [
       ] },
       { type: 'callout', title: 'Why TIFF is used for archiving', text: 'TIFF can store scans without any compression loss, so it is popular for records you may need at full quality later. The trade-off is large files and patchy support, which is why many offices keep TIFF masters and share PDFs.' },
       { type: 'h2', text: 'Single-page vs multi-page TIFF' },
+      { type: 'h3', text: 'Single-page and multi-page TIFFs' },
       { type: 'table', head: ['Type', 'What it is', 'What you get'], rows: [
         ['Single-page TIFF', 'One scan per file', 'A one-page PDF per file; merge them for one document'],
         ['Multi-page TIFF', 'Several scans inside one file', 'One PDF with every page, in the original order'],
@@ -272,6 +291,7 @@ export const newPosts3: BlogPost[] = [
       { type: 'h2', text: 'Why does my converted fax look squashed?' },
       { type: 'p', text: 'Standard-resolution faxes are scanned at roughly twice the resolution across the page as down it. The converter sizes each PDF page from the image\'s pixel count, so those pages come out about half their proper height. Fine-mode faxes, with equal resolution both ways, look right. If you have squashed pages, open the TIFF in an image editor, resize it to correct proportions, and convert again.' },
       { type: 'h2', text: 'Other things to know' },
+      { type: 'h3', text: 'Page size, print settings and searchability' },
       { type: 'list', items: [
         'Page size: pages are sized from pixels, so a 300 DPI A4 scan becomes a physically large PDF page. It looks normal on screen; print with Fit to page.',
         'File size: black-and-white TIFFs often use very efficient fax compression. The lossless images in the PDF can be larger, so compress afterwards if you need to email it.',

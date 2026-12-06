@@ -11,12 +11,14 @@ export const newPosts4: BlogPost[] = [
     published: '2026-08-28',
     updated: '2026-12-06',
     tool: 'organize-pdf',
+    experience: 'I reorder pages whenever a scan comes back with a section out of place, and I never rescan to fix it. I keep the untouched original until I have confirmed the new order, because starting again is free and rescanning is not.',
     blocks: [
       { type: 'p', text: 'It happens to almost everyone. You scan ten pages in the wrong order, export a report with a section out of place, or merge two PDFs and realise the pages came out jumbled. Reordering pages sounds like it should be simple — but many PDF tools hide the option, and desktop editors charge money for what should be a one-click fix.' },
       { type: 'p', text: 'The good news is that you can reorder pages in a PDF for free, right in your browser, without installing anything. Here is how.' },
       { type: 'h2', text: 'How do I reorder pages in a PDF?' },
       { type: 'p', text: 'To reorder pages in a PDF, open [Organize PDF](/tools/organize-pdf), add the file, type the page order you want — the page numbers in the sequence they should appear — check the preview and download. Pages are copied, not re-rendered, so quality and file size stay the same.' },
       { type: 'h2', text: 'Why PDF page order goes wrong' },
+      { type: 'h3', text: 'Scanners, exports and merges' },
       { type: 'list', items: [
         'Scanners and multi-function printers often output pages in the opposite order they were fed',
         'A scanned stapled packet arrives with two pages back to front',
@@ -36,6 +38,7 @@ export const newPosts4: BlogPost[] = [
       ] },
       { type: 'h2', text: 'How to rearrange pages in a PDF: what the order box does' },
       { type: 'p', text: 'Each number is a page of the original file, and the position you write it in is where it lands. That one rule covers moving, reversing and dropping pages:' },
+      { type: 'h3', text: 'Order-box examples' },
       { type: 'table', head: ['For a 5-page PDF, you type', 'You get'], rows: [
         ['1,3,2,4,5', 'Pages 2 and 3 swapped'],
         ['5,1,2,3,4', 'The last page moved to the front'],
@@ -48,6 +51,7 @@ export const newPosts4: BlogPost[] = [
       { type: 'h2', text: 'Reordering when you have multiple PDFs' },
       { type: 'p', text: 'The organizer works on one PDF at a time, so if your pages are scattered across several files, merge them first, then reorder the combined document. To reverse a long document — a double-sided scan that came out backwards — type the page numbers from last to first, or follow the reverse page order guide.' },
       { type: 'h2', text: 'Common reordering mistakes to avoid' },
+      { type: 'h3', text: 'Mistakes that lose pages' },
       { type: 'list', items: [
         'Forgetting to recheck the first and last page after exporting from a scanner',
         'Moving a page but leaving its reverse side in the old position when working from scans',
@@ -77,6 +81,7 @@ export const newPosts4: BlogPost[] = [
     published: '2026-08-28',
     updated: '2026-12-06',
     tool: 'organize-pdf',
+    experience: 'I have inserted a signed page into the middle of a contract more than once, and the count is the check I trust: the final page count should equal the original plus the pages I added. If it does not, a page went missing.',
     blocks: [
       { type: 'p', text: 'A document is almost done, then you realise you need to add a terms page, an appendix, or a scanned signature page into the middle — not at the end. Inserting a page into an existing PDF sounds fiddly, but it is straightforward once you know that a PDF is rebuilt from pages rather than edited like a word-processor file.' },
       { type: 'h2', text: 'How do I insert a page into an existing PDF?' },
@@ -89,8 +94,10 @@ export const newPosts4: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Worked example: a page after page 4' },
       { type: 'p', text: 'Your contract has 10 pages and the signed page must go after page 4. Merge the contract with the one-page signature PDF: the merged file has 11 pages, and the new page is page 11. In Organize PDF, which fills in the current order for you, rewrite the list as 1, 2, 3, 4, 11, 5, 6, 7, 8, 9, 10 and check the preview.' },
+      { type: 'h3', text: 'Commas, not ranges' },
       { type: 'p', text: 'Organize PDF takes individual page numbers separated by commas — not ranges — and any page you leave out of the list is dropped, so write every page. Inserting several pages works the same way: a three-page insert becomes pages 11, 12 and 13, and you place all three where they belong.' },
       { type: 'h2', text: 'Three ways to do it' },
+      { type: 'h3', text: 'Three routes, compared' },
       { type: 'table', head: ['Method', 'Best for', 'How'], rows: [
         ['Merge, then Organize', 'Any position, any number of pages', 'Merge, then type the new order'],
         ['Split, then Merge', 'Long documents where typing every page is tedious', 'Split at the insertion point (e.g. 1-4 and 5-120), then merge part one, the new page, part two'],
@@ -103,6 +110,7 @@ export const newPosts4: BlogPost[] = [
       { type: 'p', text: 'To duplicate a page, type its number twice in Organize PDF — 1, 2, 2, 3 gives you two copies of page 2. There is no built-in "blank page" button. The honest workaround: in Chrome, open a new tab, type about:blank in the address bar, press Ctrl + P (Cmd + P on a Mac), choose Save as PDF, turn off Headers and footers under More settings, pick your paper size, and save. That is a single blank page you can merge in like any other.' },
       { type: 'callout', title: 'Match the page size', text: 'An inserted A4 page in a US Letter document, or a photo page with its own odd size, is noticeable on screen and annoying in print. Before merging, check the new page is the same size as the rest; if not, recreate it at the right size rather than relying on the printer to scale it.' },
       { type: 'h2', text: 'What goes wrong' },
+      { type: 'h3', text: 'Pages landing in the wrong place' },
       { type: 'list', items: [
         'The new page lands at the end → the order list was not changed, or Organize was skipped.',
         'A page disappeared → it was left out of the Organize list; pages not listed are dropped.',

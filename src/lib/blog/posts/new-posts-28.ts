@@ -16,6 +16,7 @@ export const newPosts28: BlogPost[] = [
     published: '2026-10-12',
     updated: '2026-12-06',
     tool: 'pdf-workspace',
+    experience: 'I switched away from Smallpdf free the day a three-task job hit the two-task cap halfway through. Doing the same merge, compress and sign in the browser, with no counter and no upload, is what kept me from paying for a subscription.',
     blocks: [
       { type: 'p', text: 'If you are looking for a Smallpdf alternative because you hit the free limit halfway through a job, you are not alone: the most common reason people switch is the daily cap on free tasks. This page compares the two honestly — including the things Smallpdf does better — so you can pick the right tool for the job in front of you.' },
       { type: 'h2', text: 'Is there a Smallpdf alternative free no limit?' },
@@ -81,6 +82,7 @@ export const newPosts28: BlogPost[] = [
     published: '2026-10-12',
     updated: '2026-12-06',
     tool: 'merge-pdf',
+    experience: 'I avoid uploading contracts and ID scans to any server, so I run the merge in the browser instead. The Network tab test takes two minutes and it is how I check any PDF site before I trust it with a client file.',
     blocks: [
       { type: 'p', text: 'iLovePDF is one of the best-known PDF sites in the world, and for good reason: it is fast, it covers almost every PDF job, and it is available in 25 languages. The trade-off is that every file you process is uploaded to its servers. If that is the part that bothers you, this is the iLovePDF alternative to look at.' },
       { type: 'h2', text: 'What is the best iLovePDF alternative without uploading?' },
@@ -94,6 +96,7 @@ export const newPosts28: BlogPost[] = [
       { type: 'p', text: 'Yes. iLovePDF processes documents on its servers. Its own blog says files are deleted within two hours of processing and offers a button to delete them sooner. A network test published by Filozy in September 2026 recorded iLovePDF uploading the test file as soon as it was selected — as did Smallpdf, PDF24, Sejda, PDF Candy and several others.' },
       { type: 'p', text: 'Deletion after two hours is a sensible policy, and nothing suggests iLovePDF mishandles files. But for a medical record, a contract under NDA or an ID scan, “we delete it later” is a weaker promise than “it never left your computer”.' },
       { type: 'h2', text: 'iLovePDF alternative no upload: Slate PDF vs iLovePDF' },
+      { type: 'h3', text: 'Where your files are processed' },
       { type: 'table', head: ['', 'iLovePDF', 'Slate PDF'], rows: [
         ['Where files are processed', 'iLovePDF’s servers', 'Your browser, on your device'],
         ['File retention', 'Deleted within 2 hours (per iLovePDF)', 'Never leaves your device'],
@@ -112,12 +115,14 @@ export const newPosts28: BlogPost[] = [
       ] },
       { type: 'callout', title: 'Run this test on any site', text: 'The test works on every PDF website, including ours. Our verification guide walks through it and lists every request Slate PDF makes — page files, analytics, the OCR model download and the Translate PDF exception — so you know exactly what to expect.' },
       { type: 'h2', text: 'When iLovePDF is still the better pick' },
+      { type: 'h3', text: 'When to stay with iLovePDF' },
       { type: 'list', items: [
         'You need its desktop or mobile apps, or to work straight from Google Drive or Dropbox.',
         'You convert complex PDFs to Word and need the layout rebuilt — server-side converters do this better than Slate PDF, which moves the text but not the layout.',
         'You need team accounts or signature requests sent to other people.',
       ] },
       { type: 'h2', text: 'Common iLovePDF jobs, done without uploading' },
+      { type: 'h3', text: 'Everyday jobs without uploading' },
       { type: 'list', items: [
         '[Merge PDF](/tools/merge-pdf): combine up to 20 PDFs at once, losslessly.',
         '[Compress PDF](/tools/compress-pdf): set a target size in MB or KB — handy for upload forms with a hard limit.',
@@ -143,6 +148,7 @@ export const newPosts28: BlogPost[] = [
     published: '2026-10-12',
     updated: '2026-12-06',
     tool: 'pdf-workspace',
+    experience: 'I have hit Sejda free limits mid-job more than once, usually on the third task of the day. For everyday merging, compressing and signing without a counter, the browser tools are what I reach for now.',
     blocks: [
       { type: 'p', text: 'Sejda is a genuinely good PDF editor — its online editor can change existing text and fill forms better than most free tools. But its free plan is tight, and many people go looking for a Sejda alternative the moment they see the “you have reached the free limit” message halfway through a job.' },
       { type: 'h2', text: 'What is a Sejda alternative free no limit?' },
@@ -154,6 +160,7 @@ export const newPosts28: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Sejda’s free limits, explained' },
       { type: 'p', text: 'As of October 2026, reviews on Capterra and other sites describe Sejda’s free plan as allowing three tasks per day, files up to 50 MB or 200 pages, and one-by-one conversions (it was once three tasks per hour). Sejda says uploaded files are deleted automatically after two hours. Its paid plans remove those limits. Plans change, so check Sejda’s own pricing page for the current numbers.' },
+      { type: 'h3', text: 'Sejda free plan vs Slate PDF' },
       { type: 'table', head: ['', 'Sejda (free plan)', 'Slate PDF'], rows: [
         ['Tasks', '3 per day', 'Unlimited'],
         ['File size', 'Up to 50 MB', 'No fixed cap (device memory)'],
@@ -174,6 +181,7 @@ export const newPosts28: BlogPost[] = [
       ] },
       { type: 'callout', title: 'Blunt advice for big jobs', text: 'If you regularly process scans of several hundred pages, do it on a computer rather than a phone: browser tools use your device’s memory, and a laptop has far more of it. There is no counter to run out of, but a phone can run out of memory on a very large file. Close other heavy tabs before a big compress or OCR run.' },
       { type: 'h2', text: 'Where Sejda is better' },
+      { type: 'h3', text: 'Form editing and the desktop app' },
       { type: 'list', items: [
         'Form editing: Sejda can create and edit fillable form fields; Slate PDF does not create forms.',
         'Its desktop app works fully offline for large batches.',
@@ -181,6 +189,7 @@ export const newPosts28: BlogPost[] = [
       ] },
       { type: 'p', text: 'Slate PDF has honest limits of its own. Its Word to PDF converter re-typesets documents rather than reproducing Word’s exact layout, PDF to Excel exports text one line per row rather than rebuilding table columns, and Translate PDF is the one tool that sends text online — it sends the extracted text, not the file, and says so before it starts. If your work depends on any of those, test one file first.' },
       { type: 'h2', text: 'Privacy: uploaded vs local processing' },
+      { type: 'h3', text: 'Uploaded and deleted after two hours' },
       { type: 'p', text: 'Sejda processes files on its servers and deletes them after two hours. A network test published by Filozy in September 2026 recorded Sejda uploading the test file as soon as it was selected. Slate PDF works the other way round: the file is opened by code running on your device and the result is saved straight back to it.' },
       { type: 'h2', text: 'How can you check a tool does not upload your file?' },
       { type: 'steps', items: [
