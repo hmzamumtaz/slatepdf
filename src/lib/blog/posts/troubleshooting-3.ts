@@ -163,7 +163,7 @@ export const troubleshootingPosts3: BlogPost[] = [
   {
     slug: 'why-are-my-pdf-images-not-showing',
     title: 'PDF Images Not Showing? 8 Causes and How to Fix Each (2026)',
-    description: 'Images usually go missing because the viewer cannot draw them — open the file in a browser first; if they appear there, the PDF is fine and the viewer is the problem.',
+    description: 'Why are my PDF images not showing? Open the file in a browser first. If the images appear there, the PDF is fine and the viewer is the problem.',
     keyword: 'pdf images not showing',
     category: 'Troubleshooting',
     published: '2026-08-19',
