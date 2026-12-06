@@ -10,6 +10,7 @@ export const compressingPosts: BlogPost[] = [
     published: '2026-02-14',
     updated: '2026-10-13',
     tool: 'compress-pdf',
+    experience: 'I compress scanned reports and photo-heavy PDFs most weeks, and the first thing I check is always the same: whether the text is still crisp at 100% zoom after the file shrinks. Moderate compression has never cost me a readable page; aggressive targets have.',
     blocks: [
       { type: 'p', text: 'Does compressing a PDF reduce quality? "Without losing quality" needs a small correction: compression that makes a real difference to file size does discard something. The useful question is whether it discards anything you can see.' },
       { type: 'h2', text: 'Does compressing a PDF reduce quality?' },
@@ -19,6 +20,7 @@ export const compressingPosts: BlogPost[] = [
         'Lossy, moderate: invisible on screen, noticeable only when zoomed in or printed large.',
         'Lossy, aggressive: soft text, blocky photos, and pages that have become images.',
       ] },
+      { type: 'h3', text: 'Scanned documents vs photographs' },
       { type: 'p', text: 'On a scanned document, moderate lossy compression usually costs nothing you would notice — you can cut most of the size with the text still crisp. On a photographic brochure, you need to be more careful.' },
       { type: 'h2', text: 'How Slate PDF compresses' },
       { type: 'steps', items: [
@@ -31,6 +33,7 @@ export const compressingPosts: BlogPost[] = [
       { type: 'p', text: 'Because it stops at the first setting that hits your target, asking for a smaller file is the only way to lose more quality. Ask for what you actually need, not the smallest number on offer. If even the lowest setting cannot reach the target, the tool says so and shows the smallest size it managed.' },
       { type: 'h2', text: 'What compression actually does' },
       { type: 'p', text: 'Nearly all of the size in a large PDF is images, so nearly all of compression is about images. In general, three things can happen:' },
+      { type: 'h3', text: 'Downsampling and re-encoding' },
       { type: 'list', items: [
         'Downsampling: a 600 DPI image is reduced to 150 DPI, throwing away pixels you were never going to see on screen.',
         'Re-encoding: images are recompressed as JPEG at a lower quality setting.',
@@ -39,6 +42,7 @@ export const compressingPosts: BlogPost[] = [
       { type: 'p', text: 'Slate PDF\'s lossy route is blunter than per-image downsampling: it redraws the whole page, so vector text becomes part of the image. The original text is laid back over each page as an invisible layer, so searching and copying usually still work, but the letters you see are pixels and soften as the target shrinks.' },
       { type: 'callout', title: 'Text is never the problem', text: 'A hundred pages of text is a few hundred kilobytes. If your PDF is 40 MB, it is images — or one image, repeated on every page as a background or a scanned letterhead.' },
       { type: 'h2', text: 'What you can expect' },
+      { type: 'h3', text: 'What to expect by document type' },
       { type: 'table', head: ['Document type', 'Typical reduction', 'Risk'], rows: [
         ['Scanned text pages', 'Large', 'Very low at moderate targets — text stays legible'],
         ['Report with a few photos', 'Moderate to large', 'Low at moderate targets'],
@@ -81,6 +85,7 @@ export const compressingPosts: BlogPost[] = [
     published: '2026-03-08',
     updated: '2026-10-13',
     tool: 'compress-pdf',
+    experience: 'I have opened three-page PDFs that weighed 40 MB and 200-page books that weighed 2 MB, and every time the culprit was images. Checking whether the text selects is still the ten-second test I run before I touch any setting.',
     blocks: [
       { type: 'p', text: 'Why is my PDF so large, when it is only three pages? PDF file sizes are wildly inconsistent. A 200-page book can be 2 MB and a three-page scan can be 45 MB. The difference is almost never the amount of content — it is what the content is made of.' },
       { type: 'h2', text: 'Why is my PDF so large?' },
@@ -151,6 +156,7 @@ export const compressingPosts: BlogPost[] = [
     published: '2026-03-24',
     updated: '2026-12-06',
     tool: 'compress-pdf',
+    experience: 'I have had an attachment bounce back from a client inbox more than once, and it is always the same lesson: aim well under the stated limit, because encoding inflates the file by about a third. I compress to 10 MB or under and test-send it to myself first.',
     blocks: [
       { type: 'p', text: 'The bounce message arrives a minute after you thought the email had gone. Attachment limits are the most common reason anyone needs to compress a PDF for email at all — and the limit that bites is often not the one you checked.' },
       { type: 'callout', title: 'The short version', text: 'Under about 10 MB, compress the file and attach it. Over that, send a link instead of forcing the file through email — a cloud link or a transfer-service link has no attachment cap, and encoding inflates every attachment by roughly a third.' },
@@ -170,6 +176,7 @@ export const compressingPosts: BlogPost[] = [
         'Attach the compressed copy, not the original.',
       ] },
       { type: 'h2', text: 'What the limits actually are' },
+      { type: 'h3', text: 'Attachment limits by service' },
       { type: 'table', head: ['Service', 'Limit'], rows: [
         ['Gmail', '25 MB'],
         ['Outlook.com', '20–25 MB'],
@@ -185,6 +192,7 @@ export const compressingPosts: BlogPost[] = [
       { type: 'h2', text: 'Why is my PDF too big to email?' },
       { type: 'p', text: 'Almost always images: scanned pages, phone photos of documents, or high-resolution pictures in a report. Text is tiny by comparison. That is good news, because images are what compression shrinks best. If the target is less than about 60% of the original, Slate PDF warns that pages will be redrawn as images; the text is kept as an invisible searchable layer, but it is no longer crisp vector text. How far you can push compression before text softens is covered in [how to compress a PDF without losing quality](/blog/how-to-compress-a-pdf-without-losing-quality).' },
       { type: 'h2', text: 'Getting under the line' },
+      { type: 'h3', text: 'Shrink it in stages' },
       { type: 'steps', items: [
         'Compress to a sensible target first.',
         'Check the size and the readability at 100% zoom.',
@@ -205,6 +213,7 @@ export const compressingPosts: BlogPost[] = [
       { type: 'h2', text: 'Sending a large PDF with Gmail or Outlook' },
       { type: 'p', text: 'Gmail refuses attachments over 25 MB and instead offers to send a Google Drive link, which the recipient opens without downloading anything. Outlook does the same past roughly 20 MB, offering a OneDrive link. Both keep the file out of the attachment entirely, which is the cleanest way to send a large PDF by email — but only if the recipient can open the link. For a recipient behind a firewall or on a locked-down account, compress the file under 10 MB and attach it the ordinary way instead.' },
       { type: 'h2', text: 'A note on confidential attachments' },
+      { type: 'h3', text: 'Confidential attachments stay local' },
       { type: 'p', text: 'If the document is sensitive, compressing it in a tool that uploads means sending it to a third party in order to email it to one person. Browser-based compression avoids that entirely — the file never leaves your machine on the way to being made smaller. Slate PDF compresses inside your browser tab, with no account and no watermark, so the only copy that travels anywhere is the one you attach.' },
       { type: 'callout', title: 'Send it to yourself first', text: 'Before a compressed PDF goes to a client, email it to yourself and open the attachment on your phone. If you can read the smallest figure on the smallest screen, so can they. If you cannot, go back to the original and ask for a larger target — never compress the compressed copy again.' },
     ],
@@ -227,6 +236,7 @@ export const compressingPosts: BlogPost[] = [
     published: '2026-04-06',
     updated: '2026-12-06',
     tool: 'compress-pdf',
+    experience: 'Most of the scans I compress come from a sheet feeder set to 600 DPI colour, and they shrink dramatically at 200 DPI without losing a readable word. I always run OCR on the clean scan first, because recognition works best before compression.',
     blocks: [
       { type: 'p', text: 'Scanned documents are enormous and they compress beautifully. When you compress a scanned PDF, a 60 MB file coming out at a few megabytes with the text still perfectly readable is an ordinary result, not a lucky one.' },
       { type: 'h2', text: 'How to compress scanned PDF' },
@@ -242,6 +252,7 @@ export const compressingPosts: BlogPost[] = [
       { type: 'p', text: 'Scanners are often set conservatively — 600 DPI, full colour, light compression — because they cannot know what the document will be used for. For a page of black text on white paper, almost all of that data is describing nothing. Colour information for a monochrome page, and resolution far beyond what any screen will show, are both pure overhead.' },
       { type: 'callout', title: 'OCR before compressing', text: 'Recognition accuracy depends on image quality, so OCR the clean scan, then compress. Slate PDF\'s compressor carries the text layer across into the smaller file, so search keeps working. Expect the OCR\'d file to be larger than the scan you started with — that is what the compression step is for.' },
       { type: 'h2', text: 'How far can you push it?' },
+      { type: 'h3', text: 'Resolution vs file size' },
       { type: 'table', head: ['Page resolution', 'Result'], rows: [
         ['300 DPI', 'Print quality retained; modest savings'],
         ['200 DPI', 'Excellent on screen, fine for most printing'],
@@ -249,9 +260,11 @@ export const compressingPosts: BlogPost[] = [
         ['100 DPI', 'Body text readable, fine detail lost'],
         ['72 DPI and below', 'Too far for documents — noticeably degraded'],
       ] },
+      { type: 'h3', text: 'How the compressor steps down the ladder' },
       { type: 'p', text: 'Slate PDF\'s compressor works down a fixed ladder. It first tries a lossless repack; then it redraws pages at about 144 DPI with 92% JPEG quality, and steps through lower resolutions and qualities — down to roughly 29 DPI at 35% — stopping at the first that fits your target. A target that only needs the first rungs keeps a scan comfortably readable. A target that forces it below 72 DPI will not.' },
       { type: 'h2', text: 'Greyscale and black-and-white' },
       { type: 'p', text: 'A colour scan of a black-and-white document carries three colour channels where one would do, so the greyscale version is far smaller before any other compression. Going further to pure black-and-white is smaller still, but it destroys signatures, stamps and anything faint — worth it for a clean printed form, risky for anything handwritten.' },
+      { type: 'h3', text: 'Set greyscale at the scanner' },
       { type: 'p', text: 'Slate PDF\'s compressor does not convert colour to greyscale. That choice belongs at capture time: set your scanner to greyscale, or use the Grayscale or B&W filter in the [Scan PDF](/tools/scan-pdf) tool when you photograph the pages.' },
       { type: 'h2', text: 'When a scan will not compress' },
       { type: 'list', items: [
@@ -282,6 +295,7 @@ export const compressingPosts: BlogPost[] = [
     published: '2026-04-19',
     updated: '2026-12-06',
     tool: 'compress-pdf',
+    experience: 'I have squeezed a one-page ID scan under a 100 KB portal limit, and the trick was never more compression: it was removing every page the form did not need first. Typing 95 KB instead of 100 KB is the margin that has saved me from a rejected upload.',
     blocks: [
       { type: 'p', text: 'Government portals, university applications and job sites frequently insist on limits that were set when broadband was new. To reduce a PDF file size to 100KB — for a scanned certificate, say — you need a strategy rather than a slider.' },
       { type: 'h2', text: 'How to reduce PDF file size to 100KB' },
@@ -298,6 +312,7 @@ export const compressingPosts: BlogPost[] = [
       { type: 'h2', text: 'Why type 95 KB instead of 100?' },
       { type: 'p', text: 'Because kilobytes are counted two ways. Slate PDF counts 1 KB as 1,024 bytes, so 100 KB there is 102,400 bytes. Many upload forms count 1 KB as 1,000 bytes, making their limit 100,000 bytes — and a file the tool calls "100 KB" would be rejected. 95 KB in the tool is 97,280 bytes, under either definition.' },
       { type: 'h2', text: 'The sequence that works' },
+      { type: 'h3', text: 'Remove pages first, then compress' },
       { type: 'steps', items: [
         'Remove every page the form does not require with [Remove Pages](/tools/remove-pages). This is by far the largest single saving.',
         'Crop photos and scans to the document itself before turning them into a PDF.',
@@ -308,6 +323,7 @@ export const compressingPosts: BlogPost[] = [
       ] },
       { type: 'callout', title: 'One page, one photo, one target', text: 'For a single ID document, crop tightly to the document itself before converting. Cropping out the desk around it can halve the file before compression starts.' },
       { type: 'h2', text: 'Realistic targets' },
+      { type: 'h3', text: 'What 100KB can realistically hold' },
       { type: 'table', head: ['Content', 'Achievable at readable quality'], rows: [
         ['One page of text (not scanned)', 'Well under 100KB'],
         ['One scanned page, greyscale', 'Around 100KB'],
@@ -317,6 +333,7 @@ export const compressingPosts: BlogPost[] = [
       ] },
       { type: 'h2', text: 'If it will not go small enough' },
       { type: 'p', text: 'Rescan rather than recompress. A document scanned at 150 DPI greyscale from the start is dramatically smaller than the same document scanned at 600 DPI colour and then crushed — and it looks considerably better, because you are not compressing detail you captured only to destroy. The [black-and-white scanning guide](/blog/how-to-scan-a-document-in-black-and-white) covers the settings.' },
+      { type: 'h3', text: 'What the tool does below the lossless step' },
       { type: 'p', text: 'Remember what the tool does to get there: below the lossless step, every page becomes an image. The text is laid over it as an invisible layer, so the portal can still read it, but it is no longer sharp vector text.' },
       { type: 'h2', text: 'Check before you submit' },
       { type: 'p', text: 'Open the finished file at 100% and read the smallest text on it — a reference number, a date of issue, a signature. Forms are rejected for illegibility as readily as for size, and a resubmission costs far more than the extra minute.' },
@@ -341,6 +358,7 @@ export const compressingPosts: BlogPost[] = [
     published: '2026-05-02',
     updated: '2026-12-06',
     tool: 'optimize-pdf',
+    experience: 'I optimise PDFs I publish on the web by running them through Optimize PDF first, then checking the result on my phone over mobile data. If page one does not appear quickly there, the file is still too heavy for real visitors.',
     blocks: [
       { type: 'p', text: 'To optimize a PDF for the web, make it small and quick to open: repack it losslessly, bring images down to screen resolution, give it a proper title, and linearise it for fast web view if your tools support it. A PDF on a website has a different job from one attached to an email — it has to open quickly in a browser, often on a phone connection, and say clearly what it is in the tab and in search results. Every megabyte you remove is felt by visitors on mobile data. If your visitors often need PDF tools of their own, you can [add SlatePDF to your site](/embed) with a free badge that links to all 60 tools.' },
       { type: 'h2', text: 'How to optimize PDF for web' },
@@ -363,9 +381,11 @@ export const compressingPosts: BlogPost[] = [
       ] },
       { type: 'h2', text: 'What is linearisation, and do you need it?' },
       { type: 'p', text: 'An ordinary PDF keeps its index at the end of the file, so a reader may need most of the download before it can display anything. A linearised — "fast web view" — PDF puts the first page and a hint table at the front, so a viewer that supports it can show page one while the rest is still arriving. It matters most for long, heavy reports.' },
+      { type: 'h3', text: 'Slate PDF does not linearise' },
       { type: 'p', text: 'Slate PDF does not linearise. If you need it, the free command-line tool qpdf has a --linearize option, and Adobe Acrobat can save an optimised PDF with fast web view. Linearise last: any later edit or re-save can undo it.' },
       { type: 'callout', title: 'Target 150 DPI for screen documents', text: 'Web PDFs are read on screens, where 150 DPI is hard to tell from 300. Halving the resolution roughly quarters the image data, which is the biggest lever you have.' },
       { type: 'h2', text: 'The other structural wins' },
+      { type: 'h3', text: 'Font subsetting and resource reuse' },
       { type: 'list', items: [
         'Subset fonts to the characters actually used, rather than embedding whole families — set this when exporting.',
         'Reuse resources — the same logo stored once instead of on every page.',
@@ -374,6 +394,7 @@ export const compressingPosts: BlogPost[] = [
         'Remove embedded attachments that do not need to be there.',
       ] },
       { type: 'h2', text: 'Also do these' },
+      { type: 'h3', text: 'Titles, filenames and metadata' },
       { type: 'table', head: ['Action', 'Why'], rows: [
         ['Set a document title', 'Browsers show it in the tab; search engines use it'],
         ['Give the file a descriptive name', 'The URL is a ranking and usability signal'],

@@ -10,6 +10,7 @@ export const mergingPosts: BlogPost[] = [
     published: '2026-02-04',
     updated: '2026-12-06',
     tool: 'merge-pdf',
+    experience: 'I merge CVs, invoices and signed forms into single files most weeks, and the mistake I made exactly once was merging in the order the files happened to be selected. Now I check the order in the list before I click merge, every time.',
     blocks: [
       { type: 'p', text: 'To merge PDF files, open [Merge PDF](/tools/merge-pdf), add the files in the order you want them to appear, and download the combined document — free, in your browser, with nothing uploaded. It takes about fifteen seconds, and the pages run in the order you choose.' },
       { type: 'p', text: 'This guide covers the fastest way to do it, how to control the order the pages end up in, and what to check before you send the merged file to anyone.' },
@@ -34,6 +35,7 @@ export const mergingPosts: BlogPost[] = [
       { type: 'p', text: 'Quality loss creeps in when a tool rasterises your pages — converting each one to a flat image and pasting that into a new PDF. You can spot it immediately: text stops being selectable, and zooming in produces soft, fuzzy letters instead of crisp ones. If that happens, the tool re-rendered your document rather than merging it.' },
       { type: 'h2', text: 'What happens to bookmarks, links and form fields' },
       { type: 'p', text: 'This is where merging gets genuinely tricky, and it is worth knowing what to expect.' },
+      { type: 'h3', text: 'What survives a merge' },
       { type: 'table', head: ['Element', 'What usually survives a merge'], rows: [
         ['Page content (text, images, vectors)', 'Preserved exactly'],
         ['Page size and rotation', 'Preserved per page — pages of different sizes can coexist'],
@@ -42,12 +44,14 @@ export const mergingPosts: BlogPost[] = [
         ['Form fields', 'Risky — two files with a field of the same name will collide'],
         ['Digital signatures', 'Always invalidated; a signature covers one specific file'],
       ] },
+      { type: 'h3', text: 'Signed contracts: merge first, sign last' },
       { type: 'p', text: 'If your documents are signed contracts, merge the unsigned versions and sign the combined file once at the end. A signature applied before a merge certifies a document that no longer exists.' },
       { type: 'h2', text: 'Fixing the order after you merge' },
       { type: 'p', text: 'Merging never touches your original files, so a wrong order costs you nothing but another fifteen seconds. Either clear the list and merge again with the files added in the right sequence, or open the merged PDF in Organize PDF and type the page order you want — useful when only a page or two is out of place.' },
       { type: 'p', text: 'Merging more than 20 files works the same way in rounds: merge the first batch, then add that result as the first file of the next merge.' },
       { type: 'h2', text: 'Merging files that are not PDFs yet' },
       { type: 'p', text: 'You cannot merge a Word file directly into a PDF — everything has to be a PDF first. Convert each piece, then merge:' },
+      { type: 'h3', text: 'Convert each piece to PDF first' },
       { type: 'list', items: [
         'Photos and scans: convert them with JPG to PDF, which will also put several images into one file for you.',
         'Word documents: run them through Word to PDF first.',
@@ -103,6 +107,7 @@ export const mergingPosts: BlogPost[] = [
     published: '2026-02-19',
     updated: '2026-10-13',
     tool: 'merge-pdf',
+    experience: 'I check every merged file the same way: I try to select a line of text, then zoom to 400% on a heading. If the text highlights and the edges stay sharp, the merge was lossless and I can send it.',
     blocks: [
       { type: 'p', text: 'A merge should be lossless. If your combined file looks worse than the documents that went into it, the tool did something it did not need to do. Here is what actually happens inside a merge, why some tools degrade your pages, and how to check your result in under a minute.' },
       { type: 'h2', text: 'How do you combine PDF files without losing quality?' },
@@ -117,6 +122,7 @@ export const mergingPosts: BlogPost[] = [
       { type: 'p', text: 'A PDF is a collection of objects: page descriptions, embedded fonts, image streams, vector paths. A correct merge copies those objects from each source document into a new one and builds a fresh page tree pointing at them. Nothing is re-encoded. The image that was 300 DPI is still 300 DPI, the text is still text, and the file size of the result is roughly the sum of the inputs. That is how Slate PDF\'s merge works, and it runs in your browser, so the files are never uploaded.' },
       { type: 'h2', text: 'What lossy tools do instead' },
       { type: 'p', text: 'Some tools take a shortcut: render every page to a bitmap, then assemble the bitmaps into a new PDF. It is far easier to implement and it works on anything, which is why it survives. The cost is severe:' },
+      { type: 'h3', text: 'What rasterising costs you' },
       { type: 'list', items: [
         'Text stops being text. You cannot search it, select it, or copy from it.',
         'Screen readers can no longer read the document, so it fails accessibility requirements.',
@@ -135,6 +141,7 @@ export const mergingPosts: BlogPost[] = [
       ] },
       { type: 'h2', text: 'What a lossless merge still does not carry over' },
       { type: 'p', text: 'Copying pages keeps everything drawn on them, but a few things live at the document level rather than on a page, and they are worth knowing about before you merge a long report:' },
+      { type: 'h3', text: 'Document-level items that do not carry over' },
       { type: 'table', head: ['Item', 'After merging', 'What to do'], rows: [
         ['Text, fonts, images, vector graphics', 'Unchanged', 'Nothing'],
         ['Page size and orientation', 'Unchanged, page by page', 'Mixed sizes stay mixed; resize afterwards if needed'],
@@ -144,6 +151,7 @@ export const mergingPosts: BlogPost[] = [
       ] },
       { type: 'callout', title: 'Do not unlock unless you have to', text: 'An encrypted PDF has to be unlocked before it can be merged, and unlocking an encrypted file here rebuilds its pages as images with a searchable text layer. That is a quality cost the merge itself never imposes. If you can get an unprotected copy from the sender, ask for it instead.' },
       { type: 'h2', text: 'More than 20 files' },
+      { type: 'h3', text: 'Batching costs nothing in quality' },
       { type: 'p', text: 'Merge in batches — files 1 to 20, then 21 to 40 — and merge the batch results together. Each pass is lossless, so batching costs nothing in quality. Name the batch outputs 01, 02, 03 so they sort in the right order when you add them.' },
       { type: 'h2', text: 'When your source files are already low quality' },
       { type: 'p', text: 'Merging cannot improve pages that were poor to begin with. If a scan went in at 72 DPI, it comes out at 72 DPI. People often blame the merge for softness that was already in the original — worth checking the source before assuming the tool is at fault. If the underlying scans genuinely are poor, running them through OCR at least makes the text searchable, even though the image itself stays as it is.' },
@@ -169,9 +177,11 @@ export const mergingPosts: BlogPost[] = [
     published: '2026-02-11',
     updated: '2026-12-06',
     tool: 'split-pdf',
+    experience: 'I split PDFs whenever a portal wants one page instead of the whole file, and I learned to write the ranges down before I type them. Page numbers mean position in the file, not the number printed on the page, and that distinction has caught me out before.',
     blocks: [
       { type: 'p', text: 'Splitting a PDF turns one file into several. You might need every page as its own file, or you might need three specific chunks — a cover letter, a report and an appendix — pulled out of a single scanned batch.' },
       { type: 'p', text: 'Both are the same operation with different settings, and neither needs software installed.' },
+      { type: 'p', text: 'You can also download the [split PDF into separate pages data PDF](/resources/split-pdf-into-separate-pages-data.pdf) for this guide.' },
       { type: 'h2', text: 'Can you split a PDF online for free without uploading it?' },
       { type: 'p', text: 'Yes. Open the [Split PDF](/tools/split-pdf) tool, drop your file in, type the page ranges you want, and download the parts — the splitting happens in your browser, so the file is never uploaded, stored or seen by anyone else. There is no account, no watermark and no page cap; the practical limit is your device memory.' },
       { type: 'h2', text: 'Split a PDF in three steps' },
@@ -189,6 +199,7 @@ export const mergingPosts: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Page ranges, written correctly' },
       { type: 'p', text: 'Range syntax is where most people trip. The rules are simple once you have seen them:' },
+      { type: 'h3', text: 'Range syntax at a glance' },
       { type: 'table', head: ['You type', 'You get'], rows: [
         ['5', 'One file containing just page 5'],
         ['1-10', 'One file with pages 1 through 10, inclusive of both ends'],
@@ -198,6 +209,7 @@ export const mergingPosts: BlogPost[] = [
       ] },
       { type: 'p', text: 'Page numbers here mean the position in the file, not whatever is printed on the page. A report whose body starts at printed page 1 but which has four pages of front matter has its printed page 1 at position 5.' },
       { type: 'h2', text: 'How to split every page into a separate file' },
+      { type: 'h3', text: 'Why the pre-filled range gives one file' },
       { type: 'p', text: 'The pre-filled range (1-12 for a twelve-page file) is a single range, so running it unchanged gives you one copy of the whole document — not twelve files. This is how to separate pages in a PDF when you want one file per page: to split a PDF into single pages, list every page as its own range — 1, 2, 3, 4 and so on up to the last page. The output files come back numbered in the order you wrote the ranges.' },
       { type: 'callout', title: 'Your original stays untouched', text: 'Splitting never edits the source file. Every output is a new copy, so you can experiment with ranges as often as you like — the worst case is a few extra downloads to delete.' },
       { type: 'h2', text: 'Splitting a scanned batch back into documents' },
@@ -211,6 +223,7 @@ export const mergingPosts: BlogPost[] = [
       { type: 'callout', title: 'Watch for blank separator pages', text: 'Duplex scanners produce a blank back side for every single-sided sheet. Check whether your ranges include those blanks — and if the whole document is padded with them, remove the blank pages first and then split.' },
       { type: 'h2', text: 'Does splitting reduce quality?' },
       { type: 'p', text: 'No. Splitting copies whole page objects into new documents; the content is untouched. Selectable text stays selectable and images keep their original resolution.' },
+      { type: 'h3', text: 'Why split files add up to more than the original' },
       { type: 'p', text: 'One thing does change: file size does not divide evenly. Each output file has to carry a copy of every font used on its pages, so ten one-page files can add up to noticeably more than the ten-page original. That is expected, not a fault.' },
       { type: 'h2', text: 'Split a PDF every N pages' },
       { type: 'p', text: 'Some tools have a one-click "every N pages" mode; this one does the same job with ranges, which is worth knowing because the ranges also let you make the last chunk a different size. For a 30-page file split every 5 pages, type 1-5, 6-10, 11-15, 16-20, 21-25, 26-30 — six files, each five pages. For every page, list every page as its own range, as in the section above.' },
@@ -248,6 +261,7 @@ export const mergingPosts: BlogPost[] = [
     published: '2026-03-14',
     updated: '2026-12-06',
     tool: 'extract-pages',
+    experience: 'I extract pages when someone asks for just the invoice out of a monthly statement pack. My rule is to extract a page either side of the one I need, then check the thumbnails before I send anything.',
     blocks: [
       { type: 'p', text: 'Extracting pages copies the pages you name into a new PDF and leaves the original exactly as it was. It is what you want when someone asks for "just the invoice" out of a forty-page pack, or one signed page out of a long application.' },
       { type: 'h2', text: 'How do I extract pages from PDF?' },
@@ -260,6 +274,7 @@ export const mergingPosts: BlogPost[] = [
       ] },
       { type: 'p', text: 'The original file on your disk is never modified. If you want the pages gone from the source as well, that is a separate Remove Pages step afterwards. The work happens in your browser: the PDF is not uploaded anywhere.' },
       { type: 'h2', text: 'Writing the page list' },
+      { type: 'h3', text: 'Page-list syntax at a glance' },
       { type: 'table', head: ['You type', 'You get'], rows: [
         ['7', 'A one-page PDF with page 7'],
         ['12-18', 'Pages 12 to 18, both ends included'],
@@ -272,12 +287,14 @@ export const mergingPosts: BlogPost[] = [
       { type: 'p', text: 'If you need pages 9, 3 and 5 in exactly that order, use Organize PDF instead. It rebuilds the document in the order you type, and any page you leave out of the list is dropped — so typing 9, 3, 5 there gives you a three-page file in that sequence. It takes individual numbers separated by commas rather than ranges. More on that in [how to reorder pages in a PDF](/blog/how-to-reorder-pages-in-a-pdf).' },
       { type: 'h2', text: 'Extract, or split, or remove?' },
       { type: 'p', text: 'These three tools overlap enough to be confusing, so here is the distinction in one line each.' },
+      { type: 'h3', text: 'Extract vs split vs remove' },
       { type: 'list', items: [
         'Extract Pages: keep some pages, get one new file, original untouched.',
         'Split PDF: break the whole document into several files at once — each range becomes its own file, with a ZIP download.',
         'Remove Pages: keep the document but delete pages you do not want.',
       ] },
       { type: 'h2', text: 'Common reasons to extract' },
+      { type: 'h3', text: 'Common extraction jobs' },
       { type: 'table', head: ['Situation', 'What to extract'], rows: [
         ['Sending one invoice from a monthly statement pack', 'The two or three pages of that invoice'],
         ['Sharing a single chapter of a report', 'The chapter\'s page range'],

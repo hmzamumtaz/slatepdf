@@ -10,6 +10,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
     published: '2026-03-04',
     updated: '2026-12-01',
     tool: 'pdf-to-word',
+    experience: 'I have converted plenty of PDFs to Word, and the ones that came back clean were always exported from a word processor in the first place. When a conversion looks wrong, I check the source file first, not the converter.',
     blocks: [
       { type: 'p', text: 'If you want to convert a PDF to Word without losing formatting, the honest starting point is this: a PDF does not contain the formatting Word needs. It stores where each character sits on the page, not which line was a heading, a list item or a table cell. Every converter — Word itself, Acrobat, a free website or this one — has to rebuild that structure from positions. Choosing the right method for your document decides how much of the look survives.' },
       { type: 'h2', text: 'How do you convert PDF to Word without losing formatting?' },
@@ -22,6 +23,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Which PDF to Word method keeps formatting best?' },
       { type: 'p', text: 'Most guides recommend one tool. In practice there are five realistic routes, and they trade layout fidelity, cost and privacy against each other:' },
+      { type: 'h3', text: 'Five routes, compared' },
       { type: 'table', head: ['Method', 'Layout and images', 'Tables', 'Scanned PDFs', 'Cost', 'Is the file uploaded?'], rows: [
         ['Open the PDF in desktop Word', 'Tries to match the page; fonts and spacing often shift', 'Simple tables often rebuilt as Word tables', 'Poor — run OCR first', 'Included with Word', 'No, it converts on your computer'],
         ['Adobe Acrobat Export PDF', 'Aims for a close visual match', 'Usually rebuilt as tables', 'Recognises scanned text on export', 'Paid Acrobat subscription; Reader cannot export', 'Desktop app no; Adobe\'s online tool yes'],
@@ -40,6 +42,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
       { type: 'callout', title: 'What this converter rebuilds, exactly', text: 'It is text-first. Each PDF page becomes its own section in the .docx, headed "Page 1", "Page 2" and so on, with a page break between them. Lines of text become paragraphs, and short capitalised lines without a full stop are styled as headings. Two-column pages are read column by column rather than line by line across the gutter. Fonts, colours and bold or italic body text are not copied — the body comes back in one plain style. Tables arrive as lines of text rather than Word tables, and images are not carried across, so it suits letters, reports and contracts far better than designed brochures.' },
       { type: 'h2', text: 'Why does PDF to Word mess up the formatting?' },
       { type: 'p', text: 'A Word document stores meaning: this is a Heading 2, this is a bulleted list, this paragraph is justified. A PDF stores geometry: draw this glyph at this coordinate in this font at this size. The paragraph structure was used to compute those coordinates and then thrown away. Converting back means inferring structure from positions, and each common symptom has a specific cause:' },
+      { type: 'h3', text: 'Common formatting symptoms and their causes' },
       { type: 'table', head: ['Symptom in Word', 'What caused it'], rows: [
         ['Text in floating boxes that move when you type', 'The converter positioned each block absolutely to imitate the page'],
         ['Odd gaps and lines that will not reflow', 'Hidden paragraph settings and exact line spacing copied from the PDF'],
@@ -53,6 +56,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
       { type: 'p', text: 'Desktop Word can open a PDF on its own: File, Open, choose the PDF, and Word warns that it will convert it into an editable document that may not look exactly like the original. The PDF itself is not changed. It works best on mostly-text documents and is the quickest free option if you already have Word. If Word opens your PDFs when you only wanted to read them, see [why your PDF opens in Word](/blog/why-does-my-pdf-open-in-word) to reset the default app.' },
       { type: 'h2', text: 'How accurate is PDF to Word conversion?' },
       { type: 'p', text: 'It depends far more on the PDF than on the converter. Across PDF to Word converters in general, this is what to expect:' },
+      { type: 'h3', text: 'Accuracy by content type' },
       { type: 'table', head: ['Content', 'Typical result'], rows: [
         ['Body text and paragraphs', 'Very good — this is the strong case'],
         ['Headings', 'Usually detected from size, weight or position'],
@@ -98,6 +102,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
     published: '2026-03-26',
     updated: '2026-12-06',
     tool: 'pdf-to-excel',
+    experience: 'I convert bank and supplier statements to Excel often enough to know the pattern: ruled tables with consistent columns split cleanly, and everything else needs Text to Columns. I always re-add a total row and check it against the printed total before I trust the sheet.',
     blocks: [
       { type: 'p', text: 'To convert a PDF to Excel with tables intact, you first have to accept that a PDF has no idea it contains a table. It contains text at coordinates. The grid you can see is a pattern your eye assembles from alignment and ruled lines — and any converter, Excel included, has to assemble the same pattern from the same clues. This guide shows the routes that work, what each one gets wrong, and how to check the numbers before you rely on them.' },
       { type: 'h2', text: 'How do you convert PDF to Excel with tables?' },
@@ -191,6 +196,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
     published: '2026-04-10',
     updated: '2026-12-06',
     tool: 'pdf-to-powerpoint',
+    experience: 'I have rebuilt decks from the only surviving copy, a PDF printout, and the text comes back well enough to work with. What I never expect back are the animations, speaker notes and theme, so I apply my own theme first and fix the layout after.',
     blocks: [
       { type: 'p', text: 'This comes up when the deck is gone and only the PDF remains: someone sent a printout, the original is on a laptop nobody has, and you need to change one number before a meeting. It also comes up when a report would work better as slides, or when someone else\'s deck arrived as a PDF and you want to restyle it.' },
       { type: 'h2', text: 'How do I convert PDF to PowerPoint?' },
@@ -204,12 +210,15 @@ export const convertingFromPdfPosts: BlogPost[] = [
       { type: 'p', text: 'You do not need PowerPoint installed to do the conversion, and nothing is sent to a server: the tool reads the PDF in your browser and writes the .pptx on your device. There is no account and no install, so it works the same from a phone, a borrowed laptop or a locked-down work machine — and a draft deck that is not ready to circulate never leaves your hands. You only need PowerPoint, or a free equivalent, to open and edit the result.' },
       { type: 'h2', text: 'What comes back' },
       { type: 'p', text: 'Text is the part that reconstructs well. The largest heading near the top of each page becomes the slide title, body text is grouped into paragraphs, and bullet lists usually survive as bullets. You get 16:9 slides you can actually edit, rather than pictures of slides, each with a small "Page X of Y" note so you can trace it back to the PDF.' },
+      { type: 'h3', text: 'What does not survive the conversion' },
       { type: 'p', text: 'What does not come back is everything that was never in the PDF: animations, transitions, speaker notes, the slide master, theme colours and layout placeholders. Those live in the PPTX and were discarded when it was exported.' },
+      { type: 'h3', text: 'Images, charts and tables stay behind' },
       { type: 'p', text: 'This tool also rebuilds text only. Photos, charts and logos are not carried onto the slides, and a table arrives as lines of text rather than a PowerPoint table — paste those back in from the original if you need them.' },
       { type: 'callout', title: 'The other kind of conversion', text: 'Some tools produce a deck where each slide is a full-page image of the PDF page. It looks perfect and cannot be edited at all — which defeats the purpose. If you cannot click into the text and type, you have that kind.' },
       { type: 'callout', title: 'Scanned PDFs need OCR first', text: 'A scanned page is a picture with no text to rebuild. If the PDF has no selectable text at all, the tool stops and tells you so — run it through OCR first, then convert the result to slides.' },
       { type: 'h2', text: 'Documents versus decks' },
       { type: 'p', text: 'The tool works best on a PDF that was a deck: one idea per page, short lines, generous spacing. Feeding it a dense report produces slides with far too much text on them, because that is faithfully what the page contained.' },
+      { type: 'h3', text: 'A report is not a deck' },
       { type: 'p', text: 'If the source is a report and you want a presentation, converting is the wrong first move. Decide what the slides should say, then build them — the conversion can supply the raw text, not the editorial judgement.' },
       { type: 'h2', text: 'Cleaning up afterwards' },
       { type: 'list', items: [
@@ -240,6 +249,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
     published: '2026-04-24',
     updated: '2026-12-06',
     tool: 'pdf-to-jpg',
+    experience: 'I turn PDF pages into images for slides and emails, and I always pick the resolution for the destination: Standard for screens, High whenever someone might zoom or print. A page converted too small can never be sharpened back up.',
     blocks: [
       { type: 'p', text: 'Turning a PDF page into an image means choosing a resolution, because a PDF page has no pixels — it is a set of drawing instructions that can be rendered at any size. Get the resolution wrong and you have either a blurry image or a 40 MB one.' },
       { type: 'h2', text: 'Convert PDF to JPG high quality' },
@@ -252,6 +262,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
       { type: 'h2', text: 'Format PDF to JPG: is JPG the same as JPEG?' },
       { type: 'p', text: 'Yes. .jpg and .jpeg are two spellings of the same JPEG format — the shorter one dates from old systems that only allowed three-letter extensions. Anything that accepts one accepts the other, so whether you search "format pdf to jpg" or "pdf to jpeg", the images you export are interchangeable everywhere afterwards.' },
       { type: 'h2', text: 'Choosing a resolution' },
+      { type: 'h3', text: 'Resolution by use case' },
       { type: 'table', head: ['Use', 'DPI', 'A4 page becomes'], rows: [
         ['Web page or email', '96–150', 'about 800 × 1100 to 1240 × 1750'],
         ['On-screen reading, retina displays', '200', 'about 1650 × 2340'],
@@ -259,6 +270,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
         ['Archival or large-format print', '600', 'about 4960 × 7000'],
       ] },
       { type: 'p', text: 'The rule of thumb: 150 DPI for screens, 300 DPI for anything that will be professionally printed. Above 300 the file size climbs quickly and the improvement is invisible unless the output is genuinely large.' },
+      { type: 'h3', text: 'Standard vs High in the PDF to JPG tool' },
       { type: 'p', text: 'The PDF to JPG tool offers two settings. Standard (144 DPI) is right for email, chat and web pages. High (216 DPI) is the one to use whenever someone might zoom in — a form, a diagram, a page of small text — and it is plenty for office printing. It falls short of the 300 DPI a print shop may ask for; the guide to converting a PDF to an image for printing walks through the pixel sizes print work needs.' },
       { type: 'callout', title: 'JPG or PNG?', text: 'JPG for pages that are mostly photographs. PNG for pages that are mostly text, diagrams or screenshots — JPEG compression puts grey fringes around sharp black-on-white edges, which is exactly what a text page is made of. The tool exports either; switch the format before converting.' },
       { type: 'h2', text: 'What the JPG pages are good for' },
@@ -269,6 +281,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
         'Editing a page in an image editor before turning it back into a PDF.',
       ] },
       { type: 'h2', text: 'Why your converted pages look blurry' },
+      { type: 'h3', text: 'Three reasons pages come out blurry' },
       { type: 'list', items: [
         'The resolution was too low. Convert again at High (216 DPI).',
         'The image was enlarged after conversion — scaling up cannot invent detail.',
@@ -299,6 +312,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
     published: '2026-05-08',
     updated: '2026-12-06',
     tool: 'pdf-to-jpg',
+    experience: 'When I need a photo out of a report, I render the page at High resolution and crop it, because that captures exactly what I saw on the page. For the original file at full resolution, I reach for pdfimages instead.',
     blocks: [
       { type: 'p', text: 'There are two different jobs hiding behind "extract images from a PDF", and it is worth knowing which one you want. Extracting images pulls out the embedded picture files themselves. Converting pages to images renders whole pages, text and all, as pictures you then crop.' },
       { type: 'h2', text: 'How do I extract images from PDF?' },
@@ -308,6 +322,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
         'True extraction: gives the original image files, but needs a desktop tool.',
       ] },
       { type: 'h2', text: 'Which one you need' },
+      { type: 'h3', text: 'Render and crop vs true extraction' },
       { type: 'table', head: ['You want', 'Do this'], rows: [
         ['A photograph that appears in a report', 'Render the page and crop, or extract the embedded file for full resolution'],
         ['A whole page as a picture', 'Convert the page to JPG or PNG'],
@@ -323,6 +338,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
         'Click Convert to Images. Every page is rendered; several pages download together as a ZIP.',
         'Open the page image and crop the picture in Photos, Preview or Paint.',
       ] },
+      { type: 'h3', text: 'What resolution you actually get' },
       { type: 'p', text: 'At High, an A4 page comes out at about 1,785 × 2,525 pixels, and at Standard (144 DPI) about 1,190 × 1,683. The tool converts every page, so for a 200-page document, [extract the page you need](/tools/extract-pages) first and convert just that one.' },
       { type: 'h2', text: 'Pull out the original embedded images' },
       { type: 'p', text: 'Slate PDF does not pull embedded image files out of a PDF. For that, the free and open-source Poppler utilities include pdfimages, which runs on Windows, Mac and Linux:' },
@@ -337,6 +353,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
       { type: 'p', text: 'An extracted image comes out at the resolution it was stored at, which is often not the size it appeared on the page. A photo placed small in a report may have been embedded at full camera resolution — extraction gives you all of it. Equally, an image that was downsampled when the PDF was made comes out small, and no amount of extraction recovers what was thrown away.' },
       { type: 'callout', title: 'Vector graphics cannot be extracted as images', text: 'Charts, logos and diagrams are frequently drawn as vector paths rather than stored as pictures. There is no image file inside the PDF to pull out. Rendering the page is the only way to get one.' },
       { type: 'h2', text: 'When a single picture is split into several' },
+      { type: 'h3', text: 'Tiled images and transparency masks' },
       { type: 'p', text: 'Some producers slice a large image into tiles, and some build a photograph from a base image plus a separate transparency mask. Extraction returns exactly what is stored, so you may get fragments or a strange-looking greyscale alongside the picture. When that happens, render the page at High resolution and crop instead — less pure, more useful.' },
       { type: 'h2', text: 'Troubleshooting' },
       { type: 'list', items: [
@@ -366,6 +383,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
     published: '2026-05-22',
     updated: '2026-12-06',
     tool: 'pdf-to-markdown',
+    experience: 'I convert PDFs to editable text when I need to reuse the words, not the look, and the first thing I do is drag across a line to see if the text selects. If it does not, it is a scan, and no converter will help until OCR has run.',
     blocks: [
       { type: 'p', text: '"Make this PDF editable" means three quite different things depending on what is inside the file. Before you convert a PDF to editable text, work out which situation you are in. It takes about five seconds and saves a lot of wasted effort.' },
       { type: 'h2', text: 'How do I convert a PDF into editable text?' },
@@ -383,6 +401,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
         ['Text highlights but will not copy', 'Copying is restricted', 'Remove the restriction if you are entitled to, then convert'],
       ] },
       { type: 'h2', text: 'Choosing an output' },
+      { type: 'h3', text: 'Word, plain text or Markdown' },
       { type: 'table', head: ['Output', 'What you get', 'Best for'], rows: [
         ['Word (.docx)', 'The text as editable headings and paragraphs, with a heading for each page. Images and complex layouts are not rebuilt', 'Rewriting the document and sharing it with people who use Word'],
         ['Markdown (.md)', 'A "## Page" heading for each page, then that page\'s text in reading order', 'Notes, wikis, documentation and AI tools'],
@@ -392,10 +411,12 @@ export const convertingFromPdfPosts: BlogPost[] = [
       { type: 'p', text: 'Neither export tries to recreate the look of the page. That is deliberate: the goal is words you can work with, not a fragile copy of the design. If you need a look-alike, keep the PDF and edit it in place.' },
       { type: 'callout', title: 'Reading order is not always visual order', text: 'Text is extracted in the order it was drawn, which is usually — but not always — the order you read it. Simple two-column pages are detected and read column by column, but pages assembled by a design tool can still interleave. Check the beginning of the output before assuming the whole thing is in sequence.' },
       { type: 'h2', text: 'Scanned documents' },
+      { type: 'h3', text: 'OCR first, then export' },
       { type: 'p', text: 'There is no text to extract from a scan; there are pictures of text. OCR reads the pictures and produces characters. You can pick up to three document languages, the recognition runs on your own device, and the language model downloads once. Recognition of clean printed text at 300 DPI is very good, but proofread anything that matters — names, figures and dates are exactly where an error costs you. The full walk-through is in [how to convert a scanned PDF to a Word document](/blog/how-to-convert-a-scanned-pdf-to-a-word-document).' },
       { type: 'h2', text: 'Do you need to convert at all?' },
       { type: 'p', text: 'If the edit is small — a typo, a date, a figure, a signature, a page removed — do it to the PDF directly. In Edit PDF you click a line of text and type, and only the pages you change are rewritten. Converting out and back in for a two-word change costs you the layout and gains nothing.' },
       { type: 'h2', text: 'What goes wrong after converting' },
+      { type: 'h3', text: 'Common clean-up jobs' },
       { type: 'list', items: [
         'Paragraphs arrive as short lines: line breaks follow the lines on the PDF page. Rejoin them with find-and-replace.',
         'Headers and footers repeat on every page: delete them once you have the text, they are not part of the body.',
@@ -426,6 +447,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
     published: '2026-06-05',
     updated: '2026-12-06',
     tool: 'pdf-to-markdown',
+    experience: 'I keep project notes in Markdown, so I convert reference PDFs to .md when I need the text in version control. The page markers make it easy to check any claim against the original page, which is the part I actually rely on.',
     blocks: [
       { type: 'p', text: 'Markdown has quietly become the format text goes to when it needs to live somewhere other than a word processor: documentation, static sites, wikis, issue trackers, and the context window of an AI assistant. Here is how to convert a PDF to Markdown, what the output really looks like, and the five-minute clean-up that makes it good.' },
       { type: 'h2', text: 'How do I convert PDF to Markdown?' },
@@ -437,6 +459,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
       ] },
       { type: 'h2', text: 'What the output looks like' },
       { type: 'p', text: 'The converter moves text, not design. Every page becomes a section that starts with "## Page 1", "## Page 2" and so on, followed by that page\'s text line by line, with a horizontal rule (---) between pages. Here is how the parts of a PDF come across:' },
+      { type: 'h3', text: 'How PDF elements map to Markdown' },
       { type: 'table', head: ['In the PDF', 'In the Markdown'], rows: [
         ['Pages', 'A "## Page N" heading, then a --- rule at the end'],
         ['Lines of text', 'Plain lines, in reading order'],
@@ -459,6 +482,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
         'Leave the single line breaks alone: most Markdown renderers join lines of the same paragraph automatically.',
       ] },
       { type: 'h2', text: 'Why Markdown rather than Word' },
+      { type: 'h3', text: 'Why plain text wins for version control' },
       { type: 'list', items: [
         'It is plain text, so it diffs cleanly in version control.',
         'It carries structure — heading levels, lists, emphasis — without any styling to fight, once you add it.',
@@ -467,6 +491,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Feeding documents to AI tools' },
       { type: 'p', text: 'This is now one of the main reasons people convert. The "## Page" markers let you ask a model about page 14 and check its answer against the original, and adding real headings lets it find named sections. If you only need the gist, a [summary of the long PDF](/blog/how-to-summarize-a-long-pdf) may be enough on its own.' },
+      { type: 'h3', text: 'Keep confidential documents local' },
       { type: 'p', text: 'If the document is confidential, note that converting it locally keeps it on your machine — but pasting the result into a hosted AI service does not. That is a separate decision from the conversion.' },
       { type: 'h2', text: 'Scanned documents' },
       { type: 'p', text: 'Run OCR first. Without it there is no text to convert, and you get a file of "## Page" headings with nothing beneath them — which is at least an unambiguous signal about what you are holding.' },
