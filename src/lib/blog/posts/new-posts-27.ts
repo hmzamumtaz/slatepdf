@@ -10,6 +10,7 @@ export const newPosts27: BlogPost[] = [
     published: '2026-10-04',
     updated: '2026-12-06',
     tool: 'scan-pdf',
+    experience: 'I scan whiteboards at the end of meetings, and the shot that works is the straight-on one: the filter can fix light and angle, but it cannot invent sharp letters on the far side of a board photographed from the corner of the room.',
     blocks: [
       { type: 'p', text: 'To scan a whiteboard to PDF, you need more than a photo. A photo of a whiteboard is grey, shiny and shot at an angle, and that is why it is hard to read later. A whiteboard scan fixes all three: it straightens the board into a rectangle, turns the grey glare back into white, and makes the marker strokes dark and saturated. You can do it on your phone in the browser — no app, no account — and keep the result as a PDF you can share with everyone who was in the room.' },
       { type: 'h2', text: 'How to scan whiteboard to PDF' },
@@ -23,9 +24,11 @@ export const newPosts27: BlogPost[] = [
       },
       { type: 'h2', text: 'What the Whiteboard filter actually does' },
       { type: 'p', text: 'Whiteboards fail as photos for three reasons. The surface is glossy, so ceiling lights leave bright hot spots and the rest of the board looks grey. The light is uneven, so one side is darker than the other. And thin marker strokes lose contrast once the camera averages them with the white around them.' },
+      { type: 'h3', text: 'How the filter evens out the light' },
       { type: 'p', text: 'The Whiteboard filter estimates how bright the board is in every small region of the picture, then divides that lighting out — so a board that is grey on the left and white on the right comes out evenly white. After that it pushes the light tones to pure white and boosts colour, so red, blue and green markers stay clearly different instead of fading to the same dull grey. It runs on your phone; the photo is not sent anywhere.' },
       { type: 'callout', title: 'Run this test before the meeting ends', text: 'Scan the board once, open the page in Review and zoom in (pinch or double-tap) on the smallest writing. If you can read it there, the PDF will be readable too. If not, step closer and scan the board in two halves — two sharp pages beat one blurry one.' },
       { type: 'h2', text: 'Shooting tips that make the biggest difference' },
+      { type: 'h3', text: 'Shooting tips for a readable board' },
       { type: 'list', items: [
         'Stand square to the board. The scanner corrects angle, but a straight-on shot keeps letters on the far side as sharp as the near side.',
         'Move until reflections slide off the writing. A hot spot from a ceiling light can wipe out a word; a small step sideways usually moves it onto blank board.',
@@ -36,6 +39,7 @@ export const newPosts27: BlogPost[] = [
       { type: 'h2', text: 'What if the board edges are not detected?' },
       { type: 'p', text: 'Edge detection looks for a clear four-sided shape. A board that fills the whole view, sits on a white wall, or has a thin frame can be hard to separate from its surroundings. In that case tap the shutter yourself; if no edges are found, the scanner opens Adjust borders so you can drag the four corners onto the board. Full photo keeps the whole picture, which is often right for a board that fills the frame anyway.' },
       { type: 'h2', text: 'Whiteboard scanner app vs your browser' },
+      { type: 'h3', text: 'Browser vs app, compared' },
       { type: 'table', head: ['', 'Scan in the browser', 'Typical whiteboard scanner app'], rows: [
         ['Install', 'None', 'App store download'],
         ['Account', 'Not needed', 'Often needed to export or sync'],

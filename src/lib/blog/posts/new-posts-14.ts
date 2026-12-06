@@ -25,6 +25,7 @@ export const newPosts14: BlogPost[] = [
         'Tap the thumbnail to review, then Save PDF.',
       ] },
       { type: 'h2', text: 'What a good phone scan needs' },
+      { type: 'h3', text: 'Edge detection, straightening and filters' },
       { type: 'p', text: 'A scanner app does three things a plain photo does not. It detects the edges of the page so the picture is cropped tight. It straightens the perspective so a page shot at an angle becomes a flat rectangle. And it evens out the lighting so the paper looks white instead of grey with a shadow across one corner. Scan PDF does all three in the browser, which is why the result reads like a document and not like a photo of one.' },
       { type: 'h2', text: 'Scan a document step by step' },
       { type: 'steps', items: [
@@ -48,6 +49,7 @@ export const newPosts14: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Fix pages on the review screen' },
       { type: 'p', text: 'Every page stays editable until you save, and edits are never destructive: the original photo is kept, so you can change your mind. These are the tools that matter most:' },
+      { type: 'h3', text: 'Fixes available on the review screen' },
       { type: 'table', head: ['Problem', 'Tool', 'What it does'], rows: [
         ['Edge cut off or background showing', 'Crop', 'Drag corners or whole edges, with a magnifier; Auto-detect finds the page again'],
         ['Page sideways or upside down', 'Rotate', 'Turns the page 90° per tap'],
@@ -61,6 +63,7 @@ export const newPosts14: BlogPost[] = [
       { type: 'h2', text: 'Scan documents online from your computer' },
       { type: 'p', text: 'You do not need a phone to scan documents online. Open the [Scan PDF](/tools/scan-pdf) tool on your computer and import the photos you already took — they get the same page detection, crop, filters and OCR as a camera capture — or use a webcam. That covers the common case the phone guide misses: a folder of receipt or contract photos that needs to become one clean, searchable PDF, with nothing uploaded anywhere.' },
       { type: 'h2', text: 'Choose the right save settings' },
+      { type: 'h3', text: 'Page size, file size and OCR' },
       { type: 'list', items: [
         'Page size: Fit page keeps each page at its own shape; A4 or Letter gives a uniform document that prints cleanly. Legal and landscape sizes are there too.',
         'File size: High, Medium or Small. Medium is the default and is fine for email; Small is for upload portals with tight limits.',
@@ -108,6 +111,7 @@ export const newPosts14: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Scan with the built-in Notes app' },
       { type: 'p', text: 'Notes uses the same scanner but keeps the scan inside a note first, which is handy if you want it alongside other notes:' },
+      { type: 'h3', text: 'Scanning from Notes' },
       { type: 'steps', items: [
         'Open Notes and start a new note.',
         'Tap the camera or attachment (paperclip) icon in the toolbar, depending on your iOS version, then Scan Documents.',
@@ -118,6 +122,7 @@ export const newPosts14: BlogPost[] = [
       { type: 'p', text: 'Apple’s scanner is quick and automatic, and it is the best zero-setup option for a simple document. Where it runs out is the specialised jobs: there is no password option at save time, no way to put both sides of an ID card on one page, and no automatic split of a book spread into separate pages.' },
       { type: 'h2', text: 'Scan in Safari with auto page detection' },
       { type: 'p', text: 'For those jobs, the Scan PDF tool runs in Safari (or Chrome) on your iPhone with no install:' },
+      { type: 'h3', text: 'Scanning in Safari' },
       { type: 'steps', items: [
         'Open the Scan PDF tool in Safari and tap Open camera. Allow camera access when Safari asks.',
         'Pick a mode above the shutter: Document for ordinary pages, Book to split an open book into left and right pages, ID card for front and back on one page, Business card, or Whiteboard.',
@@ -129,6 +134,7 @@ export const newPosts14: BlogPost[] = [
       ] },
       { type: 'callout', title: 'Everything happens on your iPhone', text: 'The browser scanner processes the camera feed and the pages locally. Nothing is uploaded to a server. Text recognition also runs on the phone; it downloads its language model once, a few megabytes, the first time you use it.' },
       { type: 'h2', text: 'Which scanner should you use?' },
+      { type: 'h3', text: 'Files, Notes or Safari: which fits your job' },
       { type: 'table', head: ['Need', 'Use', 'Why'], rows: [
         ['Quick scan straight into a folder', 'Files app', 'Zero setup, saves a PDF directly in Files'],
         ['Scan kept with your notes', 'Notes app', 'The scan lives inside the note'],
@@ -181,6 +187,7 @@ export const newPosts14: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Scan all the pages in one session' },
       { type: 'p', text: 'The trick is not to save after every page. Every capture goes into the same working document, so the whole stack becomes one file at the end. Here is the detailed version:' },
+      { type: 'h3', text: 'Feed pages without saving between them' },
       { type: 'steps', items: [
         'Open the Scan PDF tool in your phone’s browser and tap Open camera. Leave the mode on Document.',
         'Put the first page flat on a dark surface. When the outline turns green, the page is captured by itself (Auto capture is on by default). The counter on the thumbnail at the bottom left goes up by one.',
@@ -191,12 +198,14 @@ export const newPosts14: BlogPost[] = [
       ] },
       { type: 'callout', title: 'One pass, one file', text: 'Because every page is captured into the same session, there is no separate merge step afterwards. If you already have separate PDF files to combine, [merge PDF files](/blog/how-to-merge-pdf-files) instead. The session is also stored in the browser on your phone, so a reload or a closed tab halfway through a forty-page file does not lose the pages you already have.' },
       { type: 'h2', text: 'Auto capture or the shutter?' },
+      { type: 'h3', text: 'When to turn Auto capture off' },
       { type: 'p', text: 'For a clean stack of printed pages, leave Auto capture on and just feed pages; it takes a couple of seconds per page. Turn Auto capture off with the button at the top of the camera when the scanner keeps firing too early, for example on a cluttered desk or with glossy pages that reflect light. Then the outline still shows you what it found, and you tap the shutter when you are ready. If a capture finds no page edges at all, the crop screen opens immediately so you can set the corners by hand.' },
       { type: 'h2', text: 'Scanning a bound document or a book' },
       { type: 'p', text: 'For a stapled report you can unbind, scan sheets one by one. For anything you cannot take apart, switch to Book mode: line the spine up with the dashed centre line, and each shot of an open spread is split into a left page and a right page, in reading order. A 200-page book becomes 100 shots instead of 200.' },
       { type: 'h2', text: 'Put the pages in the right order' },
       { type: 'p', text: 'The order you capture pages in is the order they appear in the PDF, but you can change it before saving. On the review screen, open Reorder: every page appears as a thumbnail with a drag handle in its corner. Drag a page by its handle to its new position. On a long document it is often quicker to tap a page and use the First, Earlier, Later and Last buttons. If the order is wrong after saving, see [how to reverse page order in a PDF](/blog/how-to-reverse-page-order-in-a-pdf).' },
       { type: 'h2', text: 'Fix individual pages without rescanning the whole stack' },
+      { type: 'h3', text: 'Fixes on the review screen' },
       { type: 'table', head: ['Problem', 'Fix on the review screen'], rows: [
         ['One page is blurry', 'Retake: the camera opens and the new shot replaces only that page'],
         ['A page came out sideways', 'Rotate'],
@@ -253,8 +262,10 @@ export const newPosts14: BlogPost[] = [
         'Tap Filters and compare Light text and B&W on the preview tiles (see below for which one to pick).',
         'Tap Save PDF, give the file a useful name such as the date and the shop, and tap Save as PDF. Download it or share it to your expenses app or email.',
       ] },
+      { type: 'h3', text: 'Why edge detection matters for long receipts' },
       { type: 'p', text: 'Receipts are long and narrow, which is exactly what edge detection is for. It crops away the desk and straightens the strip, so the result is a tight, readable document instead of a photo of crumpled paper on a table.' },
       { type: 'h2', text: 'Light text or B&W: which filter for a receipt?' },
+      { type: 'h3', text: 'Picking the right filter' },
       { type: 'table', head: ['Receipt', 'Best filter', 'Why'], rows: [
         ['Fresh, dark print', 'B&W', 'Clean black text on white paper, smallest file'],
         ['Faded or pale grey thermal print', 'Light text', 'Pushes faint print towards black while the paper stays white'],
@@ -266,6 +277,7 @@ export const newPosts14: BlogPost[] = [
       { type: 'p', text: 'Thermal print fades from heat, light and contact with plastic wallets. Scan in bright, even light: daylight from a window is better than an overhead bulb that creates a glare stripe across glossy paper. Use the Light text filter, then raise the contrast in Adjust. If your browser exposes the phone’s flash, it can help on a matte receipt, but on glossy thermal paper it usually creates a hot spot right over the total. A receipt you thought was unreadable often comes back well enough for an expense claim.' },
       { type: 'callout', title: 'Batch a whole week of receipts', text: 'Keep the camera open and swap receipts one after another in the same spot; the scanner notices each new receipt and captures it. On the review screen, pick a filter on one receipt and tap “Apply this filter to all” pages. A weekly expense claim becomes one multi-page PDF instead of a folder of photos. The same session approach works for any stack of pages; see [how to combine scanned documents into one PDF](/blog/how-to-combine-scanned-documents-into-one-pdf).' },
       { type: 'h2', text: 'Very long receipts' },
+      { type: 'h3', text: 'Fold a long receipt and scan it in halves' },
       { type: 'p', text: 'A supermarket receipt can be longer than the camera can capture sharply in one shot. Fold it in half and scan each half as its own page, top half first, or capture the top and bottom separately with a little overlap. Do not shoot it from so far away that the line items become unreadable; two sharp pages beat one blurry one.' },
       { type: 'h2', text: 'Make the PDF useful for your accountant' },
       { type: 'list', items: [
@@ -310,6 +322,7 @@ export const newPosts14: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Straighten a photo you already took' },
       { type: 'p', text: 'This is the most common case: the crooked photo is already in your camera roll. You do not need to retake it.' },
+      { type: 'h3', text: 'Import the crooked photo' },
       { type: 'steps', items: [
         'Open the Scan PDF tool. On a phone, tap Import from photos; on a computer, tap Import photos. HEIC photos from an iPhone work too.',
         'Pick the photo. The tool looks for the page edges in it automatically and straightens the page it finds.',
@@ -320,8 +333,10 @@ export const newPosts14: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Straighten while you scan' },
       { type: 'p', text: 'With the live camera, the work happens before you even see the result. Point the phone at the angled page and an outline follows the paper’s real edges, not the edges of the screen. It turns from amber to green when it is steady and captures. The saved page is already cropped and flattened. If no page edges were found at all, the crop screen opens straight away so you can set the corners yourself.' },
+      { type: 'h3', text: 'The warp rebuilds the page as a rectangle' },
       { type: 'p', text: 'The warp is not just a crop. The scanner maps the four corners onto a rectangle, so text that leans away from you is rebuilt as if the page had been lying flat on a scanner bed.' },
       { type: 'h2', text: 'When detection fails, do this' },
+      { type: 'h3', text: 'Detection failures and fixes' },
       { type: 'table', head: ['Problem', 'Cause', 'Fix'], rows: [
         ['No outline appears', 'Too little light, or a page on a background of the same colour', 'Add light, or slide a dark sheet under the page'],
         ['Outline grabs part of the table', 'Page blends into a white background', 'Use a darker surface, or drag the corners in Crop'],

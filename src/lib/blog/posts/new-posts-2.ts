@@ -11,6 +11,7 @@ export const newPosts2: BlogPost[] = [
     published: '2026-08-26',
     updated: '2026-12-06',
     tool: 'word-to-pdf',
+    experience: 'I download Google Docs as PDFs whenever a document has to be emailed or printed, because the export keeps the fonts, images and page breaks exactly as they look on screen. For a batch, I select several files in Drive and download them all at once.',
     blocks: [
       { type: 'p', text: 'A Google Doc looks great in the browser, but the moment you need to email it, print it, or hand it to someone who does not use Google, you need a PDF. The conversion is built into Google Docs — but there are several ways to do it, and they do not all produce the same result.' },
       { type: 'p', text: 'Here is every method to convert a Google Doc to PDF, which one to use in each situation, and how to make sure the output looks exactly like your document.' },
@@ -42,6 +43,7 @@ export const newPosts2: BlogPost[] = [
       { type: 'p', text: 'This method works from any browser and gives you control over margins and page ranges before saving. It is useful when you want to exclude certain pages or change the layout slightly.' },
       { type: 'callout', title: 'When to use each method', text: 'Use Download for the quickest result. Use Email when sending directly to someone. Use Print when you need to adjust margins, page range, or orientation before saving.' },
       { type: 'h2', text: 'What do I get when I convert Google Docs to PDF?' },
+      { type: 'h3', text: 'What survives the export' },
       { type: 'list', items: [
         'All text formatting — bold, italic, headings, lists, and tables',
         'Images, charts, and embedded drawings',
@@ -51,6 +53,7 @@ export const newPosts2: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Converting on iPhone or Android' },
       { type: 'p', text: 'The Google Docs mobile app supports PDF export directly:' },
+      { type: 'h3', text: 'Export from the mobile app' },
       { type: 'steps', items: [
         'Open the Google Docs app and open your document.',
         'Tap the three-dot menu in the top right.',
@@ -60,6 +63,7 @@ export const newPosts2: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Converting multiple Google Docs at once' },
       { type: 'p', text: 'Google Drive lets you batch-export multiple documents as PDFs:' },
+      { type: 'h3', text: 'Batch export from Google Drive' },
       { type: 'steps', items: [
         'Open Google Drive.',
         'Select multiple Docs files by holding Ctrl or Cmd and clicking each one.',
@@ -92,6 +96,7 @@ export const newPosts2: BlogPost[] = [
     published: '2026-08-26',
     updated: '2026-12-06',
     tool: 'jpg-to-pdf',
+    experience: 'I combine receipt photos and scanned pages into one PDF before sending them anywhere, because a single ordered file beats ten loose images. I rename the files 01, 02, 03 first so the pages land in the right order.',
     blocks: [
       { type: 'p', text: 'You have ten photos of receipts, five scanned pages, or a set of screenshots that need to become a single document. Sending them as individual image files is messy — some get lost, the order gets scrambled, and the recipient has to open each one separately.' },
       { type: 'p', text: 'Combining images into one PDF gives you a single, ordered file that opens identically on every device. Here is how to do it in your browser in seconds.' },
@@ -104,6 +109,7 @@ export const newPosts2: BlogPost[] = [
       ] },
       { type: 'p', text: 'The conversion runs entirely in your browser — no files are uploaded to any server. The original image quality is preserved because the image data is embedded into the PDF without re-encoding.' },
       { type: 'h2', text: 'Supported image formats' },
+      { type: 'h3', text: 'Formats the tool accepts' },
       { type: 'table', head: ['Format', 'Works?', 'Notes'], rows: [
         ['JPG / JPEG', 'Yes', 'Most common format for photos and scans'],
         ['PNG', 'Yes', 'Best for screenshots and images with transparency'],
@@ -118,6 +124,7 @@ export const newPosts2: BlogPost[] = [
       { type: 'callout', title: 'Naming tip', text: 'If your images are not numbered, rename them before combining: 01_front.jpg, 02_page2.jpg, 03_back.jpg. This ensures the PDF pages are in the right order even if the tool does not offer drag-and-drop reordering.' },
       { type: 'h2', text: 'Page size and orientation' },
       { type: 'p', text: 'By default, each image is fitted to a standard page size — usually A4 or US Letter. This means:' },
+      { type: 'h3', text: 'How images fit the page' },
       { type: 'list', items: [
         'Landscape images get landscape pages automatically',
         'Portrait images get portrait pages',
@@ -131,6 +138,7 @@ export const newPosts2: BlogPost[] = [
       { type: 'p', text: 'The browser-based tool works on mobile devices. Open it in Safari or Chrome, select images from your camera roll or file manager, arrange them, and download the PDF. The process is identical to desktop.' },
       { type: 'p', text: 'On iPhone, you can select multiple photos directly from the Photos app. On Android, select multiple images from your gallery or file manager.' },
       { type: 'h2', text: 'When to use PDF instead of sending images directly' },
+      { type: 'h3', text: 'When a PDF beats separate images' },
       { type: 'list', items: [
         'When you need images in a specific order — PDFs enforce page sequence',
         'When submitting to a form or portal that requires PDF',
@@ -161,6 +169,7 @@ export const newPosts2: BlogPost[] = [
     published: '2026-08-26',
     updated: '2026-12-06',
     tool: 'ocr-pdf',
+    experience: 'I have pulled text out of scanned contracts in the browser without installing anything, and the step that matters most is picking the right document language. A French letter recognised as English loses every accent.',
     blocks: [
       { type: 'p', text: 'You have a scanned document — a contract, a receipt, a page from a book — and you need the text out of it. You select the text, nothing happens. You try to copy it, and you get an image instead. That is because scanned PDFs contain pictures of text, not actual text characters. Here is how to extract text from a scanned PDF without installing any software.' },
       { type: 'h2', text: 'How do I extract text from scanned PDF without software?' },
@@ -174,6 +183,7 @@ export const newPosts2: BlogPost[] = [
       { type: 'p', text: 'Recognition runs on your own device. The first time you use a language, its recognition model is downloaded once and cached by the browser; your document itself is never sent anywhere. There are 44 languages to choose from.' },
       { type: 'h2', text: 'Getting the text out as plain text or Word' },
       { type: 'p', text: 'The OCR tool gives you a searchable PDF rather than a text box. From there you have three ways to get at the words:' },
+      { type: 'h3', text: 'Three ways to get at the words' },
       { type: 'list', items: [
         'Open the searchable PDF in any viewer, select the text and copy it — best for a paragraph or two.',
         'Run the searchable PDF through PDF to Word to get an editable .docx with the text of each page.',
@@ -183,6 +193,7 @@ export const newPosts2: BlogPost[] = [
       { type: 'h2', text: 'Extract text from a scanned PDF on your phone' },
       { type: 'p', text: 'Extracting text from a scanned PDF on your phone uses the same browser OCR: open the OCR PDF tool in the phone browser, add the scanned PDF from Files or Drive, pick the language and start recognition. The recognition model downloads once and is cached, so the second scan is faster. Long documents are the one limit — a 50-page scan is heavy work for a phone browser, so for those, use a computer and the same tool.' },
       { type: 'h2', text: 'What OCR does and does not do' },
+      { type: 'h3', text: 'What OCR can and cannot do' },
       { type: 'table', head: ['OCR does', 'OCR does not'], rows: [
         ['Turn images of printed text into real, selectable characters', 'Rebuild the layout as editable paragraphs, columns or tables'],
         ['Make the PDF searchable with Ctrl + F', 'Read messy or cursive handwriting reliably'],
@@ -209,6 +220,7 @@ export const newPosts2: BlogPost[] = [
       { type: 'h2', text: 'Extracting text on a phone' },
       { type: 'p', text: 'The OCR tool works in Safari and Chrome on iPhone and Android for scanned PDFs. For a paper document in front of you, the Scan PDF tool is quicker: photograph the page, and its Copy text option recognizes the words on the phone so you can copy them straight to the clipboard.' },
       { type: 'h2', text: 'Getting a better result' },
+      { type: 'h3', text: 'Language, quality and page choice' },
       { type: 'list', items: [
         'Pick the right language. Recognizing a French letter as English loses every accent.',
         'For a long document where you need one section, pull those pages out with Extract Pages first — OCR processes every page of the file it is given.',
@@ -239,6 +251,7 @@ export const newPosts2: BlogPost[] = [
     published: '2026-08-26',
     updated: '2026-12-06',
     tool: 'scan-pdf',
+    experience: 'I make PDFs on my iPhone from photos, scans and web pages, and Files is where they all end up. The fastest route for photos is still Save to Files, then long-press and Create PDF.',
     blocks: [
       { type: 'p', text: 'The fastest way to make a PDF on iPhone is from a photo: open it in Photos, tap Share, choose Save to Files, then long-press it in Files and tap Create PDF. Files also scans paper documents, and the Share → Print trick turns web pages, notes and emails into PDFs. All eight free methods are below.' },
       { type: 'h2', text: 'How do I make a PDF on iPhone?' },
@@ -251,6 +264,7 @@ export const newPosts2: BlogPost[] = [
         'A PDF you need to view, fill in or sign → the Preview app (iOS 26 and later)',
       ] },
       { type: 'h2', text: 'Method 1: Files app → Create PDF (fastest for photos)' },
+      { type: 'h3', text: 'Start in Photos, finish in Files' },
       { type: 'steps', items: [
         'In Photos, select the pictures, tap Share and choose Save to Files. Skip this if the files are already in Files.',
         'Open the Files app and go to the folder you saved them in.',
@@ -281,6 +295,7 @@ export const newPosts2: BlogPost[] = [
         'Microsoft Word: tap ⋯ → Export (or Share) → PDF.',
         'Google Docs: tap ⋯ → Share & export → Send a copy → PDF.',
       ] },
+      { type: 'h3', text: 'Exporting keeps text selectable' },
       { type: 'p', text: 'Exporting from the original app keeps text selectable and links clickable, which a printed or scanned copy does not.' },
       { type: 'h2', text: 'Method 6: Start from a blank note' },
       { type: 'p', text: 'Need a quick one-page PDF from scratch — a letter, a list, a signed note? Type it in Notes, then use the Print → pinch → Save to Files route. For proper formatting, write it in Pages and export instead.' },
@@ -294,6 +309,7 @@ export const newPosts2: BlogPost[] = [
       { type: 'p', text: 'The usual cause is that the files are still in Photos rather than in Files — save them to Files first, then select them there. It also disappears if one of the selected files is a type Create PDF does not accept, so try a single photo on its own to confirm. On older iOS versions the option sits under the three-dot menu at the bottom right after tapping Select; updating iOS also restores it when it has gone missing after an update.' },
       { type: 'callout', title: 'Check the size before you send it', text: 'Photos straight off an iPhone are large, and a ten-photo PDF can be 30 MB or more — over many email and upload-form limits. In Files, long-press the PDF and tap Get Info to see its size, and compress it before attaching if it is over the limit.' },
       { type: 'h2', text: 'Which method should you use?' },
+      { type: 'h3', text: 'Method by starting point' },
       { type: 'table', head: ['What you have', 'Best method', 'Keeps text selectable?', 'Limits'], rows: [
         ['Photos or screenshots', 'Files → Create PDF', 'No (images)', 'No layout control; images only'],
         ['A paper document or receipt', 'Files → Scan Documents', 'No, unless you OCR it', 'Scanner cannot use photos from your library'],
