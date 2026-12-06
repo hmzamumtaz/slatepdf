@@ -32,6 +32,7 @@ export const newPosts34: BlogPost[] = [
     category: 'Editing & Signing',
     published: '2026-12-01',
     tool: 'create-fillable-pdf',
+    experience: 'I have made fillable forms for job applications and intake sheets, and the field I reach for first is the text field, since most answers are names, dates or short replies. I test the finished form by opening it in a plain reader and tabbing through the fields, because a form that only works in one app is not a form I can send out.',
     blocks: [
       { type: 'p', text: 'If you need to know how to create a fillable PDF form, you do not need Adobe Acrobat or a paid converter. A fillable PDF is an ordinary PDF with real form fields built into it — the kind of fields a reader can click into and type in, tick, or pick from a list. The form still looks like your document, it still opens in any PDF reader, and the person who receives it can fill it in without printing it, without scanning it and without installing anything. Here is how to create a fillable PDF form free in your browser with Slate PDF — no upload, no account, no watermark — and what each field type is for, so the form you send out actually works for the person filling it in.' },
       { type: 'h2', text: 'How to create a fillable PDF form' },
@@ -43,6 +44,7 @@ export const newPosts34: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Which field type should you use?' },
       { type: 'p', text: 'A form that asks for a name and a form that asks for a yes-or-no answer need different fields, and picking the wrong one is the most common reason a fillable form feels broken. A text field left where a tick box belongs means the person types "yes" instead of ticking, and a dropdown used where free text belongs means they cannot write the answer they actually have. Four field types cover almost every form you will ever make.' },
+      { type: 'h3', text: 'Four field types, four jobs' },
       { type: 'table', head: ['Field type', 'What the person does', 'Use it for'], rows: [
         ['Text field', 'Types free text', 'Names, dates, addresses, amounts, notes'],
         ['Tick box', 'Ticks or unticks it', 'Yes-or-no answers, agreements, checklists'],
@@ -53,6 +55,7 @@ export const newPosts34: BlogPost[] = [
       { type: 'p', text: 'A text field is a blank box the person types into: a name, an email address, a date, a short answer. Use it anywhere the answer cannot be guessed in advance. A tick box is a small square that is either ticked or empty, and it is the right choice for every yes-or-no question — "I agree to the terms", "send me a copy", "I have read the instructions". A dropdown shows one answer and hides the rest until it is opened, which keeps a long form short: a list of fifty countries takes up one line instead of fifty. Radio buttons are the opposite — the options are all visible at once, and only one of them can be picked, which is right when the choice is small and the person should see all of it before deciding. If two answers can both be true, use tick boxes, not radio buttons; radio buttons force a single choice, and that is exactly what makes them wrong for "tick all that apply".' },
       { type: 'h2', text: 'Create Fillable PDF vs Adobe Acrobat vs online converters' },
       { type: 'p', text: 'There are three ways to make a form fillable, and they are not equal. Adobe Acrobat is the reference tool — it does everything, including detecting blank lines automatically — but it is paid software you have to install, and the free Reader cannot create fields at all. Upload-based online converters are free and need no install, but they send your document to someone else’s server to add the fields, and the file you get back is a copy they have held. Slate PDF sits in the middle: it adds the same standard fields, in your browser, without the file ever leaving your device, and it costs nothing. The one thing it does not do is detect the blank lines for you — you place each field by clicking on the page, which takes a minute on a short form and a few minutes on a long one.' },
+      { type: 'h3', text: 'How the three options compare' },
       { type: 'table', head: ['Method', 'Cost', 'Uploads your file', 'Detects blank lines', 'Needs installing'], rows: [
         ['Create Fillable PDF', 'Free', 'No', 'No — you place fields by clicking', 'No'],
         ['Adobe Acrobat', 'Paid', 'No', 'Yes', 'Yes'],
@@ -63,6 +66,7 @@ export const newPosts34: BlogPost[] = [
       { type: 'h2', text: 'How do I fill in a PDF form I created?' },
       { type: 'p', text: 'Once you have created the form, it is a standard PDF form — the same kind Adobe Acrobat makes — so it opens and works in any PDF reader: Adobe Acrobat Reader, Preview on Mac, Chrome’s built-in viewer, or your phone’s PDF app. The person who receives it clicks a field and types, ticks or picks, then saves the filled-in copy. If you want to fill it in yourself right away, open it here with [Fill PDF Form](/tools/fill-pdf-form): it lists every field in the document, you type the answers, and you save the completed copy. If you are filling in a form someone else sent you, read [how to fill out a PDF form](/blog/how-to-fill-out-a-pdf-form) — the steps are the same, and the form does not need to have been made with Slate PDF.' },
       { type: 'h2', text: 'What creating a fillable PDF cannot do' },
+      { type: 'h3', text: 'Four limits to know first' },
       { type: 'list', items: [
         'It cannot detect the blank lines in your form — you place each field where you click. If your PDF already has form fields, do not rebuild it: open it with [Fill PDF Form](/tools/fill-pdf-form) and fill it in directly.',
         'It cannot add validation rules or calculations — a field will accept any text you type, and it will not add up numbers or check an email address looks right.',

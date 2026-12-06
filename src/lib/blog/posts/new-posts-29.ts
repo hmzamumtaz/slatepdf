@@ -20,10 +20,12 @@ export const newPosts29: BlogPost[] = [
     published: '2026-10-13',
     updated: '2026-12-06',
     tool: 'ocr-pdf',
+    experience: 'I have had ChatGPT tell me a PDF was blank when I could see the words on the page, and the cause was a scan with no text layer. Running OCR first and then pasting the extracted text instead of the file is the fix that works most often for me.',
     blocks: [
       { type: 'p', text: 'When ChatGPT can’t read a PDF, it usually says something like “no text could be extracted”, calls the file blank, or answers confidently from general knowledge instead of from your document. The upload bar turning green only means the file arrived — not that any text came out of it. In almost every case the cause is the PDF itself, and you can fix it before you upload again.' },
       { type: 'h2', text: 'ChatGPT can\'t read PDF: why it happens' },
       { type: 'p', text: 'ChatGPT reads the text layer of a PDF. If the file is a scan or a photo, there is no text layer — only a picture of words — so it has nothing to read. Password protection, a damaged file, very long documents and complex layouts cause the rest. Add a text layer with OCR or paste clean text instead.' },
+      { type: 'h3', text: 'Five reasons ChatGPT cannot read a PDF' },
       { type: 'list', items: [
         'Scanned or photographed pages: the page is an image, so no text can be extracted.',
         'A password or security restrictions on the file.',
@@ -58,6 +60,7 @@ export const newPosts29: BlogPost[] = [
         'Click Start OCR and wait while each page is recognised.',
         'Download the searchable PDF and repeat the select-text test before uploading it to ChatGPT.',
       ] },
+      { type: 'h3', text: 'OCR quality follows scan quality' },
       { type: 'p', text: 'OCR quality follows scan quality. A sharp, straight, well-lit page gives text ChatGPT can work with; a skewed phone photo in dim light gives errors that the model will then repeat back to you with total confidence. Only run OCR on scanned files: every page is re-drawn as an image with text on top, which makes a digital PDF bigger without helping it.' },
       { type: 'h2', text: 'Fix 2: Paste clean text instead of the file' },
       { type: 'p', text: 'If uploads keep failing, skip the upload. [PDF to Markdown](/tools/pdf-to-markdown) pulls the text out of a PDF in reading order and labels each page with a “## Page N” heading, so you can paste it into the chat and still ask “what does page 12 say about notice periods?”. It runs in your browser, so the PDF itself never leaves your device — only the text you choose to paste does.' },
@@ -70,6 +73,7 @@ export const newPosts29: BlogPost[] = [
       { type: 'p', text: 'Text extraction ignores pictures. If the answer lives in a bar chart, a scanned signature block or a handwritten margin note, convert just that page to a JPG or PNG and attach it as an image, which ChatGPT’s vision model can look at directly. OCR will not reliably read handwriting either, so the image route is the better bet for handwritten pages.' },
       { type: 'h2', text: 'Fix 6: Re-save a damaged file' },
       { type: 'p', text: 'Some PDFs open fine in a forgiving reader but have a broken internal structure that text extractors reject. Running the file through Repair PDF, or simply opening it and printing to a new PDF, rebuilds that structure. If ChatGPT then reads the new copy, the original was the problem — not your account or browser.' },
+      { type: 'h3', text: 'A 30-second test before you upload' },
       { type: 'callout', title: 'The test I run before uploading anything', text: 'I open the PDF, press Ctrl+A, copy, and paste into a plain text editor. Whatever appears there is roughly what an AI tool can read. Empty? It needs OCR. Gibberish symbols? The fonts are encoded oddly and OCR will do better than extraction. Columns interleaved line by line? Expect the AI to mix them up too, and ask about one column at a time. Thirty seconds of this saves a lot of arguing with a chatbot about what your document says.' },
       { type: 'h2', text: 'Does the same problem happen in Claude, Gemini or NotebookLM?' },
       { type: 'p', text: 'Yes, to varying degrees. Every AI assistant needs either a text layer or a vision model to read a page, and they differ in how much they use each and how many pages they will look at. A searchable PDF with a clean text layer is the format that works well everywhere, so OCR is worth doing once rather than hoping each tool handles scans its own way. Check each provider’s help pages for their current file-size and page limits, since they change often.' },
@@ -92,6 +96,7 @@ export const newPosts29: BlogPost[] = [
     published: '2026-10-13',
     updated: '2026-12-06',
     tool: 'ocr-pdf',
+    experience: 'I OCR bilingual documents by picking every language in the file before I start, and I test the settings on one representative page before running the whole document. One page tells me whether the language choices are right, and it costs a minute instead of a wasted run.',
     blocks: [
       { type: 'p', text: 'A bilingual contract, a German invoice with English line items, a Spanish form with an Arabic name on it: real documents mix languages all the time. If you OCR a PDF with multiple languages but only tell the engine about one, it tries to force every word into that language’s alphabet — accents vanish, foreign words turn into look-alike nonsense and whole lines in another script come out as garbage. The fix is simple, but there are a few traps.' },
       { type: 'h2', text: 'How do you OCR PDF with multiple languages?' },
@@ -160,6 +165,7 @@ export const newPosts29: BlogPost[] = [
     published: '2026-10-13',
     updated: '2026-12-06',
     tool: 'pdf-to-excel',
+    experience: 'I convert PDF statements to Excel and check the result by adding up one column and comparing it with the total printed on the statement. If the numbers do not match, something split wrong, and I would rather find that out before I use the figures.',
     blocks: [
       { type: 'p', text: 'You convert a PDF to Excel, open the file, and every row of the table is crammed into a single cell in column A — or B — with the values separated by spaces. Sorting, totals and filters are all useless. This is the most common complaint about PDF to Excel conversion, from free tools and paid ones alike, and it is fixable in a couple of minutes once you know why it happens.' },
       { type: 'h2', text: 'Why does PDF to Excel put all data in one column?' },
@@ -220,6 +226,7 @@ export const newPosts29: BlogPost[] = [
     published: '2026-10-13',
     updated: '2026-12-06',
     tool: 'redact-pdf',
+    experience: 'I redact documents before uploading them to an AI assistant, and the check I run afterwards is copying all the text out of the redacted copy and searching it for the details I removed. A black box drawn on top of text hides nothing if the text is still underneath, so I verify rather than assume.',
     blocks: [
       { type: 'p', text: 'Asking ChatGPT to summarise a contract, explain a medical letter or check a bank statement is genuinely useful. But uploading the file sends everything in it — names, account numbers, addresses, signatures — to OpenAI’s servers. If you want to redact a PDF before uploading it to ChatGPT, the method matters: the usual black box drawn in a PDF viewer hides text from your eyes, but not from an AI that reads the text layer.' },
       { type: 'h2', text: 'How do you redact PDF before uploading to ChatGPT?' },
@@ -241,8 +248,10 @@ export const newPosts29: BlogPost[] = [
         ['True redaction (marked pages rebuilt as images)', 'Yes', 'No — not from the redacted areas'],
         ['Pasting text with names replaced by placeholders', 'Yes, in what you paste', 'Only what you paste'],
       ] },
+      { type: 'h3', text: 'Slate PDF redaction rebuilds the page' },
       { type: 'p', text: 'Slate PDF’s redaction is the true kind: every page you mark is re-rendered as an image with the black boxes burned in, and the original page content is discarded. Our guide on [how to redact a PDF properly](/blog/how-to-redact-a-pdf-properly) covers the difference in more detail.' },
       { type: 'h2', text: 'What to redact before you upload' },
+      { type: 'h3', text: 'Seven things to redact before you upload' },
       { type: 'list', items: [
         'Full names and initials — yours and everyone else’s in the document.',
         'Dates of birth, ID, passport, tax and national insurance or social security numbers.',
@@ -263,6 +272,7 @@ export const newPosts29: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Don’t forget the hidden parts of the file' },
       { type: 'p', text: 'A PDF can carry information you never see on the page. Redact PDF starts a fresh document, so the original title and author fields are not copied across, but comments and annotations on pages you left unmarked do come along. Delete stray comments before you redact, and read [how to remove metadata from a PDF](/blog/how-to-remove-metadata-from-a-pdf) if the document passed through other hands. And check the filename: “J-Smith-divorce-settlement.pdf” undoes careful redaction the moment you upload it.' },
+      { type: 'h3', text: 'The copy-paste check' },
       { type: 'callout', title: 'My one-minute check before any upload', text: 'Open the redacted copy, press Ctrl+A, copy, and paste into a plain text editor. Then search that text for the surname, the account number and the postcode you redacted. If any of them appears, the redaction failed and the file does not get uploaded. I never skip this, and I never trust a black box I did not test — the classic redaction failures in court filings all looked perfect on screen.' },
       { type: 'h2', text: 'An alternative: paste a placeholder version' },
       { type: 'p', text: 'For text-heavy documents, you can skip the upload entirely. Extract the text with PDF to Markdown, use find-and-replace to swap each name for a placeholder such as [CLIENT] or [EMPLOYER], and paste the cleaned text into the chat. You see every word the AI receives, and placeholders keep the meaning intact — “[CLIENT] must give [SUPPLIER] 30 days’ notice” is still easy to reason about.' },

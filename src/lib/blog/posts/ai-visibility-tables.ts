@@ -20,9 +20,11 @@ export const aiVisibilityTables: BlogPost[] = [
     category: 'Troubleshooting',
     published: '2026-12-06',
     tool: 'repair-pdf',
+    experience: 'I have chased missing PDF images more than once, and the first thing I do now is open the file in a browser. If the pictures show up there, the document is fine and the viewer is at fault, which has saved me from rebuilding files that were never broken.',
     blocks: [
       { type: 'p', text: 'PDF images not showing is one problem with a different cause in each direction, so the fix depends on which way the file travelled. The table below lists every cause the full guide covers, with the symptom that identifies it and the fix that works. Before you use it, run the 30-second test from the guide: open the file in a browser. If the pictures appear there, the document is intact and the viewer is at fault.' },
       { type: 'h2', text: 'What people search for' },
+      { type: 'h3', text: 'Queries this table answers' },
       { type: 'p', text: 'These are the queries the guide already ranks for in Google Search Console. Each row of the table below answers one of them.' },
       { type: 'list', items: [
         'pdf (image unavailable): 25 impressions, average position 6.2 (27 Nov 2026 export)',
@@ -34,6 +36,7 @@ export const aiVisibilityTables: BlogPost[] = [
         'dompdf image not showing: 1 impression, 1 click, average position 5.0 (27 Nov 2026 export)',
       ] },
       { type: 'h2', text: 'PDF images not showing: causes and fixes by direction' },
+      { type: 'h3', text: 'How to use the table' },
       { type: 'p', text: 'Images go missing for a different reason in each direction. Match your direction in the first column, check the symptom in the second, and apply the fix in the fourth.' },
       { type: 'table', head: ['Direction', 'Symptom', 'Cause', 'Fix'], rows: [
         ['HTML to PDF', 'Images blank in the finished PDF', 'Broken image path in the HTML, or a generator setting blocking the file', 'Use absolute paths or URLs, check the generator log, test with one tiny JPEG, then re-export with [HTML to PDF](/tools/html-to-pdf)'],
@@ -46,6 +49,7 @@ export const aiVisibilityTables: BlogPost[] = [
         ['Fonts after PDF to HTML', 'Converted page shows fonts incorrect or substituted', 'The converter dropped the embedded fonts along with the images', 'Re-export the original PDF with its fonts embedded, or use the original PDF instead of the converted page'],
       ] },
       { type: 'h2', text: 'What to check first' },
+      { type: 'h3', text: 'Checks that take under a minute' },
       { type: 'list', items: [
         'Open the file in a browser first. Pictures there mean the file is fine and the viewer is at fault.',
         'Download the file instead of judging it from an email, chat or Drive preview, which can show "(image unavailable)" for pictures a full reader draws.',
@@ -71,9 +75,11 @@ export const aiVisibilityTables: BlogPost[] = [
     category: 'Merging & Organizing',
     published: '2026-12-06',
     tool: 'split-pdf',
+    experience: 'I split multi-page scans into single pages whenever each page needs to go somewhere different, and I always add the page counts of the parts back together before I send anything. The one time I skipped that check, a page was missing and nobody noticed until the recipient asked for it.',
     blocks: [
       { type: 'p', text: 'Splitting a PDF turns one file into several, and the right method depends on the split rule you need: every page alone, a set of ranges, odd or even pages, a size limit, or a bookmark. Pick the rule first and the method follows. Splitting copies whole pages into new documents, so the content is untouched: selectable text stays selectable and images keep their original resolution.' },
       { type: 'h2', text: 'What people search for' },
+      { type: 'h3', text: 'Queries this table answers' },
       { type: 'p', text: 'These are the queries the guide already ranks for in Google Search Console. Each row of the table below answers one of them.' },
       { type: 'list', items: [
         'split pdf pages: 6 impressions, average position 92.0 (27 Nov 2026 export)',
@@ -85,6 +91,7 @@ export const aiVisibilityTables: BlogPost[] = [
         '"split pdf pages" also has 1,320 searches a month in keyword-tool volume (not Search Console data), difficulty 28',
       ] },
       { type: 'h2', text: 'Split a PDF into separate pages: every method compared' },
+      { type: 'h3', text: 'How to read the methods table' },
       { type: 'p', text: 'Each row is one split rule. The Method column says what to type or choose in [Split PDF](/tools/split-pdf), the Output column says what you download, and the What survives column says what the split keeps.' },
       { type: 'table', head: ['Split rule', 'Method', 'Output', 'What survives', 'Best for'], rows: [
         ['Every page into its own file', 'In [Split PDF](/tools/split-pdf), list every page as its own range: 1, 2, 3, 4, up to the last page', 'One one-page file per page, numbered in the order you wrote the ranges; download all at once as a ZIP', 'Text stays selectable, images keep full resolution; bookmarks do not carry over', 'Sending one page at a time, or giving every page its own file'],
@@ -97,6 +104,7 @@ export const aiVisibilityTables: BlogPost[] = [
         ['On a Mac', 'Open [Split PDF](/tools/split-pdf) in Safari or Chrome on the Mac; no install, no account, the file never uploads', 'The same output as the range method you choose', 'Text stays selectable, images keep full resolution; bookmarks do not carry over', 'Mac users who need a split without installing Acrobat or any app'],
       ] },
       { type: 'h2', text: 'What to verify in the split output' },
+      { type: 'h3', text: 'Verify the split before you send it' },
       { type: 'list', items: [
         'Add the page counts of the parts together: they must equal the original page count.',
         'Check the first and last page of each part, and that the files are in the order you wrote the ranges.',

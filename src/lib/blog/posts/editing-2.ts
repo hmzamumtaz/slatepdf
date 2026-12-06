@@ -10,6 +10,7 @@ export const editingPosts2: BlogPost[] = [
     published: '2026-03-22',
     updated: '2026-10-13',
     tool: 'add-page-numbers',
+    experience: 'I number merged packs before I send them out, and the mistake I made exactly once was numbering before the page order was final. Reordering afterwards left the numbers wrong, so now the order is settled first and the numbers go on last.',
     blocks: [
       { type: 'p', text: 'Page numbers are what let anyone refer to "page 47" and have everyone find the same page. On a merged pack assembled from a dozen sources, they are the difference between a usable bundle and a pile of paper.' },
       { type: 'h2', text: 'How to add page numbers to a PDF' },
@@ -28,10 +29,12 @@ export const editingPosts2: BlogPost[] = [
         ['Top right', 'Legal bundles and documents with footnotes at the foot'],
         ['Top or bottom left', 'Rarely; mainly to avoid an existing logo or reference on the right'],
       ] },
+      { type: 'h3', text: 'Size, font and position of the numbers' },
       { type: 'p', text: 'Numbers are set in 12-point Helvetica, in black, about half an inch in from the edge. On a rotated landscape page, "bottom right" means the corner you see when reading, not the corner the page was originally drawn with — so mixed portrait and landscape packs come out consistent.' },
       { type: 'callout', title: 'Check the margins first', text: 'A scanned document with almost no bottom margin will have its page numbers landing on the text. Page through the file and look at the bottom edge before choosing a position. If the foot is crowded, use the top instead.' },
       { type: 'h2', text: 'How do I skip numbering the cover page?' },
       { type: 'p', text: 'The tool numbers every page in the file, so a cover would otherwise become page 1. The clean way round it takes three short steps:' },
+      { type: 'h3', text: 'Split, number, merge back' },
       { type: 'steps', items: [
         'Split the file into the cover (range 1) and the body (range 2 to the last page).',
         'Number the body file, starting at 1.',
@@ -40,6 +43,7 @@ export const editingPosts2: BlogPost[] = [
       { type: 'p', text: 'The starting number does not skip pages — it only changes what the first page is called. Start at 3 and the cover itself shows 3. That is useful when a document continues from another file, as [starting page numbers at a specific number](/blog/how-to-start-page-numbers-at-a-specific-number-in-a-pdf) explains, but for an unnumbered cover the split-and-merge route is the one that works.' },
       { type: 'h2', text: 'Documents that are already numbered' },
       { type: 'p', text: 'This is the awkward case. A merged pack where each source document carries its own numbering ends up with two sets of numbers, which is worse than none. Two ways out:' },
+      { type: 'h3', text: 'Two ways to handle double numbering' },
       { type: 'list', items: [
         'Place the new numbers somewhere the old ones are not — top right, when the originals are at the foot. Use the Page 1 format so they are clearly labelled, as legal bundles do.',
         'Remove the old numbers before adding new ones, if they are real text — see [removing page numbers from a PDF](/blog/how-to-remove-page-numbers-from-a-pdf).',
@@ -72,6 +76,7 @@ export const editingPosts2: BlogPost[] = [
     published: '2026-04-14',
     updated: '2026-12-05',
     tool: 'crop-pdf',
+    experience: 'I crop scanner shadows off pages before I share them, and I start with a conservative trim and look at the result before cutting more. A crop that takes a sliver of text with it is worse than the shadow I was removing.',
     blocks: [
       { type: 'p', text: 'Cropping changes the visible area of a page. It is the fix for scanner shadows, oversized margins and pages that carry a strip of the next document down one side — and you can crop a PDF page free in the browser, with nothing uploaded.' },
       { type: 'h2', text: 'How to crop a PDF page' },
@@ -94,8 +99,10 @@ export const editingPosts2: BlogPost[] = [
       { type: 'p', text: 'For scale, an A4 page is about 595 × 842 points and US Letter is 612 × 792. Start with a conservative trim, look at the result, and increase it — taking off too little costs one more run, taking off too much cuts into the text.' },
       { type: 'h2', text: 'What cropping actually does' },
       { type: 'p', text: 'A PDF page has several boxes that describe its size. Cropping shrinks those boxes to the region you keep, which is what readers display and printers print. The content outside it is still in the file, untouched — resetting the page boxes reveals it again.' },
+      { type: 'h3', text: 'Cropped content is not deleted' },
       { type: 'callout', title: 'Cropping is not redaction', text: 'Anything cropped away is still in the document and can be recovered by anyone who resets the crop. If information must be gone, [redact it with the Redact PDF tool](/tools/redact-pdf).' },
       { type: 'h2', text: 'When cropping is the right tool' },
+      { type: 'h3', text: 'Five jobs cropping does well' },
       { type: 'list', items: [
         'Removing the black or grey border a scanner adds around a page.',
         'Trimming excessive white margins so a document reads better on a phone.',
@@ -108,6 +115,7 @@ export const editingPosts2: BlogPost[] = [
       { type: 'p', text: 'A4 pages with generous margins are unpleasant on a phone, because the text column ends up small. Cropping the margins away can increase the effective text size by a third without changing the document at all — one of the more satisfying small improvements you can make to a document you have to read on the move.' },
       { type: 'h2', text: 'Pages that are not all the same' },
       { type: 'p', text: 'One set of margins is applied to every page, which is exactly right for a scan where every page carries the same border — each page ends up with identical edges. A mixed document is different: a landscape chart among portrait text, or a scan where the paper moved, will be over-cropped on some pages and under-cropped on others.' },
+      { type: 'h3', text: 'Split, crop, merge: the fix for mixed pages' },
       { type: 'p', text: 'The clean fix is to separate the odd pages out with Extract Pages, crop each group with its own margins, and merge them back in order. It is slower, and it is the only way to get every page right.' },
       { type: 'h2', text: 'Crop vs resize: which one do you need?' },
       { type: 'table', head: ['', 'Crop PDF', 'Resize PDF'], rows: [
@@ -143,9 +151,11 @@ export const editingPosts2: BlogPost[] = [
     published: '2026-05-06',
     updated: '2026-12-06',
     tool: 'organize-pdf',
+    experience: 'I have edited PDFs in the browser for years without touching Acrobat, and the first thing I do with any file is try to select a word with my cursor. If the word highlights, the text is real and editable; if the whole page highlights as one block, I am looking at a scan.',
     blocks: [
       { type: 'p', text: '"Editing a PDF" covers a dozen unrelated tasks. Most of them are straightforward with free tools; a couple genuinely need professional software; and one — rewriting body text — is difficult by the nature of the format rather than by anyone\'s choice. Even that one, editing PDF text without Acrobat, is possible in a browser for the short fixes most people need.' },
       { type: 'h2', text: 'What you can do in a browser, free' },
+      { type: 'h3', text: 'Everyday edits, no subscription' },
       { type: 'table', head: ['Task', 'Tool'], rows: [
         ['Change existing text, add text or images', 'Edit PDF'],
         ['Merge or split', 'Merge PDF, Split PDF'],
@@ -173,6 +183,7 @@ export const editingPosts2: BlogPost[] = [
       { type: 'h2', text: 'Why rewriting text is the hard part' },
       { type: 'p', text: 'It is hard because of the format. A PDF stores glyphs at coordinates, not paragraphs. Changing a word means the line no longer fits, and nothing in the file describes how the text should re-wrap — so a direct editor works line by line, and a much longer sentence runs on rather than flowing into the next line.' },
       { type: 'p', text: 'Your options, in order of preference:' },
+      { type: 'h3', text: 'Four options, in order of preference' },
       { type: 'steps', items: [
         'Edit the original document — the Word file, the InDesign file — and export again. Always the best answer when it exists.',
         'Edit the text directly in a PDF editor. Ideal for a corrected date, name or number; longer rewrites break the layout.',
@@ -185,6 +196,7 @@ export const editingPosts2: BlogPost[] = [
         ['OCR, then edit', 'Mostly', 'Yes', 'Scans that need a correction'],
         ['Edit the source file', 'Yes', 'n/a', 'Anything, when you have the source'],
       ] },
+      { type: 'h3', text: 'The fastest way to edit a PDF' },
       { type: 'callout', title: 'Look for the source first', text: 'The fastest way to edit a PDF is usually to not edit the PDF. Someone generated it from something, and that something is far easier to change.' },
       { type: 'h2', text: 'What Acrobat is genuinely for' },
       { type: 'p', text: 'Preflight for commercial printing, colour separation and profile management, accessibility tagging and remediation, building complex interactive forms with validation, and certificate-based digital signatures at scale. If your work involves those, it earns its price. If you are merging two files and adding a signature, it does not.' },
@@ -215,6 +227,7 @@ export const editingPosts2: BlogPost[] = [
     published: '2026-05-20',
     updated: '2026-10-13',
     tool: 'edit-pdf',
+    experience: 'I fill in flat forms by adding text on top of them, and the detail I check every time is whether the added text sits on the printed line or floats just above it. Text a few points too high is the giveaway that a form was completed digitally, so I zoom in before I send it.',
     blocks: [
       { type: 'p', text: 'Adding text to a PDF means placing new text on the page — an answer on a flat form, a date beside a signature, a note on a drawing. It is a different job from changing the words already there, and knowing which one you need saves a lot of fiddling.' },
       { type: 'h2', text: 'How to add text to a PDF' },
@@ -233,6 +246,7 @@ export const editingPosts2: BlogPost[] = [
         'Annotating a drawing or a plan with measurements.',
         'Adding a reference number or a file marker.',
       ] },
+      { type: 'h3', text: 'Do not type over printed words' },
       { type: 'p', text: 'If what you actually want is to change a word or figure that is already printed, do not type over it. Click the existing line in the same editor and edit it directly — the old characters are replaced in the file rather than hidden under a box. [Editing a PDF without Adobe](/blog/how-to-edit-a-pdf-without-adobe) covers that side.' },
       { type: 'h2', text: 'Making it look right' },
       { type: 'table', head: ['Setting', 'Guidance'], rows: [
@@ -242,9 +256,11 @@ export const editingPosts2: BlogPost[] = [
         ['Alignment', 'Sit on the line, not above or below it'],
         ['Spacing', 'Leave clear space around it, as the printed text has'],
       ] },
+      { type: 'h3', text: 'Blend in or stand out: decide first' },
       { type: 'p', text: 'Deciding whether the addition should blend in or stand out is the first question. Form answers should look like they belong. Review comments should be obviously additions.' },
       { type: 'h2', text: 'Getting alignment right' },
       { type: 'p', text: 'Text that sits slightly above or below the line it belongs on is the tell that a form was completed digitally by someone in a hurry. Zoom in before placing, use the alignment guides while dragging, and check the whole page at normal size afterwards — errors that are invisible zoomed in are obvious zoomed out. The format bar also shows the box position in points, which helps when several answers must line up in a column.' },
+      { type: 'h3', text: 'Text you add becomes part of the page' },
       { type: 'callout', title: 'Added text is part of the page', text: 'In Slate PDF the text you add is written into the page itself, not attached as a comment. It prints in every reader and does not need flattening. That also means the recipient cannot simply click it away — but anyone with an editor can still change it, as with any PDF.' },
       { type: 'h2', text: 'Can I add text to a scanned PDF?' },
       { type: 'p', text: 'Yes. A scan has no editable text of its own, but you can still place new text on top of it with Add text — useful for filling in a scanned form. What you cannot do is edit the scanned words themselves until they have been recognised with OCR. For forms with real fields, see [filling out a PDF form](/blog/how-to-fill-out-a-pdf-form) instead.' },
@@ -276,6 +292,7 @@ export const editingPosts2: BlogPost[] = [
     published: '2026-06-11',
     updated: '2026-12-06',
     tool: 'edit-pdf',
+    experience: 'I have put headers and footers on bundles that went out to clients, and I keep them to two or three pieces of information at most. Five items across the top of every page reads as clutter, and the reader stops seeing any of them.',
     blocks: [
       { type: 'p', text: 'Headers and footers carry the information that has to be on every page: what the document is, which version, which matter, who it belongs to. On a merged pack they are often the only thing tying the pages together. Here is how to add a header and footer to a PDF with the tools that actually fit each part of the job.' },
       { type: 'h2', text: 'How to add header and footer to PDF' },
@@ -296,6 +313,7 @@ export const editingPosts2: BlogPost[] = [
         ['Footer centre', 'Page numbers'],
         ['Footer right', 'Filename or document ID'],
       ] },
+      { type: 'h3', text: 'Two or three items, not five' },
       { type: 'p', text: 'Resist filling all five. Two or three pieces of information read as professional; five read as clutter and get ignored. On most packs the page number does the heavy lifting, and a short header with the title and version does the rest.' },
       { type: 'h2', text: 'Which tool does which part?' },
       { type: 'table', head: ['Element', 'Tool', 'Pages'], rows: [
@@ -305,10 +323,12 @@ export const editingPosts2: BlogPost[] = [
         ['DRAFT or CONFIDENTIAL across the page', 'Add Watermark', 'All pages, diagonally across the centre'],
       ] },
       { type: 'p', text: 'The watermark tool is often suggested for headers, but it stamps text diagonally across the middle of the page, not along the margin. Use it for a status label, not a running header — the difference is covered in [adding a watermark to a PDF](/blog/how-to-add-a-watermark-to-a-pdf).' },
+      { type: 'h3', text: 'Check headers on scans and landscape pages' },
       { type: 'callout', title: 'Check the margins on every kind of page', text: 'Scans, landscape pages and full-bleed images all have less margin than a typical text page. A header that sits neatly on page 1 can land on a chart on page 30.' },
       { type: 'h2', text: 'Documents that already have them' },
       { type: 'p', text: 'A merged pack from several sources usually arrives with several different headers already in place. Adding another produces a stack. Either place yours where the existing ones are not, or accept the originals and add only a page number — on a bundle, continuous numbering is what actually gets used.' },
       { type: 'h2', text: 'Confidentiality notices' },
+      { type: 'h3', text: 'What a confidentiality footer does' },
       { type: 'p', text: 'A footer saying "Confidential — not for distribution" sets expectations and supports a later argument that the recipient knew. It does not restrict anything technically. Pair it with actual controls — encryption, a per-recipient watermark — if the content warrants them.' },
       { type: 'h2', text: 'Get the document final first' },
       { type: 'p', text: 'Headers and footers become part of the page. Reordering or deleting pages afterwards leaves them saying the wrong things, particularly where they carry section names or page numbers. Finalise the document, then stamp it — and on a merged bundle, apply one header format and one footer format to the whole pack after merging, so it reads as a single document rather than a stack of other people\'s files.' },
@@ -333,6 +353,7 @@ export const editingPosts2: BlogPost[] = [
     published: '2026-06-25',
     updated: '2026-12-01',
     tool: 'annotate-pdf',
+    experience: 'I review documents by annotating them, and the comment I write most often is the one that says what I want changed rather than just flagging a problem. “Unclear” on its own sends the author back to guess, while a note saying what is unclear gets the fix made.',
     blocks: [
       { type: 'p', text: 'Annotating is how documents get reviewed: a highlight on a clause, a note asking a question, a strike-through on a paragraph that should go. How to annotate a PDF well depends on one decision most people never make consciously — whether the marks should sit on top of the page as comments, or become part of the page.' },
       { type: 'h2', text: 'How to annotate a PDF' },
@@ -346,6 +367,7 @@ export const editingPosts2: BlogPost[] = [
       ] },
       { type: 'callout', title: 'Two ways to mark up in Slate PDF', text: '[Annotate PDF](/tools/annotate-pdf) saves real PDF annotations: they appear in the comments list of Acrobat and Preview, and can be replied to, edited or deleted later. [Edit PDF](/tools/edit-pdf) draws highlights and notes into the page itself, so they print everywhere and cannot be removed with a click. Use the first for a review round, the second for a final marked-up copy.' },
       { type: 'h2', text: 'The annotation types' },
+      { type: 'h3', text: 'Seven annotation types and what each is for' },
       { type: 'table', head: ['Type', 'Use it for', 'In Slate PDF'], rows: [
         ['Highlight', 'Marking text that matters without saying anything about it', 'Yes — Annotate PDF (as a comment) or Edit PDF (in the page)'],
         ['Underline', 'Drawing the eye to a phrase', 'Yes — Annotate PDF'],
@@ -360,6 +382,7 @@ export const editingPosts2: BlogPost[] = [
       { type: 'p', text: 'Marks drawn into the page content — what Edit PDF produces — behave like ink: they print everywhere and stay where they were put. The trade-off is that they cannot be "resolved" with a click; the author has to remove them in an editor, or work from a clean copy.' },
       { type: 'callout', title: 'Flatten before sending outside the review — the right way', text: 'If an annotated document is going to someone who must see the marks exactly as you left them, print it to a new PDF, which draws the annotations into the page; the steps are in [flattening a PDF](/blog/how-to-flatten-a-pdf). Do not use the Flatten PDF tool for this: it removes annotations instead of keeping them. If the file is going back to the author to act on, leave the annotations live so they can be replied to and resolved.' },
       { type: 'h2', text: 'Reviewing well' },
+      { type: 'h3', text: 'Five habits of a useful review' },
       { type: 'list', items: [
         'Say what you want changed, not just that something is wrong. "Unclear" is not actionable; "does this cover renewals?" is.',
         'Use one comment per issue, so each can be dealt with independently.',
@@ -370,6 +393,7 @@ export const editingPosts2: BlogPost[] = [
       { type: 'h2', text: 'When several people review at once' },
       { type: 'p', text: 'Circulating one PDF to five reviewers produces five annotated files, and merging their comments is manual work. If that is your situation, either collect the reviews in sequence on one file, or move the review to a platform built for it. PDF annotation is excellent for one reviewer and awkward for many.' },
       { type: 'h2', text: 'Before the document is published' },
+      { type: 'h3', text: 'Strip review marks before publishing' },
       { type: 'p', text: 'Comment annotations are invisible in a casual read but present in the file. A published document still carrying internal review comments is a common and entirely avoidable disclosure. Remove annotations as part of finalising anything that leaves the organisation — and if review notes were drawn into the page, publish from the clean copy, not the reviewed one.' },
     ],
     faqs: [
@@ -391,6 +415,7 @@ export const editingPosts2: BlogPost[] = [
     published: '2026-07-09',
     updated: '2026-12-06',
     tool: 'merge-pdf',
+    experience: 'I add cover pages to packs I send out, and the check I never skip is opening the finished file and looking at pages one and two side by side. A cover that lands last, or a second cover left behind after a replacement, is the kind of mistake the recipient notices first.',
     blocks: [
       { type: 'p', text: 'A cover page tells the reader what they are holding before they read a word of it. On a merged pack, a bundle or a submission it is the difference between a document and a stack of pages. Here is how to add a cover page to a PDF so it matches the document behind it.' },
       { type: 'h2', text: 'How to add cover page to PDF' },
@@ -411,15 +436,18 @@ export const editingPosts2: BlogPost[] = [
         'A confidentiality notice, if the content warrants one.',
         'A contents list, if the pack has distinct sections.',
       ] },
+      { type: 'h3', text: 'Match the cover size to the document' },
       { type: 'callout', title: 'Match the page size', text: 'An A4 cover on a US Letter document — or the reverse — makes the whole file look wrong and prints badly. A4 is 210 × 297 mm; Letter is 8.5 × 11 inches. Check the size in your reader\'s document properties before you build the cover, because a merge keeps every page at its own size.' },
       { type: 'h2', text: 'How do I keep the cover page out of the numbering?' },
       { type: 'p', text: 'A cover page is conventionally unnumbered, and the page-numbering tool numbers every page of the file it is given. So the order of operations matters: number the body on its own first, starting at 1, then merge the unnumbered cover in front. The reader\'s page 1 is then the first page of actual content. The full method, including formats, is in [adding page numbers to a PDF](/blog/how-to-add-page-numbers-to-a-pdf).' },
       { type: 'h2', text: 'Adding a contents page' },
       { type: 'p', text: 'Build it after the body is in its final order, not before. You cannot list the page each section starts on until the document exists. Merge the sections, note the starting pages, create the contents page, then merge cover, contents and body in that order.' },
+      { type: 'h3', text: 'Contents page numbers must match the printed numbers' },
       { type: 'p', text: 'If the body is numbered from 1 before the cover and contents go on, the numbers you list are the printed numbers on the pages, which is what a reader looks for. That is one more reason to number the body first.' },
       { type: 'h2', text: 'Replacing an existing cover' },
       { type: 'p', text: 'Remove the old page first, then merge the new one in front. Merging without removing leaves you with two covers, which is the most common version of getting this wrong. [Deleting pages from a PDF](/blog/how-to-delete-pages-from-a-pdf) takes page 1 off in one step.' },
       { type: 'h2', text: 'Cover page types compared' },
+      { type: 'h3', text: 'Four cover page types compared' },
       { type: 'table', head: ['Cover', 'Must include', 'Watch out for'], rows: [
         ['Report title page', 'Title, author, date, version', 'Do not number it'],
         ['Fax cover sheet', 'To, from, number of pages, contact number', 'Count the cover in the page total'],

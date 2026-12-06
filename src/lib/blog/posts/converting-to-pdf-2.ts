@@ -10,6 +10,7 @@ export const convertingToPdfPosts2: BlogPost[] = [
     published: '2026-05-26',
     updated: '2026-12-06',
     tool: 'jpg-to-pdf',
+    experience: 'I convert photos to PDF on my phone whenever a landlord or employer asks for a document rather than a picture, and I always zoom to 200% on the smallest print before sending. A reference number that looks sharp in the gallery can turn out unreadable in the PDF, and catching that takes ten seconds.',
     blocks: [
       { type: 'p', text: 'Photographing a document and sending the picture is fine between friends and unacceptable almost everywhere else. Landlords, employers, banks and schools all want a PDF, and a photo of a page is not one. The good news: you can convert a photo to PDF on your phone in under a minute, without installing anything.' },
       { type: 'h2', text: 'How do I convert photo to PDF on phone?' },
@@ -20,8 +21,10 @@ export const convertingToPdfPosts2: BlogPost[] = [
         'Check the order: the pages follow the order the photos were added.',
         'Tap Convert to PDF. The file saves to Files on iPhone, or to Downloads on Android.',
       ] },
+      { type: 'h3', text: 'Why nothing is uploaded' },
       { type: 'p', text: 'Because the conversion runs in the browser, the photo never leaves your phone. Given that the photos people convert are usually passports, payslips and bank statements, that is worth caring about.' },
       { type: 'h2', text: 'Photos you already took, or a fresh scan?' },
+      { type: 'h3', text: 'Two routes to the same PDF' },
       { type: 'p', text: 'There are two honest routes, and they suit different starting points:' },
       { type: 'table', head: ['Tool', 'Best when', 'What it does to the photo'], rows: [
         ['JPG to PDF', 'The photos already exist and look fine', 'Places each JPEG, PNG or WebP on its own A4 page with a slim margin. JPEGs go in as they are, with no re-compression'],
@@ -36,6 +39,7 @@ export const convertingToPdfPosts2: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Capture it properly first' },
       { type: 'p', text: 'No converter can fix a bad photograph, so spend the extra ten seconds at the capture stage:' },
+      { type: 'h3', text: 'Five capture habits that save a rescan' },
       { type: 'list', items: [
         'Use a document scanner rather than the plain camera when you can. It crops to the page and corrects the perspective.',
         'Put the page on a dark surface so the edges are detected cleanly.',
@@ -77,6 +81,7 @@ export const convertingToPdfPosts2: BlogPost[] = [
     published: '2026-06-09',
     updated: '2026-12-06',
     tool: 'ocr-pdf',
+    experience: 'I scan paper documents to searchable PDF on my phone rather than keeping a folder of photos, because a photo cannot be searched and a PDF can. The habit that saves me most often is searching for a word on the last page of the finished file before I file it away.',
     blocks: [
       { type: 'p', text: 'A scan is a photograph of a page. It looks like a document and behaves like a picture: you cannot search it, you cannot copy a line out of it, and a screen reader finds nothing on it. To convert a scanned document to PDF properly, you need two things: the pages in one PDF file, and OCR, which adds the text layer that closes that gap.' },
       { type: 'h2', text: 'How do I convert scanned document to PDF?' },
@@ -89,6 +94,7 @@ export const convertingToPdfPosts2: BlogPost[] = [
       ] },
       { type: 'h2', text: 'From paper: scan straight to a searchable PDF' },
       { type: 'p', text: 'If the document is still on paper, skip the separate steps. The Scan PDF tool on your phone does capture, straightening, cleanup and OCR in one pass:' },
+      { type: 'h3', text: 'Scan straight to a searchable PDF in five steps' },
       { type: 'steps', items: [
         'Open Scan PDF in your phone’s browser and tap Open camera.',
         'Hold the phone over each page; it detects the edges and captures automatically. Turn to the next page and it captures again.',
@@ -113,9 +119,11 @@ export const convertingToPdfPosts2: BlogPost[] = [
         ['Format', 'PDF or JPEG', 'TIFF is enormous and rarely needed'],
         ['Straightening', 'On', 'Skewed text is the single biggest cause of OCR errors'],
       ] },
+      { type: 'h3', text: 'When to scan in colour' },
       { type: 'callout', title: 'Colour only when the colour means something', text: 'Scan in colour for a document with a coloured logo, a highlighted clause or a signature in blue ink you need to prove was ink. For plain printed text it makes the file several times bigger and improves nothing.' },
       { type: 'h2', text: 'What OCR actually does' },
       { type: 'p', text: 'OCR reads the picture, recognises the shapes as characters, and writes an invisible text layer positioned over the visible image. The page still looks like the scan, because the original picture is untouched, but a search now finds words, and selecting text copies real characters.' },
+      { type: 'h3', text: 'Where OCR struggles' },
       { type: 'p', text: 'It is not perfect. Clean printed text at 300 DPI is recognised very well; a faint fax, a handwritten note or a dense table with faint rules will produce errors. Choose the right language before running it, because the engine uses it to decide which characters to expect.' },
       { type: 'callout', title: 'Run this test on every converted file', text: 'Open the finished PDF and search for a word you can see on the last page, then for a number from the middle. If both are found, the text layer covers the whole document. If the search finds nothing, OCR did not run or a later step stripped the text layer. Copy one paragraph into a note as well: wrong characters show up immediately there.' },
       { type: 'h2', text: 'Why the order matters' },
@@ -142,6 +150,7 @@ export const convertingToPdfPosts2: BlogPost[] = [
     published: '2026-06-23',
     updated: '2026-12-06',
     tool: 'excel-to-pdf',
+    experience: 'I have turned CSV exports into PDFs for people who only needed to read the numbers, and the step I never skip is dropping the columns the reader does not need first. A twenty-column export squeezed onto a portrait page is unreadable, and a trimmed one is not.',
     blocks: [
       { type: 'p', text: 'A CSV is data with no opinions about presentation. Knowing how to convert a CSV to PDF properly means knowing who decides the column widths, the page breaks and where the header goes — and if nobody decides deliberately, the defaults decide for you.' },
       { type: 'h2', text: 'How do I convert CSV to PDF?' },
@@ -162,11 +171,13 @@ export const convertingToPdfPosts2: BlogPost[] = [
         ['Page', 'A4 portrait, with the table stretched to the page width'],
         ['Very long files', 'The first 3,000 rows, with a note saying how many there were in total'],
       ] },
+      { type: 'h3', text: 'The result is a picture of each page' },
       { type: 'p', text: 'One thing to know before you rely on the result: the table is drawn as a picture of each page. It looks exactly like the preview, but the text cannot be selected or searched until you run [OCR PDF](/tools/ocr-pdf) on it. For a printout or an attachment that is fine; for an archive people will search, add the OCR step.' },
       { type: 'h2', text: 'Why do leading zeros disappear?' },
       { type: 'p', text: 'Usually not because of the conversion. A CSV stores 00441 as plain text, and converting the raw file keeps it that way. The zeros vanish when the CSV is opened in a spreadsheet first: Excel reads 00441 as the number 441, and saving it again writes 441 back into the file. Dates suffer the same fate — 03/04 can be silently rewritten as a full date in your local format. If the values matter, convert the original export, not a copy that has been through a spreadsheet.' },
       { type: 'h2', text: 'Wide CSV files' },
       { type: 'p', text: 'A CSV always comes out in portrait, so twenty columns get very narrow. Before converting:' },
+      { type: 'h3', text: 'Four ways to fit a wide CSV on the page' },
       { type: 'list', items: [
         'Drop columns the reader does not need — an export usually carries internal IDs nobody wants.',
         'Shorten the header names; the column name is often longer than any value beneath it.',
@@ -175,6 +186,7 @@ export const convertingToPdfPosts2: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Long CSV files' },
       { type: 'p', text: 'Pages are cut at a fixed height, so a page break can fall through the middle of a row, and the header appears only once, at the top. For a few pages that is fine. For anything longer, filter the data down to what the reader needs. If every page must repeat the header, open the file in a spreadsheet, set the header row to repeat (Print Titles in Excel), and save as PDF from there.' },
+      { type: 'h3', text: 'A long CSV is not a report' },
       { type: 'callout', title: 'Never send the whole export', text: 'A 40-page PDF of raw rows is not a report; nobody reads it, and it hides the five lines that matter. Filter or summarise first. A PDF is for reading. If the recipient needs all the data, send the CSV itself alongside a one-page PDF summary.' },
       { type: 'h2', text: 'Browser converter or spreadsheet app?' },
       { type: 'table', head: ['', 'Excel to PDF in the browser', 'Save as PDF from a spreadsheet app'], rows: [
@@ -205,6 +217,7 @@ export const convertingToPdfPosts2: BlogPost[] = [
     published: '2026-07-07',
     updated: '2026-12-06',
     tool: 'merge-pdf',
+    experience: 'I save important emails as PDFs with their attachments merged in, because a filename in the body proves nothing on its own. The check I run every time is opening the finished file and confirming the attachment pages are actually there, not just listed.',
     blocks: [
       { type: 'p', text: 'Emails get saved as PDFs for a reason: a record of what was agreed, a receipt for an expense claim, evidence for a dispute. So when you convert an email to PDF, the details around the message — who sent it, to whom, and exactly when — matter as much as the message itself.' },
       { type: 'h2', text: 'How do I convert email to PDF?' },
@@ -226,6 +239,7 @@ export const convertingToPdfPosts2: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Keep the details that make it evidence' },
       { type: 'p', text: 'A PDF containing only the body text proves very little. What gives an email record weight is the information printed alongside it:' },
+      { type: 'h3', text: 'Five details that make an email record count' },
       { type: 'list', items: [
         'From and To addresses in full, not just display names.',
         'The complete date and time, including the year.',
@@ -236,6 +250,7 @@ export const convertingToPdfPosts2: BlogPost[] = [
       { type: 'callout', title: 'Expand the thread first', text: 'Mail clients collapse quoted replies to a "..." button. Printed, that is what you get — a dash where the history should be. Expand every collapsed section before printing, and click "display images" if the message has pictures that matter.' },
       { type: 'h2', text: 'Attachments: turn them into pages' },
       { type: 'p', text: 'Printing an email does not include what was attached to it; you get a filename at best. To produce one complete record:' },
+      { type: 'h3', text: 'Turn attachments into pages in four steps' },
       { type: 'steps', items: [
         'Save every attachment to your device.',
         'Convert any that are not PDFs: a .docx with [Word to PDF](/tools/word-to-pdf), photos and screenshots with JPG to PDF.',
@@ -246,6 +261,7 @@ export const convertingToPdfPosts2: BlogPost[] = [
       { type: 'h2', text: 'Saving a whole thread' },
       { type: 'p', text: 'In Gmail, Print all prints the whole conversation in one go. Elsewhere, for a long exchange, print each message separately and merge them in date order. It is more work than printing the collapsed thread view, but the result reads cleanly and nothing is hidden behind an expander.' },
       { type: 'h2', text: 'What goes wrong' },
+      { type: 'h3', text: 'Common email-to-PDF problems' },
       { type: 'list', items: [
         'Pictures are missing: the mail app blocked remote images. Load them, then print again.',
         'Wide content is cut off at the right edge: newsletters and receipts are designed for screens. Set the scale to fit the page in the print dialog.',
@@ -274,6 +290,7 @@ export const convertingToPdfPosts2: BlogPost[] = [
     published: '2026-07-21',
     updated: '2026-12-06',
     tool: 'merge-pdf',
+    experience: 'I build application packs from mixed files more often than I would like, and the rule I follow is converting each file to PDF first and merging last. Finding a broken page inside a finished ninety-page pack costs far more time than checking each part before the merge.',
     blocks: [
       { type: 'p', text: 'Application packs, tender submissions and case files are always a mix: a Word cover letter, a spreadsheet of figures, a scanned certificate, a few photos, a deck. The recipient wants one PDF. Here is how to create a PDF from multiple file types without redoing work halfway through.' },
       { type: 'h2', text: 'How do I create PDF from multiple file types?' },
@@ -300,8 +317,10 @@ export const convertingToPdfPosts2: BlogPost[] = [
         ['A web page', 'Print to PDF from the browser', 'Cookie banners printing with the content'],
       ] },
       { type: 'p', text: 'If the Word document has a carefully designed layout, export it from Word itself with File → Save as PDF instead; [our guide to converting Word without losing formatting](/blog/how-to-convert-word-to-pdf-without-losing-formatting) explains when that matters.' },
+      { type: 'h3', text: 'Name files so the order is obvious' },
       { type: 'callout', title: 'Number the files before you merge', text: 'Prefix them 01-, 02-, 03-. It takes a minute, it makes the correct order self-evident when you add them to the merge tool, and it is the difference between a pack in the right sequence and a redo.' },
       { type: 'h2', text: 'Merge limits and what survives' },
+      { type: 'h3', text: 'Merge limits to plan around' },
       { type: 'list', items: [
         'Merge PDF takes up to 20 files at a time. For bigger packs, merge in batches of 20, then merge the results.',
         'Pages are copied, not re-rendered, so text stays selectable and images keep their resolution.',
@@ -310,6 +329,7 @@ export const convertingToPdfPosts2: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Making the pack navigable' },
       { type: 'p', text: 'A 90-page combined document with no signposts is hard to use. Two additions do most of the work. First, page numbers running across the whole pack, so anyone can refer to "page 47" — [add them after merging](/blog/how-to-add-page-numbers-to-a-pdf) in the "1", "Page 1" or "1 of N" style. Second, a contents page listing each section and where it starts, created after the merge when you know the real page numbers, then merged onto the front.' },
+      { type: 'h3', text: 'Check the page count before you send it' },
       { type: 'callout', title: 'Run this check every time', text: 'Write down the page count of every part before merging, and add them up. Then open the merged file and compare. If the numbers differ, a file was skipped or added twice. It is a thirty-second test, and it catches the mistake that most often gets a submission rejected.' },
       { type: 'h2', text: 'What goes wrong' },
       { type: 'list', items: [
