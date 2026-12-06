@@ -342,7 +342,7 @@ export const compressingPosts: BlogPost[] = [
     updated: '2026-12-06',
     tool: 'optimize-pdf',
     blocks: [
-      { type: 'p', text: 'To optimize a PDF for the web, make it small and quick to open: repack it losslessly, bring images down to screen resolution, give it a proper title, and linearise it for fast web view if your tools support it. A PDF on a website has a different job from one attached to an email — it has to open quickly in a browser, often on a phone connection, and say clearly what it is in the tab and in search results. Every megabyte you remove is felt by visitors on mobile data.' },
+      { type: 'p', text: 'To optimize a PDF for the web, make it small and quick to open: repack it losslessly, bring images down to screen resolution, give it a proper title, and linearise it for fast web view if your tools support it. A PDF on a website has a different job from one attached to an email — it has to open quickly in a browser, often on a phone connection, and say clearly what it is in the tab and in search results. Every megabyte you remove is felt by visitors on mobile data. If your visitors often need PDF tools of their own, you can [add SlatePDF to your site](/embed) with a free badge that links to all 60 tools.' },
       { type: 'h2', text: 'How to optimize PDF for web' },
       { type: 'p', text: 'To optimize a PDF for the web, make it small and quick to open: repack it losslessly, bring images down to screen resolution, give it a proper title, and linearise it for fast web view if your tools support it. Every megabyte you remove is felt by visitors on mobile data.' },
       { type: 'steps', items: [

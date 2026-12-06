@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
 import { SITE_EMAIL } from '@/lib/author';
 
@@ -46,7 +47,8 @@ export default function PrivacyPage() {
               {SITE_NAME} processes your PDFs directly in your browser. For the overwhelming
               majority of our tools, your files are never uploaded to our servers — they never
               leave your device. We do not require an account, and we do not sell or share
-              personal data.
+              personal data. The rules for using the service are in our{' '}
+              <Link href="/terms" className="font-medium underline underline-offset-2">terms of service</Link>.
             </p>
           </section>
 

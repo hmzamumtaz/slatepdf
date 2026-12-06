@@ -85,6 +85,7 @@ export default async function sitemap({ id }: { id: Promise<string> }): Promise<
         { url: `${SITE_URL}/verify-no-upload`, lastModified: HUB_DATE, changeFrequency: 'monthly', priority: 0.7 },
         { url: `${SITE_URL}/privacy`, lastModified: SITE_LAUNCH, changeFrequency: 'yearly', priority: 0.3 },
         { url: `${SITE_URL}/terms`, lastModified: SITE_LAUNCH, changeFrequency: 'yearly', priority: 0.3 },
+        { url: `${SITE_URL}/embed`, lastModified: SITE_LAUNCH, changeFrequency: 'yearly', priority: 0.3 },
       ];
     case 'tools':
       return [

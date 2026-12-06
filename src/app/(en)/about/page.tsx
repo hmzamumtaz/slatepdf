@@ -57,6 +57,9 @@ export default function AboutPage() {
           {SITE_NAME} is a set of free, browser-based PDF tools — merging, splitting, compressing,
           converting, signing and editing — designed around one principle: your documents should
           stay on your device. Nothing is uploaded, nothing is stored, and no account is ever needed.
+          If you run a website of your own, you can{' '}
+          <Link href="/embed" className="font-medium underline underline-offset-2">add SlatePDF to your site</Link>{' '}
+          with a free badge that gives your visitors the same tools.
         </p>
 
         <div className="mb-12">
