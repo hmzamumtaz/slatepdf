@@ -91,6 +91,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <link rel="manifest" href="/manifest.json" />
         <meta name="theme-color" content="#ffffff" />
+        {/* Google AdSense verification (pub-8506902080445069) */}
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8506902080445069"
+          crossOrigin="anonymous"
+        />
         <Script
           src="https://www.googletagmanager.com/gtm.js?id=GTM-WNBP3XSD"
           strategy="afterInteractive"
