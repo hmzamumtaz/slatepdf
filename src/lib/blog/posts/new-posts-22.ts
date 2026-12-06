@@ -26,8 +26,8 @@ export const newPosts22: BlogPost[] = [
       { type: 'h3', text: 'Markup for a quick tick, the Sign flow for more' },
       { type: 'callout', title: 'When you only need a quick tick', text: 'For a single signature with nothing else to add, Markup in Files is the fastest route — two taps. For a document with [initials](/blog/how-to-add-initials-to-a-pdf), a typed signature, or careful placement on several pages, use the Sign flow in Safari instead, which gives you each of those options properly.' },
       { type: 'h2', text: 'Signatures that stick' },
-      { type: 'list', items: [
       { type: 'h3', text: 'Drawn looks natural, typed looks tidy' },
+      { type: 'list', items: [
         'A finger-drawn signature looks natural; a typed one looks tidy and consistent if your penmanship is a wobble.',
         'Place the signature on the line, then pinch to resize so it sits in proportion to the page.',
         'Once you download, sign and send the file back through the same app it arrived in — reply with the attachment attached.',
@@ -66,8 +66,8 @@ export const newPosts22: BlogPost[] = [
         'Type the first number in Start numbering at, then add the numbers and download.',
       ] },
       { type: 'h2', text: 'When a starting number matters' },
-      { type: 'list', items: [
       { type: 'h3', text: 'Appendices, bundles and split reports' },
+      { type: 'list', items: [
         'A multi-section report where each section is a separate PDF file but the page count runs across the whole document.',
         'An appendix or annex that continues the numbering of the main body rather than restarting at 1.',
         'A set of merged files for a client who expects one continuous sequence from the first page to the last.',
@@ -142,8 +142,8 @@ export const newPosts22: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Scan an ID card to PDF, step by step' },
       { type: 'p', text: 'Here is the full walk-through, with the details that decide whether a verification desk accepts the copy on the first try.' },
-      { type: 'steps', items: [
       { type: 'h3', text: 'The full walk-through' },
+      { type: 'steps', items: [
         'Open the Scan PDF tool in your phone’s browser (Safari, Chrome or any modern browser) and tap Open camera. Allow camera access when the browser asks.',
         'In the mode bar above the shutter, tap ID card. A dashed card-shaped frame appears and the status line reads “Scan the front of the card”.',
         'Lay the card flat on a dark, plain surface and hold the phone over it. The outline turns amber when the card is found and green when it is steady; with Auto capture on, the shot is taken by itself. You can also tap the shutter.',
@@ -217,8 +217,8 @@ export const newPosts22: BlogPost[] = [
       { type: 'p', text: 'Pages are numbered by physical order in the file: page 1 is odd, page 2 is even, and so on. If the document starts with a cover, the cover is page 1 — which shifts what counts as odd from that point on. The numbers printed in the footer do not matter; only the position in the file does.' },
       { type: 'h2', text: 'Typing the list' },
       { type: 'p', text: 'There is no "odd pages" button: the page box takes the exact pages you type, separated by commas, and also accepts ranges such as 1-20. It shows how many pages it will extract and a preview of each one, so a typo shows up before you download. A few tips:' },
-      { type: 'list', items: [
       { type: 'h3', text: 'Tips for typing long page lists' },
+      { type: 'list', items: [
         'Check the total page count shown when the file loads. If it is odd, the odd list ends on the last page and the even list ends one page earlier.',
         'Pages are always written out in their original order, whatever order you type them in, so the odd file reads 1, 3, 5 even if you typed 5, 3, 1.',
         'To work on one section only, note its range first, then type the odd and even positions inside that range.',
@@ -227,8 +227,8 @@ export const newPosts22: BlogPost[] = [
       { type: 'callout', title: 'Check the count, not just the preview', text: 'For a 40-page document the odd file should have exactly 20 pages. I compare that number with the counter before downloading every time — a skipped "27" in a long list is easy to type and hard to spot in thumbnails.' },
       { type: 'h2', text: 'Reassembling a two-sided scan' },
       { type: 'p', text: 'This is the reverse job, and the one people search for most: a flatbed or single-sided feeder scanned all the fronts into one PDF and all the backs into another. You want one file that reads front, back, front, back.' },
-      { type: 'steps', items: [
       { type: 'h3', text: 'Merge, then interleave in Organize PDF' },
+      { type: 'steps', items: [
         'Merge the two files with [Merge PDF](/tools/merge-pdf), fronts first. With five sheets, pages 1–5 are now fronts and 6–10 are backs.',
         'Open the merged file in Organize PDF, which rebuilds a document in the page order you type.',
         'Type the interleaved order: 1, 6, 2, 7, 3, 8, 4, 9, 5, 10.',
@@ -276,8 +276,8 @@ export const newPosts22: BlogPost[] = [
     blocks: [
       { type: 'p', text: 'A slide that reaches the top or bottom edge of the export is the classic PowerPoint-to-PDF headache: you designed to the edge, the PDF crops it, and footer text vanishes. The usual culprit is not the file — it is a printer driver. PowerPoint\'s export sends slides through the print pipeline, and printer drivers add their own unremovable margins, clipping anything that extends into them. The fix is a renderer that draws each slide on a page the size of the slide itself, edge and all.' },
       { type: 'h2', text: 'Why PowerPoint\'s own export crops slides' },
-      { type: 'list', items: [
       { type: 'h3', text: 'Printer drivers add margins you cannot remove' },
+      { type: 'list', items: [
         'PowerPoint exports via the system printer driver, and most printers have hardware margins (roughly a quarter to half an inch) that cannot be removed.',
         'A widescreen slide scaled down onto letter paper can leave content clipped at the sides after the fit.',
         '"Scale to fit paper" and "Frame slides" options in the export dialog each contribute their own rounding and clipping.',
@@ -292,8 +292,8 @@ export const newPosts22: BlogPost[] = [
       { type: 'p', text: 'Instead of running through a printer, the converter builds the PDF directly: each slide becomes a page matching the slide\'s own size and shape, with text drawn in its real position and automatically tightened inside its box when a line would overflow — the same behaviour PowerPoint calls Autofit. Because there is no printer driver in the loop, there are no margins to clip against and nothing to cut off at the boundary. If the finished PDF still needs a different paper size, see [how to change the page size of a PDF](/blog/how-to-change-the-page-size-of-a-pdf).' },
       { type: 'callout', title: 'The honest limits of a re-render', text: 'The converter redraws the slide\'s text and shapes rather than photographing PowerPoint, so it is clean for standard decks. Strikingly custom effects, video embeds or exotic transitions are not part of a PDF anyway — the static slide still comes through, but check one page before you trust the whole deck. Animations and sound are never preserved in PDF export by any tool.' },
       { type: 'h2', text: 'Checks that catch cut-off before it bites' },
-      { type: 'list', items: [
       { type: 'h3', text: 'Check the footer slide first' },
+      { type: 'list', items: [
         'Fold a ruler of your PDF to the slide edge in your viewer and confirm text at the boundary is visible.',
         'Look at the slide where the footer or date used to vanish — that is the page that fails first.',
         'If a specific shape still clips after conversion, pull it slightly inside the slide edge in the original file and re-export.',

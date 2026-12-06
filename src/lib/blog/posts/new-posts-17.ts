@@ -15,8 +15,8 @@ export const newPosts17: BlogPost[] = [
       { type: 'p', text: 'When a PDF refuses to print but opens fine, it is not locked by a password you have to guess. Printing is restricted by a permission inside the file that the reader should be able to release — and that is what unlocking is. How to unlock a PDF for printing comes down to telling an owner-restricted file apart from one truly locked behind a password, then rebuilding the document without the restriction. Both cases are covered below, honestly, including the one where you genuinely cannot unlock it.' },
       { type: 'h2', text: 'What "unlocked for printing" actually means' },
       { type: 'p', text: 'A PDF that opens but blocks printing is protected by an owner password — a flag set by the document\'s creator to stop printing, copying or editing. You are not expected to know that password; the file simply carries the instruction "do not print". Unlocking rebuilds the document so the instruction is gone, and the result prints like any other PDF. The document does not need the password, because the file opens without it.' },
-      { type: 'list', items: [
       { type: 'h3', text: 'Signs the file is only permission-locked' },
+      { type: 'list', items: [
         'The file opens normally — no password prompt — but printing shows "restricted"',
         'The restriction usually covers copy and edit too, not just print',
         'Unlocking rebuilds the file fresh, so the print block simply disappears',
@@ -225,8 +225,8 @@ export const newPosts17: BlogPost[] = [
       ] },
       { type: 'callout', title: 'A highlight is written into the file, not just the screen', text: 'The marker is applied to the document itself, so it stays visible in other readers and in the downloaded file. That is different from the on-screen-only marking some viewers offer, which vanishes the moment you close the tab.' },
       { type: 'h2', text: 'Build a colour system for real reviews' },
-      { type: 'list', items: [
       { type: 'h3', text: 'One colour per meaning' },
+      { type: 'list', items: [
         'Yellow for "check this" and points that need a decision',
         'Green for approved or confirmed content',
         'Red or pink for action items and things that must change',

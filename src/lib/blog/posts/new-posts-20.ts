@@ -85,8 +85,8 @@ export const newPosts20: BlogPost[] = [
         'Click Save edited PDF.',
       ] },
       { type: 'h2', text: 'Zooming is not the same as resizing' },
-      { type: 'list', items: [
       { type: 'h3', text: 'Zoom changes your view, not the file' },
+      { type: 'list', items: [
         'Ctrl+ or Cmd+ zooms your view. Anyone opening the file later still sees the original tiny text.',
         'Editing the font size changes the stored document, so the bigger text travels with the file and prints bigger too.',
         'Resizing applies line by line, not to whole pages or every paragraph at once.',
@@ -145,8 +145,8 @@ export const newPosts20: BlogPost[] = [
         'Check the preview, then click Save edited PDF.',
       ] },
       { type: 'h2', text: 'Bold works on real text, not pictures' },
-      { type: 'list', items: [
       { type: 'h3', text: 'Real text bolds, scans do not' },
+      { type: 'list', items: [
         'Any line stored as characters can be switched to bold or back to regular.',
         'A scanned page or flattened export has no characters, so there is nothing for bold to act on. OCR adds an invisible text layer for searching, not visible letters you can restyle.',
         'A word already in a different style inside a line is often its own block, so you may be able to bold or un-bold just that word.',
@@ -246,8 +246,8 @@ export const newPosts20: BlogPost[] = [
       { type: 'p', text: 'Page numbers arrive baked into files from every source — a downloaded report, a scanned contract, an exported deck — and you often need a clean version without them. How you remove page numbers from a PDF depends on one thing: whether the numbers are real text or part of a scanned picture. Both cases are solvable in the browser with no upload.' },
       { type: 'h2', text: 'How do you remove page numbers from a PDF?' },
       { type: 'p', text: 'If the page numbers are real text, open the PDF in an editor, click each number, delete it and save — the characters are removed from the page, not covered over. If the numbers are part of a scanned image, crop away the strip of margin that holds them instead, which hides them on every page at once.' },
-      { type: 'list', items: [
       { type: 'h3', text: 'Text numbers delete, scan numbers crop' },
+      { type: 'list', items: [
         'Numbers you can select with the cursor: delete them in [Edit PDF](/tools/edit-pdf).',
         'Numbers that are part of a scan: trim the margin with [Crop PDF](/tools/crop-pdf).',
         'Numbers in the wrong style or place: remove them, then add new ones.',

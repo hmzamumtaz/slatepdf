@@ -27,6 +27,7 @@ function blockToMarkdown(b: Block): string {
     case 'callout': return `> **${b.title}** ${md(b.text)}`;
     case 'image': return `![${b.alt}](${SITE_URL}${b.src})`;
   }
+  return '';
 }
 
 /**
