@@ -190,7 +190,7 @@ export const newPosts22: BlogPost[] = [
       { q: 'Is it safe to scan my ID in a browser?', a: 'With this tool the image is processed on your phone and never uploaded. You can also add a password to the PDF before sending it. A copy is kept in Recent scans on that device, which you can delete.' },
       { q: 'What if the form wants the front and back as separate pages or files?', a: 'Use Document mode instead and capture the front and then the back. That gives a two-page PDF, or two JPG images if you choose JPG on the save screen.' },
     ],
-    related: ['how-to-scan-documents-to-pdf-with-your-phone', 'how-to-scan-both-sides-of-a-document-into-one-pdf', 'how-to-combine-images-into-one-pdf', 'how-to-scan-a-receipt-to-pdf'],
+    related: ['how-to-scan-documents-to-pdf-with-your-phone', 'how-to-scan-both-sides-of-a-document-into-one-pdf', 'how-to-combine-images-into-one-pdf', 'how-to-scan-a-receipt-to-pdf', 'how-to-combine-front-and-back-scans-into-one-pdf'],
   },
   {
     slug: 'how-to-extract-odd-or-even-pages-from-a-pdf',
@@ -308,6 +308,6 @@ export const newPosts22: BlogPost[] = [
       { q: 'My slide is 16:9. Does the PDF page match it?', a: 'Yes. Each slide becomes a page sized to the slide\'s own dimensions, so a widescreen slide stays widescreen and nothing is re-framed or cropped to fit letter paper.' },
       { q: 'What if one edge is still clipped after converting?', a: 'Check whether the shape genuinely touches the slide edge in PowerPoint — objects dragged into the gray area outside the slide are always cut in export. Pull it inward in the source, then re-convert.' },
     ],
-    related: ['how-to-convert-powerpoint-to-pdf', 'how-to-convert-word-to-pdf-without-losing-formatting', 'how-to-fix-a-pdf-that-wont-print', 'how-to-change-the-page-size-of-a-pdf'],
+    related: ['how-to-convert-powerpoint-to-pdf', 'how-to-convert-word-to-pdf-without-losing-formatting', 'how-to-fix-a-pdf-that-wont-print', 'how-to-change-the-page-size-of-a-pdf', 'how-to-convert-pdf-to-powerpoint'],
   },
 ];

@@ -83,7 +83,7 @@ export const newPosts2: BlogPost[] = [
       { q: 'How do I convert multiple Google Docs to PDF at once?', a: 'Select multiple files in Google Drive, right-click, and choose Download. Drive exports them all as PDFs inside a single ZIP file.' },
       { q: 'Will comments and suggestions appear in the PDF?', a: 'No. The PDF shows only the final content. Comments, suggestions, and edit history are stripped during export.' },
     ],
-    related: ['how-to-convert-word-to-pdf-on-mac', 'how-to-convert-jpg-to-pdf', 'how-to-compress-a-pdf-without-losing-quality'],
+    related: ['how-to-convert-word-to-pdf-on-mac', 'how-to-convert-jpg-to-pdf', 'how-to-compress-a-pdf-without-losing-quality', 'how-to-convert-a-pdf-to-google-docs'],
   },
 
   // Article 3: How to Combine Images into One PDF
@@ -156,7 +156,7 @@ export const newPosts2: BlogPost[] = [
       { q: 'Can I rearrange the page order after converting?', a: 'Not within the JPG to PDF tool. Rearrange the images before converting. If you need to reorder after, use an Organize PDF tool.' },
       { q: 'Will the PDF look the same on every device?', a: 'Yes. That is the core purpose of PDF — to present content identically regardless of the device, operating system, or software viewing it.' },
     ],
-    related: ['how-to-convert-jpg-to-pdf-without-losing-quality', 'how-to-convert-jpg-to-pdf', 'how-to-merge-pdf-files'],
+    related: ['how-to-convert-jpg-to-pdf-without-losing-quality', 'how-to-convert-jpg-to-pdf', 'how-to-merge-pdf-files', 'how-to-combine-a-photo-and-a-pdf'],
   },
 
   // Article 4: How to Extract Text from a Scanned PDF Without Software

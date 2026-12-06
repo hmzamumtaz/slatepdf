@@ -183,7 +183,7 @@ export const newPosts19: BlogPost[] = [
       { q: 'Does black and white help OCR accuracy?', a: 'Often, on printed text, because the characters are cleanly separated from the background. On very faint originals, Light text or Grayscale may read better, since a hard split can break thin strokes.' },
       { q: 'Should colored stamps or highlights be scanned black and white?', a: 'No. Anything where colour carries information, such as stamps, highlights or a blue-ink signature, should stay in Auto color or at least Grayscale.' },
     ],
-    related: ['how-to-scan-a-document-without-a-scanner', 'how-to-scan-documents-to-pdf-with-your-phone', 'how-to-scan-a-receipt-to-pdf', 'how-to-darken-a-scanned-pdf'],
+    related: ['how-to-scan-a-document-without-a-scanner', 'how-to-scan-documents-to-pdf-with-your-phone', 'how-to-scan-a-receipt-to-pdf', 'how-to-darken-a-scanned-pdf', 'convert-pdf-to-grayscale'],
   },
   {
     slug: 'how-to-scan-both-sides-of-a-document-into-one-pdf',
@@ -250,7 +250,7 @@ export const newPosts19: BlogPost[] = [
       { q: 'How do I scan a double-sided document on a printer without duplex?', a: 'Scan the fronts as one file and the backs as another, then merge the two PDFs and reorder the pages so they alternate. Or scan the sheets with your phone, flipping each one in place.' },
       { q: 'Can I scan an ID card front and back into one PDF?', a: 'Yes. ID card mode puts both sides on one A4 page. If you need them as two pages instead, scan the front and back in Document mode.' },
     ],
-    related: ['how-to-scan-multiple-pages-into-one-pdf', 'how-to-combine-scanned-documents-into-one-pdf', 'how-to-scan-an-id-card-to-pdf', 'how-to-reorder-pages-in-a-pdf'],
+    related: ['how-to-scan-multiple-pages-into-one-pdf', 'how-to-combine-scanned-documents-into-one-pdf', 'how-to-scan-an-id-card-to-pdf', 'how-to-reorder-pages-in-a-pdf', 'how-to-combine-front-and-back-scans-into-one-pdf'],
   },
   {
     slug: 'how-to-translate-a-scanned-pdf',
@@ -314,6 +314,6 @@ export const newPosts19: BlogPost[] = [
       { q: 'Can I translate a scan with handwriting?', a: 'Not reliably. OCR is built for printed text; handwriting usually comes out garbled, and so does its translation.' },
       { q: 'Does translating a scanned PDF send my file somewhere?', a: 'The OCR step stays in your browser. The translation step sends the extracted text to a translation service; the PDF file itself is not uploaded.' },
     ],
-    related: ['how-to-translate-a-pdf', 'how-to-make-a-scanned-pdf-searchable', 'how-to-copy-text-from-a-scanned-pdf', 'how-to-tell-if-a-pdf-is-a-scanned-document'],
+    related: ['how-to-translate-a-pdf', 'how-to-make-a-scanned-pdf-searchable', 'how-to-copy-text-from-a-scanned-pdf', 'how-to-tell-if-a-pdf-is-a-scanned-document', 'ocr-pdf-with-multiple-languages'],
   },
 ];

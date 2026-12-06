@@ -61,7 +61,7 @@ export const newPosts20: BlogPost[] = [
       { q: 'Does recolouring text change the font or size?', a: 'Not on purpose. The editor reuses the document\'s own font where it can, and only falls back to a standard font when that font cannot be reused, which the page note tells you about.' },
       { q: 'Is this really free and private?', a: 'Yes. The editor runs entirely in your browser and never uploads your file, so changing a text color costs nothing and the document stays on your device.' },
     ],
-    related: ['how-to-change-the-font-of-a-pdf', 'how-to-highlight-text-in-a-pdf', 'how-to-make-text-bigger-in-a-pdf', 'how-to-bold-text-in-a-pdf'],
+    related: ['how-to-change-the-font-of-a-pdf', 'how-to-highlight-text-in-a-pdf', 'how-to-make-text-bigger-in-a-pdf', 'how-to-bold-text-in-a-pdf', 'how-to-italicize-text-in-a-pdf'],
   },
   {
     slug: 'how-to-make-text-bigger-in-a-pdf',

@@ -48,6 +48,6 @@ export const newPosts25: BlogPost[] = [
       { q: 'Can I swap the picture after placing it?', a: 'Select the image and choose Replace to drop in a different PNG or JPEG in the same position and size, without redoing the rest of the page.' },
       { q: 'What does "bild in pdf einfügen" mean?', a: 'It is the German phrase for adding an image to a PDF — the same operation as "add image to pdf". The tool is language-neutral and handles documents in any language identically.' },
     ],
-    related: ['how-to-edit-a-pdf-without-adobe', 'how-to-add-text-to-a-pdf', 'how-to-add-a-seal-or-stamp-image-to-a-pdf', 'how-to-add-initials-to-a-pdf'],
+    related: ['how-to-edit-a-pdf-without-adobe', 'how-to-add-text-to-a-pdf', 'how-to-add-a-seal-or-stamp-image-to-a-pdf', 'how-to-add-initials-to-a-pdf', 'how-to-replace-an-image-in-a-pdf'],
   },
 ];
