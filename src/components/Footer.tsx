@@ -126,6 +126,11 @@ export default function Footer({ nav }: { nav: NavData }) {
                 <img src="https://thesaasdir.com/badge/slatepdf.svg" alt="Featured on TheSaaSDir" width={160} height={44} className="h-7 w-auto" />
               </a>
             </li>
+            <li>
+              <a href="https://saascity.io" target="_blank" rel="noopener nofollow" aria-label="Featured on SaaSCity">
+                <img src="https://saascity.io/badges/featured-dark.svg" alt="Featured on SaaSCity" width={150} height={54} className="h-7 w-auto" />
+              </a>
+            </li>
           </ul>
         </div>
 
