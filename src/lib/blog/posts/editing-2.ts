@@ -137,7 +137,7 @@ export const editingPosts2: BlogPost[] = [
   {
     slug: 'how-to-edit-a-pdf-without-adobe',
     title: 'How to Edit a PDF Without Adobe Acrobat',
-    description: 'Edit PDF text, pages and signatures without an Acrobat subscription: what a free browser tool handles, and what genuinely needs Acrobat.',
+    description: 'How to edit a PDF without Adobe: edit text, pages and signatures without an Acrobat subscription. What a free browser tool handles, and what needs Acrobat.',
     keyword: 'how to edit a pdf without adobe',
     category: 'Editing & Signing',
     published: '2026-05-06',
@@ -160,7 +160,7 @@ export const editingPosts2: BlogPost[] = [
         ['Crop pages', 'Crop PDF'],
       ] },
       { type: 'p', text: 'That is the great majority of what people mean when they ask to edit a PDF, and none of it requires a subscription.' },
-      { type: 'h2', text: 'How to edit PDF text without Acrobat' },
+      { type: 'h2', text: 'How do I edit a PDF without Adobe?' },
       { type: 'p', text: 'To edit PDF text without Acrobat, open the file in a browser-based PDF editor, click the line you want to change, type the correction, and download. This works on PDFs exported from Word, Google Docs or similar — where the text is real text — and is best for short fixes such as a date, a name or a figure.' },
       { type: 'steps', items: [
         'Open the [Edit PDF tool](/tools/edit-pdf) and add your file. It is processed in your browser — nothing is uploaded.',
@@ -270,15 +270,15 @@ export const editingPosts2: BlogPost[] = [
   {
     slug: 'how-to-add-a-header-and-footer-to-a-pdf',
     title: 'Add Header and Footer to PDF (Free, No Upload)',
-    description: 'Add a header and footer to a PDF: a title, reference, date or confidentiality line on every page, plus page numbers. Free in your browser, no upload.',
+    description: 'Add header and footer to PDF: a title, reference, date or confidentiality line on every page, plus page numbers. Free in your browser, no upload.',
     keyword: 'add header and footer to pdf',
     category: 'Editing & Signing',
     published: '2026-06-11',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'edit-pdf',
     blocks: [
       { type: 'p', text: 'Headers and footers carry the information that has to be on every page: what the document is, which version, which matter, who it belongs to. On a merged pack they are often the only thing tying the pages together. Here is how to add a header and footer to a PDF with the tools that actually fit each part of the job.' },
-      { type: 'h2', text: 'How to add a header and footer to a PDF' },
+      { type: 'h2', text: 'How to add header and footer to PDF' },
       { type: 'p', text: 'To add a header and footer to a PDF, add page numbers to every page in one pass with a page-numbering tool, then place the header or footer text — title, reference, confidentiality line — in the top or bottom margin with a PDF editor\'s Add text. For long documents, add it in the source file instead.' },
       { type: 'steps', items: [
         'Get the document into its final page order first.',
@@ -385,15 +385,15 @@ export const editingPosts2: BlogPost[] = [
   {
     slug: 'how-to-add-a-cover-page-to-a-pdf',
     title: 'Add Cover Page to PDF (Free, No Upload)',
-    description: 'Add a cover page to a PDF: build a title, contents or fax cover, merge it in front, and keep it out of the page numbering. Free in your browser, no upload.',
+    description: 'Add cover page to PDF: build a title, contents or fax cover, merge it in front, and keep it out of the page numbering. Free in your browser, no upload.',
     keyword: 'add cover page to pdf',
     category: 'Editing & Signing',
     published: '2026-07-09',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'merge-pdf',
     blocks: [
       { type: 'p', text: 'A cover page tells the reader what they are holding before they read a word of it. On a merged pack, a bundle or a submission it is the difference between a document and a stack of pages. Here is how to add a cover page to a PDF so it matches the document behind it.' },
-      { type: 'h2', text: 'How to add a cover page to a PDF' },
+      { type: 'h2', text: 'How to add cover page to PDF' },
       { type: 'p', text: 'To add a cover page to a PDF, create the cover as its own one-page PDF at the same page size as your document, then merge the two with the cover added first. Merging copies pages without re-rendering them, so neither file loses quality. Number the body before merging if the cover should stay unnumbered.' },
       { type: 'steps', items: [
         'Create the cover page in Word, Google Docs or any design tool, at the same page size as the document.',

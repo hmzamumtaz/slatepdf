@@ -6,15 +6,15 @@ export const mobilePdfGuidesPosts: BlogPost[] = [
   {
     slug: 'how-to-convert-word-to-pdf-on-iphone',
     title: 'How to Convert Word to PDF on iPhone (Free, No App)',
-    description: 'Convert Word to PDF on iPhone for free — with the Files app’s hidden print-to-PDF, Apple’s Pages, or a Safari tool that keeps the file on your phone.',
+    description: 'How to convert Word to PDF on iPhone for free: use the Files app\'s hidden print-to-PDF, Apple\'s Pages, or a Safari tool that keeps the file on your phone.',
     keyword: 'how to convert word to pdf on iphone',
     category: 'Converting',
     published: '2026-08-31',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'word-to-pdf',
     blocks: [
       { type: 'p', text: 'You wrote a document — a résumé, a report, a final essay — and now you need to send it as a PDF because PDFs open with the layout intact on any device. On an iPhone you have several quick, free ways to convert a Word document to PDF, and the first one needs no app at all.' },
-      { type: 'h2', text: 'How do I convert a Word document to PDF on my iPhone?' },
+      { type: 'h2', text: 'How do I convert Word to PDF on iPhone?' },
       { type: 'p', text: 'To convert Word to PDF on an iPhone without an app, open the .docx in the Files app, tap Share, choose Print, then tap the Share button on the Print Options screen and Save to Files. The saved copy is a PDF. Apple’s free Pages app or a browser converter in Safari also work.' },
       { type: 'steps', items: [
         'Open the Files app and tap the .docx to preview it.',

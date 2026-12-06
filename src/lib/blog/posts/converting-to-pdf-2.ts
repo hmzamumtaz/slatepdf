@@ -3,16 +3,16 @@ import type { BlogPost } from '../types';
 export const convertingToPdfPosts2: BlogPost[] = [
   {
     slug: 'how-to-convert-a-photo-to-pdf-on-your-phone',
-    title: 'How to Convert a Photo to PDF on Your Phone (Free)',
-    description: 'Convert a photo to PDF on your phone, iPhone or Android, in the browser with no app and no upload, and make it look scanned rather than snapped.',
+    title: 'How to Convert Photo to PDF on Phone (Free)',
+    description: 'Convert photo to PDF on phone, iPhone or Android, in the browser with no app and no upload, and make it look scanned rather than snapped.',
     keyword: 'convert photo to pdf on phone',
     category: 'Converting',
     published: '2026-05-26',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'jpg-to-pdf',
     blocks: [
       { type: 'p', text: 'Photographing a document and sending the picture is fine between friends and unacceptable almost everywhere else. Landlords, employers, banks and schools all want a PDF, and a photo of a page is not one. The good news: you can convert a photo to PDF on your phone in under a minute, without installing anything.' },
-      { type: 'h2', text: 'How do I convert a photo to PDF on my phone?' },
+      { type: 'h2', text: 'How do I convert photo to PDF on phone?' },
       { type: 'p', text: 'Open a browser-based converter such as Slate PDF\'s JPG to PDF on your phone, pick the photos from your gallery in page order, tap Convert to PDF and save the file. Each photo becomes one page of a single PDF. Nothing is uploaded, and it works the same on iPhone and Android with no app.' },
       { type: 'steps', items: [
         'Open [JPG to PDF](/tools/jpg-to-pdf) in Safari, Chrome or any phone browser.',
@@ -70,16 +70,16 @@ export const convertingToPdfPosts2: BlogPost[] = [
 
   {
     slug: 'how-to-convert-a-scanned-document-to-pdf',
-    title: 'How to Convert a Scanned Document to a Searchable PDF',
-    description: 'Convert a scanned document to a searchable PDF: from paper, from scanner JPGs or from an image-only PDF, with the right settings and OCR at every step.',
+    title: 'How to Convert Scanned Document to PDF (Searchable)',
+    description: 'Convert scanned document to PDF with OCR: from paper, from scanner JPGs or from an image-only PDF, with the right settings at every step. Searchable.',
     keyword: 'convert scanned document to pdf',
     category: 'Converting',
     published: '2026-06-09',
-    updated: '2026-12-05',
+    updated: '2026-12-06',
     tool: 'ocr-pdf',
     blocks: [
       { type: 'p', text: 'A scan is a photograph of a page. It looks like a document and behaves like a picture: you cannot search it, you cannot copy a line out of it, and a screen reader finds nothing on it. To convert a scanned document to PDF properly, you need two things: the pages in one PDF file, and OCR, which adds the text layer that closes that gap.' },
-      { type: 'h2', text: 'How do I convert a scanned document to a PDF?' },
+      { type: 'h2', text: 'How do I convert scanned document to PDF?' },
       { type: 'p', text: 'It depends on what you have. Paper: scan it with your phone in a browser scanner and save a searchable PDF in one go. Scanner JPGs: import them into the scanner or convert them to PDF. An image-only PDF: run it through an OCR tool to add a text layer. All three run free in the browser.' },
       { type: 'table', head: ['You have', 'Do this', 'Result'], rows: [
         ['Paper pages', 'Scan PDF with your phone camera, Recognize text (OCR) ticked when saving', 'One searchable PDF'],
@@ -135,16 +135,16 @@ export const convertingToPdfPosts2: BlogPost[] = [
 
   {
     slug: 'how-to-convert-csv-to-pdf',
-    title: 'How to Convert a CSV to PDF (Free, No Upload)',
+    title: 'How to Convert CSV to PDF (Free, No Upload)',
     description: 'How to convert CSV to PDF in your browser: a readable table with a bold header row and no upload, plus fixes for wide files, long files and lost zeros.',
     keyword: 'how to convert csv to pdf',
     category: 'Converting',
     published: '2026-06-23',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'excel-to-pdf',
     blocks: [
       { type: 'p', text: 'A CSV is data with no opinions about presentation. Knowing how to convert a CSV to PDF properly means knowing who decides the column widths, the page breaks and where the header goes — and if nobody decides deliberately, the defaults decide for you.' },
-      { type: 'h2', text: 'How do I convert a CSV file to PDF?' },
+      { type: 'h2', text: 'How do I convert CSV to PDF?' },
       { type: 'p', text: 'Open Slate PDF\'s Excel to PDF tool, add the .csv file and click Convert to PDF. The rows become a bordered table on A4 pages, with the first row in bold as a header. It runs in your browser, so the data is never uploaded, and the first 3,000 rows convert in one go.' },
       { type: 'steps', items: [
         'Open [Excel to PDF](/tools/excel-to-pdf) — it reads .csv as well as .xlsx.',
@@ -198,16 +198,16 @@ export const convertingToPdfPosts2: BlogPost[] = [
 
   {
     slug: 'how-to-convert-an-email-to-pdf',
-    title: 'How to Convert an Email to PDF (With Attachments)',
-    description: 'How to convert an email to PDF in Gmail, Outlook or Apple Mail with full headers and dates, then merge its attachments into one file. Free, no upload.',
+    title: 'How to Convert Email to PDF (With Attachments)',
+    description: 'How to convert email to PDF in Gmail, Outlook or Apple Mail with full headers and dates, then merge its attachments into one file. Free, no upload.',
     keyword: 'how to convert email to pdf',
     category: 'Converting',
     published: '2026-07-07',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'merge-pdf',
     blocks: [
       { type: 'p', text: 'Emails get saved as PDFs for a reason: a record of what was agreed, a receipt for an expense claim, evidence for a dispute. So when you convert an email to PDF, the details around the message — who sent it, to whom, and exactly when — matter as much as the message itself.' },
-      { type: 'h2', text: 'How do I convert an email to PDF?' },
+      { type: 'h2', text: 'How do I convert email to PDF?' },
       { type: 'p', text: 'Open the email, press Ctrl+P (Cmd+P on a Mac) and choose Save as PDF as the destination. Gmail, Outlook and Apple Mail all print the sender, recipients, subject and date along with the message. Attachments are not included, so save them separately, convert them to PDF and merge them onto the end.' },
       { type: 'steps', items: [
         'Open the email itself, not the inbox list.',
@@ -267,16 +267,16 @@ export const convertingToPdfPosts2: BlogPost[] = [
 
   {
     slug: 'how-to-create-a-pdf-from-multiple-file-types',
-    title: 'How to Create One PDF From Multiple File Types (Free)',
-    description: 'Create one PDF from multiple file types — Word, Excel, CSV, slides, photos and scans — converted and merged in your browser, free and without uploading.',
+    title: 'How to Create PDF from Multiple File Types (Free)',
+    description: 'Create PDF from multiple file types: Word, Excel, CSV, slides, photos and scans, converted and merged in your browser, free and without uploading.',
     keyword: 'create pdf from multiple file types',
     category: 'Converting',
     published: '2026-07-21',
-    updated: '2026-11-29',
+    updated: '2026-12-06',
     tool: 'merge-pdf',
     blocks: [
       { type: 'p', text: 'Application packs, tender submissions and case files are always a mix: a Word cover letter, a spreadsheet of figures, a scanned certificate, a few photos, a deck. The recipient wants one PDF. Here is how to create a PDF from multiple file types without redoing work halfway through.' },
-      { type: 'h2', text: 'How do I combine different file types into one PDF?' },
+      { type: 'h2', text: 'How do I create PDF from multiple file types?' },
       { type: 'p', text: 'Convert each file to PDF on its own first, using the matching converter, then merge the PDFs in the order you want and add page numbers. No tool merges a .docx and a .jpg directly; merging only works between PDFs. In Slate PDF every one of those steps runs in your browser, so nothing is uploaded.' },
       { type: 'steps', items: [
         'Convert every non-PDF file to PDF individually, so everything is the same format.',

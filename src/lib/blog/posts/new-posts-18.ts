@@ -4,7 +4,7 @@ export const newPosts18: BlogPost[] = [
   {
     slug: 'how-to-convert-a-scanned-pdf-to-a-word-document',
     title: 'How to Convert a Scanned PDF to a Word Document (Free)',
-    description: 'Turn a scanned PDF into an editable Word document for free: run OCR so the scan becomes readable, then convert it to DOCX in your browser, with no upload.',
+    description: 'How to convert a scanned PDF to a Word document for free: run OCR so the scan becomes readable, then convert it to DOCX in your browser, with no upload.',
     keyword: 'how to convert a scanned pdf to a word document',
     category: 'Converting',
     published: '2026-09-24',
@@ -20,7 +20,7 @@ export const newPosts18: BlogPost[] = [
         'Selection draws a box and copies nothing: a scan — run OCR first',
         'A blank document comes out of "convert to Word": your file was a scan all along',
       ] },
-      { type: 'h2', text: 'How to convert a scanned PDF to Word' },
+      { type: 'h2', text: 'How to convert a scanned PDF to a Word document' },
       { type: 'p', text: 'The sequence is OCR, then convert. Skipping the first step produces an empty document or one image trapped in a single page, because the scanner turned every letter into a picture.' },
       { type: 'steps', items: [
         'Open the [OCR PDF tool](/tools/ocr-pdf) and add your scanned PDF.',
@@ -56,7 +56,7 @@ export const newPosts18: BlogPost[] = [
   {
     slug: 'how-to-convert-a-scanned-pdf-to-an-excel-spreadsheet',
     title: 'How to Convert a Scanned PDF to an Excel Spreadsheet (Free)',
-    description: 'Turn a scanned PDF into an editable spreadsheet for free — OCR the scan so its tables become real text, then convert it to Excel in your browser.',
+    description: 'How to convert a scanned PDF to an Excel spreadsheet for free: OCR the scan so its tables become real text, then convert it to Excel in your browser.',
     keyword: 'how to convert a scanned pdf to an excel spreadsheet',
     category: 'Converting',
     published: '2026-09-24',
@@ -65,7 +65,7 @@ export const newPosts18: BlogPost[] = [
     experience: 'Bank statements and supplier invoices arrive as scans, and the whole point of the spreadsheet is the grid — dates, descriptions, amounts in their own cells. A plain converter returns nothing because the page is an image, so the dependable sequence is OCR to make the tables real text, then convert the searchable PDF to Excel. Reviewing figures against the scan afterwards is not optional; it is the job.',
     blocks: [
       { type: 'p', text: 'A scanned PDF is a picture of a page, so a plain converter reads no text, no tables and no cells. Converting a scanned PDF to an Excel spreadsheet takes two steps rather than one: OCR first, so the scanned letters and numbers become real selectable text, then a table-aware conversion of the searchable PDF into an XLSX workbook. This article covers the pipeline, why columns survive OCR but not raw copy-paste, and the review routine that catches misread figures.' },
-      { type: 'h2', text: 'Convert a scanned PDF to an Excel spreadsheet' },
+      { type: 'h2', text: 'How do I convert a scanned PDF to an Excel spreadsheet?' },
       { type: 'p', text: 'The order is fixed: recognize, then rebuild. A scan is an image until OCR runs, and an Excel sheet is columns and rows, which table detection rebuilds from the recognized text. Without the OCR step you get an empty workbook or a single picture trapped in a cell.' },
       { type: 'steps', items: [
         'Open the [OCR PDF tool](/tools/ocr-pdf) and add your scanned PDF.',
@@ -109,8 +109,8 @@ export const newPosts18: BlogPost[] = [
 
   {
     slug: 'how-to-copy-text-from-a-password-protected-pdf',
-    title: 'How to Copy Text from a Password-Protected PDF',
-    description: 'Copy text from a password-protected PDF — release a copy-restricted file so selection works again, and know when you genuinely need the password to get in.',
+    title: 'How to Copy Text from a Password Protected PDF',
+    description: 'How to copy text from a password protected PDF: release a copy-restricted file so selection works again, and know when you genuinely need the password.',
     keyword: 'how to copy text from a password protected pdf',
     category: 'Security & Privacy',
     published: '2026-09-24',
@@ -126,7 +126,7 @@ export const newPosts18: BlogPost[] = [
         ['A password prompt before the page displays', 'Password to open (encryption)', 'Only with the correct password'],
         ['Copy returns nothing at all on a visible scan', 'Scanned page with no text layer', 'Run OCR to make the text real first'],
       ] },
-      { type: 'h2', text: 'Copy text from a copy-restricted PDF' },
+      { type: 'h2', text: 'How do I copy text from a password protected PDF?' },
       { type: 'steps', items: [
         'Open the [Unlock PDF tool](/tools/unlock-pdf) and add your file.',
         'If it opens without asking for a password, the tool rebuilds it with the copy (and print, edit) restrictions removed.',
@@ -154,7 +154,7 @@ export const newPosts18: BlogPost[] = [
   {
     slug: 'how-to-make-a-pdf-not-printable',
     title: 'How to Make a PDF Not Printable (Free)',
-    description: 'Make a PDF not printable for free — set a no-printing permission so conforming readers grey out Print, and learn honestly how far that restriction goes.',
+    description: 'How to make a PDF not printable for free: set a no-printing permission so conforming readers grey out Print, and learn honestly how far that restriction goes.',
     keyword: 'how to make a pdf not printable',
     category: 'Security & Privacy',
     published: '2026-09-24',
@@ -163,7 +163,7 @@ export const newPosts18: BlogPost[] = [
     experience: 'Before sending a draft rate card around, I set it so readers can open it but not print a paper copy that later shows up somewhere ugly. The tool flags printing as disallowed and lets me keep it reversible with an owner password. The part I do not promise people: it is a permission flag, and a viewer can ignore it — so I pair the limitation honestly with what it actually defends against.',
     blocks: [
       { type: 'p', text: 'A PDF that cannot be printed is one carrying a printing permission set to "none" — it opens and reads normally, but a conforming reader greys out the Print command. Making a PDF not printable is a permissions change you apply to the file, and it needs the honest caveats: the restriction relies on viewers honouring it, and it will not stop printing-to-file or a camera. Here is exactly what it does, how to apply it, and what it does not do.' },
-      { type: 'h2', text: 'Make a PDF not printable' },
+      { type: 'h2', text: 'How do I make a PDF not printable?' },
       { type: 'p', text: 'Protect the PDF with an owner password, set printing to not allowed, and leave the "password to open" off so anyone can still open the file. Conforming viewers — Acrobat, Preview, the usual browsers — then disable printing for that document.' },
       { type: 'steps', items: [
         'Open the [Protect PDF tool](/tools/protect-pdf) and add your file.',
@@ -205,11 +205,11 @@ export const newPosts18: BlogPost[] = [
   {
     slug: 'how-to-change-a-pdf-from-portrait-to-landscape',
     title: 'How to Change a PDF From Portrait to Landscape (Free)',
-    description: 'Change a PDF from portrait to landscape and save it: free in your browser, no upload — plus Mac Preview and Acrobat. Keeps your text upright.',
+    description: 'How to change a PDF from portrait to landscape and save it: free in your browser, no upload. Plus Mac Preview and Acrobat. Keeps your text upright.',
     keyword: 'how to change a pdf from portrait to landscape',
     category: 'Editing & Signing',
     published: '2026-09-24',
-    updated: '2026-12-05',
+    updated: '2026-12-06',
     tool: 'rotate-pdf',
     experience: 'A presentation deck I inherited had wide slides forced onto portrait pages, cutting off the chart margins when anyone printed. The clean fix was a quarter-turn rotation so every page matched the wide layout it was made for. The distinction that trips people up is "landscape page" versus "text upright on a wider sheet" — one is a rotation, the other is a re-layout, and they are different operations.',
     blocks: [

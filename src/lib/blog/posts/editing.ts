@@ -4,11 +4,11 @@ export const editingPosts: BlogPost[] = [
   {
     slug: 'how-to-sign-a-pdf-electronically',
     title: 'How to Sign a PDF Electronically (Free, No Adobe)',
-    description: 'Sign a PDF electronically for free, without Adobe or an account: draw, type or upload your signature and place it on any page. In your browser, no upload.',
+    description: 'How to sign a PDF electronically for free, without Adobe or an account: draw, type or upload your signature and place it on any page. No upload.',
     keyword: 'how to sign a pdf electronically',
     category: 'Editing & Signing',
     published: '2026-02-08',
-    updated: '2026-12-05',
+    updated: '2026-12-06',
     tool: 'sign-pdf',
     blocks: [
       { type: 'p', text: 'Printing a document, signing it, scanning it back and emailing the result is a ritual that survives out of habit. Signing the PDF directly takes about thirty seconds and produces a cleaner document — and you can sign a PDF electronically for free, in the browser, without Acrobat, an account or an upload. If there is no printer at all, the same flow is [how to sign a PDF without printing it](/blog/how-to-sign-a-pdf-without-printing-it).' },
@@ -70,16 +70,16 @@ export const editingPosts: BlogPost[] = [
 
   {
     slug: 'how-to-add-a-handwritten-signature-to-a-pdf',
-    title: 'How to Add a Handwritten Signature to a PDF (Free)',
-    description: 'Add a handwritten signature to a PDF for free: draw it, upload a photo of your ink signature, or render your name as handwriting. In-browser, no upload.',
+    title: 'How to Add Handwritten Signature to PDF (Free)',
+    description: 'Add handwritten signature to PDF for free: draw it, upload a photo of your ink signature, or render your name as handwriting. In-browser, no upload.',
     keyword: 'add handwritten signature to pdf',
     category: 'Editing & Signing',
     published: '2026-03-16',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'sign-pdf',
     blocks: [
       { type: 'p', text: 'A handwritten signature on a document signals that a person considered it and agreed. You can add a handwritten signature to a PDF without a printer or a scanner by one of three routes, each suited to a different situation.' },
-      { type: 'h2', text: 'How do I add a handwritten signature to a PDF?' },
+      { type: 'h2', text: 'How do I add handwritten signature to PDF?' },
       { type: 'p', text: 'Open a PDF signing tool such as Slate PDF\'s Sign PDF, then either draw your signature with a finger, stylus or mouse, upload a photo of your signature in ink, or type your name in a handwriting font. Click where it belongs on the page, set the size and download. It runs in your browser, so nothing is uploaded.' },
       { type: 'list', items: [
         'Draw it: your real handwriting, best on a touchscreen.',

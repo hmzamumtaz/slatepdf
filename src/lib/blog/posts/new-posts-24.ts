@@ -3,7 +3,7 @@ import type { BlogPost } from '../types';
 export const newPosts24: BlogPost[] = [
   {
     slug: 'how-to-convert-a-word-document-to-pdf-online',
-    title: 'Convert a Word Document to PDF Online Free: DOCX to PDF',
+    title: 'Convert Word to PDF Online Free: DOCX to PDF',
     description: 'Convert a Word document to PDF online free — turn a .docx into a PDF that keeps its layout in your browser. No install, no upload, no sign-up.',
     keyword: 'convert word to pdf online free',
     category: 'Converting',
@@ -19,7 +19,7 @@ export const newPosts24: BlogPost[] = [
         'Submit to a portal that only accepts PDFs, leaving the .docx for your own editing.',
         'Keep your text and formatting when you print or share on a phone that lacks a Word app.',
       ] },
-      { type: 'h2', text: 'Convert a Word document to PDF, step by step' },
+      { type: 'h2', text: 'How do I convert Word to PDF online free?' },
       { type: 'steps', items: [
         'Open the Word to PDF tool and drop in your .docx document.',
         'The conversion renders the document to PDF exactly as arranged — headings, paragraphs, tables and images keep their places.',

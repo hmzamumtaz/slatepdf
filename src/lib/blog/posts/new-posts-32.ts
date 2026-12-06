@@ -24,14 +24,15 @@ export const newPosts32: BlogPost[] = [
   {
     slug: 'how-to-convert-pdf-to-epub',
     title: 'How to Convert PDF to EPUB (Free, No Upload)',
-    description: 'Learn how to convert a PDF to EPUB free in your browser: a reflowable ebook for Kindle, Kobo and Apple Books. No upload, no account, no watermark.',
+    description: 'Learn how to convert PDF to EPUB free in your browser: a reflowable ebook for Kindle, Kobo and Apple Books. No upload, no account, no watermark.',
     keyword: 'how to convert pdf to epub',
     category: 'Converting',
     published: '2026-12-01',
+    updated: '2026-12-06',
     tool: 'pdf-to-epub',
     blocks: [
       { type: 'p', text: 'Converting a PDF to EPUB turns a fixed page into a book that reflows: the text rearranges itself to fit the screen, the font size follows the reader, and a long document reads comfortably on a phone. Here is how to convert a PDF to EPUB free in your browser with Slate PDF — no upload, no account, no watermark — and the result is a standard EPUB 3 file that opens in Kindle (via Send to Kindle), Kobo, Apple Books and Google Play Books.' },
-      { type: 'h2', text: 'How to convert a PDF to EPUB' },
+      { type: 'h2', text: 'How to convert PDF to EPUB' },
       { type: 'p', text: 'To convert a PDF to EPUB, open the PDF to EPUB tool, add your PDF, and click Convert to EPUB. Each page becomes one chapter with its text as paragraphs, and the chapters are listed in a table of contents. Download the .epub file and open it in your e-reader app — Kindle, Kobo, Apple Books or Google Play Books.' },
       { type: 'steps', items: [
         'Open the [PDF to EPUB](/tools/pdf-to-epub) tool and add your PDF.',

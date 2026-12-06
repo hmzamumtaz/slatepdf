@@ -28,7 +28,7 @@ export const newPosts17: BlogPost[] = [
         ['Password to open (encryption)', 'A password prompt before the document displays', 'Only with the correct password'],
         ['Certified or signed', 'A blue ribbon or certificate badge in the reader', 'No — stripping the seal is tampering'],
       ] },
-      { type: 'h2', text: 'Unlock a print-restricted PDF in three steps' },
+      { type: 'h2', text: 'How do I unlock a PDF for printing?' },
       { type: 'steps', items: [
         'Open the [Unlock PDF tool](/tools/unlock-pdf) and add your file.',
         'If it opens without asking for a password, the tool rebuilds it with the print (and copy, edit) restrictions removed.',
@@ -108,7 +108,7 @@ export const newPosts17: BlogPost[] = [
     experience: 'Every fused scan I receive has at least one page sideways — usually the reverse of a receipt or a landscape spreadsheet that the feeder captured the wrong way. Rotating the whole file to fix it breaks the forty pages that are already correct, so the per-page route is the only sane one, and it is a two-minute job once you know how to pick the bad pages.',
     blocks: [
       { type: 'p', text: 'One sideways page in a forty-page PDF is a common, annoying problem — and the fix is smaller than most people think. How to rotate a single page in a PDF means choosing just the pages that need correcting and leaving the rest untouched, then saving the rotation so it shows correctly everywhere. Here is the exact way to do it without flattening, re-exporting, or rotating the whole document by accident.' },
-      { type: 'h2', text: 'How to rotate one page in a PDF' },
+      { type: 'h2', text: 'How to rotate a single page in a PDF' },
       { type: 'p', text: 'Open the document in a rotation tool, switch from "all pages" to the specific-pages mode, type the pages that are wrong, and apply the rotation. Only those pages change — the rotation is stored inside the file, so it survives closing, sharing and opening in any reader.' },
       { type: 'steps', items: [
         'Open the [Rotate PDF tool](/tools/rotate-pdf) and add your file.',

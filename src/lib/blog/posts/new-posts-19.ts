@@ -8,11 +8,11 @@ export const newPosts19: BlogPost[] = [
     keyword: 'convert a pdf to a png image',
     category: 'Converting',
     published: '2026-09-24',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'pdf-to-jpg',
     blocks: [
       { type: 'p', text: 'A PDF page is drawn when it is displayed, so it is not stored as a picture you can drop into a slide, a design tool or a chat. To convert a PDF to a PNG image, you render each page to pixels — one PNG per page, in the same order as the document.' },
-      { type: 'h2', text: 'How do I convert a PDF to PNG?' },
+      { type: 'h2', text: 'How do I convert a PDF to a PNG image?' },
       { type: 'p', text: 'Open a PDF-to-image converter, add the PDF, choose PNG as the format and pick a resolution, then convert and download. Slate PDF renders every page in your browser at 144 or 216 DPI, so nothing is uploaded. One page gives one PNG; several pages download together as a ZIP.' },
       { type: 'steps', items: [
         'Open [PDF to JPG](/tools/pdf-to-jpg) — it saves PNG as well as JPEG — and add your PDF.',
@@ -65,11 +65,11 @@ export const newPosts19: BlogPost[] = [
     keyword: 'tell if a pdf is a scanned document',
     category: 'Troubleshooting',
     published: '2026-09-24',
-    updated: '2026-12-05',
+    updated: '2026-12-06',
     tool: 'ocr-pdf',
     blocks: [
       { type: 'p', text: 'A scanned PDF is a picture of a page. The letters on it are pixels, not characters, which is why you cannot select a word, copy a sentence or search with Ctrl+F. Two PDFs that look identical on screen can behave completely differently, so it pays to tell if a PDF is a scanned document before deciding what to do with it.' },
-      { type: 'h2', text: 'How can you tell if a PDF is scanned?' },
+      { type: 'h2', text: 'How can you tell if a PDF is a scanned document?' },
       { type: 'p', text: 'Try to select a single word and search for one you can see. If you cannot highlight individual words and the search finds nothing, the page is a scan — a picture with no text layer. Zooming in confirms it: scanned text turns grainy, while real text stays sharp at any size. Run all three on a few pages.' },
       { type: 'list', items: [
         'Try to select a word. In a digital PDF, dragging across text highlights individual words. In a scan, nothing highlights, or a box is drawn over the whole page.',

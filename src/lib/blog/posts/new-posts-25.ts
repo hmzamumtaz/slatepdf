@@ -3,7 +3,7 @@ import type { BlogPost } from '../types';
 export const newPosts25: BlogPost[] = [
   {
     slug: 'how-to-add-an-image-to-a-pdf',
-    title: 'Add an Image to a PDF and Drag It Anywhere',
+    title: 'Add Image to PDF and Drag It Anywhere (Free)',
     description: 'Add an image to a PDF free — insert a photo, logo or picture, then drag it anywhere on the page and resize it. In your browser, nothing uploaded.',
     keyword: 'add image to pdf',
     category: 'Editing & Signing',
@@ -12,7 +12,7 @@ export const newPosts25: BlogPost[] = [
     tool: 'edit-pdf',
     blocks: [
       { type: 'p', text: 'The request arrives in a few guises — "add image to pdf", "insert picture into pdf", "put a photo on a pdf", the German "bild in pdf einfügen" or the Spanish "agregar imagen a pdf". All of them mean the same useful thing: place a picture on a page of a PDF and be able to move it where it belongs. The [Edit PDF tool](/tools/edit-pdf) does exactly that in the browser, with nothing uploaded.' },
-      { type: 'h2', text: 'Why add a picture to a PDF' },
+      { type: 'h2', text: 'How do I add image to PDF?' },
       { type: 'list', items: [
         'A company logo or stamp on a letter, invoice or quote before it is sent.',
         'A screenshot dropped into a report to illustrate a step or an error.',

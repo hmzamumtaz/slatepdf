@@ -4,11 +4,11 @@ export const mergingPosts: BlogPost[] = [
   {
     slug: 'how-to-merge-pdf-files',
     title: 'How to Merge PDF Files (Free, No Sign-Up, No Upload)',
-    description: 'Merge PDF files online for free: combine two or more PDFs into one file in your browser, control the page order, and download. No upload, no sign-up.',
+    description: 'How to merge PDF files online for free: combine two or more PDFs into one file in your browser, control the page order, and download. No upload, no sign-up.',
     keyword: 'how to merge pdf files',
     category: 'Merging & Organizing',
     published: '2026-02-04',
-    updated: '2026-11-30',
+    updated: '2026-12-06',
     tool: 'merge-pdf',
     blocks: [
       { type: 'p', text: 'To merge PDF files, open [Merge PDF](/tools/merge-pdf), add the files in the order you want them to appear, and download the combined document — free, in your browser, with nothing uploaded. It takes about fifteen seconds, and the pages run in the order you choose.' },
@@ -163,11 +163,11 @@ export const mergingPosts: BlogPost[] = [
   {
     slug: 'how-to-split-a-pdf-into-separate-pages',
     title: 'How to Split a PDF Into Separate Pages (Free, No Upload)',
-    description: 'Split a PDF into separate pages by range, size or bookmark, free in your browser, no upload. Covers page ranges, scanned batches and keeping quality intact.',
+    description: 'How to split a PDF into separate pages by range, size or bookmark, free in your browser, no upload. Covers page ranges, scanned batches and quality.',
     keyword: 'how to split a pdf into separate pages',
     category: 'Merging & Organizing',
     published: '2026-02-11',
-    updated: '2026-12-01',
+    updated: '2026-12-06',
     tool: 'split-pdf',
     blocks: [
       { type: 'p', text: 'Splitting a PDF turns one file into several. You might need every page as its own file, or you might need three specific chunks — a cover letter, a report and an appendix — pulled out of a single scanned batch.' },
@@ -180,7 +180,7 @@ export const mergingPosts: BlogPost[] = [
         'Type the ranges you want, separated by commas, such as 1-4, 5, 6-12. Each comma-separated range becomes its own file, and a preview shows exactly which pages are included.',
         'Run it. Download each file individually, or download them all at once as a single ZIP.',
       ] },
-      { type: 'h2', text: 'Split a PDF file into pages: common reasons' },
+      { type: 'h2', text: 'How to split a PDF into separate pages: common reasons' },
       { type: 'list', items: [
         'Emailing one page of a long agreement instead of the whole thing.',
         'Uploading a single statement or invoice page to a portal that accepts one document per slot.',
@@ -241,16 +241,16 @@ export const mergingPosts: BlogPost[] = [
 
   {
     slug: 'extract-pages-from-pdf',
-    title: 'Extract Pages From a PDF: Free, Lossless, No Upload',
-    description: 'Extract pages from a PDF into a new file — one page, a range or a scattered selection — without changing the original. Free, lossless, in your browser.',
+    title: 'Extract Pages From PDF: Free, Lossless, No Upload',
+    description: 'Extract pages from PDF into a new file: one page, a range or a scattered selection, without changing the original. Free, lossless, in your browser.',
     keyword: 'extract pages from pdf',
     category: 'Merging & Organizing',
     published: '2026-03-14',
-    updated: '2026-12-05',
+    updated: '2026-12-06',
     tool: 'extract-pages',
     blocks: [
       { type: 'p', text: 'Extracting pages copies the pages you name into a new PDF and leaves the original exactly as it was. It is what you want when someone asks for "just the invoice" out of a forty-page pack, or one signed page out of a long application.' },
-      { type: 'h2', text: 'How do I extract pages from a PDF?' },
+      { type: 'h2', text: 'How do I extract pages from PDF?' },
       { type: 'p', text: 'To extract pages from a PDF, open it in a page-extraction tool, type the pages you want — a single number, a range like 12-18, or a mix such as 3, 9, 14-16 — and save. You get a new PDF containing only those pages, at full quality, while the original file stays untouched on your device.' },
       { type: 'steps', items: [
         'Open [Extract Pages](/tools/extract-pages) and add your PDF.',

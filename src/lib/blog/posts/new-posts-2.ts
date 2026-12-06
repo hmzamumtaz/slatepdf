@@ -5,7 +5,7 @@ export const newPosts2: BlogPost[] = [
   {
     slug: 'how-to-convert-google-docs-to-pdf',
     title: 'How to Convert Google Docs to PDF (Free, No Software Needed)',
-    description: 'Export any Google Doc as a perfectly formatted PDF in seconds. Free browser method that preserves fonts, images, and layout without installing anything.',
+    description: 'How to convert Google Docs to PDF: export any Google Doc as a perfectly formatted PDF in seconds. Free browser method that preserves fonts, images, and layout.',
     keyword: 'how to convert google docs to pdf',
     category: 'Converting',
     published: '2026-08-26',
@@ -41,7 +41,7 @@ export const newPosts2: BlogPost[] = [
       ] },
       { type: 'p', text: 'This method works from any browser and gives you control over margins and page ranges before saving. It is useful when you want to exclude certain pages or change the layout slightly.' },
       { type: 'callout', title: 'When to use each method', text: 'Use Download for the quickest result. Use Email when sending directly to someone. Use Print when you need to adjust margins, page range, or orientation before saving.' },
-      { type: 'h2', text: 'What the PDF preserves from your Google Doc' },
+      { type: 'h2', text: 'What do I get when I convert Google Docs to PDF?' },
       { type: 'list', items: [
         'All text formatting — bold, italic, headings, lists, and tables',
         'Images, charts, and embedded drawings',
@@ -86,16 +86,16 @@ export const newPosts2: BlogPost[] = [
   {
     slug: 'how-to-combine-images-into-one-pdf',
     title: 'How to Combine Images Into One PDF Free (JPG, PNG)',
-    description: 'Combine JPG, PNG and screenshots into one PDF free in your browser — drag, order, download. No upload, no signup, no watermark.',
+    description: 'How to combine images into one PDF free in your browser: drag JPG, PNG and screenshots, order them, download. No upload, no signup, no watermark.',
     keyword: 'how to combine images into one pdf',
     category: 'Merging & Organizing',
     published: '2026-08-26',
-    updated: '2026-11-30',
+    updated: '2026-12-06',
     tool: 'jpg-to-pdf',
     blocks: [
       { type: 'p', text: 'You have ten photos of receipts, five scanned pages, or a set of screenshots that need to become a single document. Sending them as individual image files is messy — some get lost, the order gets scrambled, and the recipient has to open each one separately.' },
       { type: 'p', text: 'Combining images into one PDF gives you a single, ordered file that opens identically on every device. Here is how to do it in your browser in seconds.' },
-      { type: 'h2', text: 'Combine images into a PDF in three steps' },
+      { type: 'h2', text: 'How do I combine images into one PDF?' },
       { type: 'steps', items: [
         'Open the JPG to PDF tool in your browser.',
         'Drag in all your images. They can be JPG, PNG, or a mix of formats.',
@@ -154,16 +154,16 @@ export const newPosts2: BlogPost[] = [
   // Article 4: How to Extract Text from a Scanned PDF Without Software
   {
     slug: 'how-to-extract-text-from-scanned-pdf-without-software',
-    title: 'Extract Text from a Scanned PDF Without Software (Free)',
-    description: 'Extract text from a scanned PDF without software: OCR in your browser turns page images into selectable, copyable text. No install, no upload, no account.',
+    title: 'How to Extract Text from Scanned PDF Without Software',
+    description: 'How to extract text from scanned PDF without software: OCR in your browser turns page images into selectable, copyable text. No install, no upload, no account.',
     keyword: 'how to extract text from scanned pdf without software',
     category: 'Converting',
     published: '2026-08-26',
-    updated: '2026-11-30',
+    updated: '2026-12-06',
     tool: 'ocr-pdf',
     blocks: [
       { type: 'p', text: 'You have a scanned document — a contract, a receipt, a page from a book — and you need the text out of it. You select the text, nothing happens. You try to copy it, and you get an image instead. That is because scanned PDFs contain pictures of text, not actual text characters. Here is how to extract text from a scanned PDF without installing any software.' },
-      { type: 'h2', text: 'How do I extract text from a scanned PDF without software?' },
+      { type: 'h2', text: 'How do I extract text from scanned PDF without software?' },
       { type: 'p', text: 'Use OCR (optical character recognition) that runs in your web browser. Open a browser OCR tool, add the scanned PDF, choose the document\'s language and start recognition. You get back a searchable PDF whose text you can select, copy and search — nothing to install, and with an on-device tool, nothing uploaded.' },
       { type: 'steps', items: [
         'Open [OCR PDF](/tools/ocr-pdf) in your browser and add the scanned PDF.',
@@ -233,15 +233,15 @@ export const newPosts2: BlogPost[] = [
   {
     slug: 'how-to-make-a-pdf-on-iphone',
     title: 'How to Make a PDF on iPhone Free — 8 Ways, No App (2026)',
-    description: 'Make a PDF on iPhone from photos, paper, web pages or notes — 8 free built-in ways using Files, Print, Notes and Preview. No app, no account, no upload.',
+    description: 'How to make a PDF on iPhone from photos, paper, web pages or notes: 8 free built-in ways using Files, Print, Notes and Preview. No app, no account, no upload.',
     keyword: 'how to make a pdf on iphone',
     category: 'Converting',
     published: '2026-08-26',
-    updated: '2026-12-05',
+    updated: '2026-12-06',
     tool: 'scan-pdf',
     blocks: [
       { type: 'p', text: 'The fastest way to make a PDF on iPhone is from a photo: open it in Photos, tap Share, choose Save to Files, then long-press it in Files and tap Create PDF. Files also scans paper documents, and the Share → Print trick turns web pages, notes and emails into PDFs. All eight free methods are below.' },
-      { type: 'h2', text: 'How do I make a PDF on my iPhone?' },
+      { type: 'h2', text: 'How do I make a PDF on iPhone?' },
       { type: 'p', text: 'The fastest way to make a PDF on iPhone is the Files app: select one or more photos or files, tap the three-dot menu and choose Create PDF. For paper, use Files → Scan Documents. For a web page, note or email, tap Share → Print, pinch out on the preview, then Share → Save to Files.' },
       { type: 'list', items: [
         'Photos or several files → Files app → Create PDF',

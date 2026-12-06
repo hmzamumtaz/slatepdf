@@ -398,16 +398,16 @@ export const convertingToPdfPosts: BlogPost[] = [
 
   {
     slug: 'how-to-convert-a-web-page-to-pdf',
-    title: 'How to Save a Web Page as a PDF (Clean, No Ads)',
-    description: 'How to save a web page as a PDF in any browser, on desktop or phone, without cookie banners, ads or cut-off text. Clean, searchable and free.',
+    title: 'How to Save Web Page as PDF (Clean, No Ads)',
+    description: 'How to save web page as PDF in any browser, on desktop or phone, without cookie banners, ads or cut-off text. Clean, searchable and free.',
     keyword: 'save web page as pdf',
     category: 'Converting',
     published: '2026-05-12',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'html-to-pdf',
     blocks: [
       { type: 'p', text: 'When you save a web page as a PDF, you keep a receipt, an order confirmation, a booking, or an article that might not be there next year. The difficulty is that a modern page carries a great deal you do not want to keep.' },
-      { type: 'h2', text: 'How to save a web page as a PDF' },
+      { type: 'h2', text: 'How to save web page as PDF' },
       { type: 'p', text: 'To save a web page as a PDF, open the page, press Ctrl+P (Cmd+P on a Mac), set the destination or printer to Save as PDF, and click Save. Every desktop browser has this built in, the text stays selectable and searchable, and nothing needs installing. On a phone, the same option sits in the share menu.' },
       { type: 'steps', items: [
         'Open the page and dismiss cookie banners and pop-ups — they print exactly as they appear.',

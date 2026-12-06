@@ -4,11 +4,11 @@ export const newPosts15: BlogPost[] = [
   {
     slug: 'how-to-scan-a-document-without-a-scanner',
     title: 'How to Scan a Document Without a Scanner (Free)',
-    description: 'Scan a document without a scanner for free using your phone camera and a browser — auto edge detection, straightening, and a PDF that stays on your device.',
+    description: 'How to scan a document without a scanner for free using your phone camera and a browser: edge detection, straightening, and a PDF that stays on your device.',
     keyword: 'how to scan a document without a scanner',
     category: 'Converting',
     published: '2026-09-19',
-    updated: '2026-12-05',
+    updated: '2026-12-06',
     tool: 'scan-pdf',
     experience: 'I sign and send paper documents often enough that I stopped owning a scanner years ago. My phone camera plus an in-browser document scanner that auto-detects the page edges and straightens the shot is the whole answer — no device, no app, no account.',
     blocks: [
@@ -143,7 +143,7 @@ export const newPosts15: BlogPost[] = [
     blocks: [
       { type: 'p', text: 'You cannot edit a PDF for one of four reasons: the file is password-protected against editing, the pages are scanned images with no real text behind them, the document has been digitally signed to lock it, or you are viewing it in a reader that cannot edit. All four are common, and all four have a practical fix.' },
       { type: 'p', text: 'Here is how to tell which one is blocking you — and what to do for each.' },
-      { type: 'h2', text: 'Find the reason in ten seconds' },
+      { type: 'h2', text: 'Why can\'t I edit a PDF?' },
       { type: 'table', head: ['Symptom', 'Most likely cause', 'Fix'], rows: [
         ['“This document is protected / password required”', 'Password or permissions lock', 'Unlock with the password, if you are authorized'],
         ['Editing is allowed but nothing changes when you type', 'Scanned pages with no text layer', 'Run OCR so the text becomes real and editable'],
@@ -239,8 +239,8 @@ export const newPosts15: BlogPost[] = [
 
   {
     slug: 'how-to-darken-a-scanned-pdf',
-    title: 'How to Darken a Scanned PDF That Is Too Light to Read',
-    description: 'Darken a scanned PDF that is too light to read — learn the fastest fixes by re-scanning with a phone and boosting contrast, without installing photo editors.',
+    title: 'How to Darken a Scanned PDF Too Light to Read',
+    description: 'How to darken a scanned PDF too light to read: learn the fastest fixes by re-scanning with a phone and boosting contrast, without installing photo editors.',
     keyword: 'how to darken a scanned pdf too light to read',
     category: 'Troubleshooting',
     published: '2026-09-19',
@@ -249,7 +249,7 @@ export const newPosts15: BlogPost[] = [
     blocks: [
       { type: 'p', text: 'A scanned PDF that is too light to read usually means the capture was thin or washed out — and the fastest dependable fix is not a photo editor, it is re-capturing with contrast-boosting filters. If the page exists in paper form, one rescan with the right settings fixes the whole class of problem.' },
       { type: 'p', text: 'Here is how to darken a scanned PDF when the text is too light to read.' },
-      { type: 'h2', text: 'Why scanned pages come out light' },
+      { type: 'h2', text: 'How do I darken a scanned PDF too light to read?' },
       { type: 'list', items: [
         'The scanner or camera was set to lighten the page',
         'Overshadowing during a phone capture produced washed areas',
@@ -295,16 +295,16 @@ export const newPosts15: BlogPost[] = [
 
   {
     slug: 'why-does-my-pdf-open-in-word',
-    title: 'Why Does My PDF Open in Word? (Fix It in 30 Seconds)',
-    description: 'Why does my PDF open in Word instead of a PDF reader? Fix the default app on Windows, Mac, Android, or ChromeOS — and stop Word from mangling your layout.',
+    title: 'Why Does My PDF Open in Word Instead of PDF Reader?',
+    description: 'Why does my PDF open in Word instead of PDF reader? Fix the default app on Windows, Mac, Android, or ChromeOS, and stop Word from mangling your layout.',
     keyword: 'why does my pdf open in word instead of pdf reader',
     category: 'Troubleshooting',
     published: '2026-09-19',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'edit-pdf',
     blocks: [
       { type: 'p', text: 'You double-click a PDF and Word opens instead, with a message about converting the file. Here is why your PDF opens in Word instead of a PDF reader, how to fix it on every device, and what to do if you actually wanted to edit it.' },
-      { type: 'h2', text: 'Why does my PDF open in Word?' },
+      { type: 'h2', text: 'Why does my PDF open in Word instead of PDF reader?' },
       { type: 'p', text: 'Your PDF opens in Word because Word is set as the default app for .pdf files, usually after an Office install or update, or after you once chose “Open with Word” and ticked “always”. Word then converts the PDF into an editable document, which shifts fonts and layout. Change the default app back to a PDF reader.' },
       { type: 'list', items: [
         'An Office install or update claimed the .pdf file type.',

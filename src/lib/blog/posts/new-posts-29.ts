@@ -13,15 +13,16 @@ import type { BlogPost } from '../types';
 export const newPosts29: BlogPost[] = [
   {
     slug: 'chatgpt-cant-read-pdf',
-    title: 'ChatGPT Can’t Read PDF? Why It Happens and 6 Fixes',
-    description: 'ChatGPT can’t read your PDF? Find the cause in 30 seconds — scan, password, size or layout — and fix it free with OCR or clean text, no upload needed.',
+    title: 'ChatGPT Can\'t Read PDF? Why It Happens and 6 Fixes',
+    description: 'ChatGPT can\'t read PDF? Find the cause in 30 seconds: scan, password, size or layout. Fix it free with OCR or clean text, no upload needed.',
     keyword: 'chatgpt can\'t read pdf',
     category: 'Troubleshooting',
     published: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'ocr-pdf',
     blocks: [
       { type: 'p', text: 'When ChatGPT can’t read a PDF, it usually says something like “no text could be extracted”, calls the file blank, or answers confidently from general knowledge instead of from your document. The upload bar turning green only means the file arrived — not that any text came out of it. In almost every case the cause is the PDF itself, and you can fix it before you upload again.' },
-      { type: 'h2', text: 'Why can’t ChatGPT read my PDF?' },
+      { type: 'h2', text: 'ChatGPT can\'t read PDF: why it happens' },
       { type: 'p', text: 'ChatGPT reads the text layer of a PDF. If the file is a scan or a photo, there is no text layer — only a picture of words — so it has nothing to read. Password protection, a damaged file, very long documents and complex layouts cause the rest. Add a text layer with OCR or paste clean text instead.' },
       { type: 'list', items: [
         'Scanned or photographed pages: the page is an image, so no text can be extracted.',
@@ -85,14 +86,15 @@ export const newPosts29: BlogPost[] = [
   {
     slug: 'ocr-pdf-with-multiple-languages',
     title: 'OCR PDF With Multiple Languages (Free, No Upload)',
-    description: 'OCR a PDF with multiple languages free: pick up to three of 44 languages, get a searchable PDF, and keep the scan on your device. Tips for RTL and CJK.',
+    description: 'OCR PDF with multiple languages free: pick up to three of 44 languages, get a searchable PDF, and keep the scan on your device. Tips for RTL and CJK.',
     keyword: 'ocr pdf with multiple languages',
     category: 'Converting',
     published: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'ocr-pdf',
     blocks: [
       { type: 'p', text: 'A bilingual contract, a German invoice with English line items, a Spanish form with an Arabic name on it: real documents mix languages all the time. If you OCR a PDF with multiple languages but only tell the engine about one, it tries to force every word into that language’s alphabet — accents vanish, foreign words turn into look-alike nonsense and whole lines in another script come out as garbage. The fix is simple, but there are a few traps.' },
-      { type: 'h2', text: 'How do you OCR a PDF with multiple languages?' },
+      { type: 'h2', text: 'How do you OCR PDF with multiple languages?' },
       { type: 'p', text: 'Select every language the document contains before you start, not just the main one. The OCR engine then loads a model for each and can recognise characters from all of them on the same page. In Slate PDF’s OCR tool you can pick up to three of 44 languages, and the scan stays on your device.' },
       { type: 'steps', items: [
         'Open [OCR PDF](/tools/ocr-pdf) and choose your scanned PDF.',
@@ -152,10 +154,11 @@ export const newPosts29: BlogPost[] = [
   {
     slug: 'pdf-to-excel-all-data-in-one-column',
     title: 'PDF to Excel All Data in One Column? How to Fix It',
-    description: 'PDF to Excel put all data in one column? Split it into real columns with Text to Columns, TEXTSPLIT or Power Query, then fix numbers stored as text.',
+    description: 'PDF to Excel all data in one column? Split it into real columns with Text to Columns, TEXTSPLIT or Power Query, then fix numbers stored as text.',
     keyword: 'pdf to excel all data in one column',
     category: 'Converting',
     published: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'pdf-to-excel',
     blocks: [
       { type: 'p', text: 'You convert a PDF to Excel, open the file, and every row of the table is crammed into a single cell in column A — or B — with the values separated by spaces. Sorting, totals and filters are all useless. This is the most common complaint about PDF to Excel conversion, from free tools and paid ones alike, and it is fixable in a couple of minutes once you know why it happens.' },
@@ -185,7 +188,7 @@ export const newPosts29: BlogPost[] = [
       { type: 'p', text: 'If the PDF was produced digitally (exported from accounting software, a bank or a report generator), Excel can often read its tables directly: Data, Get Data, From File, From PDF. The Navigator lists the tables it detected on each page; pick one, then Load or Transform to clean it first. This is available in Excel for Microsoft 365 on Windows; on a Mac, check whether your Get Data menu offers it. It does not work on scanned PDFs, and complex tables with merged cells can still come out ragged — but when it works, it is the cleanest route.' },
       { type: 'h2', text: 'Fix 4: Google Sheets' },
       { type: 'p', text: 'Open the exported workbook in Google Sheets, select the column, and choose Data, then Split text to columns. Pick Space (or a custom separator) from the separator menu that appears. Sheets also offers =SPLIT(B2," ") as a formula equivalent.' },
-      { type: 'h2', text: 'Then fix numbers stored as text' },
+      { type: 'h2', text: 'PDF to Excel all data in one column: then fix numbers stored as text' },
       { type: 'p', text: 'Even after splitting, numbers often arrive as text: green triangles in the cell corners, values aligned left, and SUM returning 0. PDF text is just characters, so anything that is not an unambiguous number to Excel stays text.' },
       { type: 'table', head: ['Problem', 'Cause', 'Fix'], rows: [
         ['Green triangle, SUM returns 0', 'Number stored as text', 'Select the cells, click the warning icon, choose Convert to Number'],
@@ -210,15 +213,16 @@ export const newPosts29: BlogPost[] = [
   },
   {
     slug: 'redact-pdf-before-uploading-to-chatgpt',
-    title: 'Redact a PDF Before Uploading to ChatGPT (Free)',
-    description: 'Redact a PDF before uploading to ChatGPT so names and numbers are truly gone, not just covered. Free, in your browser, with a 1-minute check before upload.',
+    title: 'Redact PDF Before Uploading to ChatGPT (Free)',
+    description: 'Redact PDF before uploading to ChatGPT so names and numbers are truly gone, not just covered. Free, in your browser, with a 1-minute check before upload.',
     keyword: 'redact pdf before uploading to chatgpt',
     category: 'Security & Privacy',
     published: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'redact-pdf',
     blocks: [
       { type: 'p', text: 'Asking ChatGPT to summarise a contract, explain a medical letter or check a bank statement is genuinely useful. But uploading the file sends everything in it — names, account numbers, addresses, signatures — to OpenAI’s servers. If you want to redact a PDF before uploading it to ChatGPT, the method matters: the usual black box drawn in a PDF viewer hides text from your eyes, but not from an AI that reads the text layer.' },
-      { type: 'h2', text: 'How do you redact a PDF before uploading it to ChatGPT?' },
+      { type: 'h2', text: 'How do you redact PDF before uploading to ChatGPT?' },
       { type: 'p', text: 'Remove the sensitive data itself, not just its appearance. Use a true redaction tool that rebuilds each marked page so the text underneath is deleted, check that nothing can be copied or searched, then upload only the redacted copy. Slate PDF’s Redact PDF does this in your browser, so the original never leaves your device.' },
       { type: 'steps', items: [
         'Open [Redact PDF](/tools/redact-pdf) and choose the file.',

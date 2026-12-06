@@ -8,7 +8,7 @@ export const troubleshootingPosts4: BlogPost[] = [
     keyword: 'pdf opens blank',
     category: 'Troubleshooting',
     published: '2026-08-21',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'repair-pdf',
     blocks: [
       { type: 'p', text: 'A PDF that opens blank — the right number of pages, every one of them white — is usually better news than a PDF that will not open at all. The file structure is sound enough for the reader to count the pages, which means the content is very often still inside the file and simply is not being drawn.' },
@@ -19,7 +19,7 @@ export const troubleshootingPosts4: BlogPost[] = [
         'Blank in every viewer, but the file is large → content is present and not rendering; check layers, forms and structure.',
         'Blank everywhere and the file is a few kilobytes → the pages really are empty; ask for a fresh export.',
       ] },
-      { type: 'h2', text: 'Establish what you are looking at' },
+      { type: 'h2', text: 'PDF opens blank: establish what you are looking at' },
       { type: 'steps', items: [
         'Check the page count. Correct page count with blank pages points at rendering rather than corruption.',
         'Check the file size. A large file with blank pages contains content that is not being drawn.',
@@ -77,16 +77,16 @@ export const troubleshootingPosts4: BlogPost[] = [
 
   {
     slug: 'how-to-check-a-pdf-before-you-send-it',
-    title: 'Check a PDF Before Sending It: 2-Minute Checklist',
-    description: 'Check a PDF before sending it with a two-minute checklist that catches hidden metadata, failed redactions, missing fonts, wrong versions and bad page order.',
+    title: 'Check PDF Before Sending: 2-Minute Checklist',
+    description: 'Check PDF before sending with a two-minute checklist that catches hidden metadata, failed redactions, missing fonts, wrong versions and bad page order.',
     keyword: 'check pdf before sending',
     category: 'Troubleshooting',
     published: '2026-08-18',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'optimize-pdf',
     blocks: [
       { type: 'p', text: 'Almost every PDF incident — the leaked name, the blank form, the wrong version, the reviewer comment left in a client file — would have been caught by two minutes of checking before sending. Here is what to look at, in the order that catches the most problems fastest.' },
-      { type: 'h2', text: 'What should you check in a PDF before sending it?' },
+      { type: 'h2', text: 'Check PDF before sending: what should you look for?' },
       { type: 'p', text: 'Before sending a PDF, check five things: the content is the final version in the right order, anything you removed is truly gone, the hidden metadata does not reveal anything, the file renders correctly in a second viewer, and the size and filename suit the recipient. Opening the finished file once, outside the app that made it, catches most mistakes.' },
       { type: 'list', items: [
         'Content: final version, every page, right order.',

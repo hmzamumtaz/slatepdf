@@ -5,17 +5,17 @@ export const newPosts14: BlogPost[] = [
   {
     slug: 'how-to-scan-documents-to-pdf-with-your-phone',
     title: 'How to Scan Documents to PDF With Your Phone (Free)',
-    description: 'Scan documents to PDF with your phone for free, right in your browser — auto-detects each page, straightens it, and saves a multi-page PDF on your device.',
+    description: 'How to scan documents to PDF with your phone for free, right in your browser: auto-detects each page, straightens it, and saves a multi-page PDF on your device.',
     keyword: 'how to scan documents to pdf with your phone',
     category: 'Converting',
     published: '2026-09-19',
-    updated: '2026-11-25',
+    updated: '2026-12-06',
     tool: 'scan-pdf',
     experience: 'I scan contracts, receipts, and signed pages into PDFs from my phone several times a week. The camera tool that auto-detects and straightens the page before it captures is what turned scanning from a chore into a two-second habit for me.',
     blocks: [
       { type: 'p', text: 'A document needs to become a PDF and the only thing near you is a phone. That is enough. A modern phone camera produces a perfectly good scan, and you can scan documents to PDF with your phone for free inside the browser, without installing a scanner app or signing up anywhere.' },
       { type: 'p', text: 'Here is the whole process, from the first page to a PDF you can send, plus the fixes for the things that usually go wrong.' },
-      { type: 'h2', text: 'How do I scan a document to PDF with my phone?' },
+      { type: 'h2', text: 'How do I scan documents to PDF with your phone?' },
       { type: 'p', text: 'Open a browser-based scanner such as Scan PDF on your phone and allow camera access. Hold the phone over the page: it finds the page edges and captures automatically when you hold steady. Turn to the next page and it captures again. Then review, tap Save PDF and download one multi-page PDF.' },
       { type: 'steps', items: [
         'Open Scan PDF in your phone’s browser and tap Open camera.',
@@ -89,7 +89,7 @@ export const newPosts14: BlogPost[] = [
   {
     slug: 'how-to-scan-a-document-to-pdf-on-iphone',
     title: 'How to Scan a Document to PDF on iPhone (Free)',
-    description: 'Scan a document to PDF on iPhone for free without an app: use the Files or Notes scanner, or a Safari scanner with auto page detection and OCR.',
+    description: 'How to scan a document to PDF on iPhone for free without an app: use the Files or Notes scanner, or a Safari scanner with auto page detection and OCR.',
     keyword: 'how to scan a document to pdf on iphone',
     category: 'Converting',
     published: '2026-09-19',
@@ -98,7 +98,7 @@ export const newPosts14: BlogPost[] = [
     experience: 'I scan documents to PDF on my iPhone when forms and contracts arrive on paper. The built-in scanner handles quick jobs, and I use an in-browser scanner when I want a searchable PDF, a password, an ID card on one page, or a book split into pages.',
     blocks: [
       { type: 'p', text: 'A paper document needs to become a PDF and you have an iPhone in your pocket. That is a complete workflow. You can scan a document to PDF on iPhone for free in two ways: with the scanner Apple builds into the Files and Notes apps, or with the [Scan PDF tool](/tools/scan-pdf) in Safari that runs entirely on the phone.' },
-      { type: 'h2', text: 'How do I scan a document to PDF on my iPhone?' },
+      { type: 'h2', text: 'How do I scan a document to PDF on iPhone?' },
       { type: 'p', text: 'Open the Files app, tap the More button (three dots) and choose Scan Documents. Hold the iPhone over the page; it detects the edges and captures automatically. Scan the remaining pages, tap Save, and the PDF lands in the folder you were in. The Notes app has the same scanner.' },
       { type: 'steps', items: [
         'Open Files and go to the folder you want.',
@@ -161,7 +161,7 @@ export const newPosts14: BlogPost[] = [
   {
     slug: 'how-to-scan-multiple-pages-into-one-pdf',
     title: 'How to Scan Multiple Pages Into One PDF (Free)',
-    description: 'Scan multiple pages into one PDF for free: auto-capture each page as you turn it, reorder and fix pages, then save a single multi-page PDF from your phone.',
+    description: 'How to scan multiple pages into one PDF for free: auto-capture each page as you turn it, reorder and fix pages, then save a single multi-page PDF.',
     keyword: 'how to scan multiple pages into one pdf',
     category: 'Converting',
     published: '2026-09-19',
@@ -225,7 +225,7 @@ export const newPosts14: BlogPost[] = [
   {
     slug: 'how-to-scan-a-receipt-to-pdf',
     title: 'How to Scan a Receipt to PDF (Free)',
-    description: 'Scan a receipt to PDF for free on your phone: auto-detection crops the edges, the Light text filter rescues faded thermal print, nothing is uploaded.',
+    description: 'How to scan a receipt to PDF for free on your phone: auto-detection crops the edges, the Light text filter rescues faded thermal print, nothing is uploaded.',
     keyword: 'how to scan a receipt to pdf',
     category: 'Converting',
     published: '2026-09-19',
@@ -290,7 +290,7 @@ export const newPosts14: BlogPost[] = [
   {
     slug: 'how-to-straighten-a-crooked-scan-or-photo',
     title: 'How to Straighten a Crooked Scan or Photo of a Document',
-    description: 'Straighten a crooked scan or photo of a document for free — auto-detected edges and perspective correction flatten angled pages into clean, square PDFs.',
+    description: 'How to straighten a crooked scan or photo of a document for free: auto-detected edges and perspective correction flatten angled pages into clean, square PDFs.',
     keyword: 'how to straighten a crooked scan or photo',
     category: 'Troubleshooting',
     published: '2026-09-19',

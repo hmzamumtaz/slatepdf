@@ -5,7 +5,7 @@ export const newPosts6: BlogPost[] = [
   {
     slug: 'how-to-convert-word-to-pdf-on-mac',
     title: 'How to Convert Word to PDF on Mac (Free, No Office)',
-    description: 'Turn a Word (.docx) file into a PDF on a Mac for free. Choose between Pages, Google Docs, and a browser tool that keeps formatting intact.',
+    description: 'How to convert Word to PDF on Mac for free: turn a Word file into a PDF. Choose between Pages, Google Docs, and a browser tool that keeps formatting intact.',
     keyword: 'how to convert word to pdf on mac',
     category: 'Converting',
     published: '2026-09-01',
@@ -14,7 +14,7 @@ export const newPosts6: BlogPost[] = [
     blocks: [
       { type: 'p', text: 'A résumé, a contract, or a report written in Microsoft Word needs to be sent as a PDF so the formatting holds up on every device. On a Mac you have a few good ways to convert a Word document to PDF, and only one of them needs Microsoft Word at all.' },
       { type: 'p', text: 'Here is how to convert Word to PDF on a Mac for free — with Pages, with Google Docs, or with a browser tool that needs no office software.' },
-      { type: 'h2', text: 'Convert a Word file to PDF in Pages' },
+      { type: 'h2', text: 'Convert Word to PDF on Mac in Pages' },
       { type: 'p', text: 'Pages is the free word processor that comes with macOS, and it opens Word documents directly. This is often the fastest route because Pages is already on your Mac:' },
       { type: 'steps', items: [
         'Open the .docx file in Pages, either by double-clicking or dragging it onto the Pages icon.',

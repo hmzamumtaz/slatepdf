@@ -63,8 +63,8 @@ export const securityPosts: BlogPost[] = [
 
   {
     slug: 'how-to-remove-a-password-from-a-pdf',
-    title: 'How to Remove a Password From a PDF',
-    description: 'Take the password off a PDF you have the right to open, so you can merge, edit or archive it without typing it every time.',
+    title: 'How to Remove Password from PDF',
+    description: 'Remove password from PDF you have the right to open, so you can merge, edit or archive it without typing it every time.',
     keyword: 'remove password from pdf',
     category: 'Security & Privacy',
     published: '2026-03-12',
@@ -72,7 +72,7 @@ export const securityPosts: BlogPost[] = [
     tool: 'unlock-pdf',
     blocks: [
       { type: 'p', text: 'Bank statements, payslips and insurance documents commonly arrive encrypted. Once you have opened one and want to file it, merge it or search it, retyping the password every single time becomes a genuine nuisance.' },
-      { type: 'h2', text: 'Remove the password' },
+      { type: 'h2', text: 'How do I remove password from PDF?' },
       { type: 'steps', items: [
         'Open the [Unlock PDF tool](/tools/unlock-pdf) and add the file.',
         'Enter the password you already use to open it. If the file opens without one and only printing or copying is blocked, leave the field empty.',
@@ -120,11 +120,11 @@ export const securityPosts: BlogPost[] = [
   {
     slug: 'how-to-redact-a-pdf-properly',
     title: 'How to Redact a PDF Properly (Not Just Cover It Up)',
-    description: 'Black boxes over text are not redaction — the words are still in the file. Here is how real redaction works and how to verify it worked.',
+    description: 'How to redact a PDF: black boxes over text are not redaction, the words are still in the file. Here is how real redaction works and how to verify it worked.',
     keyword: 'how to redact a pdf',
     category: 'Security & Privacy',
     published: '2026-02-28',
-    updated: '2026-12-05',
+    updated: '2026-12-06',
     tool: 'redact-pdf',
     blocks: [
       { type: 'p', text: 'Failed redaction has exposed witness names, unredacted settlement figures and classified passages in court filings, and it happens the same way every time: someone drew a black rectangle over the text and saved the file.' },
@@ -199,16 +199,16 @@ export const securityPosts: BlogPost[] = [
 
   {
     slug: 'how-to-black-out-text-in-a-pdf',
-    title: 'How to Black Out Text in a PDF So It Cannot Be Recovered',
-    description: 'How to black out text in a PDF so it cannot be copied or recovered: why black boxes fail, how real redaction works, and how to test it. Free, no upload.',
+    title: 'How to Black Out Text in PDF So It Cannot Be Recovered',
+    description: 'How to black out text in PDF so it cannot be copied or recovered: why black boxes fail, how real redaction works, and how to test it. Free, no upload.',
     keyword: 'black out text in pdf',
     category: 'Security & Privacy',
     published: '2026-04-12',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'redact-pdf',
     blocks: [
       { type: 'p', text: 'When you black out text in a PDF, the obvious method — draw a black rectangle — produces something that looks exactly like the correct result and offers none of the protection. The words are still in the file, one copy-and-paste away.' },
-      { type: 'h2', text: 'How to black out text in a PDF' },
+      { type: 'h2', text: 'How to black out text in PDF' },
       { type: 'p', text: 'To black out text in a PDF so it cannot be recovered, use a redaction tool, not a drawing tool. A black rectangle only hides text that stays in the file; redaction removes it. In Slate PDF\'s Redact PDF tool you drag boxes over the text and apply, and every marked page is rebuilt without it.' },
       { type: 'steps', items: [
         'Open the [Redact PDF tool](/tools/redact-pdf) and add your file. Nothing is uploaded.',
@@ -249,16 +249,16 @@ export const securityPosts: BlogPost[] = [
 
   {
     slug: 'how-to-permanently-remove-text-from-a-pdf',
-    title: 'How to Permanently Remove Text From a PDF',
-    description: 'How to permanently remove text from a PDF so it cannot be copied, searched or recovered: what fails, what works, and the two checks that prove it.',
+    title: 'How to Permanently Remove Text from PDF',
+    description: 'How to permanently remove text from PDF so it cannot be copied, searched or recovered: what fails, what works, and the two checks that prove it.',
     keyword: 'permanently remove text from pdf',
     category: 'Security & Privacy',
     published: '2026-04-26',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'redact-pdf',
     blocks: [
       { type: 'p', text: 'There is a real difference between text you cannot see and text that is not there. If you need to permanently remove text from a PDF, everything depends on knowing which one you have produced — because on screen they look identical.' },
-      { type: 'h2', text: 'How to permanently remove text from a PDF' },
+      { type: 'h2', text: 'How to permanently remove text from PDF' },
       { type: 'p', text: 'To permanently remove text from a PDF, redact it rather than covering it: the text has to be deleted from the file, not drawn over. Slate PDF\'s Redact PDF tool rebuilds each marked page as an image with black boxes burned in, so the text underneath is gone. Then search the file to confirm.' },
       { type: 'steps', items: [
         'Keep an untouched copy of the original somewhere safe.',
@@ -320,16 +320,16 @@ export const securityPosts: BlogPost[] = [
 
   {
     slug: 'how-to-remove-metadata-from-a-pdf',
-    title: 'How to Remove Metadata From a PDF (Free, No Upload)',
-    description: 'How to remove metadata from a PDF: see the author, title and software fields hidden in your file, strip them in your browser, and check what is left.',
+    title: 'How to Remove Metadata from PDF (Free, No Upload)',
+    description: 'How to remove metadata from PDF: see the author, title and software fields hidden in your file, strip them in your browser, and check what is left.',
     keyword: 'remove metadata from pdf',
     category: 'Security & Privacy',
     published: '2026-05-10',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'optimize-pdf',
     blocks: [
       { type: 'p', text: 'Every PDF carries a block of information about itself that never appears on any page. Most people have never looked at it, it is one click away for anyone who receives the file, and learning to remove metadata from a PDF takes less time than reading this paragraph twice.' },
-      { type: 'h2', text: 'How to remove metadata from a PDF' },
+      { type: 'h2', text: 'How to remove metadata from PDF' },
       { type: 'p', text: 'To remove metadata from a PDF, open it in a tool that clears the document properties, strip the fields, and save a new copy. In Slate PDF, run the file through Optimize PDF with "Remove document metadata" ticked: title, author, subject, keywords, creator and producer are blanked in your browser, and nothing is uploaded.' },
       { type: 'steps', items: [
         'Open the [Optimize PDF tool](/tools/optimize-pdf) and add your file.',
@@ -391,12 +391,12 @@ export const securityPosts: BlogPost[] = [
 
   {
     slug: 'is-it-safe-to-use-online-pdf-tools',
-    title: 'Is It Safe to Use Online PDF Tools?',
+    title: 'Are Online PDF Tools Safe? (Honest Answer)',
     description: 'Are online PDF tools safe? Some upload your documents to a server, some never transmit them. How to tell which you are using, test it, and what to avoid.',
     keyword: 'are online pdf tools safe',
     category: 'Security & Privacy',
     published: '2026-03-30',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'merge-pdf',
     blocks: [
       { type: 'p', text: 'Are online PDF tools safe? It is a fair question, and the honest answer is that it depends entirely on where the work happens. Two websites that look identical can treat your document in completely different ways.' },

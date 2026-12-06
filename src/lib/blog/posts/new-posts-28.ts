@@ -9,8 +9,8 @@ import type { BlogPost } from '../types';
 export const newPosts28: BlogPost[] = [
   {
     slug: 'smallpdf-alternative-free-no-limit',
-    title: 'Smallpdf Alternative: Free, No Daily Limit, No Upload',
-    description: 'A free Smallpdf alternative with no 2-tasks-a-day cap, no account and no upload: merge, compress, convert and sign PDFs in your browser.',
+    title: 'Smallpdf Alternative Free No Limit, No Upload',
+    description: 'Smallpdf alternative free no limit: no 2-tasks-a-day cap, no account, no upload. Merge, compress, convert and sign PDFs in your browser.',
     keyword: 'smallpdf alternative free no limit',
     category: 'Security & Privacy',
     published: '2026-10-12',
@@ -18,7 +18,7 @@ export const newPosts28: BlogPost[] = [
     tool: 'pdf-workspace',
     blocks: [
       { type: 'p', text: 'If you are looking for a Smallpdf alternative because you hit the free limit halfway through a job, you are not alone: the most common reason people switch is the daily cap on free tasks. This page compares the two honestly — including the things Smallpdf does better — so you can pick the right tool for the job in front of you.' },
-      { type: 'h2', text: 'Is there a free Smallpdf alternative with no limit?' },
+      { type: 'h2', text: 'Is there a Smallpdf alternative free no limit?' },
       { type: 'p', text: 'Yes. Slate PDF is a free alternative to Smallpdf with no daily task limit, no account and no upload: its 39 tools — merge, split, compress, convert, edit, sign, OCR and more — run inside your browser, so the only practical limit is your device’s memory. Smallpdf’s free plan, by contrast, stops you after two tasks a day.' },
       { type: 'list', items: [
         'No daily or hourly task limit, and no sign-up wall.',
@@ -74,8 +74,8 @@ export const newPosts28: BlogPost[] = [
   },
   {
     slug: 'ilovepdf-alternative-no-upload',
-    title: 'iLovePDF Alternative That Never Uploads Your Files',
-    description: 'Looking for an iLovePDF alternative that keeps files private? Slate PDF runs in your browser: no upload, no account, no task limit. Free.',
+    title: 'iLovePDF Alternative No Upload: Free, Private',
+    description: 'An iLovePDF alternative no upload needed: Slate PDF runs in your browser, no upload, no account, no task limit. Free.',
     keyword: 'ilovepdf alternative no upload',
     category: 'Security & Privacy',
     published: '2026-10-12',
@@ -93,7 +93,7 @@ export const newPosts28: BlogPost[] = [
       { type: 'h2', text: 'Does iLovePDF upload your files?' },
       { type: 'p', text: 'Yes. iLovePDF processes documents on its servers. Its own blog says files are deleted within two hours of processing and offers a button to delete them sooner. A network test published by Filozy in September 2026 recorded iLovePDF uploading the test file as soon as it was selected — as did Smallpdf, PDF24, Sejda, PDF Candy and several others.' },
       { type: 'p', text: 'Deletion after two hours is a sensible policy, and nothing suggests iLovePDF mishandles files. But for a medical record, a contract under NDA or an ID scan, “we delete it later” is a weaker promise than “it never left your computer”.' },
-      { type: 'h2', text: 'iLovePDF vs Slate PDF' },
+      { type: 'h2', text: 'iLovePDF alternative no upload: Slate PDF vs iLovePDF' },
       { type: 'table', head: ['', 'iLovePDF', 'Slate PDF'], rows: [
         ['Where files are processed', 'iLovePDF’s servers', 'Your browser, on your device'],
         ['File retention', 'Deleted within 2 hours (per iLovePDF)', 'Never leaves your device'],
@@ -136,16 +136,16 @@ export const newPosts28: BlogPost[] = [
   },
   {
     slug: 'sejda-alternative-free-no-limit',
-    title: 'Sejda Alternative: Free, No 3-Tasks-a-Day Limit',
-    description: 'Hit Sejda’s free limit of 3 tasks a day, 50 MB or 200 pages? Slate PDF is a free Sejda alternative with no task cap that runs in your browser.',
+    title: 'Sejda Alternative Free No Limit (No Daily Cap)',
+    description: 'Sejda alternative free no limit: hit Sejda\'s free limit of 3 tasks a day, 50 MB or 200 pages? Slate PDF runs in your browser with no task cap.',
     keyword: 'sejda alternative free no limit',
     category: 'Security & Privacy',
     published: '2026-10-12',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'pdf-workspace',
     blocks: [
       { type: 'p', text: 'Sejda is a genuinely good PDF editor — its online editor can change existing text and fill forms better than most free tools. But its free plan is tight, and many people go looking for a Sejda alternative the moment they see the “you have reached the free limit” message halfway through a job.' },
-      { type: 'h2', text: 'What is a free Sejda alternative with no limits?' },
+      { type: 'h2', text: 'What is a Sejda alternative free no limit?' },
       { type: 'p', text: 'Slate PDF is a free Sejda alternative with no daily task limit, no 50 MB file cap and no 200-page cap. Its tools run in your browser, so files are processed on your device and never uploaded, and you can use every tool as often as you need without an account.' },
       { type: 'list', items: [
         'Unlimited tasks — no daily or hourly counter.',

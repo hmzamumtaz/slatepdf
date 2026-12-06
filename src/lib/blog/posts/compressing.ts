@@ -144,12 +144,12 @@ export const compressingPosts: BlogPost[] = [
 
   {
     slug: 'how-to-compress-pdf-for-email-attachment',
-    title: 'How to Share Large PDFs via Email (4 Ways, 2026)',
-    description: 'Compress the PDF under 10 MB and attach it, or send a cloud link instead — Gmail caps attachments at 25 MB, and encoding inflates every file by about a third.',
+    title: 'How to Compress PDF for Email Attachment (Free)',
+    description: 'Compress PDF for email: shrink it under 10 MB and attach it, or send a cloud link. Gmail caps attachments at 25 MB, and encoding inflates files by a third.',
     keyword: 'compress pdf for email',
     category: 'Compressing',
     published: '2026-03-24',
-    updated: '2026-11-30',
+    updated: '2026-12-06',
     tool: 'compress-pdf',
     blocks: [
       { type: 'p', text: 'The bounce message arrives a minute after you thought the email had gone. Attachment limits are the most common reason anyone needs to compress a PDF for email at all — and the limit that bites is often not the one you checked.' },
@@ -161,7 +161,7 @@ export const compressingPosts: BlogPost[] = [
         ['Transfer service link', 'One-off large file, no account wanted', 'WeTransfer 2 GB free'],
         ['Apple Mail Drop', 'Sending from iCloud Mail', '5 GB, link expires after 30 days'],
       ] },
-      { type: 'h2', text: 'How to compress a PDF for email' },
+      { type: 'h2', text: 'How to compress PDF for email' },
       { type: 'p', text: 'To compress a PDF for email, aim for under 10 MB — safe for almost every mail server — and compress to that size before attaching. In Slate PDF\'s Compress PDF tool you type the target, the file is reduced in your browser without being uploaded, and you attach the download. If it still will not fit, send fewer pages.' },
       { type: 'steps', items: [
         'Check the file size in your file manager.',
@@ -220,16 +220,16 @@ export const compressingPosts: BlogPost[] = [
 
   {
     slug: 'how-to-compress-a-scanned-pdf',
-    title: 'How to Compress a Scanned PDF (Keep Text Readable)',
-    description: 'How to compress a scanned PDF: shrink large scans by setting an exact target size, keep the text readable, and keep OCR search working. Free, no upload.',
+    title: 'How to Compress Scanned PDF (Keep Text Readable)',
+    description: 'Compress scanned PDF: shrink large scans by setting an exact target size, keep the text readable, and keep OCR search working. Free, no upload.',
     keyword: 'compress scanned pdf',
     category: 'Compressing',
     published: '2026-04-06',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'compress-pdf',
     blocks: [
       { type: 'p', text: 'Scanned documents are enormous and they compress beautifully. When you compress a scanned PDF, a 60 MB file coming out at a few megabytes with the text still perfectly readable is an ordinary result, not a lucky one.' },
-      { type: 'h2', text: 'How to compress a scanned PDF' },
+      { type: 'h2', text: 'How to compress scanned PDF' },
       { type: 'p', text: 'To compress a scanned PDF, lower the resolution and JPEG quality of the page images until the file is small enough, then check the smallest text is still readable. In Slate PDF you type a target size and the tool redraws each page at the highest quality that fits — in your browser, with nothing uploaded.' },
       { type: 'steps', items: [
         'Run OCR first if you want the document searchable — recognition works best on the clean scan.',
@@ -275,16 +275,16 @@ export const compressingPosts: BlogPost[] = [
 
   {
     slug: 'how-to-reduce-pdf-file-size-to-100kb',
-    title: 'How to Reduce a PDF to 100KB (Or Any Exact Size)',
+    title: 'How to Reduce PDF File Size to 100KB (Free)',
     description: 'How to reduce PDF file size to 100KB for upload forms: type the exact target, cut pages first, and keep text readable. Free, in-browser, no upload.',
     keyword: 'reduce pdf file size to 100kb',
     category: 'Compressing',
     published: '2026-04-19',
-    updated: '2026-11-25',
+    updated: '2026-12-06',
     tool: 'compress-pdf',
     blocks: [
       { type: 'p', text: 'Government portals, university applications and job sites frequently insist on limits that were set when broadband was new. To reduce a PDF file size to 100KB — for a scanned certificate, say — you need a strategy rather than a slider.' },
-      { type: 'h2', text: 'How to reduce a PDF file size to 100KB' },
+      { type: 'h2', text: 'How to reduce PDF file size to 100KB' },
       { type: 'p', text: 'To reduce a PDF to 100KB, remove every page the form does not need, then compress to a fixed target rather than a vague level. In Slate PDF\'s Compress PDF tool you type 95 KB; it tries a lossless repack first, then lowers page resolution and quality step by step until the file fits.' },
       { type: 'steps', items: [
         'Open the [Compress PDF tool](/tools/compress-pdf) and add your file.',
@@ -334,16 +334,16 @@ export const compressingPosts: BlogPost[] = [
 
   {
     slug: 'how-to-optimize-a-pdf-for-the-web',
-    title: 'How to Optimize a PDF for the Web (Fast-Loading)',
-    description: 'How to optimize a PDF for the web so it loads fast on phones: lossless repacking, image size, fast web view, and the metadata to fix before publishing.',
+    title: 'How to Optimize PDF for Web (Fast-Loading)',
+    description: 'How to optimize PDF for web so it loads fast on phones: lossless repacking, image size, fast web view, and the metadata to fix before publishing.',
     keyword: 'optimize pdf for web',
     category: 'Compressing',
     published: '2026-05-02',
-    updated: '2026-11-30',
+    updated: '2026-12-06',
     tool: 'optimize-pdf',
     blocks: [
       { type: 'p', text: 'To optimize a PDF for the web, make it small and quick to open: repack it losslessly, bring images down to screen resolution, give it a proper title, and linearise it for fast web view if your tools support it. A PDF on a website has a different job from one attached to an email — it has to open quickly in a browser, often on a phone connection, and say clearly what it is in the tab and in search results. Every megabyte you remove is felt by visitors on mobile data.' },
-      { type: 'h2', text: 'How to optimize a PDF for the web' },
+      { type: 'h2', text: 'How to optimize PDF for web' },
       { type: 'p', text: 'To optimize a PDF for the web, make it small and quick to open: repack it losslessly, bring images down to screen resolution, give it a proper title, and linearise it for fast web view if your tools support it. Every megabyte you remove is felt by visitors on mobile data.' },
       { type: 'steps', items: [
         'Run the file through [Optimize PDF](/tools/optimize-pdf). It repacks it losslessly and tells you how much it saved.',

@@ -3,16 +3,16 @@ import type { BlogPost } from '../types';
 export const convertingFromPdfPosts2: BlogPost[] = [
   {
     slug: 'how-to-copy-text-from-a-scanned-pdf',
-    title: 'How to Copy Text From a Scanned PDF',
-    description: 'Copy text from a scanned PDF by running OCR first: it reads the page image and adds a text layer you can select, copy and search. Free, in your browser.',
+    title: 'How to Copy Text from Scanned PDF',
+    description: 'Copy text from scanned PDF by running OCR first: it reads the page image and adds a text layer you can select, copy and search. Free, in your browser.',
     keyword: 'copy text from scanned pdf',
     category: 'Converting',
     published: '2026-06-19',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'ocr-pdf',
     blocks: [
       { type: 'p', text: 'You open a PDF, try to select a paragraph, and your cursor draws a rectangle instead of highlighting words. Nothing is broken — the file simply has no text in it. What you are looking at is a photograph of a page, and to copy text from a scanned PDF you first have to turn that photograph into characters.' },
-      { type: 'h2', text: 'How do you copy text from a scanned PDF?' },
+      { type: 'h2', text: 'How do you copy text from scanned PDF?' },
       { type: 'p', text: 'You copy text from a scanned PDF by running OCR (optical character recognition) on it first. A scan is a picture of a page, so there are no characters to select until OCR reads the image and lays a hidden text layer over it. After that you can select, copy and paste as normal.' },
       { type: 'steps', items: [
         'Open the [OCR PDF tool](/tools/ocr-pdf) and add your scanned PDF.',
@@ -63,16 +63,16 @@ export const convertingFromPdfPosts2: BlogPost[] = [
 
   {
     slug: 'how-to-convert-pdf-to-pdfa-for-archiving',
-    title: 'How to Convert a PDF to PDF/A for Long-Term Archiving',
-    description: 'Convert PDF to PDF/A for archiving: what the format requires, which level to pick, what a browser converter can and cannot guarantee, and how to validate it.',
+    title: 'How to Convert PDF to PDFa for Long-Term Archiving',
+    description: 'Convert PDF to PDFa for archiving: what the format requires, which level to pick, what a browser converter can and cannot guarantee, and how to validate it.',
     keyword: 'convert pdf to pdfa',
     category: 'Converting',
     published: '2026-07-03',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'pdf-to-pdfa',
     blocks: [
       { type: 'p', text: 'PDF/A is a restricted version of PDF designed so that a file opened in fifty years looks the way it does today. Courts, national archives, universities and regulators increasingly ask for it. Before you convert a PDF to PDF/A, it helps to know what the conversion can promise — and what only a validator can confirm.' },
-      { type: 'h2', text: 'How do you convert a PDF to PDF/A?' },
+      { type: 'h2', text: 'How do you convert PDF to PDFa?' },
       { type: 'p', text: 'To convert a PDF to PDF/A, run it through a converter that rewrites the file with PDF/A identification, then check the result with a validator such as veraPDF. Slate PDF\'s converter does the first part in your browser, marking the copy as PDF/A-2b, but it does not embed missing fonts, so validate before filing.' },
       { type: 'steps', items: [
         'Open the [PDF to PDF/A tool](/tools/pdf-to-pdfa) and add your document.',
@@ -133,16 +133,16 @@ export const convertingFromPdfPosts2: BlogPost[] = [
 
   {
     slug: 'how-to-export-pdf-tables-to-csv',
-    title: 'How to Export Tables From a PDF to CSV',
-    description: 'Export a PDF table to CSV: pull the rows into a spreadsheet, split them into columns, reconcile the totals, then save as CSV. Free, in-browser, no upload.',
+    title: 'How to Export PDF Table to CSV (Free)',
+    description: 'Export PDF table to CSV: pull the rows into a spreadsheet, split them into columns, reconcile the totals, then save as CSV. Free, in-browser, no upload.',
     keyword: 'export pdf table to csv',
     category: 'Converting',
     published: '2026-07-17',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'pdf-to-excel',
     blocks: [
       { type: 'p', text: 'CSV is the format data goes to when it needs to be processed rather than read: imported into a database, loaded into a script, opened in any spreadsheet on any platform. Exporting a PDF table to CSV is a three-stage job — extract, split, verify — and the verify stage is the one people skip.' },
-      { type: 'h2', text: 'How do you export a PDF table to CSV?' },
+      { type: 'h2', text: 'How do you export PDF table to CSV?' },
       { type: 'p', text: 'To export a PDF table to CSV, extract the text into a spreadsheet, split each row into columns, check the numbers against the PDF, then save as CSV. Slate PDF\'s PDF to Excel tool puts each line of the table into its own row in your browser; Text to Columns then splits it into cells.' },
       { type: 'steps', items: [
         'Open the [PDF to Excel tool](/tools/pdf-to-excel), add your document and click Convert to Excel.',
@@ -197,16 +197,16 @@ export const convertingFromPdfPosts2: BlogPost[] = [
 
   {
     slug: 'how-to-convert-pdf-to-image-for-printing',
-    title: 'How to Convert a PDF to an Image for Printing',
-    description: 'Convert a PDF to an image for printing at the right resolution, pick PNG or JPG, and learn when sending the PDF itself is the better option. Free, no upload.',
+    title: 'How to Convert PDF to Image for Printing',
+    description: 'Convert PDF to image for printing at the right resolution, pick PNG or JPG, and learn when sending the PDF itself is the better option. Free, no upload.',
     keyword: 'convert pdf to image for printing',
     category: 'Converting',
     published: '2026-07-31',
-    updated: '2026-12-05',
+    updated: '2026-12-06',
     tool: 'pdf-to-jpg',
     blocks: [
       { type: 'p', text: 'Print shops sometimes ask for images rather than PDFs, and some large-format and photo-kiosk workflows only accept them. When you need to convert a PDF to an image for printing, resolution and format are the only settings that really matter.' },
-      { type: 'h2', text: 'How do you convert a PDF to an image for printing?' },
+      { type: 'h2', text: 'How do you convert PDF to image for printing?' },
       { type: 'p', text: 'To convert a PDF to an image for printing, render each page at the highest resolution your tool offers, save text-heavy pages as PNG and photographic pages as JPEG, and check one page at 100% zoom. Slate PDF\'s PDF to JPG tool renders at up to 216 DPI in your browser, without uploading the file.' },
       { type: 'steps', items: [
         'Open the [PDF to JPG tool](/tools/pdf-to-jpg) and add your document.',
@@ -252,16 +252,16 @@ export const convertingFromPdfPosts2: BlogPost[] = [
 
   {
     slug: 'how-to-convert-a-pdf-to-google-docs',
-    title: 'How to Convert a PDF to Google Docs',
-    description: 'Convert a PDF to Google Docs with Drive\'s Open with feature, what the import mangles, and when extracting the text to Word first is cleaner or more private.',
+    title: 'How to Convert PDF to Google Docs',
+    description: 'Convert PDF to Google Docs with Drive\'s Open with feature: what the import mangles, and when extracting the text to Word first is cleaner or more private.',
     keyword: 'convert pdf to google docs',
     category: 'Converting',
     published: '2026-08-04',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'pdf-to-word',
     blocks: [
       { type: 'p', text: 'Google Docs will open a PDF, and the result is frequently disappointing. Knowing why lets you pick the route that produces something editable rather than something you have to rebuild — and decide whether the original should go to Google at all.' },
-      { type: 'h2', text: 'How do you convert a PDF to Google Docs?' },
+      { type: 'h2', text: 'How do you convert PDF to Google Docs?' },
       { type: 'p', text: 'To convert a PDF to Google Docs, upload it to Google Drive, right-click it and choose Open with, then Google Docs. Drive creates an editable copy, running OCR on scanned pages automatically. Plain text documents convert well; columns, tables and designed layouts usually need fixing afterwards.' },
       { type: 'steps', items: [
         'Upload the PDF to Google Drive.',

@@ -4,7 +4,7 @@ export const newPosts16: BlogPost[] = [
   {
     slug: 'how-to-remove-a-signature-from-a-pdf',
     title: 'How to Remove a Signature From a PDF (Free)',
-    description: 'Remove a signature from a PDF for free in your browser — delete a signature image, redact a flattened one, and see when a digital signature cannot be removed.',
+    description: 'How to remove a signature from a PDF for free: delete a signature image, redact a flattened one, and see when a digital signature cannot be removed.',
     keyword: 'how to remove a signature from a pdf',
     category: 'Editing & Signing',
     published: '2026-09-22',
@@ -13,7 +13,7 @@ export const newPosts16: BlogPost[] = [
     experience: 'I keep a signed template in rotation, and one version got saved with an old signature baked on. The difference between a one-click delete and a redaction comes down to one question — is the signature an object on the page or part of the page — so that question is the whole article.',
     blocks: [
       { type: 'p', text: 'Removing a signature from a PDF is only complicated until you know what kind of signature it is. Some are images sitting on top of the page — select, delete, done. Others are ink baked into a scanned page and need redaction. And a digital signature is a cryptographic seal around the entire file, which is a different animal. Here is how to tell the three apart and remove the ones you are entitled to.' },
-      { type: 'h2', text: 'Work out what kind of signature it is first' },
+      { type: 'h2', text: 'How do I remove a signature from a PDF?' },
       { type: 'p', text: 'The removal method is decided by the signature itself, not by preference. A two-second check points you at the right tool.' },
       { type: 'table', head: ['Kind of signature', 'How to spot it', 'Can it be removed?'], rows: [
         ['Electronic signature (image or drawing)', 'Click it and it highlights or shows handles', 'Yes — select it and delete'],
@@ -57,7 +57,7 @@ export const newPosts16: BlogPost[] = [
   {
     slug: 'how-to-combine-a-photo-and-a-pdf',
     title: 'How to Combine a Photo and a PDF Into One File',
-    description: 'Combine a photo and a PDF into one file for free — convert the photo to a PDF page, then merge the two in order, all in your browser with no upload.',
+    description: 'How to combine a photo and a PDF into one file for free: convert the photo to a PDF page, then merge the two in order, all in your browser with no upload.',
     keyword: 'how to combine a photo and a pdf into one file',
     category: 'Merging & Organizing',
     published: '2026-09-22',
@@ -68,7 +68,7 @@ export const newPosts16: BlogPost[] = [
       { type: 'p', text: 'Here is exactly how to combine a photo and a PDF into one file.' },
       { type: 'h2', text: 'The one rule: everything must be a PDF first' },
       { type: 'p', text: 'A merge tool only combines PDFs. A JPG, PNG or WebP photo has to become a page before it can join the document, and the [JPG to PDF tool](/tools/jpg-to-pdf) does that step in seconds. iPhone HEIC photos go through HEIC to PDF instead.' },
-      { type: 'h2', text: 'JPG and PDF to PDF: the two-step method' },
+      { type: 'h2', text: 'Combine a photo and a PDF into one file: the two-step method' },
       { type: 'steps', items: [
         'Open the JPG to PDF tool and add your photo — or several photos, in the order you want them as pages.',
         'Convert. Each photo becomes its own A4 page in a new PDF.',
@@ -112,8 +112,8 @@ export const newPosts16: BlogPost[] = [
 
   {
     slug: 'how-to-change-the-page-size-of-a-pdf',
-    title: 'How to Change the Page Size of a PDF (A4 to Letter)',
-    description: 'Change a PDF from A4 to Letter or Letter to A4 for free — set the paper size in your browser\'s print dialog, or trim custom sizes with a crop tool.',
+    title: 'How to Change the Page Size of a PDF from A4 to Letter',
+    description: 'How to change the page size of a PDF from A4 to Letter: set the paper size in your browser print dialog, or trim custom sizes with a crop tool.',
     keyword: 'how to change the page size of a pdf from a4 to letter',
     category: 'Editing & Signing',
     published: '2026-09-22',
@@ -127,7 +127,7 @@ export const newPosts16: BlogPost[] = [
         ['Trim margins or shrink an irregular page', '[Crop the page edges](/blog/how-to-crop-a-pdf)', 'Crop PDF tool'],
         ['Every page the same size in a mixed document', 'Print the whole file to one standard size', 'Built into your browser'],
       ] },
-      { type: 'h2', text: 'Change A4 to Letter (or back) with the print dialog' },
+      { type: 'h2', text: 'Change the page size of a PDF from A4 to Letter' },
       { type: 'p', text: 'Every browser can save a PDF to a chosen paper size, and most operating systems can too. In Chrome and Edge the setting sits in the print dialog, and it re-sizes the actual PDF file, not just the printout. For the full print settings, see [how to print a PDF correctly](/blog/how-to-print-a-pdf-correctly).' },
       { type: 'steps', items: [
         'Open the PDF in your browser.',
@@ -172,7 +172,7 @@ export const newPosts16: BlogPost[] = [
   {
     slug: 'how-to-scan-a-book-into-a-pdf',
     title: 'How to Scan a Book Into a PDF (Free)',
-    description: 'Scan a book into a PDF for free with your phone: Book mode splits each open spread into two straight pages, cleaned up in your browser with nothing uploaded.',
+    description: 'How to scan a book into a PDF for free with your phone: Book mode splits each open spread into two straight pages, cleaned up in your browser.',
     keyword: 'how to scan a book into a pdf',
     category: 'Converting',
     published: '2026-09-22',
@@ -239,11 +239,11 @@ export const newPosts16: BlogPost[] = [
   {
     slug: 'how-to-replace-an-image-in-a-pdf',
     title: 'How to Replace an Image in a PDF (Free)',
-    description: 'Replace an image in a PDF for free — swap an old logo, photo or headshot for a new one in the same spot, in your browser, with no upload and no account.',
+    description: 'How to replace an image in a PDF for free: swap an old logo, photo or headshot for a new one in the same spot, in your browser, with no upload and no account.',
     keyword: 'how to replace an image in a pdf',
     category: 'Editing & Signing',
     published: '2026-09-22',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'edit-pdf',
     experience: 'I update a dated supplier logo that sits on every quote template. Clicking the old image, swapping in the new file, and keeping the same frame has saved me from re-exporting a whole document more times than I can count.',
     blocks: [

@@ -9,11 +9,11 @@ export const newPosts8: BlogPost[] = [
     keyword: 'how to convert word to pdf on android',
     category: 'Converting',
     published: '2026-09-03',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'word-to-pdf',
     blocks: [
       { type: 'p', text: 'A Word document on your phone needs to become a PDF — for a form, an application, or just so it opens identically on anyone else’s device. Android has no Word-to-PDF button of its own, but it has a built-in Save as PDF printer and Google’s apps on most phones. Here is how to convert Word to PDF on Android for free.' },
-      { type: 'h2', text: 'How do I convert a Word document to PDF on Android?' },
+      { type: 'h2', text: 'How do I convert Word to PDF on Android?' },
       { type: 'p', text: 'The easiest free way to convert Word to PDF on Android is Google Docs: open the .docx, tap the three-dot menu, choose Share & export, then Save as, and pick PDF. If you would rather not use Google’s apps, a browser converter in Chrome turns the .docx into a PDF on the phone without uploading it.' },
       { type: 'steps', items: [
         'Open the .docx in the Google Docs app.',

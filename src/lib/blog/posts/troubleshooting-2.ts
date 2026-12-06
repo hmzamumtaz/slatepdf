@@ -5,7 +5,7 @@ export const troubleshootingPosts2: BlogPost[] = [
   {
     slug: 'how-to-compare-two-pdfs',
     title: 'How to Compare Two PDFs and Find What Changed',
-    description: 'Spot the differences between two versions of a contract or report — what a comparison tool can catch, and what still needs a human.',
+    description: 'How to compare two PDFs and spot the differences between two versions of a contract or report: what a comparison tool can catch, and what still needs a human.',
     keyword: 'how to compare two pdfs',
     category: 'Troubleshooting',
     published: '2026-07-25',
@@ -13,7 +13,7 @@ export const troubleshootingPosts2: BlogPost[] = [
     tool: 'compare-pdf',
     blocks: [
       { type: 'p', text: 'Someone returns a contract "with a few small changes". Reading forty pages twice to find them is a poor use of an afternoon, and it is exactly the kind of task where the eye reliably skips the one change that matters.' },
-      { type: 'h2', text: 'How to find differences between two PDF files' },
+      { type: 'h2', text: 'How do I compare two PDFs and find what changed?' },
       { type: 'steps', items: [
         'Open the [Compare PDF tool](/tools/compare-pdf) and add both versions.',
         'Put them in order — the original first, the revised second.',
@@ -77,11 +77,11 @@ export const troubleshootingPosts2: BlogPost[] = [
     keyword: 'how to summarize a long pdf',
     category: 'Troubleshooting',
     published: '2026-08-06',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'ai-summarizer',
     blocks: [
       { type: 'p', text: 'Long documents arrive faster than anyone can read them. Knowing how to summarize a long PDF is less about skipping the reading and more about finding out which parts need reading. A summary is a map, not the territory.' },
-      { type: 'h2', text: 'How do I summarise a long PDF?' },
+      { type: 'h2', text: 'How do I summarize a long PDF?' },
       { type: 'p', text: 'Extract the text and pull out its most important sentences, then read the sections those sentences point to. Slate PDF\'s Summarizer does this on your device: it scores every sentence by the document\'s key terms and returns three to eight key points plus the top topics, without uploading the file. Scanned PDFs need OCR first.' },
       { type: 'steps', items: [
         'Open the [Summarizer](/tools/ai-summarizer) and add your PDF.',

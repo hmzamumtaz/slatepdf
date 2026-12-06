@@ -6,7 +6,7 @@ export const newPosts12: BlogPost[] = [
   {
     slug: 'how-to-convert-word-to-pdf-on-windows',
     title: 'How to Convert Word to PDF on Windows (Free, No Office)',
-    description: 'Turn a Word document into a PDF on Windows for free. Use Word\u2019s export, the built-in PDF printer, or your browser, with no Adobe needed.',
+    description: 'How to convert Word to PDF on Windows for free: use Word\'s export, the built-in PDF printer, or your browser, with no Adobe needed.',
     keyword: 'how to convert word to pdf on windows',
     category: 'Converting',
     published: '2026-09-15',
@@ -16,7 +16,7 @@ export const newPosts12: BlogPost[] = [
     blocks: [
       { type: 'p', text: 'A .docx needs to become a PDF for a resume, a report, or a document that has to open identically for everyone. On Windows you have built-in options, such as Word\u2019s export and the Print to PDF printer, and the [Word to PDF tool](/tools/word-to-pdf) covers the case where Office is not installed at all.' },
       { type: 'p', text: 'Here is how to convert a Word document to PDF on Windows for free.' },
-      { type: 'h2', text: 'Convert with Word (built in)' },
+      { type: 'h2', text: 'How do I convert Word to PDF on Windows?' },
       { type: 'steps', items: [
         'Open the document in Word on your Windows PC.',
         'Choose File > Save As, or Save a Copy if AutoSave is on.',

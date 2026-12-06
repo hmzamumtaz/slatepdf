@@ -4,7 +4,7 @@ export const troubleshootingPosts: BlogPost[] = [
   {
     slug: 'how-to-repair-a-corrupted-pdf',
     title: 'How to Repair a Corrupted PDF',
-    description: 'What "the file is damaged" actually means, which kinds of damage are recoverable, and the steps that get a broken PDF open again.',
+    description: 'How to repair a corrupted PDF: what "the file is damaged" actually means, which kinds of damage are recoverable, and the steps that get a broken PDF open again.',
     keyword: 'how to repair a corrupted pdf',
     category: 'Troubleshooting',
     published: '2026-03-01',
@@ -12,7 +12,7 @@ export const troubleshootingPosts: BlogPost[] = [
     tool: 'repair-pdf',
     blocks: [
       { type: 'p', text: 'A PDF that will not open is usually not as broken as the error message suggests. Most damage is to the index rather than the content, and an index can be rebuilt.' },
-      { type: 'h2', text: 'Repair a corrupted PDF online, step by step' },
+      { type: 'h2', text: 'How do I repair a corrupted PDF online?' },
       { type: 'steps', items: [
         'Open the [Repair PDF tool](/tools/repair-pdf) and add the file.',
         'Run the repair. The document structure is rebuilt from whatever objects can be located.',
@@ -80,12 +80,12 @@ export const troubleshootingPosts: BlogPost[] = [
 
   {
     slug: 'pdf-wont-open-how-to-fix-it',
-    title: 'PDF Won\'t Open? 7 Fixes That Work, in Order',
-    description: 'PDF won\'t open or shows an error? Try these 7 fixes in order — reader, download, password, corruption — and get the file open in minutes, in your browser.',
+    title: 'PDF Wont Open? 7 Fixes That Work, in Order',
+    description: 'PDF wont open or shows an error? Try these 7 fixes in order: reader, download, password, corruption. Get the file open in minutes, in your browser.',
     keyword: 'pdf wont open',
     category: 'Troubleshooting',
     published: '2026-03-28',
-    updated: '2026-11-30',
+    updated: '2026-12-06',
     tool: 'repair-pdf',
     blocks: [
       { type: 'p', text: 'A PDF that won\'t open has half a dozen possible causes, and they are quick to eliminate in the right order. Start with the cheapest checks and only reach for repair tools once the simple explanations are ruled out.' },
@@ -130,7 +130,7 @@ export const troubleshootingPosts: BlogPost[] = [
       { type: 'p', text: 'If the sender told you the file size, compare it with the copy on your disk. A file much smaller than stated means the download stopped partway — no reader can open a half-downloaded PDF, and no repair tool can complete it. Download it again, ideally from a cloud link rather than an attachment, and compare the sizes before trying anything else.' },
       { type: 'h2', text: 'Reader problems' },
       { type: 'p', text: 'If the file opens in a browser but not your usual reader, the reader is at fault. Update it, restart it, and clear its cache if it has one. If Acrobat Reader will not start at all, that is the app rather than the file — update or reinstall it, or open the PDF in a browser instead. Corporate installations with security plugins are a frequent source of this — a file that opens everywhere else and not on your work laptop is usually policy rather than corruption.' },
-      { type: 'h2', text: 'PDF won\'t open in Chrome or Edge' },
+      { type: 'h2', text: 'PDF wont open in Chrome or Edge' },
       { type: 'p', text: 'Chrome and Edge open PDFs with their own built-in viewer, so a file that will not open there is usually a browser problem, not a file problem. Download the file instead of opening it in the tab, then open the download — if that works, the viewer or a PDF extension is at fault. Otherwise clear the browser cache, turn off PDF-related extensions one at a time, and check the browser setting that downloads PDFs instead of opening them automatically; a stuck setting there makes every PDF look broken.' },
       { type: 'h2', text: 'Password-protected files' },
       { type: 'p', text: 'A password prompt means the file is encrypted, not broken. If you know the password and want a copy that opens without it, [Unlock PDF](/tools/unlock-pdf) saves one in your browser — you need the right to unlock it and the password itself; no tool can honestly recover a password you do not have. Ask the sender instead. If you are sending the file rather than opening it, and want to stop copying without locking the recipient out, [protecting a PDF from copying](/blog/how-to-protect-a-pdf-from-copying) sets permissions instead of an open password.' },
@@ -216,12 +216,12 @@ export const troubleshootingPosts: BlogPost[] = [
 
   {
     slug: 'how-to-fix-fonts-not-displaying-in-a-pdf',
-    title: 'Why Does My PDF Look Different on Another Device?',
-    description: 'Why does your PDF look different on another device? Fonts, colours and screens — check what is behind it, fix at the source, or freeze the look. Free.',
+    title: 'PDF Font Problems? Why Your PDF Looks Different',
+    description: 'PDF font problems make your PDF look different on another device. Fonts, colours and screens: check what is behind it, fix at the source, or freeze the look.',
     keyword: 'pdf font problems',
     category: 'Troubleshooting',
     published: '2026-05-14',
-    updated: '2026-12-05',
+    updated: '2026-12-06',
     tool: 'ocr-pdf',
     blocks: [
       { type: 'p', text: 'A PDF can either carry its fonts inside it or simply name them and hope the reader has them. Almost every PDF font problem you will ever see comes from the second case. Colours and layout can shift too, even when the fonts are right — screens interpret the same file differently, and that side is covered below. If the missing pieces are pictures rather than letters, [why PDF images are not showing](/blog/why-are-my-pdf-images-not-showing) covers that separately — the causes are different.' },
@@ -232,7 +232,7 @@ export const troubleshootingPosts: BlogPost[] = [
         'Layout or page breaks shifted → font substitution changing letter widths.',
         'Everything smaller, larger or softer → display scaling or resolution.',
       ] },
-      { type: 'h2', text: 'Why are fonts not displaying correctly in my PDF?' },
+      { type: 'h2', text: 'What causes PDF font problems?' },
       { type: 'p', text: 'Fonts display wrongly in a PDF when the file names a font instead of embedding it, so each reader substitutes something else — producing boxes, a different typeface or shifted text. The real fix is re-exporting from the source with font embedding on; with only the PDF, you can freeze its appearance instead.' },
       { type: 'list', items: [
         'Check the Fonts list in document properties.',
@@ -294,16 +294,16 @@ export const troubleshootingPosts: BlogPost[] = [
 
   {
     slug: 'how-to-make-a-scanned-pdf-searchable',
-    title: 'How to Make a Scanned PDF Searchable',
-    description: 'Make a scanned PDF searchable with free in-browser OCR: pick the language, run it, and get a PDF you can search, copy from and index. No upload needed.',
+    title: 'How to Make Scanned PDF Searchable',
+    description: 'Make scanned PDF searchable with free in-browser OCR: pick the language, run it, and get a PDF you can search, copy from and index. No upload needed.',
     keyword: 'make scanned pdf searchable',
     category: 'Troubleshooting',
     published: '2026-04-01',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'ocr-pdf',
     blocks: [
       { type: 'p', text: 'An unsearchable archive is a filing cabinet. Everything is in there and finding anything requires knowing where you put it. OCR is what makes a scanned PDF searchable, turning a pile of page images into something you can actually query.' },
-      { type: 'h2', text: 'How do you make a scanned PDF searchable?' },
+      { type: 'h2', text: 'How do you make scanned PDF searchable?' },
       { type: 'p', text: 'To make a scanned PDF searchable, run it through OCR (optical character recognition), which reads each page image and adds an invisible text layer over the words. Slate PDF\'s OCR tool does this in your browser: choose the document language, start OCR, and download a PDF you can search with Ctrl+F.' },
       { type: 'steps', items: [
         'Open the [OCR PDF tool](/tools/ocr-pdf) and add your scanned PDF.',

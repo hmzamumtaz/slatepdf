@@ -3,7 +3,7 @@ import type { BlogPost } from '../types';
 export const newPosts23: BlogPost[] = [
   {
     slug: 'how-to-convert-pdf-to-word-with-adobe-acrobat',
-    title: 'Convert PDF to Word with Adobe Acrobat (Free Alternative)',
+    title: 'Convert PDF to Word Adobe Acrobat (Free Alternative)',
     description: 'Convert a PDF to Word with Adobe Acrobat, or skip the subscription: convert PDF to Word free in your browser with nothing uploaded. Compare both routes.',
     keyword: 'convert pdf to word adobe acrobat',
     category: 'Converting',
@@ -12,7 +12,7 @@ export const newPosts23: BlogPost[] = [
     tool: 'pdf-to-word',
     blocks: [
       { type: 'p', text: '"Convert pdf to word adobe acrobat" usually means one of two people: someone who already owns Acrobat and wants the exact menu path, or someone deciding whether to buy it. Both are answered here. Adobe Acrobat can genuinely convert a PDF to an editable Word document, and there is a free route that does the same job in a browser — so you can convert now and decide on the subscription later.' },
-      { type: 'h2', text: 'Adobe Acrobat: convert PDF to Word, step by step' },
+      { type: 'h2', text: 'Convert PDF to Word Adobe Acrobat, step by step' },
       { type: 'steps', items: [
         'Open the PDF in Adobe Acrobat.',
         'Open the Export PDF tool from the right-hand panel (Tools > Export PDF).',

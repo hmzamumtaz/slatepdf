@@ -96,11 +96,11 @@ export const convertingFromPdfPosts: BlogPost[] = [
     keyword: 'convert pdf to excel with tables',
     category: 'Converting',
     published: '2026-03-26',
-    updated: '2026-12-01',
+    updated: '2026-12-06',
     tool: 'pdf-to-excel',
     blocks: [
       { type: 'p', text: 'To convert a PDF to Excel with tables intact, you first have to accept that a PDF has no idea it contains a table. It contains text at coordinates. The grid you can see is a pattern your eye assembles from alignment and ruled lines — and any converter, Excel included, has to assemble the same pattern from the same clues. This guide shows the routes that work, what each one gets wrong, and how to check the numbers before you rely on them.' },
-      { type: 'h2', text: 'How do you convert a PDF table to Excel and keep the columns?' },
+      { type: 'h2', text: 'How do you convert PDF to Excel with tables?' },
       { type: 'p', text: 'Use a digital PDF, not a scan. If your Excel has it, import with Data, Get Data, From File, From PDF and pick the detected table. Otherwise export the text line by line and split it into columns with Text to Columns. Either way, total one column and compare it with the PDF before you use the data.' },
       { type: 'list', items: [
         'Excel\'s own From PDF import: best when it detects the table.',
@@ -184,16 +184,16 @@ export const convertingFromPdfPosts: BlogPost[] = [
 
   {
     slug: 'how-to-convert-pdf-to-powerpoint',
-    title: 'How to Convert a PDF to PowerPoint Slides',
-    description: 'Turn a PDF back into editable slides — what gets rebuilt, what does not, and how to prepare a document so the conversion produces usable slides.',
+    title: 'How to Convert PDF to PowerPoint (Free)',
+    description: 'How to convert PDF to PowerPoint: turn a PDF back into editable slides, what gets rebuilt, what does not, and how to prepare for usable slides.',
     keyword: 'how to convert pdf to powerpoint',
     category: 'Converting',
     published: '2026-04-10',
-    updated: '2026-11-30',
+    updated: '2026-12-06',
     tool: 'pdf-to-powerpoint',
     blocks: [
       { type: 'p', text: 'This comes up when the deck is gone and only the PDF remains: someone sent a printout, the original is on a laptop nobody has, and you need to change one number before a meeting. It also comes up when a report would work better as slides, or when someone else\'s deck arrived as a PDF and you want to restyle it.' },
-      { type: 'h2', text: 'Convert a PDF into slides' },
+      { type: 'h2', text: 'How do I convert PDF to PowerPoint?' },
       { type: 'steps', items: [
         'Open the [PDF to PowerPoint](/tools/pdf-to-powerpoint) tool and add your file.',
         'Convert. The text on each page is read and rebuilt as editable slide content.',
@@ -233,16 +233,16 @@ export const convertingFromPdfPosts: BlogPost[] = [
 
   {
     slug: 'how-to-convert-pdf-to-jpg-high-quality',
-    title: 'How to Convert PDF to JPG in High Quality',
-    description: 'Turn PDF pages into images at the resolution you actually need — for print, for the web, or for a thumbnail. Including the DPI maths.',
+    title: 'How to Convert PDF to JPG High Quality (Free)',
+    description: 'Convert PDF to JPG high quality: turn pages into images at the resolution you actually need, for print, for the web, or for a thumbnail. Includes the DPI maths.',
     keyword: 'convert pdf to jpg high quality',
     category: 'Converting',
     published: '2026-04-24',
-    updated: '2026-11-30',
+    updated: '2026-12-06',
     tool: 'pdf-to-jpg',
     blocks: [
       { type: 'p', text: 'Turning a PDF page into an image means choosing a resolution, because a PDF page has no pixels — it is a set of drawing instructions that can be rendered at any size. Get the resolution wrong and you have either a blurry image or a 40 MB one.' },
-      { type: 'h2', text: 'Convert pages to images' },
+      { type: 'h2', text: 'Convert PDF to JPG high quality' },
       { type: 'steps', items: [
         'Open the [PDF to JPG](/tools/pdf-to-jpg) tool and add your file. It is rendered in your browser and never uploaded.',
         'Choose JPEG or PNG, then the resolution: Standard (144 DPI) or High (216 DPI, the default). This is the decision that matters.',
@@ -292,16 +292,16 @@ export const convertingFromPdfPosts: BlogPost[] = [
 
   {
     slug: 'how-to-extract-images-from-a-pdf',
-    title: 'How to Extract Images From a PDF (Free, No Upload)',
-    description: 'How to extract images from a PDF: save pages as PNG or JPG in your browser and crop, or pull the original embedded files out with a free command-line tool.',
+    title: 'How to Extract Images from PDF (Free, No Upload)',
+    description: 'How to extract images from PDF: save pages as PNG or JPG in your browser and crop, or pull the original embedded files out with a free command-line tool.',
     keyword: 'extract images from pdf',
     category: 'Converting',
     published: '2026-05-08',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'pdf-to-jpg',
     blocks: [
       { type: 'p', text: 'There are two different jobs hiding behind "extract images from a PDF", and it is worth knowing which one you want. Extracting images pulls out the embedded picture files themselves. Converting pages to images renders whole pages, text and all, as pictures you then crop.' },
-      { type: 'h2', text: 'How do I extract images from a PDF?' },
+      { type: 'h2', text: 'How do I extract images from PDF?' },
       { type: 'p', text: 'For a quick, free result, convert the page to a high-resolution PNG or JPG with a PDF-to-image tool and crop the picture out. To get the original embedded files at their stored resolution, use a dedicated extractor such as the free pdfimages command. Slate PDF does the first route, in your browser, without uploading the file.' },
       { type: 'list', items: [
         'Render and crop: works in any browser, captures exactly what you see, including vector charts.',
@@ -359,12 +359,12 @@ export const convertingFromPdfPosts: BlogPost[] = [
 
   {
     slug: 'how-to-convert-a-pdf-into-editable-text',
-    title: 'How to Convert a PDF Into Editable Text (Free)',
-    description: 'Convert a PDF into editable text: check whether it is digital or scanned, run OCR if needed, then export to Word or Markdown. Free, in-browser, no upload.',
+    title: 'How to Convert PDF to Editable Text (Free)',
+    description: 'Convert PDF to editable text: check whether it is digital or scanned, run OCR if needed, then export to Word or Markdown. Free, in-browser, no upload.',
     keyword: 'convert pdf to editable text',
     category: 'Converting',
     published: '2026-05-22',
-    updated: '2026-11-29',
+    updated: '2026-12-06',
     tool: 'pdf-to-markdown',
     blocks: [
       { type: 'p', text: '"Make this PDF editable" means three quite different things depending on what is inside the file. Before you convert a PDF to editable text, work out which situation you are in. It takes about five seconds and saves a lot of wasted effort.' },
@@ -404,7 +404,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
         'Odd characters appear: ligatures such as "fi" or special symbols in the original font. Search for them and retype.',
       ] },
       { type: 'callout', title: 'Proofread these three things, always', text: 'After any OCR, check every number, every name and every date against the original page. Those are the characters OCR confuses most — 0 and O, 1 and l, rn and m — and they are exactly the ones that do damage if they are wrong in a contract, a CV or an invoice.' },
-      { type: 'h2', text: 'How to convert a PDF to editable text without Adobe' },
+      { type: 'h2', text: 'How to convert PDF to editable text without Adobe' },
       { type: 'p', text: 'You do not need Acrobat. A browser tool reads the text out of the file the same way Acrobat does, and for a scanned PDF it runs OCR first — the same recognition Acrobat uses, on your own device. The difference is workflow, not capability: Acrobat also rebuilds layout and tables, while a browser converter hands you clean text and leaves the layout to you. For reusing the words — quoting a report, feeding a document to an AI tool, rebuilding a document in Word — the browser route is enough, and it costs nothing.' },
     ],
     faqs: [
@@ -419,16 +419,16 @@ export const convertingFromPdfPosts: BlogPost[] = [
 
   {
     slug: 'how-to-convert-pdf-to-markdown',
-    title: 'How to Convert a PDF to Markdown (Free, No Upload)',
-    description: 'Convert a PDF to Markdown in your browser: a clean .md file with one section per page, ready for notes, docs and AI tools. Free, no upload, no sign-up.',
+    title: 'How to Convert PDF to Markdown (Free, No Upload)',
+    description: 'Convert PDF to Markdown in your browser: a clean .md file with one section per page, ready for notes, docs and AI tools. Free, no upload, no sign-up.',
     keyword: 'convert pdf to markdown',
     category: 'Converting',
     published: '2026-06-05',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'pdf-to-markdown',
     blocks: [
       { type: 'p', text: 'Markdown has quietly become the format text goes to when it needs to live somewhere other than a word processor: documentation, static sites, wikis, issue trackers, and the context window of an AI assistant. Here is how to convert a PDF to Markdown, what the output really looks like, and the five-minute clean-up that makes it good.' },
-      { type: 'h2', text: 'How do I convert a PDF to Markdown?' },
+      { type: 'h2', text: 'How do I convert PDF to Markdown?' },
       { type: 'p', text: 'Open a PDF-to-Markdown converter, add the file and convert. Slate PDF extracts the text of every page in reading order and writes a .md file with a "## Page" heading for each page, which you can preview, copy or download. It runs in your browser, so nothing is uploaded. Scanned PDFs need OCR first.' },
       { type: 'steps', items: [
         'Open [PDF to Markdown](/tools/pdf-to-markdown) and add one or more PDFs.',

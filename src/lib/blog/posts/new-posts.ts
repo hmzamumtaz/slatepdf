@@ -4,12 +4,12 @@ export const newPosts: BlogPost[] = [
   // Article 1: How to Compress a PDF Without Losing Quality
   {
     slug: 'how-to-compress-a-pdf-without-losing-quality',
-    title: 'How to Compress a PDF Without Losing Quality (2026 Guide)',
-    description: 'Reduce PDF file size by up to 80% without visible quality loss. Free, browser-based compression that keeps your text crisp and images sharp.',
+    title: 'How to Compress PDF Without Losing Quality (2026)',
+    description: 'Compress PDF without losing quality: reduce file size by up to 80% with no visible loss. Free, browser-based compression that keeps text crisp and images sharp.',
     keyword: 'compress pdf without losing quality',
     category: 'Compressing',
     published: '2026-08-25',
-    updated: '2026-12-01',
+    updated: '2026-12-06',
     tool: 'compress-pdf',
     blocks: [
       { type: 'p', text: 'Yes — you can shrink a PDF by 60–80% with no visible quality loss by down-sampling its images to 150 DPI and re-encoding them, which is what a browser compressor does. A ten-megabyte document typically comes out under two megabytes, with the text untouched. A PDF that is too large to email, upload to a portal, or store efficiently is a problem everyone hits eventually, and this guide explains exactly how to compress your file in a browser without installing anything.' },
@@ -29,7 +29,7 @@ export const newPosts: BlogPost[] = [
         'Flattening transparent layers that add file size without visual value',
       ] },
       { type: 'callout', title: 'The 150 DPI rule', text: 'For anything viewed on screen or printed on a standard office printer, 150 DPI is indistinguishable from 300 DPI. This single adjustment typically accounts for sixty to eighty percent of the file size reduction.' },
-      { type: 'h2', text: 'Compress a PDF in the browser — step by step' },
+      { type: 'h2', text: 'Compress PDF without losing quality, step by step' },
       { type: 'steps', items: [
         'Open the Compress PDF tool. Everything runs on your machine — no upload happens.',
         'Drop your PDF into the tool or click to browse for it.',
@@ -85,18 +85,18 @@ export const newPosts: BlogPost[] = [
   {
     slug: 'how-to-convert-jpg-to-pdf-without-losing-quality',
     title: 'How to Convert JPG to PDF Without Losing Quality (Free)',
-    description: 'Turn images into crisp, print-ready PDFs in your browser. Supports multiple JPGs, maintains original resolution, and requires no signup.',
+    description: 'Convert JPG to PDF without losing quality: turn images into print-ready PDFs in your browser. Multiple JPGs supported, original resolution kept, no signup.',
     keyword: 'convert jpg to pdf without losing quality',
     category: 'Converting',
     published: '2026-08-25',
-    updated: '2026-11-25',
+    updated: '2026-12-06',
     tool: 'jpg-to-pdf',
     blocks: [
       { type: 'p', text: 'Converting a JPG to a PDF should not make your image look worse. If the result is blurrier, smaller, or oddly cropped, the tool compressed or re-sampled the image during conversion. A correct conversion wraps your image in a PDF container without touching the pixel data.' },
       { type: 'p', text: 'Here is how to do it properly, what to check afterward, and how to handle multi-image conversions.' },
       { type: 'h2', text: 'Can I convert JPG to PDF for free online?' },
       { type: 'p', text: 'Yes. Open the [JPG to PDF](/tools/jpg-to-pdf) tool, drag in one or more JPG files and download the PDF — free, with no account and no upload, because the conversion runs in your browser. Each image becomes a page at its original resolution, so the PDF is pixel-identical to the photos you started with.' },
-      { type: 'h2', text: 'Convert a JPG to PDF in three steps' },
+      { type: 'h2', text: 'Convert JPG to PDF without losing quality in three steps' },
       { type: 'steps', items: [
         'Open the JPG to PDF tool. The conversion runs in your browser — no upload.',
         'Drag in one or more JPG files. Each image becomes a page in the resulting PDF.',
@@ -147,16 +147,16 @@ export const newPosts: BlogPost[] = [
   // Article 4: How to Password Protect a PDF Without Adobe
   {
     slug: 'how-to-password-protect-a-pdf-without-adobe',
-    title: 'Password Protect a PDF Without Adobe (Free Methods)',
-    description: 'Password protect a PDF without Adobe Acrobat: free in your browser, in Word or on a Mac. What each kind of password really protects, with no upload.',
+    title: 'Password Protect PDF Without Adobe (Free Methods)',
+    description: 'Password protect PDF without Adobe Acrobat: free in your browser, in Word or on a Mac. What each kind of password really protects, with no upload.',
     keyword: 'password protect pdf without adobe',
     category: 'Security & Privacy',
     published: '2026-08-25',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'protect-pdf',
     blocks: [
       { type: 'p', text: 'You have a PDF that should not be opened by just anyone — a tax return, a contract, a medical document. Adding a password takes seconds and requires no paid software. Here is how to password protect a PDF without Adobe, what kind of protection you actually get, and what to do if you forget the password later.' },
-      { type: 'h2', text: 'How do I password protect a PDF without Adobe?' },
+      { type: 'h2', text: 'How do I password protect PDF without Adobe?' },
       { type: 'p', text: 'To password protect a PDF without Adobe, open a free PDF protection tool in your browser, add the file, type an open password, and download the encrypted copy. Anyone opening it must then enter that password. Word and Mac Preview can also add an open password when they save a PDF. Send the password separately from the file.' },
       { type: 'steps', items: [
         'Open [Protect PDF](/tools/protect-pdf) and add your PDF — it is processed in your browser, not uploaded.',

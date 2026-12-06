@@ -5,8 +5,8 @@ export const newPosts5: BlogPost[] = [
   // Article 3: Remove a watermark from a PDF
   {
     slug: 'how-to-remove-a-watermark-from-a-pdf',
-    title: 'How to Remove a Watermark from a PDF (Honestly, Safely)',
-    description: 'A flattened watermark cannot be erased like a layer, but you can safely crop or cover it. Learn the honest, free ways to handle a watermarked PDF.',
+    title: 'How to Remove Watermark from PDF (Honestly, Safely)',
+    description: 'Remove watermark from PDF: a flattened watermark cannot be erased like a layer, but you can safely crop or cover it. Learn the honest, free ways to handle it.',
     keyword: 'remove watermark from pdf',
     category: 'Security & Privacy',
     published: '2026-09-12',
@@ -25,7 +25,7 @@ export const newPosts5: BlogPost[] = [
       { type: 'h2', text: 'Why a flattened watermark will not just go away' },
       { type: 'p', text: 'A PDF page is a canvas. When a watermark is flattened, its pixels are burnt into that canvas, exactly like ink on paper. No amount of \u201cremoving\u201d finds a clean page underneath, because the watermark is not sitting on top \u2014 it is part of the page. That is why free online \u201cwatermark removers\u201d tend to blur or smear the area rather than restore clean content.' },
       { type: 'callout', title: 'Legal reality check', text: 'If a document was watermarked to prevent copying, removing the watermark to redistribute it may be a breach of the license, contract, or copyright. Removing a watermark from content you do not own is not a formatting trick \u2014 it is a decision with consequences. Only treat documents you are entitled to edit.' },
-      { type: 'h2', text: 'The honest ways to handle it' },
+      { type: 'h2', text: 'Remove watermark from PDF: the honest ways' },
       { type: 'h3', text: 'Option 1: Get the original instead' },
       { type: 'p', text: 'Preview watermarks exist precisely to push you toward the paid or registered version. The fastest route to a clean PDF is usually the sender\u2019s download button. If you are entitled to a clean version, generating or asking for it beats every editing workaround.' },
       { type: 'h3', text: 'Option 2: Crop the watermark out' },
@@ -58,8 +58,8 @@ export const newPosts5: BlogPost[] = [
   // Article 4: Make a scanned PDF editable
   {
     slug: 'how-to-make-a-scanned-pdf-editable',
-    title: 'How to Make a Scanned PDF Editable (Free, With OCR)',
-    description: 'Scanned PDFs are just pictures of text. Use OCR to make them searchable and editable in your browser for free, without installing a desktop app.',
+    title: 'How to Make Scanned PDF Editable (Free, With OCR)',
+    description: 'Make scanned PDF editable: use OCR to turn pictures of text into searchable, editable text in your browser for free, without installing a desktop app.',
     keyword: 'make scanned pdf editable',
     category: 'Converting',
     published: '2026-09-12',
@@ -73,7 +73,7 @@ export const newPosts5: BlogPost[] = [
       { type: 'h2', text: 'What OCR actually does' },
       { type: 'p', text: 'OCR software looks at the pixel shapes, matches them against letterforms, and outputs real text positioned where each character belongs. The invisible text layer then sits on top of the scan image. From that point the document is searchable, selectable, and able to be exported into formats that let you type over it, even though the original image stays in place underneath.' },
       { type: 'callout', title: 'Private by default', text: 'The best free OCR runs directly in your browser \u2014 the scan never leaves your machine, which matters when the text includes names, numbers, or anything confidential. Desktop-installed OCR is just as private; absolutely avoid free online OCR services that demand an upload.' },
-      { type: 'h2', text: 'Make a scanned PDF editable in your browser' },
+      { type: 'h2', text: 'How do I make scanned PDF editable in my browser?' },
       { type: 'steps', items: [
         'Open the [OCR PDF tool](/tools/ocr-pdf) in your browser.',
         'Upload your scanned PDF.',

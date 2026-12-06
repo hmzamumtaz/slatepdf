@@ -77,11 +77,11 @@ export const compressingPosts2: BlogPost[] = [
     keyword: 'reduce pdf size without adobe',
     category: 'Compressing',
     published: '2026-06-27',
-    updated: '2026-11-30',
+    updated: '2026-12-06',
     tool: 'compress-pdf',
     blocks: [
       { type: 'p', text: 'Acrobat is not required to compress a PDF, and for a one-off job it is the slowest option available — you have to install it and sign in before it will do anything. Below are four free ways to reduce PDF size without Adobe, starting with the quickest: compressing the PDF to a smaller size in your browser.' },
-      { type: 'h2', text: 'Compress a PDF to a smaller size in the browser' },
+      { type: 'h2', text: 'How do I reduce PDF size without Adobe?' },
       { type: 'p', text: 'To compress a PDF to a smaller size, open it in a browser-based compressor, enter the size the file has to fit under — in MB or KB — run the compression and download the result. Naming the limit you are up against is faster than guessing at a vague "medium" setting and checking whether it was enough.' },
       { type: 'steps', items: [
         'Open the [Compress PDF tool](/tools/compress-pdf) and add your file — the original size is shown straight away. Nothing is uploaded.',

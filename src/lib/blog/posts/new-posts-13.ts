@@ -5,17 +5,17 @@ export const newPosts13: BlogPost[] = [
   // Article 4: How to Convert Word to PDF on a Chromebook
   {
     slug: 'how-to-convert-word-to-pdf-on-chromebook',
-    title: 'How to Convert Word to PDF on a Chromebook (Free, No Office)',
-    description: 'Convert Word to PDF on a Chromebook for free with Google Docs, Word on the web, the built-in Save as PDF printer or a no-upload browser tool. No Office.',
+    title: 'How to Convert Word to PDF on Chromebook (Free)',
+    description: 'How to convert Word to PDF on Chromebook for free with Google Docs, Word on the web, the built-in Save as PDF printer or a no-upload browser tool. No Office.',
     keyword: 'how to convert word to pdf on chromebook',
     category: 'Converting',
     published: '2026-09-18',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'word-to-pdf',
     experience: 'I convert Word documents to PDF on Chromebooks for students who hand in essays from Google Docs. The Docs export keeps their formatting exact, and a browser converter handles the docx files that Docs sometimes renders a little differently.',
     blocks: [
       { type: 'p', text: 'You wrote a report in Word and now it has to go out as a PDF so the layout opens identically on the reader’s device. A Chromebook has no desktop Microsoft Office, but you can still convert a Word document to PDF for free — no install and no subscription.' },
-      { type: 'h2', text: 'How do I convert a Word document to PDF on a Chromebook?' },
+      { type: 'h2', text: 'How do I convert Word to PDF on Chromebook?' },
       { type: 'p', text: 'The most faithful free way to convert Word to PDF on a Chromebook is Google Docs: open the .docx in Docs, then choose File → Download → PDF Document. To keep it out of Drive, print it to the built-in Save as PDF printer or use a browser converter that works locally.' },
       { type: 'steps', items: [
         'Open the .docx in Google Docs (or Word on the web).',
@@ -80,17 +80,17 @@ export const newPosts13: BlogPost[] = [
   // Article 5: How to Print to PDF on a Chromebook
   {
     slug: 'how-to-print-to-pdf-on-chromebook',
-    title: 'How to Print to PDF on a Chromebook (Free, Built-In)',
-    description: 'Print to PDF on a Chromebook for free with the built-in Save as PDF option — save any web page, email or document as a PDF in seconds, with no apps.',
+    title: 'How to Print to PDF on Chromebook (Free, Built-In)',
+    description: 'How to print to PDF on Chromebook for free with the built-in Save as PDF option: save any web page, email or document as a PDF in seconds, with no apps.',
     keyword: 'how to print to pdf on chromebook',
     category: 'Converting',
     published: '2026-09-18',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'compress-pdf',
     experience: 'I use Chromebook print-to-PDF for everything from saving web receipts to converting emails and grading rubrics into clean files. The built-in Save as PDF destination has shipped in ChromeOS for years and needs nothing installed.',
     blocks: [
       { type: 'p', text: 'Need a clean PDF of a web page, a receipt, an email, or a document — without a printer? Every Chromebook can print to PDF out of the box. The Save as PDF printer is built into ChromeOS and turns anything printable into a PDF in seconds.' },
-      { type: 'h2', text: 'How do I print to PDF on a Chromebook?' },
+      { type: 'h2', text: 'How do I print to PDF on Chromebook?' },
       { type: 'p', text: 'To print to PDF on a Chromebook, open the page or document, press Ctrl + P, set Destination to Save as PDF, and click Save. ChromeOS writes the file to your Downloads folder instead of sending it to a printer. It works in Chrome, Google Docs, Gmail and any app that can print.' },
       { type: 'steps', items: [
         'Open the page, document, email or image you want to save.',

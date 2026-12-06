@@ -122,16 +122,16 @@ export const securityPosts2: BlogPost[] = [
 
   {
     slug: 'how-to-restrict-editing-in-a-pdf',
-    title: 'How to Restrict Editing in a PDF (Free, No Upload)',
-    description: 'Restrict editing in a PDF with permission settings, flattening and signatures — what each control really achieves. Free in your browser, no upload.',
+    title: 'How to Restrict Editing in PDF (Free, No Upload)',
+    description: 'Restrict editing in PDF with permission settings, flattening and signatures: what each control really achieves. Free in your browser, no upload.',
     keyword: 'restrict editing in pdf',
     category: 'Security & Privacy',
     published: '2026-07-05',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'protect-pdf',
     blocks: [
       { type: 'p', text: '"Make this uneditable" is a reasonable request with an awkward answer: PDF permission settings ask software not to allow editing, and any software may decline the request. Here is how to restrict editing in a PDF, and what each method genuinely buys you.' },
-      { type: 'h2', text: 'How to restrict editing in a PDF' },
+      { type: 'h2', text: 'How to restrict editing in PDF' },
       { type: 'p', text: 'To restrict editing in a PDF, encrypt it with an open password plus a separate owner password, and switch off the modify, annotate, form-filling and page-assembly permissions. Compliant readers then grey out editing. For proof that nothing changed, add a certificate-based digital signature as well; permissions alone deter, they do not prevent.' },
       { type: 'steps', items: [
         'Open [Protect PDF](/tools/protect-pdf) and add your file.',
@@ -240,16 +240,16 @@ export const securityPosts2: BlogPost[] = [
 
   {
     slug: 'how-to-protect-a-pdf-from-copying',
-    title: 'How to Protect a PDF From Copying (What Actually Works)',
-    description: 'Protect a PDF from copying: set the no-copy permission free in your browser, see why it is easy to bypass, and what offers real protection instead.',
+    title: 'How to Protect PDF from Copying (What Actually Works)',
+    description: 'Protect PDF from copying: set the no-copy permission free in your browser, see why it is easy to bypass, and what offers real protection instead.',
     keyword: 'protect pdf from copying',
     category: 'Security & Privacy',
     published: '2026-08-13',
-    updated: '2026-12-05',
+    updated: '2026-12-06',
     tool: 'protect-pdf',
     blocks: [
       { type: 'p', text: 'To protect a PDF from copying, encrypt it with a password and switch off the copy-text and content-extraction permissions; compliant readers then block selecting and copying. That stops casual copying only. It does not stop a determined reader: anyone who can open the file can still extract the text with a tool that ignores the flag, screenshot the pages, or photograph the screen. For leaks that matter, add a per-recipient watermark so any copy is traceable, and send only the pages the recipient needs.' },
-      { type: 'h2', text: 'How to protect a PDF from copying' },
+      { type: 'h2', text: 'How to protect PDF from copying' },
       { type: 'p', text: 'To protect a PDF from copying, encrypt it with a password and switch off the copy-text and content-extraction permissions; compliant readers then block selecting and copying. That stops casual copying only. For leaks that matter, add a per-recipient watermark so any copy is traceable, and send only the pages the recipient needs.' },
       { type: 'steps', items: [
         'Open [Protect PDF](/tools/protect-pdf) and add your document.',

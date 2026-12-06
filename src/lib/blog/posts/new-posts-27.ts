@@ -3,8 +3,8 @@ import type { BlogPost } from '../types';
 export const newPosts27: BlogPost[] = [
   {
     slug: 'how-to-scan-a-whiteboard-to-pdf',
-    title: 'How to Scan a Whiteboard to PDF (Free, No App)',
-    description: 'Scan a whiteboard to PDF with your phone: straighten the board, remove glare and grey shadows, keep marker colours. Free, in the browser, nothing uploaded.',
+    title: 'How to Scan Whiteboard to PDF (Free, No App)',
+    description: 'Scan whiteboard to PDF with your phone: straighten the board, remove glare and grey shadows, keep marker colours. Free, in the browser, nothing uploaded.',
     keyword: 'scan whiteboard to pdf',
     category: 'Converting',
     published: '2026-10-04',
@@ -12,7 +12,7 @@ export const newPosts27: BlogPost[] = [
     tool: 'scan-pdf',
     blocks: [
       { type: 'p', text: 'To scan a whiteboard to PDF, you need more than a photo. A photo of a whiteboard is grey, shiny and shot at an angle, and that is why it is hard to read later. A whiteboard scan fixes all three: it straightens the board into a rectangle, turns the grey glare back into white, and makes the marker strokes dark and saturated. You can do it on your phone in the browser — no app, no account — and keep the result as a PDF you can share with everyone who was in the room.' },
-      { type: 'h2', text: 'How to scan a whiteboard to PDF' },
+      { type: 'h2', text: 'How to scan whiteboard to PDF' },
       { type: 'p', text: 'Open the [Scan PDF tool](/tools/scan-pdf) on your phone, switch the camera to Whiteboard mode and point it at the board. Hold steady until the outline turns green, or tap the shutter. In Review, drag the corners onto the board edges if needed, keep the Whiteboard filter, and save as a PDF.' },
       { type: 'steps', items: [
         'Open Scan PDF on your phone and tap Open camera (allow camera access when the browser asks).',

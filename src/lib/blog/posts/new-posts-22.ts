@@ -3,8 +3,8 @@ import type { BlogPost } from '../types';
 export const newPosts22: BlogPost[] = [
   {
     slug: 'how-to-sign-a-pdf-on-iphone',
-    title: 'How to Sign a PDF on iPhone',
-    description: 'Sign a PDF on your iPhone in the browser — no app to install. Open the file, draw or type your signature, place it, save. Free and private.',
+    title: 'How to Sign a PDF on iPhone (Free)',
+    description: 'Sign a PDF on iPhone in the browser, no app to install. Open the file, draw or type your signature, place it, save. Free and private.',
     keyword: 'sign a pdf on iphone',
     category: 'Editing & Signing',
     published: '2026-09-24',
@@ -14,7 +14,7 @@ export const newPosts22: BlogPost[] = [
       { type: 'p', text: 'Signing a PDF on an iPhone is a thing "in the moment" — a contract that has to go back at lunchtime, a permission form before the school run. You can do it with no app and no account: the [Sign PDF tool](/tools/sign-pdf) runs in Safari, uploads nothing, and lets you draw your signature with a finger, then save the signed file straight back to your iPhone.' },
       { type: 'h2', text: 'The built-in option: Markup' },
       { type: 'p', text: 'Before anything else, the free option you already own: open the PDF in the Files app, tap the Markup icon (a pen tip in a circle), tap the plus button, choose Signature, draw it, then drag it into place and tap Done. Markup stores your signature for reuse. It is extremely fast for a one-off — and that is also its limit. There is no typed signature, no choice of signature style, no initials workflow, and no control over placement beyond dragging the mark around.' },
-      { type: 'h2', text: 'Sign a PDF in Safari, step by step' },
+      { type: 'h2', text: 'How do I sign a PDF on iPhone?' },
       { type: 'steps', items: [
         'If the PDF arrived in Mail or WhatsApp, save it to Files first — tap the attachment, tap Share, then Save to Files.',
         'Open Safari and go to the Sign PDF tool.',
@@ -188,11 +188,11 @@ export const newPosts22: BlogPost[] = [
     keyword: 'extract odd or even pages from a pdf',
     category: 'Merging & Organizing',
     published: '2026-09-24',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'extract-pages',
     blocks: [
       { type: 'p', text: 'Odd and even pages get separated for one of two reasons: a printer that only does one side at a time (print the odd pages, flip the paper, print the even pages), or a scanner without a two-sided feeder that grabbed all the fronts in one pass and all the backs in another. To extract odd or even pages from a PDF you only need a page list — and to put a split scan back together, one extra step.' },
-      { type: 'h2', text: 'How do I extract only the odd or even pages of a PDF?' },
+      { type: 'h2', text: 'How do I extract odd or even pages from a PDF?' },
       { type: 'p', text: 'Open the PDF in a page-extraction tool and type the odd page positions — 1, 3, 5, 7 and so on — to save the odd pages as a new file. Run it again with 2, 4, 6, 8 for the even pages. Pages are counted by position in the file, so a cover page counts as page 1.' },
       { type: 'steps', items: [
         'Open [Extract Pages](/tools/extract-pages) and add your PDF.',
@@ -251,7 +251,7 @@ export const newPosts22: BlogPost[] = [
   {
     slug: 'how-to-keep-slides-from-getting-cut-off-when-converting-to-pdf',
     title: 'Keep Slides from Getting Cut Off When Converting to PDF',
-    description: 'Stop PowerPoint slides from being cut off at the edges when converting to PDF. Render each slide to its own page instead. Free, no upload.',
+    description: 'Keep slides from getting cut off when converting PowerPoint to PDF: render each slide to its own page instead of through the print pipeline. Free, no upload.',
     keyword: 'keep slides from getting cut off when converting powerpoint to pdf',
     category: 'Converting',
     published: '2026-09-24',
@@ -265,7 +265,7 @@ export const newPosts22: BlogPost[] = [
         'A widescreen slide scaled down onto letter paper can leave content clipped at the sides after the fit.',
         '"Scale to fit paper" and "Frame slides" options in the export dialog each contribute their own rounding and clipping.',
       ] },
-      { type: 'h2', text: 'Convert without cut-off, step by step' },
+      { type: 'h2', text: 'How do I keep slides from getting cut off when converting PowerPoint to PDF?' },
       { type: 'steps', items: [
         'Open the [PowerPoint to PDF tool](/tools/powerpoint-to-pdf) and drop in your .pptx file.',
         'Watch the render progress as each slide is drawn onto its own page.',

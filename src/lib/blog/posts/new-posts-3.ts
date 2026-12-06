@@ -5,11 +5,11 @@ export const newPosts3: BlogPost[] = [
   {
     slug: 'how-to-convert-heic-to-pdf',
     title: 'How to Convert HEIC to PDF (Free, No App Needed)',
-    description: 'Convert iPhone HEIC photos to PDF in your browser: no app, no account, no upload. Plus how to combine photos into one PDF and print them at a sane size.',
+    description: 'How to convert HEIC to PDF in your browser: no app, no account, no upload. Plus how to combine photos into one PDF and print them at a sane size.',
     keyword: 'how to convert heic to pdf',
     category: 'Converting',
     published: '2026-08-27',
-    updated: '2026-12-05',
+    updated: '2026-12-06',
     tool: 'heic-to-pdf',
     blocks: [
       { type: 'p', text: 'Every photo taken on a modern iPhone is saved as a HEIC file by default. It is a clever format — it holds more detail in a smaller file than JPG — but it creates a problem the moment you need to send those photos to someone, print them, or attach them to a form. Many printers, upload portals and older computers still do not accept HEIC. Here is how to convert HEIC to PDF for free, without installing anything.' },
@@ -68,11 +68,11 @@ export const newPosts3: BlogPost[] = [
   {
     slug: 'how-to-convert-webp-to-pdf',
     title: 'How to Convert WebP to PDF (Free, In Your Browser)',
-    description: 'Convert WebP images to PDF without losing quality, in your browser with no upload or sign-up. One PDF per image, or several combined into a single document.',
+    description: 'How to convert WebP to PDF without losing quality, in your browser with no upload or sign-up. One PDF per image, or several combined into one document.',
     keyword: 'how to convert webp to pdf',
     category: 'Converting',
     published: '2026-08-27',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'webp-to-pdf',
     blocks: [
       { type: 'p', text: 'WebP is the image format behind much of the modern web. Google created it to make images load faster, and shops, news sites and blogs use it for exactly that reason. But when you save a WebP image — a product photo, a chart, a screenshot — and try to print it, attach it to a form or send it to someone, plenty of programs still refuse it. Converting WebP to PDF sidesteps every one of those problems.' },
@@ -123,7 +123,7 @@ export const newPosts3: BlogPost[] = [
   {
     slug: 'how-to-convert-epub-to-pdf',
     title: 'How to Convert EPUB to PDF (Free, Preserves Your Layout)',
-    description: 'Turn an EPUB ebook into a print-ready PDF for free, in your browser with no upload. Convert reflowable ebooks to fixed PDF pages you can print or share.',
+    description: 'How to convert EPUB to PDF: turn an ebook into a print-ready PDF for free, in your browser with no upload. Fixed PDF pages you can print or share.',
     keyword: 'how to convert epub to pdf',
     category: 'Converting',
     published: '2026-08-27',

@@ -67,7 +67,7 @@ export const organizingPosts: BlogPost[] = [
   {
     slug: 'how-to-rotate-a-pdf-and-save-it',
     title: 'How to Rotate a PDF and Save It Permanently',
-    description: 'Rotate PDF pages online by 90°, 180° or 270° and save the rotation permanently — one page or all, free in your browser. Plus why reader rotation resets.',
+    description: 'How to rotate a PDF and save it: rotate pages online by 90, 180 or 270 degrees and save the rotation permanently. One page or all, free in your browser.',
     keyword: 'how to rotate a pdf and save it',
     category: 'Merging & Organizing',
     published: '2026-04-08',
@@ -79,7 +79,7 @@ export const organizingPosts: BlogPost[] = [
       { type: 'h2', text: 'View rotation versus saved rotation' },
       { type: 'p', text: 'Most readers offer a rotate button that spins the page on screen without changing the file. It is a convenience for reading, and it is discarded the moment you close the document. Saved rotation writes a rotation value into the page itself, so every reader on every device shows it the way you left it.' },
       { type: 'p', text: 'If you are fixing a page for your own benefit, view rotation is fine. If you are sending the file to anyone, you need the saved kind.' },
-      { type: 'h2', text: 'How to rotate and actually save it' },
+      { type: 'h2', text: 'How to rotate a PDF and save it' },
       { type: 'steps', items: [
         'Open the [Rotate PDF tool](/tools/rotate-pdf) and add your file. Nothing is uploaded; the rotation runs in your browser.',
         'Pick the angle: 90°, 180° or 270°.',
@@ -185,16 +185,16 @@ export const organizingPosts: BlogPost[] = [
 
   {
     slug: 'how-to-remove-blank-pages-from-a-pdf',
-    title: 'How to Remove Blank Pages From a PDF (Free, No Upload)',
-    description: 'Remove blank pages from a PDF scan or export: find them fast, delete them all in one pass and check the result. Free, in your browser, no upload.',
+    title: 'How to Remove Blank Pages from PDF (Free, No Upload)',
+    description: 'Remove blank pages from PDF scan or export: find them fast, delete them all in one pass and check the result. Free, in your browser, no upload.',
     keyword: 'remove blank pages from pdf',
     category: 'Merging & Organizing',
     published: '2026-05-05',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'remove-pages',
     blocks: [
       { type: 'p', text: 'Blank pages are the tax on duplex scanning. Feed twenty single-sided sheets through a two-sided scanner and you get a forty-page PDF, half of it empty. They waste paper when printed, pad the file, and make the document look careless. Here is how to remove blank pages from a PDF in one clean pass.' },
-      { type: 'h2', text: 'How to remove blank pages from a PDF' },
+      { type: 'h2', text: 'How to remove blank pages from PDF' },
       { type: 'p', text: 'To remove blank pages from a PDF, view the file as thumbnails, note the number of every empty page, then delete them all in a single operation with a page-removal tool, using the original numbering. Check the preview of the pages that remain before downloading. A thirty-second visual pass beats automatic detection on scans.' },
       { type: 'steps', items: [
         'Open the document and switch your reader to a thumbnail or grid view.',
@@ -240,16 +240,16 @@ export const organizingPosts: BlogPost[] = [
 
   {
     slug: 'how-to-reverse-page-order-in-a-pdf',
-    title: 'How to Reverse Page Order in a PDF (Free, No Upload)',
-    description: 'Reverse page order in a PDF by typing the new sequence, then fix half-reversed duplex scans the same way. Free, in your browser, nothing uploaded.',
+    title: 'How to Reverse Page Order in PDF (Free, No Upload)',
+    description: 'Reverse page order in PDF by typing the new sequence, then fix half-reversed duplex scans the same way. Free, in your browser, nothing uploaded.',
     keyword: 'reverse page order in pdf',
     category: 'Merging & Organizing',
     published: '2026-05-19',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'organize-pdf',
     blocks: [
       { type: 'p', text: 'A reversed PDF is the signature of a sheet feeder that pulls from the bottom of the stack. Every page is captured correctly; they are simply in the opposite order. One reorder fixes the whole document, and the same method rescues the messier duplex case too.' },
-      { type: 'h2', text: 'How to reverse page order in a PDF' },
+      { type: 'h2', text: 'How to reverse page order in PDF' },
       { type: 'p', text: 'To reverse page order in a PDF, open a page-reordering tool and enter the pages from last to first — for a 6-page file, 6, 5, 4, 3, 2, 1 — then check the preview and download. Pages are copied, not re-rendered, so quality and file size stay the same.' },
       { type: 'steps', items: [
         'Open [Organize PDF](/tools/organize-pdf) and add the file. The current order, 1, 2, 3 and so on, is filled in for you.',
@@ -292,16 +292,16 @@ export const organizingPosts: BlogPost[] = [
 
   {
     slug: 'how-to-split-a-pdf-by-file-size',
-    title: 'How to Split a PDF by File Size (Free, No Upload)',
-    description: 'Split a PDF by file size to fit an email or upload limit: work out the page ranges, check each part, or compress instead. Free in your browser.',
+    title: 'How to Split PDF by File Size (Free, No Upload)',
+    description: 'Split PDF by file size to fit an email or upload limit: work out the page ranges, check each part, or compress instead. Free in your browser.',
     keyword: 'split pdf by file size',
     category: 'Merging & Organizing',
     published: '2026-06-30',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'split-pdf',
     blocks: [
       { type: 'p', text: 'Some limits cannot be argued with: a 25 MB email attachment cap, a portal that rejects anything over 10 MB, a filing system with a hard ceiling. When a document is over the line, you either make it smaller or you cut it into pieces. This is how to split a PDF by file size without guessing.' },
-      { type: 'h2', text: 'How to split a PDF by file size' },
+      { type: 'h2', text: 'How to split PDF by file size' },
       { type: 'p', text: 'To split a PDF by file size, divide the file size by the page count to estimate the size per page, work out how many pages fit under your limit with a safety margin, split by those page ranges, then check each part and adjust. Most tools split by pages, not megabytes, so the arithmetic is yours.' },
       { type: 'steps', items: [
         'Note the file size and the page count.',

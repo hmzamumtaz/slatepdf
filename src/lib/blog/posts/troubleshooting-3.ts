@@ -69,12 +69,12 @@ export const troubleshootingPosts3: BlogPost[] = [
 
   {
     slug: 'how-to-fix-a-pdf-that-wont-print',
-    title: 'PDF Won\'t Print? Fix It in Minutes, Step by Step',
-    description: 'PDF won\'t print, prints blank, or stalls in the queue? Fix drivers, spooler and permissions in order. Free, no install, works in your browser.',
+    title: 'PDF Wont Print? Fix It in Minutes, Step by Step',
+    description: 'PDF wont print, prints blank, or stalls in the queue? Fix drivers, spooler and permissions in order. Free, no install, works in your browser.',
     keyword: 'pdf wont print',
     category: 'Troubleshooting',
     published: '2026-07-29',
-    updated: '2026-11-30',
+    updated: '2026-12-06',
     tool: 'unlock-pdf',
     blocks: [
       { type: 'p', text: 'A PDF that opens fine and refuses to print has a small number of causes. Work through them in order and one of them is the answer — usually within five minutes, and usually without touching the file at all.' },
@@ -105,7 +105,7 @@ export const troubleshootingPosts3: BlogPost[] = [
         'Update the driver. On Windows use Device Manager or the printer maker\'s site; on a Mac check Software Update. Do this first after an operating system upgrade.',
         'Check for a paper jam and reseat the ink or toner cartridges — a printer that reports itself ready can still be stopped by either.',
       ] },
-      { type: 'h2', text: 'Printing restrictions' },
+      { type: 'h2', text: 'PDF wont print because of printing restrictions' },
       { type: 'p', text: 'A PDF can carry a permission setting asking readers to disable printing. Document properties will show printing as "Not Allowed", and the Print command is greyed out. That restriction is set by an owner password the reader is not expected to have, and the file still opens normally. It can be removed from a document you are entitled to print — though if you received it from someone else with that restriction deliberately set, it is worth asking rather than circumventing.' },
       { type: 'p', text: '[Unlock PDF](/tools/unlock-pdf) removes the restriction in your browser without uploading the file, and it does not need the owner password for this kind of lock. Be aware of the trade-off: the unlocked copy is rebuilt with each page as an image plus a searchable text layer, so it prints well but is larger and less crisp at high zoom than the original. The full walkthrough is in [how to unlock a PDF for printing](/blog/how-to-unlock-a-pdf-for-printing).' },
       { type: 'h2', text: 'What "print as image" does' },
