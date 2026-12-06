@@ -130,17 +130,16 @@ export default function Footer({ nav }: { nav: NavData }) {
         </div>
 
         {/* Bottom bar */}
-        <div className="border-t border-gray-800 pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-center sm:text-left">
+        <div className="border-t border-gray-800 pt-6 flex flex-col items-center gap-3">
+          <p className="text-xs text-center lg:whitespace-nowrap">
             &copy; {new Date().getFullYear()} {SITE_NAME}.{english && ' Files are processed locally in your browser — only the optional Translate tool contacts an online service.'}
           </p>
-          <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs">
+          <div className="flex flex-wrap lg:flex-nowrap items-center justify-center gap-x-3 gap-y-2 text-xs">
             {english && <><span>No file size limits</span><span aria-hidden="true" className="hidden sm:inline text-gray-600">|</span></>}
             <span>{nav.labels.noWatermark}</span>
             <span aria-hidden="true" className="hidden sm:inline text-gray-600">|</span>
             <span>{nav.labels.noSignup}</span>
-          </div>
-          <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs">
+            <span aria-hidden="true" className="hidden sm:inline text-gray-600">|</span>
             <Link href="/about" prefetch={false} className="hover:text-white transition-colors">{nav.labels.about}</Link>
             <span aria-hidden="true" className="hidden sm:inline text-gray-600">|</span>
             <Link href="/privacy" prefetch={false} className="hover:text-white transition-colors">{nav.labels.privacy}</Link>
