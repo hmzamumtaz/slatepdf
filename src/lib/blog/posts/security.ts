@@ -119,7 +119,7 @@ export const securityPosts: BlogPost[] = [
       { q: 'Is the file or the password uploaded anywhere?', a: 'No. The unlock runs in your browser, so the document and its password stay on your device.' },
       { q: 'How do I lock the PDF again afterwards?', a: 'Run the finished file through the Protect PDF tool and set a new password.' },
     ],
-    related: ['how-to-password-protect-a-pdf', 'how-to-restrict-editing-in-a-pdf', 'how-to-password-protect-a-pdf-without-adobe', 'how-to-protect-a-pdf-from-copying', 'is-it-safe-to-use-online-pdf-tools'],
+    related: ['how-to-password-protect-a-pdf', 'how-to-restrict-editing-in-a-pdf', 'how-to-password-protect-a-pdf-without-adobe', 'how-to-protect-a-pdf-from-copying', 'is-it-safe-to-use-online-pdf-tools', 'how-to-copy-text-from-a-password-protected-pdf'],
   },
 
   {
@@ -201,7 +201,7 @@ export const securityPosts: BlogPost[] = [
       { q: 'Can I redact a PDF online for free without uploading it?', a: 'Yes. Slate PDF redacts in your browser with no account, and the document never leaves your device.' },
       { q: 'How can I black out text in a PDF?', a: 'Drag a box over the text in the Redact PDF tool and apply — every marked page is rebuilt without the text, so it cannot be copied back. Drawing a black rectangle on top is not enough: the words stay in the file underneath. Verify afterwards by copying from the blacked-out area.' },
     ],
-    related: ['how-to-permanently-remove-text-from-a-pdf', 'how-to-remove-metadata-from-a-pdf', 'how-to-black-out-text-in-a-pdf', 'how-to-protect-a-pdf-from-copying'],
+    related: ['how-to-permanently-remove-text-from-a-pdf', 'how-to-remove-metadata-from-a-pdf', 'how-to-black-out-text-in-a-pdf', 'how-to-protect-a-pdf-from-copying', 'redact-pdf-before-uploading-to-chatgpt'],
   },
 
   {
@@ -255,7 +255,7 @@ export const securityPosts: BlogPost[] = [
       { q: 'What about the metadata?', a: 'Slate PDF builds the redacted file as a new document, so the original title and author fields are not carried over. Check the properties of the result before sending.' },
       { q: 'Can I black out a whole page?', a: 'Yes. Switch the Redact PDF tool to Whole pages and click each page; it stays in the file as a solid black page so the numbering does not change.' },
     ],
-    related: ['how-to-redact-a-pdf-properly', 'how-to-remove-metadata-from-a-pdf', 'how-to-permanently-remove-text-from-a-pdf'],
+    related: ['how-to-redact-a-pdf-properly', 'how-to-remove-metadata-from-a-pdf', 'how-to-permanently-remove-text-from-a-pdf', 'how-to-remove-text-from-a-pdf'],
   },
 
   {

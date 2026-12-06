@@ -58,7 +58,7 @@ export const securityPosts2: BlogPost[] = [
       { q: 'Will the watermark show when the PDF is printed?', a: 'Yes. It is drawn into the page content rather than added as a comment, so it prints and displays in every reader.' },
       { q: 'Can I add a logo as a watermark?', a: 'Not with the watermark tool, which is text only. Place the logo as an image with a PDF editor on each page that needs it.' },
     ],
-    related: ['how-to-protect-a-pdf-from-copying', 'how-to-remove-a-watermark-from-a-pdf', 'how-to-add-a-header-and-footer-to-a-pdf'],
+    related: ['how-to-protect-a-pdf-from-copying', 'how-to-remove-a-watermark-from-a-pdf', 'how-to-add-a-header-and-footer-to-a-pdf', 'how-to-add-a-seal-or-stamp-image-to-a-pdf'],
   },
 
   {
@@ -186,7 +186,7 @@ export const securityPosts2: BlogPost[] = [
       { q: 'Is a digital signature better than restrictions?', a: 'For proving integrity, yes — a certificate-based signature makes any change visible to the recipient. A signature image does not.' },
       { q: 'Does converting to images stop editing?', a: 'It makes text editing hard and destroys searchability, accessibility and file size. Rarely a good trade.' },
     ],
-    related: ['how-to-password-protect-a-pdf', 'how-to-flatten-a-pdf', 'how-to-tell-if-a-pdf-has-been-edited'],
+    related: ['how-to-password-protect-a-pdf', 'how-to-flatten-a-pdf', 'how-to-tell-if-a-pdf-has-been-edited', 'how-to-make-a-pdf-not-printable'],
   },
 
   {
@@ -318,6 +318,6 @@ export const securityPosts2: BlogPost[] = [
       { q: 'Does blocking copying also block printing?', a: 'No, they are separate permissions. The Read-only preset blocks copying but still allows printing; the Maximum security preset blocks both.' },
       { q: 'Can I make a PDF completely uncopyable?', a: 'No. Anything a person can read can be copied — by screenshot and OCR if nothing else. Permissions, watermarks and passwords raise the effort and make leaks traceable, but only a DRM system with a licence server comes close to prevention, and that only works inside its own reader.' },
     ],
-    related: ['how-to-add-a-watermark-to-a-pdf', 'how-to-password-protect-a-pdf', 'how-to-restrict-editing-in-a-pdf'],
+    related: ['how-to-add-a-watermark-to-a-pdf', 'how-to-password-protect-a-pdf', 'how-to-restrict-editing-in-a-pdf', 'how-to-make-a-pdf-not-printable'],
   },
 ];

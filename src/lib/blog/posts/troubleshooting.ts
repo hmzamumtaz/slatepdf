@@ -79,7 +79,7 @@ export const troubleshootingPosts: BlogPost[] = [
       { q: 'Can I repair a password-protected PDF?', a: 'Not directly. Remove the password with Unlock PDF first, using the password you already have, then run the repair on the unlocked copy.' },
       { q: 'Is my PDF uploaded when I repair it online?', a: 'No. The repair runs entirely in your browser and the file never leaves your device.' },
     ],
-    related: ['pdf-wont-open-how-to-fix-it', 'how-to-fix-a-pdf-that-opens-blank', 'how-to-fix-a-pdf-that-wont-print', 'why-cant-i-edit-a-pdf', 'is-it-safe-to-use-online-pdf-tools'],
+    related: ['pdf-wont-open-how-to-fix-it', 'how-to-fix-a-pdf-that-opens-blank', 'how-to-fix-a-pdf-that-wont-print', 'why-cant-i-edit-a-pdf', 'is-it-safe-to-use-online-pdf-tools', 'pdf-images-not-showing-causes-and-fixes'],
   },
 
   {
@@ -364,6 +364,6 @@ export const troubleshootingPosts: BlogPost[] = [
       { q: 'How long does OCR take?', a: 'It depends on your device and the number of pages, since recognition runs locally. The first run also downloads the language model, so later runs start faster.' },
       { q: 'Is my scan uploaded during OCR?', a: 'No. Recognition runs on your device; only the language model is downloaded, once.' },
     ],
-    related: ['how-to-copy-text-from-a-scanned-pdf', 'how-to-tell-if-a-pdf-is-a-scanned-document', 'how-to-compress-a-scanned-pdf'],
+    related: ['how-to-copy-text-from-a-scanned-pdf', 'how-to-tell-if-a-pdf-is-a-scanned-document', 'how-to-compress-a-scanned-pdf', 'how-to-make-a-scanned-pdf-editable', 'ocr-pdf-with-multiple-languages'],
   },
 ];

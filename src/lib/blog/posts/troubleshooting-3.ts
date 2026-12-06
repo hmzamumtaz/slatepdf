@@ -242,6 +242,6 @@ export const troubleshootingPosts3: BlogPost[] = [
       { q: 'Why is there a black box where the logo should be?', a: 'The logo uses transparency your viewer cannot handle. Flatten transparency or use a non-transparent image when creating the PDF.' },
       { q: 'Can missing PDF images be recovered?', a: 'If the image data is still in the file, a repair or a different viewer will show it. If it was never embedded or the bytes are gone, you need the original source.' },
     ],
-    related: ['how-to-repair-a-corrupted-pdf', 'how-to-fix-fonts-not-displaying-in-a-pdf', 'how-to-extract-images-from-a-pdf'],
+    related: ['how-to-repair-a-corrupted-pdf', 'how-to-fix-fonts-not-displaying-in-a-pdf', 'how-to-extract-images-from-a-pdf', 'pdf-images-not-showing-causes-and-fixes'],
   },
 ];

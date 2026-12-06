@@ -142,7 +142,7 @@ export const troubleshootingPosts2: BlogPost[] = [
       { q: 'Is my document uploaded when I summarise it?', a: 'Not with Slate PDF: the summary is worked out in your browser. Server-based tools and chatbots do receive the text, so check before using them on anything confidential.' },
       { q: 'How long is the summary?', a: 'Between three and eight key points, roughly one sentence in twelve, plus the ten most frequent topics.' },
     ],
-    related: ['how-to-convert-pdf-to-markdown', 'extract-pages-from-pdf', 'is-it-safe-to-use-online-pdf-tools'],
+    related: ['how-to-convert-pdf-to-markdown', 'extract-pages-from-pdf', 'is-it-safe-to-use-online-pdf-tools', 'chatgpt-cant-read-pdf'],
   },
 
   {
@@ -279,6 +279,6 @@ export const troubleshootingPosts2: BlogPost[] = [
       { q: 'How do I print double-sided without a duplex printer?', a: 'Print the odd pages, reload the stack, then print the even pages. Test the order with four pages first.' },
       { q: 'Why can I not print a PDF at all?', a: 'Either the file blocks printing with a permission setting, or it is damaged. Remove the restriction if you are entitled to, or repair the file.' },
     ],
-    related: ['how-to-fix-a-pdf-that-wont-print', 'how-to-unlock-a-pdf-for-printing', 'how-to-flatten-a-pdf'],
+    related: ['how-to-fix-a-pdf-that-wont-print', 'how-to-unlock-a-pdf-for-printing', 'how-to-flatten-a-pdf', 'how-to-print-to-pdf-on-chromebook'],
   },
 ];
