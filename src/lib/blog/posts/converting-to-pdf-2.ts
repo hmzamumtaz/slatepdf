@@ -138,7 +138,7 @@ export const convertingToPdfPosts2: BlogPost[] = [
       { q: 'Does OCR change how my scan looks?', a: 'No. The text layer is invisible and sits behind the image. The page looks exactly the same.' },
       { q: 'Should I OCR before or after compressing?', a: 'Before. OCR on a compressed image makes more mistakes. Compress gently afterwards and search the file again to make sure the text layer survived.' },
     ],
-    related: ['how-to-make-a-scanned-pdf-searchable', 'how-to-combine-scanned-documents-into-one-pdf', 'how-to-compress-a-scanned-pdf', 'how-to-scan-documents-to-pdf-with-your-phone'],
+    related: ['how-to-make-a-scanned-pdf-searchable', 'how-to-combine-scanned-documents-into-one-pdf', 'how-to-compress-a-scanned-pdf', 'how-to-scan-documents-to-pdf-with-your-phone', 'how-to-convert-tiff-to-pdf'],
   },
 
   {
@@ -205,7 +205,7 @@ export const convertingToPdfPosts2: BlogPost[] = [
       { q: 'Is the text in the PDF searchable?', a: 'Not straight away, because the table is drawn as an image of each page. Run OCR on the PDF to add a searchable text layer.' },
       { q: 'Do I need Excel installed?', a: 'No. The conversion runs in your browser, and the file never leaves your device.' },
     ],
-    related: ['how-to-convert-excel-to-pdf-without-cutting-off-columns', 'how-to-convert-an-excel-spreadsheet-to-pdf', 'how-to-export-pdf-tables-to-csv'],
+    related: ['how-to-convert-excel-to-pdf-without-cutting-off-columns', 'how-to-convert-an-excel-spreadsheet-to-pdf', 'how-to-export-pdf-tables-to-csv', 'how-to-convert-text-to-pdf'],
   },
 
   {
@@ -353,6 +353,6 @@ export const convertingToPdfPosts2: BlogPost[] = [
       { q: 'How do I add a table of contents?', a: 'Build it after merging, when the page numbers are settled, and merge it onto the front as a single page.' },
       { q: 'How many files can I merge at once?', a: 'Up to 20 per merge. For more, merge in batches and then merge the batches together.' },
     ],
-    related: ['how-to-merge-pdf-files', 'how-to-add-page-numbers-to-a-pdf', 'how-to-convert-word-to-pdf-without-losing-formatting'],
+    related: ['how-to-merge-pdf-files', 'how-to-add-page-numbers-to-a-pdf', 'how-to-convert-word-to-pdf-without-losing-formatting', 'how-to-convert-an-email-to-pdf', 'how-to-convert-html-to-pdf'],
   },
 ];

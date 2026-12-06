@@ -62,7 +62,7 @@ export const convertingFromPdfPosts2: BlogPost[] = [
       { q: 'Can OCR read more than one language in the same document?', a: 'Yes. Select up to three languages before you start, and recognition will consider all of them.' },
       { q: 'Can I OCR a photo I took of a page?', a: 'Yes. Convert it to PDF first, and use your phone\'s scanner mode when capturing so the page is cropped and squared.' },
     ],
-    related: ['how-to-make-a-scanned-pdf-searchable', 'how-to-extract-text-from-scanned-pdf-without-software', 'how-to-convert-a-pdf-into-editable-text'],
+    related: ['how-to-make-a-scanned-pdf-searchable', 'how-to-extract-text-from-scanned-pdf-without-software', 'how-to-convert-a-pdf-into-editable-text', 'how-to-copy-text-from-a-password-protected-pdf'],
   },
 
   {
@@ -204,7 +204,7 @@ export const convertingFromPdfPosts2: BlogPost[] = [
       { q: 'Can I extract a table that spans several pages?', a: 'Yes. Each page gets its own sheet, so copy the rows from each into one sheet and delete the repeated headers.' },
       { q: 'Why did my scanned PDF give empty sheets?', a: 'A scan contains no text, only an image. Run OCR first so there is text to extract.' },
     ],
-    related: ['how-to-convert-pdf-to-excel-with-tables', 'how-to-convert-a-scanned-pdf-to-an-excel-spreadsheet', 'how-to-convert-csv-to-pdf'],
+    related: ['how-to-convert-pdf-to-excel-with-tables', 'how-to-convert-a-scanned-pdf-to-an-excel-spreadsheet', 'how-to-convert-csv-to-pdf', 'pdf-to-excel-all-data-in-one-column'],
   },
 
   {

@@ -57,7 +57,7 @@ export const convertingToPdfPosts: BlogPost[] = [
       { q: 'What page size does the PDF use?', a: 'A4 portrait, with each image centred and scaled down only if it is larger than the page. There is no option for US Letter or landscape pages.' },
       { q: 'Why is my converted PDF so large?', a: 'Because it contains your full-resolution photos. Compress it afterwards — image-heavy PDFs typically shrink dramatically with no visible difference.' },
     ],
-    related: ['how-to-convert-png-to-pdf', 'how-to-convert-a-photo-to-pdf-on-your-phone', 'how-to-compress-a-pdf-without-losing-quality'],
+    related: ['how-to-convert-png-to-pdf', 'how-to-convert-a-photo-to-pdf-on-your-phone', 'how-to-compress-a-pdf-without-losing-quality', 'how-to-convert-tiff-to-pdf', 'how-to-convert-webp-to-pdf'],
   },
 
   {
@@ -122,7 +122,7 @@ export const convertingToPdfPosts: BlogPost[] = [
       { q: 'Can I put several PNGs in one PDF?', a: 'Yes. Add them all and convert once; they become pages of one PDF in the order you added them.' },
       { q: 'Why is my PNG-based PDF so much larger than a JPG one?', a: 'Because PNG stores every pixel exactly. That is the point of it, and it is the price of keeping text sharp.' },
     ],
-    related: ['how-to-convert-jpg-to-pdf', 'how-to-compress-a-pdf-without-losing-quality', 'why-is-my-pdf-blurry'],
+    related: ['how-to-convert-jpg-to-pdf', 'how-to-compress-a-pdf-without-losing-quality', 'why-is-my-pdf-blurry', 'how-to-convert-svg-to-pdf'],
   },
 
   {
@@ -346,7 +346,7 @@ export const convertingToPdfPosts: BlogPost[] = [
       { q: 'Why did my text overlap after converting?', a: 'A substituted font is wider than the original, so text that fitted its box no longer does. Shorten the text or export from PowerPoint itself.' },
       { q: 'Can I convert a PDF back into a PowerPoint deck?', a: 'Yes, with the PDF to PowerPoint tool. It rebuilds editable slides from the page content, which is an approximation rather than your original file.' },
     ],
-    related: ['how-to-convert-pdf-to-powerpoint', 'how-to-keep-slides-from-getting-cut-off-when-converting-to-pdf', 'how-to-fix-fonts-not-displaying-in-a-pdf'],
+    related: ['how-to-convert-pdf-to-powerpoint', 'how-to-keep-slides-from-getting-cut-off-when-converting-to-pdf', 'how-to-fix-fonts-not-displaying-in-a-pdf', 'how-to-convert-epub-to-pdf'],
   },
 
   {

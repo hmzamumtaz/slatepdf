@@ -64,7 +64,7 @@ export const editingPosts2: BlogPost[] = [
       { q: 'Can I use Roman numerals for front matter?', a: 'No. The formats are 1, Page 1 and 1 of N in Arabic numerals.' },
       { q: 'Can I change the font or size of the numbers?', a: 'No. They are set in 12-point Helvetica in black, which reads clearly on almost any document.' },
     ],
-    related: ['how-to-add-a-header-and-footer-to-a-pdf', 'how-to-start-page-numbers-at-a-specific-number-in-a-pdf', 'how-to-merge-pdf-files'],
+    related: ['how-to-add-a-header-and-footer-to-a-pdf', 'how-to-start-page-numbers-at-a-specific-number-in-a-pdf', 'how-to-merge-pdf-files', 'how-to-add-bates-numbering-to-a-pdf'],
   },
 
   {
@@ -215,7 +215,7 @@ export const editingPosts2: BlogPost[] = [
       { q: 'Why is editing PDF text so awkward?', a: 'Because a PDF stores positioned glyphs rather than paragraphs. There is no text flow to re-wrap.' },
       { q: 'Is Acrobat worth the subscription?', a: 'For prepress, accessibility remediation and complex forms, yes. For everyday page-level work, no.' },
     ],
-    related: ['how-to-add-text-to-a-pdf', 'how-to-convert-pdf-to-word-without-losing-formatting', 'how-to-fill-out-a-pdf-form', 'how-to-redact-a-pdf-properly', 'how-to-reduce-pdf-size-without-adobe'],
+    related: ['how-to-add-text-to-a-pdf', 'how-to-convert-pdf-to-word-without-losing-formatting', 'how-to-fill-out-a-pdf-form', 'how-to-redact-a-pdf-properly', 'how-to-reduce-pdf-size-without-adobe', 'how-to-work-with-pdfs-offline'],
   },
 
   {
@@ -280,7 +280,7 @@ export const editingPosts2: BlogPost[] = [
       { q: 'How do I match the document font?', a: 'Pick the closest of sans, serif or mono and match the size. An exact match is rarely necessary for form answers and annotations.' },
       { q: 'Can I add text to several pages at once?', a: 'No, each text box belongs to one page. Add it on each page that needs it.' },
     ],
-    related: ['how-to-fill-out-a-pdf-form', 'how-to-edit-a-pdf-without-adobe', 'how-to-add-an-image-to-a-pdf'],
+    related: ['how-to-fill-out-a-pdf-form', 'how-to-edit-a-pdf-without-adobe', 'how-to-add-an-image-to-a-pdf', 'how-to-annotate-a-pdf', 'how-to-move-text-in-a-pdf'],
   },
 
   {

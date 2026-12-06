@@ -90,7 +90,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
       { q: 'Can I convert a scanned PDF to Word?', a: 'Only after OCR. A scan is a picture of a page, so there is no text to convert until OCR adds a text layer. Run OCR first, then convert the searchable PDF to Word and check names and figures.' },
       { q: 'Is it safe to convert confidential PDFs to Word online?', a: 'Most online converters upload your file to their servers. Slate PDF to Word converts in your browser after the page has loaded, so the PDF stays on your device, with no account and no watermark.' },
     ],
-    related: ['how-to-convert-a-scanned-pdf-to-a-word-document', 'how-to-convert-pdf-to-word-with-adobe-acrobat', 'why-does-my-pdf-open-in-word', 'how-to-convert-a-pdf-into-editable-text', 'how-to-convert-word-to-pdf-without-losing-formatting'],
+    related: ['how-to-convert-a-scanned-pdf-to-a-word-document', 'how-to-convert-pdf-to-word-with-adobe-acrobat', 'why-does-my-pdf-open-in-word', 'how-to-convert-a-pdf-into-editable-text', 'how-to-convert-word-to-pdf-without-losing-formatting', 'how-to-convert-a-pdf-to-google-docs'],
   },
 
   {
@@ -184,7 +184,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
       { q: 'Why are my numbers stored as text after converting?', a: 'Extra characters came across with them, such as a currency symbol, a space or a non-breaking space. Remove them, or select the cells and choose Convert to Number, and Excel will treat the values as numbers.' },
       { q: 'Is it safe to convert a bank statement PDF to Excel online?', a: 'Many online converters upload the file to their servers. Slate PDF to Excel runs in your browser after the page has loaded, so the statement never leaves your device and no account is needed.' },
     ],
-    related: ['pdf-to-excel-all-data-in-one-column', 'how-to-convert-a-scanned-pdf-to-an-excel-spreadsheet', 'how-to-export-pdf-tables-to-csv', 'how-to-convert-excel-to-pdf-without-cutting-off-columns'],
+    related: ['pdf-to-excel-all-data-in-one-column', 'how-to-convert-a-scanned-pdf-to-an-excel-spreadsheet', 'how-to-export-pdf-tables-to-csv', 'how-to-convert-excel-to-pdf-without-cutting-off-columns', 'how-to-convert-an-excel-spreadsheet-to-pdf'],
   },
 
   {
@@ -371,7 +371,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
       { q: 'Can I extract a logo?', a: 'Only if it is stored as an image. Logos are usually vector artwork, so render the page at high resolution and crop instead.' },
       { q: 'Does extracting change the images?', a: 'No — you get the stored data as it is. Rendering a page, by contrast, produces a new image at the resolution you choose.' },
     ],
-    related: ['how-to-convert-pdf-to-jpg-high-quality', 'how-to-convert-a-pdf-to-a-png-image', 'how-to-convert-pdf-to-image-for-printing'],
+    related: ['how-to-convert-pdf-to-jpg-high-quality', 'how-to-convert-a-pdf-to-a-png-image', 'how-to-convert-pdf-to-image-for-printing', 'how-to-replace-an-image-in-a-pdf'],
   },
 
   {
@@ -435,7 +435,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
       { q: 'Why is my extracted text jumbled?', a: 'The drawing order differs from the reading order, which is common in design-tool layouts.' },
       { q: 'Can I edit a PDF without converting it?', a: 'Yes. For typos, dates, signatures and page changes, edit the PDF directly. Conversion is for reusing the text elsewhere.' },
     ],
-    related: ['how-to-convert-pdf-to-word-without-losing-formatting', 'how-to-copy-text-from-a-scanned-pdf', 'how-to-convert-pdf-to-markdown'],
+    related: ['how-to-convert-pdf-to-word-without-losing-formatting', 'how-to-copy-text-from-a-scanned-pdf', 'how-to-convert-pdf-to-markdown', 'how-to-convert-pdf-to-epub', 'how-to-convert-text-to-pdf'],
   },
 
   {
