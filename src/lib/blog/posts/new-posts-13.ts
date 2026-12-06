@@ -31,6 +31,7 @@ export const newPosts13: BlogPost[] = [
         'Click File, then Download, then PDF Document (.pdf).',
         'Open the PDF from your Downloads folder to check the layout.',
       ] },
+      { type: 'h3', text: 'What Google Docs keeps on a Chromebook' },
       { type: 'p', text: 'Docs preserves headings, images, and most formatting well, which is why it is the first option on a Chromebook. Fonts Docs does not have are substituted, so a document set in an unusual typeface may shift slightly.' },
       { type: 'h2', text: 'Method 2: Word on the web' },
       { type: 'p', text: 'With a free Microsoft account you can open the file in Word for the web at office.com and use File → Save As → Download as PDF. It is the closest match to desktop Word, because it is Microsoft’s own renderer — useful for documents with complex layouts, tracked changes or Word-specific features. The file goes into your OneDrive to do it.' },
@@ -52,6 +53,7 @@ export const newPosts13: BlogPost[] = [
       ] },
       { type: 'callout', title: 'Know what the browser converter changes', text: 'It keeps your text, headings, lists, tables and images, but it re-typesets them onto A4 pages in standard fonts rather than reproducing Word’s exact layout. Headers, footers and page numbers from the .docx are not carried over, and it reads .docx only — open an old .doc in Docs and download it as .docx first. For a text-heavy letter or essay that is fine; for a designed brochure, use Docs or Word on the web.' },
       { type: 'h2', text: 'Which method should you use?' },
+      { type: 'h3', text: 'Choosing between the four Chromebook methods' },
       { type: 'table', head: ['Method', 'Best for', 'Trade-off'], rows: [
         ['Google Docs export', 'Most documents, especially ones already in Drive', 'Keeps a copy in your Google account'],
         ['Word on the web', 'Complex Word layouts', 'Needs a Microsoft account; file goes to OneDrive'],
@@ -59,6 +61,7 @@ export const newPosts13: BlogPost[] = [
         ['Browser converter', 'Sensitive, text-heavy documents', 'Runs on the Chromebook with no upload; layout is simplified'],
       ] },
       { type: 'h2', text: 'What goes wrong, and the fix' },
+      { type: 'h3', text: 'Fixing Chromebook conversion problems' },
       { type: 'list', items: [
         'Fonts look different → the font is not available in Docs; pick a common font in the source, or use Word on the web.',
         'A table runs off the page → set it to fit the page width in the document, then export again.',
@@ -100,6 +103,7 @@ export const newPosts13: BlogPost[] = [
         'Open the PDF from Downloads in the Files app to check it.',
       ] },
       { type: 'h2', text: 'The print settings that matter' },
+      { type: 'h3', text: 'The print settings worth changing' },
       { type: 'table', head: ['Setting', 'Where', 'Use it for'], rows: [
         ['Pages', 'Main panel', 'Save only some pages, e.g. 1-3 or 5, instead of everything'],
         ['Layout', 'Main panel', 'Landscape for wide tables and spreadsheets'],
@@ -112,6 +116,7 @@ export const newPosts13: BlogPost[] = [
       { type: 'h2', text: 'Save a web page as a PDF' },
       { type: 'p', text: 'The same shortcut works in Chrome for any webpage. Enable Background graphics in the print options when the page has a coloured background or image-heavy design — otherwise those are stripped out. Long pages save as a multi-page PDF automatically. If a site prints badly — menus, cookie banners and adverts all over the pages — the tips in [converting a web page to PDF](/blog/how-to-convert-a-web-page-to-pdf) help.' },
       { type: 'h2', text: 'Convert Google Docs, Sheets, Slides or Word files' },
+      { type: 'h3', text: 'Printing Google Docs, Sheets and Slides to PDF' },
       { type: 'p', text: 'Printing to PDF also covers Google documents: open the file, press Ctrl + P, pick Save as PDF, and it lands in Downloads with the layout intact. Docs and Sheets also have File → Download → PDF, which gives you more control over page setup. For Word files, see [converting Word to PDF on a Chromebook](/blog/how-to-convert-word-to-pdf-on-chromebook).' },
       { type: 'h2', text: 'What print-to-PDF is good at — and not' },
       { type: 'list', items: [
@@ -121,6 +126,7 @@ export const newPosts13: BlogPost[] = [
         'Not for: keeping fillable form fields. Printing a form to PDF draws the answers into the page, which is useful when you want it flattened and a problem when you do not.',
       ] },
       { type: 'h2', text: 'What goes wrong, and the fix' },
+      { type: 'h3', text: 'Fixing Chromebook print to PDF problems' },
       { type: 'list', items: [
         'Save as PDF is missing from Destination → click See more; it is always in the full list.',
         'The right edge of a table is cut off → switch Layout to Landscape, or reduce Scale under More settings.',

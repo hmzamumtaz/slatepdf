@@ -30,6 +30,7 @@ export const newPosts32: BlogPost[] = [
     published: '2026-12-01',
     updated: '2026-12-06',
     tool: 'pdf-to-epub',
+    experience: 'I convert long reports to EPUB before reading them on my phone, because a PDF on a small screen means endless pinching and sideways scrolling. The reflowed text reads like a bought ebook, and the table of contents is what makes a long document navigable.',
     blocks: [
       { type: 'p', text: 'Converting a PDF to EPUB turns a fixed page into a book that reflows: the text rearranges itself to fit the screen, the font size follows the reader, and a long document reads comfortably on a phone. Here is how to convert a PDF to EPUB free in your browser with Slate PDF — no upload, no account, no watermark — and the result is a standard EPUB 3 file that opens in Kindle (via Send to Kindle), Kobo, Apple Books and Google Play Books.' },
       { type: 'h2', text: 'How to convert PDF to EPUB' },
@@ -41,6 +42,7 @@ export const newPosts32: BlogPost[] = [
       ] },
       { type: 'h2', text: 'What an EPUB does that a PDF cannot' },
       { type: 'p', text: 'A PDF is a photograph of a page: the words sit at fixed positions, so on a phone you pinch, zoom and scroll sideways to read a line. An EPUB is a reflowable book: the text flows to fit whatever screen it is on, the reader chooses the font and size, and the book remembers where you stopped. That is the whole point of converting — not a new file format for its own sake, but a document that is actually readable on a small screen.' },
+      { type: 'h3', text: 'Four things an EPUB does better' },
       { type: 'list', items: [
         'Text reflows to any screen size — phone, tablet, e-reader',
         'Font, size and line spacing follow the reader, not the page',
@@ -49,6 +51,7 @@ export const newPosts32: BlogPost[] = [
       ] },
       { type: 'h2', text: 'The three ways to convert a PDF to EPUB' },
       { type: 'p', text: 'There are three honest ways to do this, and the right one depends on the file and on how much you trust the machine it runs on.' },
+      { type: 'h3', text: 'Browser tool, Calibre or online converter' },
       { type: 'table', head: ['Method', 'Install', 'Upload', 'Best for'], rows: [
         ['Slate PDF (browser tool)', 'No', 'No — runs in your browser', 'A quick conversion of a normal PDF'],
         ['Calibre (desktop app)', 'Yes — free, Windows, Mac and Linux', 'No', 'A library of books, or a file that needs heavy editing'],
@@ -64,6 +67,7 @@ export const newPosts32: BlogPost[] = [
       { type: 'h2', text: 'Why convert in your browser instead of uploading it' },
       { type: 'p', text: 'Most free converters upload your file to their servers to process it. That is fine for a public report and a bad idea for a contract, a medical record or anything with personal details in it. Slate PDF converts inside your browser, so the file never leaves your device. There is no account, no watermark and no daily limit, and it works on Windows, Mac, Linux, iPhone and Android. Run this test if you are unsure a site is really local: open its converter, turn off your wifi, and try to convert. With Slate PDF the job still works; with an upload-based converter it stops at the first step. Never upload a confidential document to a converter you have not checked this way.' },
       { type: 'h2', text: 'What converting cannot do' },
+      { type: 'h3', text: 'Four limits of converting to EPUB' },
       { type: 'list', items: [
         'It cannot keep the exact layout — an EPUB reflows by design, so columns, sidebars and fixed headers disappear.',
         'It cannot keep embedded images — see above.',

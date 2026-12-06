@@ -15,6 +15,7 @@ export const newPosts16: BlogPost[] = [
       { type: 'p', text: 'Removing a signature from a PDF is only complicated until you know what kind of signature it is. Some are images sitting on top of the page — select, delete, done. Others are ink baked into a scanned page and need redaction. And a digital signature is a cryptographic seal around the entire file, which is a different animal. Here is how to tell the three apart and remove the ones you are entitled to.' },
       { type: 'h2', text: 'How do I remove a signature from a PDF?' },
       { type: 'p', text: 'The removal method is decided by the signature itself, not by preference. A two-second check points you at the right tool.' },
+      { type: 'h3', text: 'Three kinds of signature, three answers' },
       { type: 'table', head: ['Kind of signature', 'How to spot it', 'Can it be removed?'], rows: [
         ['Electronic signature (image or drawing)', 'Click it and it highlights or shows handles', 'Yes — select it and delete'],
         ['Scanned or flattened signature', 'The page behaves like one picture; clicking does nothing', 'Only by redaction, which takes whatever is underneath too'],
@@ -23,6 +24,7 @@ export const newPosts16: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Remove a signature that is an object' },
       { type: 'p', text: 'If the signature highlights when you click it, it lives in its own layer. Deleting it removes just the signature, and everything underneath — the signature line, the printed name, the date — stays exactly where it is. This is the only removal that is genuinely lossless.' },
+      { type: 'h3', text: 'Deleting a signature that is an object' },
       { type: 'steps', items: [
         'Open the [Edit PDF tool](/tools/edit-pdf) and add your PDF.',
         'Go to the page with the signature.',
@@ -32,6 +34,7 @@ export const newPosts16: BlogPost[] = [
       { type: 'callout', title: 'If you can click it, it is an object', text: 'An image on its own layer can be deleted without touching the rest of the page. If clicking does nothing, skip to the redaction method below — the ink is part of the page itself.' },
       { type: 'h2', text: 'Remove a signature that is part of the page' },
       { type: 'p', text: 'When the document is a scan, or was flattened on export, the signature is the same pixels as the paper around it. There is nothing to select, so the only honest removal is a redaction: cover the area and let the tool burn it out of the file so it cannot be recovered.' },
+      { type: 'h3', text: 'Redacting a signature baked into the page' },
       { type: 'steps', items: [
         'Open the [Redact PDF tool](/tools/redact-pdf) and add the document.',
         'Draw a box tightly around the signature.',
@@ -63,12 +66,14 @@ export const newPosts16: BlogPost[] = [
     published: '2026-09-22',
     updated: '2026-12-06',
     tool: 'merge-pdf',
+    experience: 'I combine photos with PDFs whenever a signed form needs its photo ID attached, and the step I used to forget was converting the photo to a PDF page first. Now the order is automatic: photo to PDF, then merge, then one quick check of the page order before sending.',
     blocks: [
       { type: 'p', text: 'A photo and a PDF are different formats, so they will not merge directly — but converting the photo into a PDF page and then merging the two takes about a minute, entirely in your browser. The case comes up constantly: a signed form joined with a photo ID, an invoice with a delivery photo, a contract with a scanned passport page, meeting minutes with a picture of the whiteboard.' },
       { type: 'p', text: 'Here is exactly how to combine a photo and a PDF into one file.' },
       { type: 'h2', text: 'The one rule: everything must be a PDF first' },
       { type: 'p', text: 'A merge tool only combines PDFs. A JPG, PNG or WebP photo has to become a page before it can join the document, and the [JPG to PDF tool](/tools/jpg-to-pdf) does that step in seconds. iPhone HEIC photos go through HEIC to PDF instead.' },
       { type: 'h2', text: 'Combine a photo and a PDF into one file: the two-step method' },
+      { type: 'h3', text: 'The two-step method, in order' },
       { type: 'steps', items: [
         'Open the JPG to PDF tool and add your photo — or several photos, in the order you want them as pages.',
         'Convert. Each photo becomes its own A4 page in a new PDF.',
@@ -78,6 +83,7 @@ export const newPosts16: BlogPost[] = [
       { type: 'p', text: 'The first tool turns pictures into pages; the second stacks those pages before or after the existing document. To put a photo in the middle of a document instead, merge first and then move the photo page into place with Organize PDF.' },
       { type: 'h2', text: 'Which end does the photo go?' },
       { type: 'p', text: 'There is no universal answer — it depends on which part the recipient reads first. A sensible default is the document that identifies or proves something first, with the photo as supporting evidence after it.' },
+      { type: 'h3', text: 'Which end the photo goes' },
       { type: 'table', head: ['Combination', 'Sensible order', 'Why'], rows: [
         ['Signed form + photo ID', 'Form first, photo after', 'The proof document leads; the photo supports it'],
         ['Invoice + delivery or repair photo', 'Invoice first, photo after', 'The photo is evidence attached to the invoice'],
@@ -85,6 +91,7 @@ export const newPosts16: BlogPost[] = [
       ] },
       { type: 'h2', text: 'How the photo page is sized' },
       { type: 'p', text: 'JPG to PDF does not offer page-size options. Every photo is centred on a portrait A4 page with a small margin, scaled down to fit if it is larger than the page and never stretched — the aspect ratio is always kept. A landscape photo therefore sits across the width of the page with white space above and below.' },
+      { type: 'h3', text: 'Sizing notes for the photo page' },
       { type: 'list', items: [
         'If the other PDF is A4, the combined file is uniform with no extra work',
         'If it is US Letter, the photo page will be slightly narrower and taller — PDF handles mixed sizes fine, and most recipients will not notice',
@@ -119,9 +126,11 @@ export const newPosts16: BlogPost[] = [
     published: '2026-09-22',
     updated: '2026-12-06',
     tool: 'crop-pdf',
+    experience: 'I change page sizes most often when a US client needs Letter and my file is A4, and the print dialog handles it in seconds. The part I always check afterwards is the tables, because re-rendering a page can move a column in ways the first page never shows.',
     blocks: [
       { type: 'p', text: 'A PDF keeps the page size it was created with, but that size is not fixed forever — you can change it afterwards. Around half the people asking how to change the page size actually mean one of two different things: matching a PDF to a standard paper size (A4 to Letter, Letter to A4), or trimming a PDF down to a custom size. The fix differs, so check which one you need first.' },
       { type: 'h2', text: 'Which method is yours?' },
+      { type: 'h3', text: 'Three page-size jobs, three methods' },
       { type: 'table', head: ['What you want', 'Fastest method', 'Where it runs'], rows: [
         ['A4 to Letter, or any two standard sizes', 'Browser print dialog, paper-size setting', 'Built into Chrome, Edge, Safari'],
         ['Trim margins or shrink an irregular page', '[Crop the page edges](/blog/how-to-crop-a-pdf)', 'Crop PDF tool'],
@@ -129,6 +138,7 @@ export const newPosts16: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Change the page size of a PDF from A4 to Letter' },
       { type: 'p', text: 'Every browser can save a PDF to a chosen paper size, and most operating systems can too. In Chrome and Edge the setting sits in the print dialog, and it re-sizes the actual PDF file, not just the printout. For the full print settings, see [how to print a PDF correctly](/blog/how-to-print-a-pdf-correctly).' },
+      { type: 'h3', text: 'Changing A4 to Letter in your browser' },
       { type: 'steps', items: [
         'Open the PDF in your browser.',
         'Press Ctrl+P on Windows or Cmd+P on Mac.',
@@ -140,6 +150,7 @@ export const newPosts16: BlogPost[] = [
       { type: 'callout', title: 'Printing to PDF re-renders the page', text: 'The print pipeline re-typesets text and layout, so check pages with tables, forms, or images afterwards. Fillable form fields are flattened to their saved values, and hyperlinks are usually kept — worth a click-through in the new file.' },
       { type: 'h2', text: 'Trim a page to a custom size with the crop tool' },
       { type: 'p', text: 'When the goal is removing an uneven white border — a scanned page with ragged edges, or a slide exported with a wide frame — the [Crop PDF tool](/tools/crop-pdf) adjusts the margins directly, shrinking the page to the content you want to keep.' },
+      { type: 'h3', text: 'Trimming a page with the crop tool' },
       { type: 'steps', items: [
         'Open the Crop PDF tool and add your file.',
         'Adjust the margins on each side until the page is the size you want.',
@@ -192,6 +203,7 @@ export const newPosts16: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Set the book up before you shoot' },
       { type: 'p', text: 'The quality of a book scan is decided before the shutter fires. A few minutes of setup saves every later fix.' },
+      { type: 'h3', text: 'Five setup steps before the first shot' },
       { type: 'list', items: [
         'Put the book on a table, spine towards you or away from you, and open it as flat as it will comfortably go',
         'Use a darker surface than the pages so the outer edges of the spread stand out',
@@ -200,6 +212,7 @@ export const newPosts16: BlogPost[] = [
         'Hold the phone parallel to the open book, high enough that both pages fit with a small margin',
       ] },
       { type: 'h2', text: 'Scan the book, spread by spread' },
+      { type: 'h3', text: 'Capturing spread by spread' },
       { type: 'steps', items: [
         'Open the Scan PDF tool in your phone’s browser and tap Open camera. Allow camera access when asked.',
         'Tap Book in the mode bar above the shutter. A dashed vertical line appears in the middle of the screen.',
@@ -213,6 +226,7 @@ export const newPosts16: BlogPost[] = [
       { type: 'h2', text: 'Fix the split and the gutter' },
       { type: 'p', text: 'The split follows the middle of the detected spread, so if the book sat off-centre a page can lose a strip of text near the spine or gain a strip from its neighbour. Open Crop on that page and drag the inner edge; a magnifier shows exactly where it lands. For a thick book whose pages curve sharply into the spine, the straightening flattens the page outline but cannot fully unbend curved lines of text near the gutter. Pressing the book flatter, or shooting one page at a time in Document mode, is the fix for the worst cases. If a whole page comes out tilted rather than just mis-split, see [how to straighten a crooked scan or photo](/blog/how-to-straighten-a-crooked-scan-or-photo).' },
       { type: 'h2', text: 'Pick the right filter for the book' },
+      { type: 'h3', text: 'Choosing a filter for the book' },
       { type: 'table', head: ['Kind of book', 'Filter', 'Why'], rows: [
         ['Novel, manual, printed notes', 'B&W or Grayscale', 'Crisp text, smaller file'],
         ['Old book with yellowed paper', 'Auto color', 'Whitens the paper, keeps any colour'],
@@ -261,6 +275,7 @@ export const newPosts16: BlogPost[] = [
       { type: 'callout', title: 'PNG or JPEG only', text: 'Replacement images must be PNG or JPEG. For a logo that sits on a coloured or shaded area, a PNG with a transparent background stops the new image from arriving with a white box around it. Convert a WebP, HEIC or SVG to PNG first.' },
       { type: 'h2', text: 'Match the frame or the swap looks amateur' },
       { type: 'p', text: 'The replacement is stretched to fill the old image\'s frame exactly. That keeps the layout intact, but it means a square logo dropped into a wide banner frame will be squashed. Crop or pad the new image to the same proportions before you replace — or drag the frame\'s corner afterwards to correct the shape.' },
+      { type: 'h3', text: 'Four things to match before you swap' },
       { type: 'table', head: ['What to match', 'Why it matters'], rows: [
         ['Aspect ratio', 'Prevents the image from being stretched or squashed inside the existing frame'],
         ['Resolution', 'A low-resolution image dropped into a large frame looks soft — match or exceed the original\'s pixels'],
@@ -270,6 +285,7 @@ export const newPosts16: BlogPost[] = [
       { type: 'callout', title: 'Measure before you export the new image', text: 'Before I make the replacement file, I measure the old image\'s proportions on the page and export the new one with the same width-to-height ratio, at a generous pixel size for print. Skipping this is the single reason most swapped logos look slightly wrong.' },
       { type: 'h2', text: 'When a replacement is not possible' },
       { type: 'p', text: 'If clicking the image does nothing, there is no separate picture object for the editor to swap. Common reasons:' },
+      { type: 'h3', text: 'Why a replacement sometimes is not possible' },
       { type: 'list', items: [
         'The PDF is a scan, so the whole page is one picture — the editor tells you there is no editable text on that page.',
         'The file was flattened or printed to PDF, which merged the image into the page.',
@@ -283,6 +299,7 @@ export const newPosts16: BlogPost[] = [
       { type: 'h2', text: 'Delete instead of replace' },
       { type: 'p', text: 'When the image should not be there at all — a duplicated headshot, a graphic from a rejected draft — the same toolbar offers Delete. Unlike covering it with a white box, deleting removes the drawing instruction from the page, and Restore brings it back if you change your mind before saving.' },
       { type: 'h2', text: 'Verify the result in a fresh viewer' },
+      { type: 'h3', text: 'Verifying the swap in a fresh viewer' },
       { type: 'p', text: 'After downloading, open the file in another reader and check the replaced image against the caption, the text wrapping around it, and any border. Image swaps are the kind of change that looks fine in the tool that made it and wrong in the one it was made for. If the new picture does not appear somewhere, [why PDF images are not showing](/blog/why-are-my-pdf-images-not-showing) walks through the viewer-side causes.' },
     ],
     faqs: [

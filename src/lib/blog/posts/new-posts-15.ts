@@ -24,6 +24,7 @@ export const newPosts15: BlogPost[] = [
       { type: 'h2', text: 'Use the scanner already on your phone' },
       { type: 'p', text: 'Before opening any tool, check the scanner built into your phone. On iPhone, open Notes, start a note, tap the camera icon and choose Scan Documents, or use Files, then the three-dot menu, then Scan Documents. On Android, open Google Drive, tap the plus button and choose Scan. Both find the page edges, straighten the shot and save a PDF, free, with nothing to install. Use a browser scanner when you want the scan to stay off any cloud account, or when the built-in scanner misreads the edges.' },
       { type: 'h2', text: 'Why your phone camera is already a scanner' },
+      { type: 'h3', text: 'What a scanner does that a phone must imitate' },
       { type: 'p', text: 'A flatbed scanner captures a page at a fixed distance and angle under its own light, which is why its output looks flat and evenly lit. Holding a phone over a page brings in three problems: angle, shadow and a messy crop. A good in-browser scanner fixes each one. It outlines the page edges, warps the image so the page becomes a true rectangle, and divides out the uneven lighting so the paper comes out white rather than grey.' },
       { type: 'h2', text: 'Scan a document with your phone, step by step' },
       { type: 'steps', items: [
@@ -38,6 +39,7 @@ export const newPosts15: BlogPost[] = [
       { type: 'h2', text: 'Scanning from a laptop or desktop instead' },
       { type: 'p', text: 'The tool is built for phones, but a computer works too. On a desktop the [Scan PDF](/tools/scan-pdf) page offers three routes: Import photos (pictures you already took, including iPhone HEIC files), Use webcam (hold the page up to the laptop camera), and Copy link for your phone, which is the fastest way to move to a better camera. Imported photos get the same automatic edge detection and straightening as live captures, so a slanted photo from your camera roll still comes out square.' },
       { type: 'h2', text: 'Making the scan look like a flat document' },
+      { type: 'h3', text: 'Five habits for a flat-looking scan' },
       { type: 'list', items: [
         'Place the page on a desk instead of holding it. Steadier frames are detected faster and come out straighter.',
         'Fill the frame with the page, keeping a small margin around all four edges.',
@@ -46,6 +48,7 @@ export const newPosts15: BlogPost[] = [
         'If an edge is slightly off, open Crop and drag the corner. The magnifier shows exactly where it lands.',
       ] },
       { type: 'h2', text: 'When to use the scanner, and when a plain photo is better' },
+      { type: 'h3', text: 'Scanner or plain photo: which to use' },
       { type: 'table', head: ['Kind of document', 'Best approach', 'Why'], rows: [
         ['Single receipt or note', 'Scan, Document mode', 'Crops and flattens in one step'],
         ['Multi-page contract', 'Scan, many pages in one session', 'One PDF, pages kept in order'],
@@ -93,6 +96,7 @@ export const newPosts15: BlogPost[] = [
       ] },
       { type: 'h2', text: 'The three ways to create a signature' },
       { type: 'p', text: 'A handwritten look and a rapid typed signature serve different situations, so it helps to know what each option produces:' },
+      { type: 'h3', text: 'Draw, type or image: which signature to use' },
       { type: 'table', head: ['Method', 'Best when', 'Result'], rows: [
         ['Draw', 'You are on a phone or tablet', 'Your own handwriting, captured by finger, stylus or mouse, in black ink and trimmed to the stroke'],
         ['Type', 'You need the fastest route', 'Your name in a handwriting font, with the size and colour you choose'],
@@ -104,6 +108,7 @@ export const newPosts15: BlogPost[] = [
       { type: 'h2', text: 'Do I still need to print if the sender wants a wet signature?' },
       { type: 'p', text: 'Most documents are fine with an electronic signature. When someone asks for your “real” signature, the image method covers you: sign once with a pen, photograph it, upload the photo, and place it. The document is still delivered digitally. If the sender genuinely requires ink on paper, for example some property or court documents, no tool changes that — ask before you go to the trouble.' },
       { type: 'h2', text: 'Making the signature land in the right place' },
+      { type: 'h3', text: 'Placing the signature so it looks right' },
       { type: 'list', items: [
         'Place it so the bottom of the signature sits on the line, not floating above it or crossing the text',
         'Resize it to roughly the height of two lines of text; larger looks like shouting',
@@ -112,6 +117,7 @@ export const newPosts15: BlogPost[] = [
         'Open the downloaded file and look at the signed page before you send it',
       ] },
       { type: 'h2', text: 'What goes wrong, and the fix' },
+      { type: 'h3', text: 'Fixing signature problems' },
       { type: 'list', items: [
         'A grey or white box shows around a photographed signature: the photo’s background is placed with it. Photograph on bright white paper in good light, crop tightly, or use a PNG with a transparent background.',
         'The image will not load: use a PNG or JPEG. Convert HEIC or WebP photos first.',
@@ -140,10 +146,12 @@ export const newPosts15: BlogPost[] = [
     published: '2026-09-19',
     updated: '2026-12-06',
     tool: 'edit-pdf',
+    experience: 'I have opened plenty of PDFs that refused to be edited, and the first thing I check now is whether the text selects at all. A file that draws a box instead of highlighting is a scan, not a locked file, and that one check has saved me from chasing a password that never existed.',
     blocks: [
       { type: 'p', text: 'You cannot edit a PDF for one of four reasons: the file is password-protected against editing, the pages are scanned images with no real text behind them, the document has been digitally signed to lock it, or you are viewing it in a reader that cannot edit. All four are common, and all four have a practical fix.' },
       { type: 'p', text: 'Here is how to tell which one is blocking you — and what to do for each.' },
       { type: 'h2', text: 'Why can\'t I edit a PDF?' },
+      { type: 'h3', text: 'Match the symptom to the cause' },
       { type: 'table', head: ['Symptom', 'Most likely cause', 'Fix'], rows: [
         ['“This document is protected / password required”', 'Password or permissions lock', 'Unlock with the password, if you are authorized'],
         ['Editing is allowed but nothing changes when you type', 'Scanned pages with no text layer', 'Run OCR so the text becomes real and editable'],
@@ -158,12 +166,14 @@ export const newPosts15: BlogPost[] = [
       { type: 'p', text: 'A digital signature certifies that a document has not been altered since it was signed — so most signed PDFs are locked against edits by design. You cannot reasonably edit a signed agreement without invalidating the signature. If edits are genuinely needed, they should happen before signing, or the other party should send an updated unsigned version.' },
       { type: 'h2', text: 'Reason 4: the wrong app is editing (or not editing)' },
       { type: 'p', text: 'Free viewers — Preview, Edge, Chrome, Google Docs viewer — can add annotations but cannot change existing text, headings, or numbers. An annotation looks like an edit but is a separate layer. For real editing you need a proper PDF editor, and a browser-based one works with no install:' },
+      { type: 'h3', text: 'Editing a PDF in your browser' },
       { type: 'steps', items: [
         'Open the [Edit PDF tool](/tools/edit-pdf) and upload the file.',
         'Select the existing text to rewrite it, or click where you want to add new text.',
         'Adjust the size, font, and color to match the page.',
         'Make your other changes — numbers, headings, links — then download the edited PDF.',
       ] },
+      { type: 'h3', text: 'Still stuck after checking all four' },
       { type: 'callout', title: 'If your file is still protected after checking these', text: 'Re-download the PDF from the original source rather than a forwarded copy. Senders often lock copies inadvertently; the original is usually the editable one.' },
     ],
     faqs: [
@@ -185,6 +195,7 @@ export const newPosts15: BlogPost[] = [
     published: '2026-09-19',
     updated: '2026-11-25',
     tool: 'compress-pdf',
+    experience: 'I compress PDFs for WhatsApp whenever a scanned contract needs to reach someone on mobile data. The check I never skip is opening the compressed file on my own phone and zooming into the smallest print, because a file nobody can read is worse than a file that arrives late.',
     blocks: [
       { type: 'p', text: 'A 40 MB scanned contract takes ages to send over mobile data, eats the recipient’s data allowance, and often sits undownloaded because their phone does not auto-download documents. Here is how to compress a PDF for WhatsApp in under a minute, in your browser, with no upload and no app.' },
       { type: 'h2', text: 'How do I compress a PDF for WhatsApp?' },
@@ -200,6 +211,7 @@ export const newPosts15: BlogPost[] = [
       { type: 'p', text: 'Since 2022 the WhatsApp app has allowed files of up to 2 GB to be shared, so in current versions a PDF rarely fails on size alone. The 16 MB figure still quoted online is an older media limit, and WhatsApp Business API accounts have lower caps (100 MB for documents), so check your app’s own message if a send fails. The reasons to compress are practical: speed over mobile data, the recipient’s storage and data allowance, and whatever happens to the file next — a 25 MB email attachment limit, or an upload portal that accepts 5 MB.' },
       { type: 'callout', title: 'Nothing is uploaded', text: 'Compression runs locally in your browser. The document never leaves the device, so contracts, invoices and bank statements stay private while you shrink them.' },
       { type: 'h2', text: 'How the compression works' },
+      { type: 'h3', text: 'Lossless first, then image rebuild' },
       { type: 'list', items: [
         'First, a lossless pass tidies the file’s internal structure. If that alone reaches your target, text, links and quality are untouched.',
         'If it does not, the pages are rebuilt as images at gradually lower quality until the file fits.',
@@ -207,6 +219,7 @@ export const newPosts15: BlogPost[] = [
         'If the target cannot be reached, the tool says so and gives you the smallest size it managed.',
       ] },
       { type: 'h2', text: 'Choose the right target size' },
+      { type: 'h3', text: 'Target sizes for common sends' },
       { type: 'table', head: ['What you are sending', 'Target size', 'What to expect'], rows: [
         ['Text document exported from Word', 'Leave it, or 50%', 'Often already small; the lossless pass may be enough'],
         ['Contract or invoice in a hurry', '2–5 MB', 'Clean, readable text, fast to send'],
@@ -218,6 +231,7 @@ export const newPosts15: BlogPost[] = [
       { type: 'h2', text: 'Sending it as a document, not a photo' },
       { type: 'p', text: 'On Android, tap the paperclip → Document and choose the file from Downloads. On iPhone, tap + → Document, then pick the file from Files, or share it from the Files app straight into the chat. Sent as a document, WhatsApp delivers the PDF unchanged, and the recipient can download, open and forward it without any loss.' },
       { type: 'h2', text: 'What goes wrong' },
+      { type: 'h3', text: 'Fixing WhatsApp compression problems' },
       { type: 'list', items: [
         '“Could not reach target size”: the content cannot go that small and stay a PDF. Accept the smallest size offered, or split the document into two messages.',
         'The PDF will not open in the compressor: it is password-protected. Remove the password first, compress, and protect it again if needed.',
@@ -246,6 +260,7 @@ export const newPosts15: BlogPost[] = [
     published: '2026-09-19',
     updated: '2026-12-06',
     tool: 'scan-pdf',
+    experience: 'I have rescued faint scans of old letters by re-photographing them with a black-and-white filter instead of fighting the faded file in an editor. The B&W filter turns grey text into solid black, and it takes less time than opening any photo app.',
     blocks: [
       { type: 'p', text: 'A scanned PDF that is too light to read usually means the capture was thin or washed out — and the fastest dependable fix is not a photo editor, it is re-capturing with contrast-boosting filters. If the page exists in paper form, one rescan with the right settings fixes the whole class of problem.' },
       { type: 'p', text: 'Here is how to darken a scanned PDF when the text is too light to read.' },
@@ -258,6 +273,7 @@ export const newPosts15: BlogPost[] = [
       ] },
       { type: 'h2', text: 'The reliable fix: re-capture with a contrast filter' },
       { type: 'p', text: 'When you have the paper, photograph it a second time and let a document scanner apply a high-contrast filter instead of trusting a photo editor. The B&W filter maps the page into crisp black-and-white — faint gray text becomes solid black — and the Magic filter pulls up contrast while keeping tones natural.' },
+      { type: 'h3', text: 'Re-scan with a contrast filter' },
       { type: 'steps', items: [
         'Lay the page on a flat, evenly lit surface.',
         'Open the [Scan PDF tool](/tools/scan-pdf), allow camera access, and centre the page in the frame.',
@@ -267,6 +283,7 @@ export const newPosts15: BlogPost[] = [
       ] },
       { type: 'callout', title: 'No photo editor required', text: 'You do not need to open Photoshop or its free equivalents. The in-browser scan filters apply contrast and turn the page into a readable black-and-white document in the same step that captures it.' },
       { type: 'h2', text: 'Fixes that depend on where the PDF came from' },
+      { type: 'h3', text: 'The right fix depends on the source' },
       { type: 'table', head: ['Where the PDF started', 'Best fix', 'Notes'], rows: [
         ['Paper document you still have', '[Re-scan with your phone](/blog/how-to-scan-documents-to-pdf-with-your-phone) + B&W/Magic filter', 'Fastest, best quality'],
         ['Scanner with darkness setting', 'Raise the darkness/brightness in the scan settings', 'Look for a Darkness/Brightness slider in the driver'],
@@ -276,6 +293,7 @@ export const newPosts15: BlogPost[] = [
       { type: 'h2', text: 'When you only have the digital file' },
       { type: 'p', text: 'If the paper is gone, your options are limited because the faintness is baked into the pixels. Filters that increase contrast and play with brightness can help somewhat, but documents scanned too light rarely recover fully. Go back to a high-quality source if one exists, or accept a lightly improved copy and keep it [searchable with OCR](/blog/how-to-make-a-scanned-pdf-searchable).' },
       { type: 'h2', text: 'Preventing light scans next time' },
+      { type: 'h3', text: 'Four habits that keep scans dark enough' },
       { type: 'list', items: [
         'Set the office scanner’s darkness a step higher than default',
         'Photograph pages in even light — no flash pointing at the page',
@@ -302,10 +320,12 @@ export const newPosts15: BlogPost[] = [
     published: '2026-09-19',
     updated: '2026-12-06',
     tool: 'edit-pdf',
+    experience: 'I have seen Word claim the PDF file type after an Office update more than once, and the giveaway is always the same: a message about converting the file when you only wanted to read it. Changing the default app back to a reader takes thirty seconds and stops the layout from shifting.',
     blocks: [
       { type: 'p', text: 'You double-click a PDF and Word opens instead, with a message about converting the file. Here is why your PDF opens in Word instead of a PDF reader, how to fix it on every device, and what to do if you actually wanted to edit it.' },
       { type: 'h2', text: 'Why does my PDF open in Word instead of PDF reader?' },
       { type: 'p', text: 'Your PDF opens in Word because Word is set as the default app for .pdf files, usually after an Office install or update, or after you once chose “Open with Word” and ticked “always”. Word then converts the PDF into an editable document, which shifts fonts and layout. Change the default app back to a PDF reader.' },
+      { type: 'h3', text: 'Three ways Word becomes the default' },
       { type: 'list', items: [
         'An Office install or update claimed the .pdf file type.',
         'Someone chose Word in an “Open with” prompt and ticked “Always”.',
@@ -325,6 +345,7 @@ export const newPosts15: BlogPost[] = [
         'Click Change All… so every PDF uses the new app.',
       ] },
       { type: 'h2', text: 'On Android and ChromeOS' },
+      { type: 'h3', text: 'Fixing the default on Android and ChromeOS' },
       { type: 'steps', items: [
         'Find the PDF in the Files app and long-press it (or right-click on a Chromebook).',
         'Choose Open with > a PDF viewer or a browser.',
@@ -344,6 +365,7 @@ export const newPosts15: BlogPost[] = [
         'Click Save edited PDF. Only the pages you changed are rewritten, and the file never leaves your device.',
       ] },
       { type: 'p', text: 'If what you really want is a Word document to rewrite, convert it deliberately with [PDF to Word](/tools/pdf-to-word), which carries the text across as editable headings and paragraphs. And if the text will not select at all, the PDF is probably a scan; [why you can’t edit a PDF](/blog/why-cant-i-edit-a-pdf) explains the fix.' },
+      { type: 'h3', text: 'Pick the right tool for the job' },
       { type: 'table', head: ['Need', 'Use', 'Result'], rows: [
         ['Just view a PDF', 'PDF reader (Edge, Preview, browser)', 'Accurate rendering, fast open'],
         ['Fill a form or add notes', 'Reader annotations', 'Added layer, original intact'],

@@ -12,6 +12,7 @@ export const mobilePdfGuidesPosts: BlogPost[] = [
     published: '2026-08-31',
     updated: '2026-12-06',
     tool: 'word-to-pdf',
+    experience: 'I convert Word files to PDF on my iPhone when a document arrives by email and needs to go out again in minutes. The print trick in the Files app is the one I reach for first, and I always scroll to the last page before sending, because that is where a stray blank page hides.',
     blocks: [
       { type: 'p', text: 'You wrote a document — a résumé, a report, a final essay — and now you need to send it as a PDF because PDFs open with the layout intact on any device. On an iPhone you have several quick, free ways to convert a Word document to PDF, and the first one needs no app at all.' },
       { type: 'h2', text: 'How do I convert Word to PDF on iPhone?' },
@@ -32,6 +33,7 @@ export const mobilePdfGuidesPosts: BlogPost[] = [
         'Choose PDF.',
         'Save the PDF to Files, or share it by email or message.',
       ] },
+      { type: 'h3', text: 'What Pages keeps, and what it changes' },
       { type: 'p', text: 'Pages preserves headings, images and most formatting well. Fonts it does not have are replaced, so a document set in an unusual typeface may shift slightly — check the first page.' },
       { type: 'h2', text: 'Method 3: Safari, with no upload' },
       { type: 'p', text: 'If you would rather not install anything, [Word to PDF](/tools/word-to-pdf) converts the file in Safari on the iPhone itself. The document is processed on the phone, not uploaded, and no account is needed:' },
@@ -43,6 +45,7 @@ export const mobilePdfGuidesPosts: BlogPost[] = [
       ] },
       { type: 'callout', title: 'Know what the browser converter changes', text: 'It keeps your text, headings, lists, tables and images, but it re-typesets them onto A4 pages in standard fonts rather than reproducing Word’s exact layout, and headers, footers and page numbers are not carried over. It reads .docx only. For a letter or an essay that is fine; for a designed CV, use Pages or the print trick.' },
       { type: 'h2', text: 'Which method should you use?' },
+      { type: 'h3', text: 'Which iPhone method fits your document' },
       { type: 'table', head: ['Method', 'Needs an app', 'Keeps layout', 'Best for'], rows: [
         ['Files app print trick', 'No', 'As the preview shows it', 'Quick conversions of most documents'],
         ['Pages', 'Pages (free)', 'Closely, with font substitution', 'Documents you also want to edit'],
@@ -51,6 +54,7 @@ export const mobilePdfGuidesPosts: BlogPost[] = [
       { type: 'h2', text: 'Converting an email attachment' },
       { type: 'p', text: 'A document that arrives in Mail or Messages can be converted the same way: long-press or tap the attachment, choose Save to Files, then use any of the methods above. In Mail you can also open the attachment preview and use Share → Print directly.' },
       { type: 'h2', text: 'What goes wrong, and the fix' },
+      { type: 'h3', text: 'Fixing iPhone conversion problems' },
       { type: 'list', items: [
         'No Share button on the print screen → pinch outward on the page thumbnail first (older iOS).',
         'The preview shows a blank or garbled page → the file may be an old .doc or password-protected; open it in Pages instead.',

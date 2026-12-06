@@ -15,6 +15,7 @@ export const newPosts18: BlogPost[] = [
       { type: 'p', text: 'A scanned PDF looks like text but is actually a page of pictures, so a normal converter has nothing to read. Converting a scanned PDF to a Word document is a two-step job: run OCR first so the scan gains a text layer, then convert that searchable PDF to DOCX. This article walks both steps, shows you the ten-second check that tells you a file is scanned, and covers what to expect from the finished document.' },
       { type: 'h2', text: 'Check first: is the PDF actually scanned?' },
       { type: 'p', text: 'Open the PDF and drag-cursor across a line of text. If it highlights and copies, the file has a text layer and converts straight to Word. If your cursor only draws a box and nothing selects, the page is an image — a scan, a photo, or a document flattened on export. That file needs OCR before it can convert at all, and knowing the difference saves you one failed conversion every time.' },
+      { type: 'h3', text: 'The ten-second scan test' },
       { type: 'list', items: [
         'Text selects and copies: a native PDF — convert to Word directly',
         'Selection draws a box and copies nothing: a scan — run OCR first',
@@ -22,6 +23,7 @@ export const newPosts18: BlogPost[] = [
       ] },
       { type: 'h2', text: 'How to convert a scanned PDF to a Word document' },
       { type: 'p', text: 'The sequence is OCR, then convert. Skipping the first step produces an empty document or one image trapped in a single page, because the scanner turned every letter into a picture.' },
+      { type: 'h3', text: 'OCR first, then convert' },
       { type: 'steps', items: [
         'Open the [OCR PDF tool](/tools/ocr-pdf) and add your scanned PDF.',
         'Run OCR — the letters in the images are recognized and written back as a searchable text layer.',
@@ -31,6 +33,7 @@ export const newPosts18: BlogPost[] = [
       ] },
       { type: 'callout', title: 'OCR is not a magic wand', text: 'OCR recognizes letters reliably, but it does not rebuild pixel-perfect layout. Headings, paragraphs and line breaks come through well enough to edit; complex columns, faint scans and form boxes often need a small tidy-up in Word afterwards. That is expected, not a failure.' },
       { type: 'h2', text: 'What the Word document will look like' },
+      { type: 'h3', text: 'What survives into the Word document' },
       { type: 'table', head: ['In the scan', 'In the Word document'], rows: [
         ['Plain typed text', 'Editable paragraphs, accurate to the source'],
         ['Headings and bullet lists', 'Recognized and rebuilt as structure'],
@@ -67,6 +70,7 @@ export const newPosts18: BlogPost[] = [
       { type: 'p', text: 'A scanned PDF is a picture of a page, so a plain converter reads no text, no tables and no cells. Converting a scanned PDF to an Excel spreadsheet takes two steps rather than one: OCR first, so the scanned letters and numbers become real selectable text, then a table-aware conversion of the searchable PDF into an XLSX workbook. This article covers the pipeline, why columns survive OCR but not raw copy-paste, and the review routine that catches misread figures.' },
       { type: 'h2', text: 'How do I convert a scanned PDF to an Excel spreadsheet?' },
       { type: 'p', text: 'The order is fixed: recognize, then rebuild. A scan is an image until OCR runs, and an Excel sheet is columns and rows, which table detection rebuilds from the recognized text. Without the OCR step you get an empty workbook or a single picture trapped in a cell.' },
+      { type: 'h3', text: 'Recognize, then rebuild' },
       { type: 'steps', items: [
         'Open the [OCR PDF tool](/tools/ocr-pdf) and add your scanned PDF.',
         'Run OCR — the characters in the images become a searchable text layer.',
@@ -76,6 +80,7 @@ export const newPosts18: BlogPost[] = [
       ] },
       { type: 'callout', title: 'Plain text is not a spreadsheet', text: 'Copying an OCR\'d scan and pasting into Excel flattens everything into one column, because the page position data is thrown away. A table-aware conversion maps each value back to its row and column, which is why the OCR-then-convert route keeps the grid.' },
       { type: 'h2', text: 'What converts, and how well' },
+      { type: 'h3', text: 'What converts well, and what does not' },
       { type: 'table', head: ['Type of scan', 'Result in Excel'], rows: [
         ['Statement or invoice with clean grid', 'Rows and columns rebuild closely to the source'],
         ['Table-heavy report (ledger, price list)', 'Cells land in the right rows, amounts stay numeric'],
@@ -86,6 +91,7 @@ export const newPosts18: BlogPost[] = [
       { type: 'h2', text: 'Why scan quality drives accuracy' },
       { type: 'p', text: 'OCR accuracy is decided before the conversion starts. A straight, sharp, 300-dpi scan of a flat page converts well; a photo taken at an angle introduces warped rows and misread digits. The classic failures are zero/O, one/l, commas and decimal points, and any long numeric string — exactly the fields that matter in a statement. If a page reads badly, rescan it flat and straight rather than fixing every cell by hand.' },
       { type: 'h2', text: 'The review routine that catches mistakes' },
+      { type: 'h3', text: 'Five checks that catch misread figures' },
       { type: 'list', items: [
         'Foot the column totals against the printed totals on the scan',
         'Scan dates and amounts down each column for impossible values',
@@ -121,12 +127,14 @@ export const newPosts18: BlogPost[] = [
       { type: 'p', text: 'When copying is greyed out in a PDF, the file is protected in one of two ways — and which one decides everything you can do. Copying text from a password-protected PDF is either a quick release of a permissions restriction or a genuine password requirement, and mixing them up wastes your time. Here is how to tell them apart honestly and copy text from the files you are entitled to use.' },
       { type: 'h2', text: 'The two kinds of protection' },
       { type: 'p', text: 'A file that opens normally but blocks copying is restricted by a permissions flag — it is readable, but the creator disabled copy, print or edit. A file that refuses to open until you type a password is encrypted, and there is no legitimate way through without that password. Only the first kind can be released without asking anyone.' },
+      { type: 'h3', text: 'Permissions lock versus password to open' },
       { type: 'table', head: ['What you see', 'What it is', 'Can you copy yet?'], rows: [
         ['Opens fine; Copy is greyed out or does nothing', 'Permissions (owner) restriction', 'Yes — rebuild the file to release it'],
         ['A password prompt before the page displays', 'Password to open (encryption)', 'Only with the correct password'],
         ['Copy returns nothing at all on a visible scan', 'Scanned page with no text layer', 'Run OCR to make the text real first'],
       ] },
       { type: 'h2', text: 'How do I copy text from a password protected PDF?' },
+      { type: 'h3', text: 'Copying from a permissions-restricted file' },
       { type: 'steps', items: [
         'Open the [Unlock PDF tool](/tools/unlock-pdf) and add your file.',
         'If it opens without asking for a password, the tool rebuilds it with the copy (and print, edit) restrictions removed.',
@@ -139,6 +147,7 @@ export const newPosts18: BlogPost[] = [
       { type: 'h2', text: 'The scanned file that "copies nothing"' },
       { type: 'p', text: 'A visible page that will not let you select a single letter is often not locked at all — it is scanned, and the words are pixels with no text layer. No unlocking fixes that. Running OCR creates the text layer so selection and copy work, which is a different tool and a different fix entirely. The full method is [how to extract text from a PDF](/blog/how-to-extract-text-from-a-pdf).' },
       { type: 'h2', text: 'After unlocking, keep the file tidy' },
+      { type: 'h3', text: 'Tidying up the unlocked copy' },
       { type: 'p', text: 'Once you have copied what you need, decide what happens to the unlocked copy. The rebuilt file has no restrictions left, so if it should stay protected, [re-apply permissions](/blog/how-to-protect-a-pdf-from-copying) afterwards rather than leaving a wide-open version lying around. And remember the honest version of the whole task: unlocking and copying is for material you are permitted to use, and nothing in the browser removes that responsibility.' },
     ],
     faqs: [
@@ -165,6 +174,7 @@ export const newPosts18: BlogPost[] = [
       { type: 'p', text: 'A PDF that cannot be printed is one carrying a printing permission set to "none" — it opens and reads normally, but a conforming reader greys out the Print command. Making a PDF not printable is a permissions change you apply to the file, and it needs the honest caveats: the restriction relies on viewers honouring it, and it will not stop printing-to-file or a camera. Here is exactly what it does, how to apply it, and what it does not do.' },
       { type: 'h2', text: 'How do I make a PDF not printable?' },
       { type: 'p', text: 'Protect the PDF with an owner password, set printing to not allowed, and leave the "password to open" off so anyone can still open the file. Conforming viewers — Acrobat, Preview, the usual browsers — then disable printing for that document.' },
+      { type: 'h3', text: 'Setting the no-printing permission' },
       { type: 'steps', items: [
         'Open the [Protect PDF tool](/tools/protect-pdf) and add your file.',
         'Set an owner password — this is the key that protects the permissions, not a password readers type.',
@@ -174,6 +184,7 @@ export const newPosts18: BlogPost[] = [
       ] },
       { type: 'callout', title: 'Keep "open with password" off for screen-only files', text: 'A print-restricted draft is still meant to be read. Set only the owner password and the printing block; if you also require a password to open, you have changed a "viewable but not printable" document into a locked one, and recipients will be prompted on every open.' },
       { type: 'h2', text: 'How far the restriction actually goes' },
+      { type: 'h3', text: 'What the flag stops, and what it does not' },
       { type: 'table', head: ['Threat', 'Does the flag stop it?'], rows: [
         ['Recipient printing with a standard viewer', 'Yes — the Print command is disabled'],
         ['Recipient printing to a PDF or image file', 'Usually, in conforming viewers'],
@@ -185,6 +196,7 @@ export const newPosts18: BlogPost[] = [
       { type: 'h2', text: 'Turn the restriction off again' },
       { type: 'p', text: 'Because the block is reversible with the owner password you set, you can release it later when the draft is approved or the spreadsheet is replaced by a printable version. Rebuilding the file without the owner password removes every flag at once — the same mechanism used to [unlock print-restricted PDFs](/blog/how-to-unlock-a-pdf-for-printing), applied to a file you control.' },
       { type: 'h2', text: 'Pair it with a deterrent for screen copies' },
+      { type: 'h3', text: 'Deterrents that work alongside the flag' },
       { type: 'list', items: [
         'Add a DRAFT or CONFIDENTIAL watermark so any phone photograph is visibly branded',
         'Restrict copying alongside printing when the content is quote-ready. See [how to protect a PDF from copying](/blog/how-to-protect-a-pdf-from-copying)',

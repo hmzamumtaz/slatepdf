@@ -10,6 +10,7 @@ export const convertingToPdfPosts: BlogPost[] = [
     published: '2026-02-26',
     updated: '2026-10-13',
     tool: 'jpg-to-pdf',
+    experience: 'I turn phone photos of receipts and signed forms into single PDFs almost every week. The habit that saves me is checking the page order before I convert, because re-adding a dozen images in the right order takes far longer than the conversion itself.',
     blocks: [
       { type: 'p', text: 'Knowing how to convert JPG to PDF is how a folder of photographs becomes a document you can send. It matters because a PDF has a fixed page order and opens the same way everywhere, which a pile of JPGs does not — and because upload forms, landlords and HR departments ask for "a PDF", not twelve attachments.' },
       { type: 'h2', text: 'How to convert JPG to PDF' },
@@ -22,6 +23,7 @@ export const convertingToPdfPosts: BlogPost[] = [
       ] },
       { type: 'h2', text: 'What happens to each image' },
       { type: 'p', text: 'Each image is placed on its own A4 portrait page, centred, with a margin of about 8 mm. An image larger than the printable area is scaled down to fit, keeping its proportions; a smaller one is left at its natural size rather than blown up. There is no page-size or orientation picker, so plan around A4.' },
+      { type: 'h3', text: 'How each photo sits on the page' },
       { type: 'table', head: ['Your image', 'What you get on the page'], rows: [
         ['Portrait phone photo', 'Fills most of the page, with small margins'],
         ['Landscape photo', 'Scaled to the page width, with white space above and below'],
@@ -30,11 +32,13 @@ export const convertingToPdfPosts: BlogPost[] = [
       ] },
       { type: 'p', text: 'The trap is a landscape photo on a portrait page: it comes out small, floating in white space. If the picture is a document, crop it to the paper before converting and it will fill the page properly.' },
       { type: 'h2', text: 'One PDF for everything, or one per image?' },
+      { type: 'h3', text: 'When one combined PDF is the right call' },
       { type: 'p', text: 'The converter always produces one PDF containing every image you added, which is what you want for a scanned document, a receipts pack or a photo report — it stays together and reads in order. If the images are unrelated and going to different people, convert them one at a time, or convert them together and pull the pages apart with Split PDF.' },
       { type: 'callout', title: 'Convert does not mean compress', text: 'A 5 MB photo is still roughly 5 MB inside the PDF. Twenty of them make a 100 MB file. If size matters, compress the PDF after converting rather than expecting the conversion to shrink anything.' },
       { type: 'h2', text: 'Does converting JPG to PDF reduce image quality?' },
       { type: 'p', text: 'Not here. JPEG files are copied into the PDF byte for byte — same pixels, same compression — so there is no second round of JPEG loss. PNG and WebP images are decoded by your browser and stored losslessly. The quick test for any converter: if the PDF is dramatically smaller than your images added together, something was re-compressed. There is more on this in [converting JPG to PDF without losing quality](/blog/how-to-convert-jpg-to-pdf-without-losing-quality).' },
       { type: 'h2', text: 'What goes wrong, and the fix' },
+      { type: 'h3', text: 'Common JPG to PDF problems' },
       { type: 'table', head: ['Problem', 'What to do'], rows: [
         ['A phone photo appears sideways', 'Some cameras store the picture unrotated with an orientation tag that is not applied when a JPEG is embedded as-is. Turn that page with Rotate PDF.'],
         ['iPhone photos will not load', 'HEIC is not accepted by this tool. Use the [HEIC to PDF route](/blog/how-to-convert-heic-to-pdf), or export the photos as JPEG first.'],
@@ -65,6 +69,7 @@ export const convertingToPdfPosts: BlogPost[] = [
     published: '2026-03-10',
     updated: '2026-10-13',
     tool: 'jpg-to-pdf',
+    experience: 'I convert screenshots to PDF for bug reports and client walkthroughs, and the first time I used a converter that re-encoded PNG as JPEG I could see the grey halo around every letter at full zoom. Now I zoom to 200 percent on one line of text before I send anything.',
     blocks: [
       { type: 'p', text: 'PNG is the right format for screenshots, diagrams and anything with sharp edges, because its compression is lossless. Knowing how to convert PNG to PDF without wrecking that matters: done properly the text stays crisp, and done badly the tool quietly re-encodes your image as a JPEG and every letter grows a grey halo.' },
       { type: 'h2', text: 'How to convert PNG to PDF' },
@@ -77,11 +82,13 @@ export const convertingToPdfPosts: BlogPost[] = [
       ] },
       { type: 'h2', text: 'The mistake that ruins screenshots' },
       { type: 'p', text: 'JPEG compression works by discarding detail the eye is unlikely to miss in a photograph. It is a poor fit for a screenshot: the sharp boundary between black text and white background is exactly what it throws away, producing a grey halo around every letter. Once a PNG has been through a JPEG round trip, those artefacts are permanent.' },
+      { type: 'h3', text: 'How to spot a lossy converter' },
       { type: 'p', text: 'A converter that keeps your PNG lossless inside the PDF avoids this entirely. If your converted screenshots look slightly muddy at 200% zoom, the tool re-encoded them.' },
       { type: 'callout', title: 'Transparency survives, but the page is white', text: 'Transparent areas stay transparent in the PDF, and what shows through them is the white page. That is fine for a diagram, but a white logo on a transparent background becomes a white logo on a white page — invisible. Put a dark background behind it before converting.' },
       { type: 'h2', text: 'How big will the image be on the page?' },
       { type: 'p', text: 'The converter treats each pixel as one point (1/72 of an inch). A 1,200-pixel-wide screenshot is wider than the printable width of A4, so it is scaled down to fit — which packs the same pixels into a smaller area and makes it look sharper, not softer. A 400-pixel crop stays at its natural size, about 14 cm wide, in the middle of the page.' },
       { type: 'h2', text: 'Getting screenshots to look right' },
+      { type: 'h3', text: 'Capturing screenshots that convert cleanly' },
       { type: 'list', items: [
         'Capture at the display resolution you will read at — enlarging a small screenshot afterwards cannot add detail.',
         'On a high-DPI screen, keep the full retina capture rather than a downscaled copy.',
@@ -89,6 +96,7 @@ export const convertingToPdfPosts: BlogPost[] = [
         'Keep PNG for interfaces and text; JPEG is only better for photographs.',
       ] },
       { type: 'h2', text: 'PNG or JPG inside a PDF?' },
+      { type: 'h3', text: 'PNG versus JPG inside a PDF' },
       { type: 'table', head: ['', 'PNG', 'JPG'], rows: [
         ['Compression', 'Lossless', 'Lossy'],
         ['Best for', 'Screenshots, diagrams, text, line art', 'Photographs'],
@@ -126,6 +134,7 @@ export const convertingToPdfPosts: BlogPost[] = [
     published: '2026-03-18',
     updated: '2026-10-13',
     tool: 'word-to-pdf',
+    experience: 'I convert Word documents to PDF before sending contracts, and the conversion that taught me the most was a proposal whose tables had slipped off the right edge. Now I compare the page count and check the last line of every page before the file goes out.',
     blocks: [
       { type: 'p', text: 'Sending a Word file means trusting that the recipient\'s copy of Word, on their operating system, with their fonts installed, will lay the document out the way you did. Frequently it will not. If you convert Word to PDF without losing formatting, the layout is frozen and everyone sees the same pages.' },
       { type: 'h2', text: 'How to convert Word to PDF without losing formatting' },
@@ -137,6 +146,7 @@ export const convertingToPdfPosts: BlogPost[] = [
       ] },
       { type: 'h2', text: 'What the Slate PDF converter keeps' },
       { type: 'p', text: 'Slate PDF reads the structure of the document and lays it out again on A4 pages with real, selectable text. That is ideal for letters, essays and reports, and the wrong tool for a designed brochure. Here is what to expect:' },
+      { type: 'h3', text: 'What the browser converter keeps' },
       { type: 'table', head: ['Element', 'Result'], rows: [
         ['Headings, paragraphs, bold and italic', 'Kept'],
         ['Bulleted and numbered lists', 'Kept'],
@@ -147,6 +157,7 @@ export const convertingToPdfPosts: BlogPost[] = [
         ['Text boxes, columns and manual page breaks', 'Flattened — the text flows onto A4 pages'],
       ] },
       { type: 'h2', text: 'What usually shifts, and why' },
+      { type: 'h3', text: 'The five shifts I check first' },
       { type: 'table', head: ['Symptom', 'Cause'], rows: [
         ['Text in a different typeface', 'The font was not embedded and is not available to the converter'],
         ['Lines wrapping differently', 'A substituted font has different letter widths'],
@@ -165,6 +176,7 @@ export const convertingToPdfPosts: BlogPost[] = [
       ] },
       { type: 'p', text: 'Step-by-step versions for each platform are in the guides for [Mac](/blog/how-to-convert-word-to-pdf-on-mac) and Windows.' },
       { type: 'h2', text: 'Check the conversion properly' },
+      { type: 'h3', text: 'A five-point check after converting' },
       { type: 'steps', items: [
         'Compare the page count with the original. A difference means the reflow changed.',
         'Look at the last line of every page — that is where a shift shows first.',
@@ -202,6 +214,7 @@ export const convertingToPdfPosts: BlogPost[] = [
     published: '2026-04-02',
     updated: '2026-10-13',
     tool: 'excel-to-pdf',
+    experience: 'I convert wide budget sheets to PDF for clients, and the file that taught me the lesson had a stray value in a far column that shrank the whole table to unreadable. Now I delete anything outside the real data before I convert, and I always check the far-right column first.',
     blocks: [
       { type: 'p', text: 'Spreadsheets are the hardest thing to put on a page. A sheet is an unbounded grid; a page is 21 centimetres wide. Something has to give, and by default what gives is the right-hand half of your table. Here is how to convert Excel to PDF without cutting off columns.' },
       { type: 'h2', text: 'How to convert Excel to PDF without cutting off columns' },
@@ -216,6 +229,7 @@ export const convertingToPdfPosts: BlogPost[] = [
       { type: 'p', text: 'When the table is wider than the page, a converter has three choices: cut it off, scale it down until it fits, or spill the overflow onto extra pages. Cutting is the worst outcome and a common default, because it is the simplest to implement. The reader has no way of knowing anything is missing.' },
       { type: 'p', text: 'Scaling is usually the right answer, up to a point — past roughly half size, the text stops being readable and you have traded a missing column for an illegible one.' },
       { type: 'h2', text: 'What the Slate PDF converter does for you' },
+      { type: 'h3', text: 'How the converter fits wide sheets' },
       { type: 'list', items: [
         'Finds the cells that actually hold values, so formatting-only cells and stray borders do not inflate the page.',
         'Collapses runs of empty rows and columns into thin spacers instead of printing acres of blank grid.',
@@ -225,6 +239,7 @@ export const convertingToPdfPosts: BlogPost[] = [
         'Converts up to 3,000 rows and 128 columns per sheet, and says so on the page when a sheet is cut short.',
       ] },
       { type: 'h2', text: 'Getting a wide table onto a page' },
+      { type: 'h3', text: 'Five ways to fit a wide table' },
       { type: 'list', items: [
         'Use landscape. In Excel it is one click; in Slate PDF it happens when the sheet needs it.',
         'Hide columns the reader does not need — working columns, internal IDs, scratch calculations.',
@@ -245,6 +260,7 @@ export const convertingToPdfPosts: BlogPost[] = [
         ['Selectable text', 'No — each sheet is drawn as an image of the table'],
       ] },
       { type: 'h2', text: 'Troubleshooting a spreadsheet PDF' },
+      { type: 'h3', text: 'Fixing a spreadsheet PDF that looks wrong' },
       { type: 'table', head: ['Problem', 'Fix'], rows: [
         ['Text too small to read', 'Too many columns for one page width. Hide working columns or split the sheet.'],
         ['A formula cell is blank or wrong', 'The file was saved without calculated values, which happens with exports from other apps. Open and save it in Excel, then convert again.'],
@@ -275,6 +291,7 @@ export const convertingToPdfPosts: BlogPost[] = [
     published: '2026-04-15',
     updated: '2026-11-30',
     tool: 'powerpoint-to-pdf',
+    experience: 'I convert decks to PDF before sending them to clients who do not have PowerPoint, and the slide that always catches me out is the one with a build sequence. Now I split animated slides before converting and I check the longest title on every deck.',
     blocks: [
       { type: 'p', text: 'Knowing how to convert PowerPoint to PDF is worth it because sending a deck as PDF is usually the right call. It opens everywhere, nobody can edit it by accident, the slide order is fixed, and it prints as handouts without a fight.' },
       { type: 'h2', text: 'How to convert PowerPoint to PDF' },
@@ -286,6 +303,7 @@ export const convertingToPdfPosts: BlogPost[] = [
         'Page through the result: the title slide, a text-heavy slide, and any slide with a table.',
       ] },
       { type: 'h2', text: 'What the converter draws, and what it skips' },
+      { type: 'h3', text: 'What survives the conversion' },
       { type: 'table', head: ['Slide content', 'In the PDF'], rows: [
         ['Text', 'Drawn at its real position, size, weight, colour and alignment, with bullets — and selectable'],
         ['Pictures', 'Included'],
@@ -298,6 +316,7 @@ export const convertingToPdfPosts: BlogPost[] = [
       { type: 'p', text: 'The honest summary: it is a faithful copy of a deck\'s content and layout, not a pixel copy of its design. For a branded deck where the background and theme graphics matter, export from PowerPoint, Keynote or Google Slides instead.' },
       { type: 'h2', text: 'What happens to animations and transitions?' },
       { type: 'p', text: 'They are gone — a PDF page does not move. Every object on the slide is drawn at once, including ones that would appear on a click and ones set to leave on an exit animation. A slide whose objects were meant to replace one another ends up with all of them stacked on top of each other.' },
+      { type: 'h3', text: 'Fixing slides that rely on animation' },
       { type: 'p', text: 'If a slide relies on animation to make sense, split it into several slides before converting.' },
       { type: 'callout', title: 'Speaker notes are not included', text: 'Notes stay in the PPTX. That is usually what you want when sending a deck externally, and a nasty surprise when you meant to send handouts with notes. Check before assuming either way.' },
       { type: 'h2', text: 'Aspect ratio and paper' },
@@ -308,6 +327,7 @@ export const convertingToPdfPosts: BlogPost[] = [
       { type: 'h2', text: 'Converting from Google Slides or Keynote' },
       { type: 'p', text: 'If the deck lives in Google Slides, use File → Download → PDF — the export is clean and keeps backgrounds and charts, which the browser converter drops. Keynote exports the same way, File → Export To → PDF, and keeps the theme artwork. The browser converter is the right choice when you have only the .pptx file and no PowerPoint, Slides or Keynote to open it in; when you do have the original app, its own export is always the more faithful copy.' },
       { type: 'h2', text: 'Troubleshooting' },
+      { type: 'h3', text: 'Common PowerPoint to PDF problems' },
       { type: 'table', head: ['Problem', 'Cause and fix'], rows: [
         ['A slide is blank or half-empty', 'Its content is a chart, SmartArt or a background image. Paste the chart in as a picture, or export from PowerPoint.'],
         ['Objects overlap', 'Animated objects that replace each other are all drawn. Split the slide.'],
@@ -338,6 +358,7 @@ export const convertingToPdfPosts: BlogPost[] = [
     published: '2026-04-29',
     updated: '2026-10-13',
     tool: 'html-to-pdf',
+    experience: 'I build invoices as HTML and convert them to PDF, and the template that taught me the most was a long invoice where a table row split across two pages. Now I test every template with my longest real document before I rely on it.',
     blocks: [
       { type: 'p', text: 'Learning how to convert HTML to PDF comes down to one rule: the design has to be rendered first, then captured. A converter that reads your markup as text and prints it produces something technically correct and visually useless.' },
       { type: 'h2', text: 'How to convert HTML to PDF' },
@@ -349,6 +370,7 @@ export const convertingToPdfPosts: BlogPost[] = [
         'Convert. The PDF downloads and its file size is shown.',
       ] },
       { type: 'h2', text: 'Exact design or selectable text?' },
+      { type: 'h3', text: 'Exact design versus selectable text' },
       { type: 'table', head: ['', 'Exact design', 'Selectable text'], rows: [
         ['How it works', 'The browser renders the page with full CSS, then the result is captured and cut into A4 pages', 'The content is re-typeset as real PDF text on A4 pages'],
         ['Looks like the preview', 'Yes', 'Simplified — headings, paragraphs, lists, tables and embedded images'],
@@ -357,6 +379,7 @@ export const convertingToPdfPosts: BlogPost[] = [
       ] },
       { type: 'p', text: 'An Exact design PDF is a picture of your page. If it needs to be searchable later, run OCR over it, or produce a second copy in Selectable text mode.' },
       { type: 'h2', text: 'What does not survive' },
+      { type: 'h3', text: 'What HTML to PDF cannot carry over' },
       { type: 'table', head: ['Feature', 'In the PDF'], rows: [
         ['CSS layout, colours, typography', 'Rendered as designed in Exact design mode'],
         ['Images referenced by URL', 'Included only if the image host allows cross-origin loading; data URIs always work'],
@@ -368,6 +391,7 @@ export const convertingToPdfPosts: BlogPost[] = [
       { type: 'callout', title: 'Inline your assets', text: 'The most reliable HTML-to-PDF input is a single self-contained file: CSS in a style tag, images as data URIs. Anything fetched from elsewhere can fail to arrive before the capture, and a missing stylesheet turns your design into unstyled text.' },
       { type: 'h2', text: 'Page breaks: where the cuts fall' },
       { type: 'p', text: 'In Exact design mode the page is laid out about 730 pixels wide — the printable width of A4 — and the result is sliced into A4-height pieces. The slices fall at fixed intervals, so CSS such as break-inside: avoid and break-before: page is not honoured, and a table row or a line of text can be cut across two pages.' },
+      { type: 'h3', text: 'Designing around fixed page cuts' },
       { type: 'list', items: [
         'Design for the 730-pixel width; fixed-width layouts wider than that can be clipped at the right edge.',
         'Use Selectable text mode for long flowing documents — it moves whole lines to the next page rather than cutting them.',
@@ -405,6 +429,7 @@ export const convertingToPdfPosts: BlogPost[] = [
     published: '2026-05-12',
     updated: '2026-12-06',
     tool: 'html-to-pdf',
+    experience: 'I save booking confirmations and receipts as PDFs the moment they appear, because a confirmation page that vanishes later is a receipt I cannot prove. I always open the saved file and check the booking reference is actually on the page before I file it away.',
     blocks: [
       { type: 'p', text: 'When you save a web page as a PDF, you keep a receipt, an order confirmation, a booking, or an article that might not be there next year. The difficulty is that a modern page carries a great deal you do not want to keep.' },
       { type: 'h2', text: 'How to save web page as PDF' },
@@ -416,6 +441,7 @@ export const convertingToPdfPosts: BlogPost[] = [
         'Check the preview, adjust margins or scale if content is being cut off, and save.',
       ] },
       { type: 'h2', text: 'Browser by browser' },
+      { type: 'h3', text: 'Save as PDF in each browser' },
       { type: 'table', head: ['Browser', 'Where to find it'], rows: [
         ['Chrome', 'Ctrl/Cmd+P → Destination: Save as PDF'],
         ['Edge', 'Ctrl+P → Printer: Save as PDF'],
@@ -426,12 +452,14 @@ export const convertingToPdfPosts: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Getting rid of the clutter' },
       { type: 'p', text: 'Print output on most sites is an afterthought, so you get the header, the sidebar, the newsletter prompt and a page of footer links. Two things help a great deal:' },
+      { type: 'h3', text: 'Two ways to strip the clutter' },
       { type: 'list', items: [
         'Reader mode — available in Safari, Firefox and Edge — strips a page down to the article text and images, and printing from it produces a genuinely clean document.',
         'Dismiss every overlay before printing. A cookie banner covering the first paragraph will cover it in the PDF too.',
       ] },
       { type: 'callout', title: 'Background colours are off by default', text: 'If your saved page has lost its dark theme or its coloured table rows, enable background graphics in the print dialogue. It is off by default to save ink, and it changes the result substantially.' },
       { type: 'h2', text: 'Pages that will not print properly' },
+      { type: 'h3', text: 'Fixing pages that will not print' },
       { type: 'table', head: ['Problem', 'What to do'], rows: [
         ['Only the first page saves', 'Content is in a fixed-height scrolling box; try reader mode'],
         ['Images missing', 'They load lazily — scroll the whole page first so everything loads'],

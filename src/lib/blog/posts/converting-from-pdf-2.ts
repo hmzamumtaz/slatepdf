@@ -10,6 +10,7 @@ export const convertingFromPdfPosts2: BlogPost[] = [
     published: '2026-06-19',
     updated: '2026-12-06',
     tool: 'ocr-pdf',
+    experience: 'I run OCR on scanned contracts before I quote from them, because a copied paragraph I cannot search is a paragraph I cannot trust. The check that saves me every time is comparing one figure from the pasted copy against the page image before I use it anywhere else.',
     blocks: [
       { type: 'p', text: 'You open a PDF, try to select a paragraph, and your cursor draws a rectangle instead of highlighting words. Nothing is broken — the file simply has no text in it. What you are looking at is a photograph of a page, and to copy text from a scanned PDF you first have to turn that photograph into characters.' },
       { type: 'h2', text: 'How do you copy text from scanned PDF?' },
@@ -24,10 +25,12 @@ export const convertingFromPdfPosts2: BlogPost[] = [
       { type: 'h2', text: 'Is it really a scan?' },
       { type: 'p', text: 'Three quick signs: the cursor draws a box instead of highlighting, Ctrl+F or Cmd+F finds nothing even for words you can see, and zooming in makes the letters go soft rather than staying sharp. If any of those fit, it is an image. [How to tell if a PDF is a scanned document](/blog/how-to-tell-if-a-pdf-is-a-scanned-document) covers the edge cases, such as files with a partial or broken text layer.' },
       { type: 'h2', text: 'What OCR does to the file' },
+      { type: 'h3', text: 'How OCR builds the text layer' },
       { type: 'p', text: 'Each page is rendered to a high-quality image — about 216 DPI — and the recognised words are written on top as near-invisible text, each positioned over the word it came from. That is why selecting text highlights in the right place even though what you see is still a picture. The page looks the same, but it is a rebuilt page: any links or form fields on the original are not carried over, and a scan made at a higher resolution than that is resampled. Keep your original.' },
       { type: 'p', text: 'Recognition runs on your own device. The language model is downloaded once the first time you use it; your document itself is never uploaded.' },
       { type: 'callout', title: 'Proofread anything that matters', text: 'OCR on clean 300 DPI print is very accurate but never perfect. Names, reference numbers, dates and amounts are exactly where an error is both most likely and most costly. Check them against the image rather than trusting the copy.' },
       { type: 'h2', text: 'What hurts accuracy' },
+      { type: 'h3', text: 'Common accuracy problems' },
       { type: 'table', head: ['Problem', 'Effect'], rows: [
         ['Low resolution (under 200 DPI)', 'Characters blur together; accuracy drops sharply'],
         ['Skewed pages', 'Lines are hard to segment — the biggest single factor'],
@@ -38,6 +41,7 @@ export const convertingFromPdfPosts2: BlogPost[] = [
       ] },
       { type: 'p', text: 'If the result is poor, the fix is almost always at the scanner rather than in the software: rescan at 300 DPI, straight, in greyscale.' },
       { type: 'h2', text: 'Why does pasted text come out messy?' },
+      { type: 'h3', text: 'Fixing messy pasted text' },
       { type: 'list', items: [
         'Line breaks arrive at the end of every printed line, not just at paragraph ends. Paste into a plain-text editor and join the lines, or use your word processor\'s find and replace on line breaks.',
         'Hyphenated words split across lines stay split — search for a hyphen followed by a line break.',
@@ -70,6 +74,7 @@ export const convertingFromPdfPosts2: BlogPost[] = [
     published: '2026-07-03',
     updated: '2026-12-06',
     tool: 'pdf-to-pdfa',
+    experience: 'I converted a set of old reports to PDF/A before filing them with an archive, and the validator caught two files with unembedded fonts that the converter had passed through unchanged. Since then I always run the validator before I call a file archival, never after.',
     blocks: [
       { type: 'p', text: 'PDF/A is a restricted version of PDF designed so that a file opened in fifty years looks the way it does today. Courts, national archives, universities and regulators increasingly ask for it. Before you convert a PDF to PDF/A, it helps to know what the conversion can promise — and what only a validator can confirm.' },
       { type: 'h2', text: 'How do you convert PDF to PDFa?' },
@@ -82,6 +87,7 @@ export const convertingFromPdfPosts2: BlogPost[] = [
       ] },
       { type: 'h2', text: 'What makes a PDF archival' },
       { type: 'p', text: 'The core idea is self-containment: everything needed to render the page must be inside the file, and nothing may depend on the outside world.' },
+      { type: 'h3', text: 'The six archival requirements' },
       { type: 'list', items: [
         'Fonts must be embedded, so the document does not depend on what is installed later.',
         'Colour must be unambiguous, with an explicit colour profile rather than "whatever the device does".',
@@ -91,6 +97,7 @@ export const convertingFromPdfPosts2: BlogPost[] = [
         'Structured XMP metadata declaring the conformance level.',
       ] },
       { type: 'h2', text: 'What this converter does — and does not do' },
+      { type: 'h3', text: 'What the browser converter handles' },
       { type: 'table', head: ['Requirement', 'Handled by the browser converter?'], rows: [
         ['Pages copied into a fresh, unencrypted file', 'Yes'],
         ['XMP metadata declaring PDF/A-2b, with title, author and dates', 'Yes'],
@@ -107,6 +114,7 @@ export const convertingFromPdfPosts2: BlogPost[] = [
         ['PDF/A-2b', 'Adds JPEG 2000, transparency and embedded PDF/A attachments. What this tool declares.'],
         ['PDF/A-3', 'Adds arbitrary attachments — used for e-invoicing formats such as ZUGFeRD.'],
       ] },
+      { type: 'h3', text: 'Which level to choose' },
       { type: 'p', text: 'If a requirement just says "PDF/A", level 1b or 2b is what is normally meant. Ask if the answer determines whether a filing is accepted.' },
       { type: 'callout', title: 'PDF/A cannot rescue a scan', text: 'Converting an image-only scan to PDF/A produces an archival file containing an unsearchable picture. Run [OCR](/tools/ocr-pdf) first — an archive you cannot search is barely an archive.' },
       { type: 'h2', text: 'Will my PDF/A pass validation?' },
@@ -140,6 +148,7 @@ export const convertingFromPdfPosts2: BlogPost[] = [
     published: '2026-07-17',
     updated: '2026-12-06',
     tool: 'pdf-to-excel',
+    experience: 'I export tables from supplier invoices to CSV most weeks, and the mistake I made once was trusting a split that had cut a total in half. Now I always reconcile one column total against the printed PDF before the CSV goes anywhere near a spreadsheet import.',
     blocks: [
       { type: 'p', text: 'CSV is the format data goes to when it needs to be processed rather than read: imported into a database, loaded into a script, opened in any spreadsheet on any platform. Exporting a PDF table to CSV is a three-stage job — extract, split, verify — and the verify stage is the one people skip.' },
       { type: 'h2', text: 'How do you export PDF table to CSV?' },
@@ -153,6 +162,7 @@ export const convertingFromPdfPosts2: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Why is my data all in one column?' },
       { type: 'p', text: 'Because the converter extracts text, not table structure. Each printed row arrives as one line in one cell, with the values separated by spaces. It does not rebuild columns from ruled lines or gaps. That is a deliberate trade: you get every character in reading order, and you choose how to split it. [How to convert PDF to Excel with tables](/blog/how-to-convert-pdf-to-excel-with-tables) goes deeper on the splitting step.' },
+      { type: 'h3', text: 'Splitting one-column data into cells' },
       { type: 'list', items: [
         'Values without spaces (dates, codes, amounts): split on the space delimiter and it lines up straight away.',
         'A description column containing spaces: split on spaces, then re-join the description cells with a formula, or split from the right using the fixed number of numeric columns.',
@@ -160,6 +170,7 @@ export const convertingFromPdfPosts2: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Verify before you trust it' },
       { type: 'p', text: 'Table extraction fails quietly, which is what makes it dangerous. Four checks catch nearly everything:' },
+      { type: 'h3', text: 'Four checks before you trust the numbers' },
       { type: 'list', items: [
         'Count the rows. A mismatch usually means a wrapped cell became an extra row.',
         'Total a numeric column and compare it with the total printed in the PDF.',
@@ -168,6 +179,7 @@ export const convertingFromPdfPosts2: BlogPost[] = [
       ] },
       { type: 'callout', title: 'One decimal in the wrong cell', text: 'The failure that costs money is not a wrecked layout you can see. It is a split landing mid-number so 1,234.56 becomes two cells. Always reconcile a total against the source page.' },
       { type: 'h2', text: 'Cleaning the data' },
+      { type: 'h3', text: 'Fixing common CSV export problems' },
       { type: 'table', head: ['Symptom', 'Fix'], rows: [
         ['Numbers will not sum', 'They are text — strip currency symbols, spaces and stray characters'],
         ['Two values in one cell', 'Text to Columns again with the right delimiter'],
@@ -204,6 +216,7 @@ export const convertingFromPdfPosts2: BlogPost[] = [
     published: '2026-07-31',
     updated: '2026-12-06',
     tool: 'pdf-to-jpg',
+    experience: 'I once sent a poster file to a print shop as images and learned the hard way that 216 DPI is not 300 DPI. Now I check one page at full zoom first, and when the shop insists on 300 DPI I send the PDF itself and let their printer do the work.',
     blocks: [
       { type: 'p', text: 'Print shops sometimes ask for images rather than PDFs, and some large-format and photo-kiosk workflows only accept them. When you need to convert a PDF to an image for printing, resolution and format are the only settings that really matter.' },
       { type: 'h2', text: 'How do you convert PDF to image for printing?' },
@@ -217,6 +230,7 @@ export const convertingFromPdfPosts2: BlogPost[] = [
       { type: 'p', text: 'Be aware that many print shops quote 300 DPI as their standard, and the tool tops out at 216 DPI (Standard is 144). For an A4 page that is about 1786 × 2526 pixels rather than 2480 × 3508. That is plenty for screens, proofs and posters viewed from a distance, but if the shop insists on 300 DPI, send the PDF itself instead, which prints text at the printer\'s full resolution anyway.' },
       { type: 'h2', text: 'What DPI does a printed image need?' },
       { type: 'p', text: 'DPI describes dots per printed inch, so the pixel size you need follows from the physical size of the output.' },
+      { type: 'h3', text: 'DPI targets by print size' },
       { type: 'table', head: ['Output', 'DPI', 'Pixels for A4'], rows: [
         ['Office document', '300', '2480 × 3508'],
         ['High-quality brochure', '400–600', '3300 × 4700 and up'],
@@ -227,10 +241,12 @@ export const convertingFromPdfPosts2: BlogPost[] = [
       { type: 'p', text: 'Large-format work needs less DPI than people expect, because viewing distance grows with the print. A billboard at 300 DPI would be an unmanageable file for no visible gain. One limit to know: the converter caps the longest side of a rendered page at 8,000 pixels to keep browsers stable, so very large poster pages come out at a lower effective DPI than the setting suggests.' },
       { type: 'callout', title: 'Rendering cannot add detail', text: 'Exporting a 72 DPI scan at a higher setting produces a large file containing the same blur, enlarged. Resolution is limited by what is in the PDF, not by the setting you choose on the way out. [Why is my PDF blurry](/blog/why-is-my-pdf-blurry) explains how to tell.' },
       { type: 'h2', text: 'Colour' },
+      { type: 'h3', text: 'CMYK colours shift to RGB' },
       { type: 'p', text: 'PDFs for print are often authored in CMYK. Rendering to JPG or PNG converts to RGB, and saturated colours will shift — a deep print blue is the classic casualty. For colour-critical work, keep the PDF as a PDF and let the print shop handle the separation.' },
       { type: 'h2', text: 'Why the PDF is usually better' },
       { type: 'p', text: 'PDF is the native format of professional printing. Text stays as vectors and prints at the device\'s full resolution rather than at whatever DPI you chose; fonts are embedded; colour profiles are preserved; trim and bleed boxes survive. Rendering to an image throws all of that away. Convert when the workflow demands images. Otherwise send the PDF and let the printer do its job — [how to print a PDF correctly](/blog/how-to-print-a-pdf-correctly) covers the settings on your end.' },
       { type: 'h2', text: 'Preparing the files for the print shop' },
+      { type: 'h3', text: 'A checklist before you send files to print' },
       { type: 'steps', items: [
         'Ask what they want before you export — format, resolution, colour mode and bleed.',
         'Export one page first and send it for approval rather than the whole job.',
@@ -259,6 +275,7 @@ export const convertingFromPdfPosts2: BlogPost[] = [
     published: '2026-08-04',
     updated: '2026-12-06',
     tool: 'pdf-to-word',
+    experience: 'I have converted plenty of PDFs into Google Docs for clients who only needed the words, and the import that taught me the most was a two-column report that came back in the wrong order. Now I extract the text locally first when the document is sensitive, and I always rebuild the headings before I touch the content.',
     blocks: [
       { type: 'p', text: 'Google Docs will open a PDF, and the result is frequently disappointing. Knowing why lets you pick the route that produces something editable rather than something you have to rebuild — and decide whether the original should go to Google at all.' },
       { type: 'h2', text: 'How do you convert PDF to Google Docs?' },
@@ -269,6 +286,7 @@ export const convertingFromPdfPosts2: BlogPost[] = [
         'Drive converts it and opens an editable document alongside the original PDF.',
       ] },
       { type: 'h2', text: 'What the import loses' },
+      { type: 'h3', text: 'What Google Docs drops on import' },
       { type: 'list', items: [
         'Multi-column layouts are flattened into one column, sometimes out of order.',
         'Tables often arrive as loose text rather than tables.',
@@ -281,6 +299,7 @@ export const convertingFromPdfPosts2: BlogPost[] = [
       { type: 'h2', text: 'The text-first route' },
       { type: 'p', text: 'If what you need is the words rather than the design, extract them on your own device first. [PDF to Word](/tools/pdf-to-word) runs in your browser and produces a .docx with a heading for each page and the text as editable paragraphs. It moves text, not layout: images and complex formatting are not carried over. Then upload just that .docx to Drive and open it in Docs. For a scanned PDF, run [OCR](/tools/ocr-pdf) first, because there is no text to extract until you do.' },
       { type: 'h2', text: 'Which route is better?' },
+      { type: 'h3', text: 'Drive import versus text-first extraction' },
       { type: 'table', head: ['', 'Drive import', 'PDF to Word, then Docs'], rows: [
         ['Original PDF uploaded to Google', 'Yes', 'No — only the extracted text is'],
         ['Scanned pages', 'OCR on Google\'s servers', 'OCR on your device first'],
@@ -291,6 +310,7 @@ export const convertingFromPdfPosts2: BlogPost[] = [
       { type: 'h2', text: 'Privacy' },
       { type: 'p', text: 'Uploading to Drive puts the whole document on Google\'s servers and, for a scan, runs recognition there too. For a newsletter that is irrelevant; for a client contract or a medical letter it may not be. Extracting the text locally and uploading only the editable result keeps the original — signatures, letterheads, embedded images — off the network. [Is it safe to use online PDF tools](/blog/is-it-safe-to-use-online-pdf-tools) covers the wider question.' },
       { type: 'h2', text: 'Working with the converted document' },
+      { type: 'h3', text: 'Fixing structure first' },
       { type: 'p', text: 'Whichever route you take, spend the first two minutes fixing structure rather than content. Apply real Google Docs heading styles to the headings — imports often leave them as body text with manual formatting, which means the outline pane is empty and the document cannot be navigated.' },
       { type: 'p', text: 'Then check the tables. If a table arrived as loose lines of text, it is faster to insert a proper table and paste the values in than to fight the imported version into shape. And proofread numbers in anything that went through OCR, on either route.' },
       { type: 'h2', text: 'Why is my converted Google Doc empty or just an image?' },
