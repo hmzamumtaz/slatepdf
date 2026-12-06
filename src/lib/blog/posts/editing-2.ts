@@ -340,6 +340,7 @@ export const editingPosts2: BlogPost[] = [
       { q: 'What size should header text be?', a: '8–9pt. Smaller than the body text, so it reads as furniture rather than content.' },
       { q: 'Will a header or footer overlap my content?', a: 'It can, on pages with narrow margins. Check the whole document, not just the first page.' },
       { q: 'Is a confidentiality footer legally meaningful?', a: 'It evidences that the recipient was told. It does not prevent anything on its own.' },
+      { q: 'How do I add page numbers to a PDF?', a: 'Use the Add Page Numbers tool: pick a top or bottom position, a format such as 1, Page 1 or 1 of N, and a starting number, and every page is numbered in one pass. It runs in your browser, so you can edit a PDF online without uploading it.' },
     ],
     related: ['how-to-add-page-numbers-to-a-pdf', 'how-to-add-a-watermark-to-a-pdf', 'how-to-add-text-to-a-pdf'],
   },

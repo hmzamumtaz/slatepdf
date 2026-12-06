@@ -44,7 +44,7 @@ export const newPosts28: BlogPost[] = [
       { type: 'callout', title: 'Don’t take our word for it — test it', text: 'Open your browser’s developer tools (F12), switch to the Network tab and run any Slate PDF tool. You will not see a request the size of your file. Or load the page, turn on airplane mode and run the tool: it still works. Our verification guide lists every request the site makes.' },
       { type: 'h2', text: 'How to switch: the same jobs, step by step' },
       { type: 'steps', items: [
-        'Merge: open [Merge PDF](/tools/merge-pdf), add up to 20 PDFs in the order you want them, click Merge PDFs and download.',
+        'Merge PDF files: open [Merge PDF](/tools/merge-pdf), add up to 20 PDFs in the order you want them, click Merge PDFs and download.',
         'Compress: open [Compress PDF](/tools/compress-pdf), type the size you need (for example 2 MB for an email limit) or pick a preset, then download.',
         'Convert: Word, Excel, PowerPoint and image files go to PDF with the matching tool; PDF to Word, Excel, PowerPoint and JPG go the other way.',
         'Several jobs on one document: open the [PDF Workspace](/tools/pdf-workspace) to edit, redact, sign, stamp and password-protect without downloading in between.',

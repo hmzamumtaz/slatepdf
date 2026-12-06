@@ -3,12 +3,12 @@ import type { BlogPost } from '../types';
 export const organizingPosts: BlogPost[] = [
   {
     slug: 'how-to-delete-pages-from-a-pdf',
-    title: 'How to Delete Pages From a PDF (Free, No Upload)',
-    description: 'How to delete pages from a PDF: type the page numbers, preview what is left, and download a trimmed copy. Free, in your browser, nothing uploaded.',
-    keyword: 'how to delete pages from a pdf',
+    title: 'How to Remove Pages From a PDF (Free, No Upload)',
+    description: 'Remove pages from a PDF: type the page numbers, preview what is left, and download a trimmed copy. Free, in your browser, nothing uploaded.',
+    keyword: 'remove pages from pdf',
     category: 'Merging & Organizing',
     published: '2026-03-02',
-    updated: '2026-10-13',
+    updated: '2026-12-06',
     tool: 'remove-pages',
     experience: 'I have trimmed blank backs and duplicate pages out of scanned bundles, and the rule I keep is listing every page number in one go before I touch anything. Deleting one page at a time renumbers everything after it, and I have re-done a forty-page file because of that mistake.',
     blocks: [
@@ -64,6 +64,7 @@ export const organizingPosts: BlogPost[] = [
       { q: 'How do I delete the last page of a PDF?', a: 'Enter its number. The tool shows the total page count once your file loads, so on a 30-page file you type 30.' },
       { q: 'Can I delete pages from a password-protected PDF?', a: 'Only after unlocking it. The tool needs to read the page structure, which encryption prevents until the password is removed.' },
       { q: 'Will the recipient know pages were removed?', a: 'Nothing in the file marks the deletion, but printed page numbers in headers or footers will skip. Renumber the pages if that matters.' },
+      { q: 'How do I remove pages from a PDF and merge what is left?', a: 'Delete the unwanted pages, download the trimmed file, then merge PDF files with the Merge PDF tool if you need to combine it with another document. Both steps run in your browser, so nothing is uploaded.' },
     ],
     related: ['how-to-remove-blank-pages-from-a-pdf', 'extract-pages-from-pdf', 'how-to-redact-a-pdf-properly'],
   },
@@ -203,7 +204,7 @@ export const organizingPosts: BlogPost[] = [
     category: 'Merging & Organizing',
     published: '2026-05-05',
     updated: '2026-12-06',
-    tool: 'remove-pages',
+    tool: 'remove-blank-pages',
     experience: 'I have cleaned duplex scans where every second page was blank, and the shortcut that works is typing the even numbers in one list rather than deleting page by page. I still count the pages before and after, because a file that should have twenty pages and has nineteen has lost a real one.',
     blocks: [
       { type: 'p', text: 'Blank pages are the tax on duplex scanning. Feed twenty single-sided sheets through a two-sided scanner and you get a forty-page PDF, half of it empty. They waste paper when printed, pad the file, and make the document look careless. Here is how to remove blank pages from a PDF in one clean pass.' },
@@ -242,7 +243,7 @@ export const organizingPosts: BlogPost[] = [
       { type: 'h3', text: 'Scanned blanks are full-page images' },
       { type: 'p', text: 'On a scanned document, a lot — those blank pages are full-page images like any other, so they cost roughly what a printed page costs. On a text document exported from Word, almost nothing, because an empty page carries essentially no content. Remove them for tidiness there, not for size. If the scan is still heavy afterwards, [compress the scanned PDF](/blog/how-to-compress-a-scanned-pdf) as the final step.' },
       { type: 'h2', text: 'Preventing them next time' },
-      { type: 'p', text: 'At the scanner, switch to single-sided mode when your originals are single-sided, or turn on blank-page skipping if the hardware offers it. In Word, turn on paragraph marks and delete the stray empty paragraphs or section break at the end of the document before you export.' },
+      { type: 'p', text: 'At the scanner, switch to single-sided mode when your originals are single-sided, or turn on blank-page skipping if the hardware offers it. In Word, turn on paragraph marks and delete the stray empty paragraphs or section break at the end of the document before you export. If the blanks came from combining several scans, merge PDF files only after each source is clean, so the blanks never enter the combined file.' },
       { type: 'callout', title: 'Test this before you trust it', text: 'Write down the page count before and after. Forty pages minus twenty blanks must leave twenty. If it leaves nineteen, a real page went with the blanks — go back to the original, which the tool never modifies, and redo the list.' },
     ],
     faqs: [

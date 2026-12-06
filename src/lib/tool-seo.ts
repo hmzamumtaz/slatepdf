@@ -27,7 +27,7 @@ const toolSeo: Record<string, {
     title: 'Merge PDF — Combine Multiple PDFs Into One (Free Online)',
     h1: 'Merge PDF Files Online Free',
     description: 'Merge PDF free: combine two or more PDF files into a single document. No sign-up, no watermarks. Merging happens in your browser, files are never uploaded.',
-    keywords: ['merge pdf', 'combine pdf', 'join pdf', 'merge pdf files free', 'combine pdf online'],
+    keywords: ['merge pdf', 'combine pdf', 'join pdf', 'merge pdf files free', 'combine pdf online', 'merge pdf online free', 'merge pdf without uploading'],
     faqs: [
       { q: 'How many PDFs can I merge at once?', a: 'Up to 20 files per merge, with no size cap beyond your device memory. For more, merge in batches of 20, then merge the results together.' },
       { q: 'Does merging reduce PDF quality?', a: 'No. A correct merge copies each page object into a new document without re-encoding images or text. Your pages remain identical to the originals.' },
@@ -38,7 +38,7 @@ const toolSeo: Record<string, {
     title: 'Split PDF — Separate a PDF Into Individual Pages',
     h1: 'Split PDF Into Separate Pages Free',
     description: 'Split PDF free: break a PDF into single pages or custom page ranges. Browser-based, no upload required. Download individual pages or groups instantly.',
-    keywords: ['split pdf', 'separate pdf', 'split pdf into pages', 'extract pdf pages', 'divide pdf'],
+    keywords: ['split pdf', 'separate pdf', 'split pdf into pages', 'split pdf pages', 'extract pdf pages', 'divide pdf'],
     faqs: [
       { q: 'How do I split a PDF into specific page ranges?', a: 'Enter ranges like 1-5, 10, 15-20. The tool splits the document into separate files for each range.' },
       { q: 'Does splitting reduce quality?', a: 'No. Splitting copies whole page objects into new documents. Text stays selectable and images keep their original resolution.' },
@@ -82,7 +82,7 @@ const toolSeo: Record<string, {
     title: 'Compress PDF — Shrink a PDF to the Size You Need (Free)',
     h1: 'Compress PDF Online Free',
     description: 'Compress PDF free: shrink a PDF to a target size in MB or KB. A lossless rebuild is tried first; pages become images only when needed. No upload, no sign-up.',
-    keywords: ['compress pdf', 'reduce pdf size', 'shrink pdf', 'pdf compressor free', 'compress pdf without losing quality'],
+    keywords: ['compress pdf', 'reduce pdf size', 'shrink pdf', 'pdf compressor free', 'compress pdf without losing quality', 'compress pdf online'],
     faqs: [
       { q: 'Will compressing a PDF reduce its quality?', a: 'It depends on the size you ask for. The tool first tries a lossless rebuild that changes nothing visible. If that is not small enough, it redraws each page as an image at the highest resolution that fits your target, with an invisible text layer so the text stays searchable. A generous target looks identical; a very small one looks softer.' },
       { q: 'How much smaller will my PDF get?', a: 'It depends on the file, so the tool promises no percentage: you set the target. If a lossless rebuild cannot reach it, pages are re-rendered as images at gradually lower quality until the file fits, and the result shows the size actually achieved.' },
@@ -115,7 +115,7 @@ const toolSeo: Record<string, {
     title: 'OCR PDF — Extract Text From Scanned Documents',
     h1: 'OCR PDF: Extract Text From Scanned PDFs Free',
     description: 'OCR PDF free: make scanned PDFs searchable with OCR, an invisible text layer you can search, select and copy. Pick up to 3 of 44 languages. No upload.',
-    keywords: ['ocr pdf', 'extract text from scanned pdf', 'scanned pdf to text', 'pdf ocr free'],
+    keywords: ['ocr pdf', 'ocr pdf online', 'extract text from scanned pdf', 'scanned pdf to text', 'pdf ocr free'],
     faqs: [
       { q: 'What is OCR?', a: 'Optical Character Recognition (OCR) analyzes images of text and converts them into actual text characters, making scanned documents searchable and selectable.' },
       { q: 'How accurate is OCR?', a: 'It depends on the scan. Sharp, well-lit, straight pages of printed text read well; low resolution, handwriting, skew or noise cause more errors. Check important text against the page image before relying on it.' },
@@ -137,7 +137,7 @@ const toolSeo: Record<string, {
     title: 'Scan to PDF Online Free — Camera Scanner, No App',
     h1: 'Scan to PDF Online Free',
     description: 'Scan to PDF online free with your phone camera: auto edge detection, crop, filters, OCR, ID and book modes. No app, no sign-up, no upload.',
-    keywords: ['scan to pdf online', 'scan document to pdf free', 'online camera scanner', 'scan to pdf no app', 'document scanner online', 'scan pdf'],
+    keywords: ['scan to pdf online', 'scan documents online', 'scan document to pdf free', 'online camera scanner', 'scan to pdf no app', 'document scanner online', 'scan pdf'],
     faqs: [
       { q: 'Do I need an app or a scanner to make a PDF?', a: 'No. Open this page on your phone and point the camera at the page. It finds the edges, captures the page when you hold steady, straightens it and cleans up shadows. You can also import photos you already took.' },
       { q: 'Is my scanned document uploaded to a server?', a: 'No. The camera stream, page detection, filters and PDF creation all run in your browser. Pages are kept on this device so a reload does not lose them. The only download is the text-recognition language model, fetched once if you turn on OCR.' },
@@ -196,7 +196,7 @@ const toolSeo: Record<string, {
     title: 'PDF to JPG — Convert PDF Pages to Images Free',
     h1: 'PDF to JPG: Convert PDF Pages to Images Free',
     description: 'PDF to JPG free: convert every page of a PDF to a JPG or PNG image at 144 or 216 DPI. No sign-up, no watermarks, and the PDF never leaves your browser.',
-    keywords: ['pdf to jpg', 'pdf to image', 'pdf to jpeg', 'convert pdf to jpg', 'pdf pages to images'],
+    keywords: ['pdf to jpg', 'pdf to jpg free', 'pdf to image', 'pdf to jpeg', 'convert pdf to jpg', 'pdf pages to images'],
     faqs: [
       { q: 'What resolution will the images be?', a: 'Pages are rendered at 144 DPI (Standard) or 216 DPI (High), whatever the source. High gives sharper text and larger files.' },
       { q: 'Can I convert specific pages?', a: 'Every page is converted. To get only some pages, run Extract Pages first and convert that file, or download just the page images you need.' },
@@ -207,7 +207,7 @@ const toolSeo: Record<string, {
     title: 'PDF to Word — Convert PDF to Editable DOCX Free',
     h1: 'PDF to Word: Convert PDF to Editable DOCX Free',
     description: 'PDF to Word: turn the text of a PDF into an editable Word file (DOCX), page by page. Free, runs in your browser, no sign-up and no upload.',
-    keywords: ['pdf to word', 'pdf to docx', 'convert pdf to word', 'pdf to editable'],
+    keywords: ['pdf to word', 'pdf to docx', 'convert pdf to word', 'convert pdf to word free', 'pdf to editable'],
     faqs: [
       { q: 'Will the Word file keep the layout and images?', a: 'No. It carries the text across as editable headings and paragraphs, with a heading for each page; images and complex layouts are not rebuilt. It is built for reusing the words, not for a look-alike copy.' },
       { q: 'Does this work on scanned PDFs?', a: 'Scanned PDFs need OCR first to extract the text. Run OCR, then convert the result to Word for best results.' },
@@ -328,7 +328,7 @@ const toolSeo: Record<string, {
     title: 'Redact PDF Free — Black Out Text, No Upload',
     h1: 'Redact PDF Online Free',
     description: 'Redact PDF free in your browser: black out or censor names, numbers and signatures so they are permanently removed. No upload, no account, no watermark.',
-    keywords: ['redact pdf', 'redact pdf free', 'black out pdf', 'censor pdf', 'pdf redaction tool', 'redact pdf without uploading'],
+    keywords: ['redact pdf', 'redact pdf free', 'redact pdf online', 'black out pdf', 'censor pdf', 'pdf redaction tool', 'redact pdf without uploading'],
     faqs: [
       { q: 'Is redaction permanent?', a: 'Yes. Every page you mark is re-drawn as a flat image with your black boxes burned in, so the text, images and hidden layers underneath are not carried into the new file. Pages you do not mark are copied across untouched.' },
       { q: 'Can redacted content be recovered?', a: 'No. Unlike drawing a black rectangle over text, which leaves the text underneath selectable, the marked pages are rebuilt from a blacked-out image and the original page content is discarded. Test it: try to copy from a redacted area — nothing comes back.' },
@@ -476,8 +476,8 @@ const toolSeo: Record<string, {
   'pdf-to-html': {
     title: 'PDF to HTML — Convert PDF to a Web Page Free',
     h1: 'PDF to HTML: Convert PDF to a Web Page Free',
-    description: 'Turn a PDF into a plain HTML page, one section per PDF page. Free, no sign-up, no upload — the text never leaves your browser.',
-    keywords: ['pdf to html', 'convert pdf to html', 'pdf to webpage', 'pdf to html converter'],
+    description: 'Turn a PDF into a plain HTML page, one section per PDF page, free in your browser. No sign-up, no upload: the text never leaves your device.',
+    keywords: ['pdf to html', 'convert pdf to html', 'how to convert pdf to html', 'pdf to webpage', 'pdf to html converter'],
     faqs: [
       { q: 'Will the HTML look like the PDF?', a: 'No. It moves the words, not the layout: each PDF page becomes a section with its text as paragraphs. Images and exact formatting are not carried over.' },
       { q: 'What can I do with the HTML file?', a: 'Open it in any browser, paste it into a website or a content editor, or use it as the starting point for a web page built from a document.' },
@@ -498,8 +498,8 @@ const toolSeo: Record<string, {
   'edit-metadata': {
     title: 'Edit PDF Metadata — Change Title, Author & Keywords',
     h1: 'Edit PDF Metadata: Change Title, Author and Keywords',
-    description: 'Change a PDF title, author, subject and keywords in your browser. Free, no sign-up, no upload.',
-    keywords: ['edit pdf metadata', 'change pdf title', 'pdf metadata editor', 'edit pdf properties'],
+    description: 'Edit PDF metadata free in your browser: change a PDF title, author, subject and keywords, then download the updated file. No sign-up, no upload.',
+    keywords: ['edit pdf metadata', 'how to edit pdf metadata', 'change pdf title', 'pdf metadata editor', 'edit pdf properties'],
     faqs: [
       { q: 'Where does the title show up?', a: 'In the PDF reader tab or title bar, in file searches, and in search results when the PDF is indexed. A clear title helps people find the document.' },
       { q: 'Does editing metadata change the document itself?', a: 'No. The pages, text and images stay exactly as they are — only the information stored about the document changes.' },
@@ -554,8 +554,8 @@ const toolSeo: Record<string, {
   'text-to-pdf': {
     title: 'Text to PDF — Turn Plain Text into a PDF Free',
     h1: 'Text to PDF: Turn Plain Text Into a PDF Free',
-    description: 'Type or paste plain text and turn it into a PDF document in your browser. Free, no sign-up, no upload, no watermark.',
-    keywords: ['text to pdf', 'txt to pdf', 'convert text to pdf', 'plain text to pdf'],
+    description: 'Type or paste plain text and turn it into a PDF document in your browser. Free, no sign-up, no upload, no watermark, with clean A4 output. No account needed.',
+    keywords: ['text to pdf', 'txt to pdf', 'convert text to pdf', 'how to convert text to pdf', 'plain text to pdf'],
     faqs: [
       { q: 'Can I format the text?', a: 'No. This tool turns plain text into a clean PDF — headings and bold are not carried over. For styled documents, use Word to PDF or HTML to PDF instead.' },
       { q: 'What about long text?', a: 'It flows across as many pages as it needs, with a title on the first page if you add one.' },
@@ -576,8 +576,8 @@ const toolSeo: Record<string, {
   'bates-numbering': {
     title: 'Bates Numbering — Stamp Sequential Numbers on PDF',
     h1: 'Bates Numbering: Stamp Sequential Numbers on PDF',
-    description: 'Bates-stamp every page of a PDF with a prefix and a zero-padded running number. Free, no sign-up, no upload.',
-    keywords: ['bates numbering', 'bates stamp pdf', 'bates numbers pdf', 'number pdf pages sequentially'],
+    description: 'Bates-stamp every page of a PDF with a prefix and a zero-padded running number. Free, no sign-up, no upload, and the file never leaves your browser.',
+    keywords: ['bates numbering', 'bates numbering pdf', 'bates stamp pdf', 'bates numbers pdf', 'number pdf pages sequentially'],
     faqs: [
       { q: 'What is Bates numbering?', a: 'A way of stamping every page of a document set with a unique sequential number — for example EXHIBIT-00042 — so pages can be identified and referenced in legal and discovery work.' },
       { q: 'Can I choose the prefix and the starting number?', a: 'Yes. Set any prefix, the number to start from, how many digits to pad to, and where on the page the stamp goes.' },
@@ -587,8 +587,8 @@ const toolSeo: Record<string, {
   'alternate-mix': {
     title: 'Alternate & Mix PDF — Interleave Two PDFs Free',
     h1: 'Alternate Mix PDF: Interleave Two PDFs Free',
-    description: 'Interleave the pages of two PDFs — page 1 of each, then page 2 of each — into one file. Free, no sign-up, no upload.',
-    keywords: ['alternate mix pdf', 'interleave pdf pages', 'mix pdf pages', 'merge pdf alternating'],
+    description: 'Interleave the pages of two PDFs, page 1 of each, then page 2 of each, into one file. Free, no sign-up, no upload, and nothing leaves your browser.',
+    keywords: ['alternate mix pdf', 'interleave pdf pages', 'how to interleave pages from two pdfs', 'mix pdf pages', 'merge pdf alternating'],
     faqs: [
       { q: 'What if the two PDFs have different lengths?', a: 'The shorter one runs out first; the longer one remaining pages go at the end, in order.' },
       { q: 'Which document comes first?', a: 'The first document you add supplies page 1, the second supplies page 2, and they keep alternating from there.' },
@@ -609,8 +609,8 @@ const toolSeo: Record<string, {
   'grayscale-pdf': {
     title: 'Grayscale PDF — Convert PDF to Black & White Free',
     h1: 'Grayscale PDF: Convert PDF to Black and White Free',
-    description: 'Turn a colour PDF black and white, page by page. Free, no sign-up, no upload — the file never leaves your browser.',
-    keywords: ['grayscale pdf', 'convert pdf to black and white', 'pdf to grayscale', 'make pdf black and white'],
+    description: 'Convert a PDF to grayscale free in your browser: turn every colour page into shades of grey for cheaper printing. No sign-up, no upload. No account needed.',
+    keywords: ['grayscale pdf', 'convert pdf to black and white', 'pdf to grayscale', 'how to convert a pdf to grayscale', 'make pdf black and white'],
     faqs: [
       { q: 'Will the text still be selectable?', a: 'No. Pages are rebuilt as black-and-white images, so the text becomes part of the image. Use it for printing or sharing, not for editing text afterwards.' },
       { q: 'Does it work on scanned PDFs?', a: 'Yes. Scanned pages are already images, so they convert cleanly — often the whole point, for printing or faxing.' },
@@ -653,7 +653,7 @@ const toolSeo: Record<string, {
   'remove-blank-pages': {
     title: 'Remove Blank Pages — Delete Blank PDF Pages Free',
     h1: 'Remove Blank Pages From PDF Free',
-    description: 'Find and delete the blank pages in a PDF — the ones scanners add by mistake. Free, no sign-up, no upload.',
+    description: 'Find and delete the blank pages in a PDF, the ones scanners add by mistake, in a single pass. Free, no sign-up, no upload, in your browser. No account needed.',
     keywords: ['remove blank pages pdf', 'delete blank pages pdf', 'remove blank pages from pdf', 'clean scanned pdf'],
     faqs: [
       { q: 'How does it know a page is blank?', a: 'It renders each page and measures how much ink is on it. Pages below the threshold are listed before anything is removed, so you see exactly what will go.' },

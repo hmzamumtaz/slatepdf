@@ -107,7 +107,7 @@ export const newPosts30: BlogPost[] = [
     keyword: 'nvc document upload size limit',
     category: 'Compressing',
     published: '2026-10-13',
-    updated: '2026-11-25',
+    updated: '2026-12-06',
     tool: 'compress-pdf',
     experience: 'I have helped family get civil documents under the 2 MB NVC limit, and the step people skip is checking the file after compression. I open the result, zoom to 100% on the smallest print, and only then upload it, because a blurry birth certificate earns a slower rejection than a large one.',
     blocks: [
@@ -139,7 +139,7 @@ export const newPosts30: BlogPost[] = [
       ] },
       { type: 'p', text: 'Why 1.8 MB and not 2.0? Operating systems and web forms do not always agree on what a megabyte is — some count 1,000,000 bytes, others 1,048,576 — and VisaJourney threads are full of people whose “1.99 MB” file was still rejected. A 10% margin costs you nothing visible and removes that argument entirely.' },
       { type: 'h2', text: 'Can you split a document to fit the NVC limit?' },
-      { type: 'p', text: 'Not as a first resort. NVC’s guidance is to scan all pages of a multi-page document together into a single file, so the officer reviews one complete document. Splitting a birth certificate across two uploads invites a “document incomplete” response. The State Department’s tips do allow a fallback: if you genuinely must use separate files, name them alike with a number at the end so the order is obvious. Treat that as the exception and compress first.' },
+      { type: 'p', text: 'Not as a first resort. NVC’s guidance is to scan all pages of a multi-page document together into a single file, so the officer reviews one complete document. Splitting a birth certificate across two uploads invites a “document incomplete” response. The State Department’s tips do allow a fallback: if you genuinely must use separate files, name them alike with a number at the end so the order is obvious. Treat that as the exception and compress first. If the file is several documents, merge PDF files first so the officer reviews one complete document, then compress the result under 2 MB.' },
       { type: 'h3', text: 'Long financial documents' },
       { type: 'p', text: 'The hard case is the long one — a joint sponsor’s tax return with all schedules, or several years of transcripts. Two megabytes across 30 pages is roughly 65 KB a page, which is tight for a colour scan but comfortable for a clean black-and-white printout. Delete any truly blank pages first, scan printed forms in greyscale if the original has no colour content, and only then compress.' },
       { type: 'h2', text: 'Why NVC uploads fail (and the fix for each)' },

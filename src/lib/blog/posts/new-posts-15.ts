@@ -193,7 +193,7 @@ export const newPosts15: BlogPost[] = [
     keyword: 'how to compress a pdf for whatsapp',
     category: 'Compressing',
     published: '2026-09-19',
-    updated: '2026-11-25',
+    updated: '2026-12-06',
     tool: 'compress-pdf',
     experience: 'I compress PDFs for WhatsApp whenever a scanned contract needs to reach someone on mobile data. The check I never skip is opening the compressed file on my own phone and zooming into the smallest print, because a file nobody can read is worse than a file that arrives late.',
     blocks: [
@@ -233,7 +233,7 @@ export const newPosts15: BlogPost[] = [
       { type: 'h2', text: 'What goes wrong' },
       { type: 'h3', text: 'Fixing WhatsApp compression problems' },
       { type: 'list', items: [
-        '“Could not reach target size”: the content cannot go that small and stay a PDF. Accept the smallest size offered, or split the document into two messages.',
+        '“Could not reach target size”: the content cannot go that small and stay a PDF. Accept the smallest size offered, or split the document into two messages. Photos sent as JPGs take the same route: turn them into a PDF with JPG to PDF first, then compress the result for WhatsApp.',
         'The PDF will not open in the compressor: it is password-protected. Remove the password first, compress, and protect it again if needed.',
         'Small print is blurry after compressing: the target was too aggressive. Compress the original again with a larger target — never compress the compressed copy.',
         'The recipient sees a grey box instead of the file: they have not downloaded it yet. Documents on mobile data often wait for a tap.',

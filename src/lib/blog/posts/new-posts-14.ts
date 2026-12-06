@@ -13,7 +13,7 @@ export const newPosts14: BlogPost[] = [
     tool: 'scan-pdf',
     experience: 'I scan contracts, receipts, and signed pages into PDFs from my phone several times a week. The camera tool that auto-detects and straightens the page before it captures is what turned scanning from a chore into a two-second habit for me.',
     blocks: [
-      { type: 'p', text: 'A document needs to become a PDF and the only thing near you is a phone. That is enough. A modern phone camera produces a perfectly good scan, and you can scan documents to PDF with your phone for free inside the browser, without installing a scanner app or signing up anywhere.' },
+      { type: 'p', text: 'A document needs to become a PDF and the only thing near you is a phone. That is enough. A modern phone camera produces a perfectly good scan, and you can scan documents online and save them as a PDF with your phone, free inside the browser, without installing a scanner app or signing up anywhere.' },
       { type: 'p', text: 'Here is the whole process, from the first page to a PDF you can send, plus the fixes for the things that usually go wrong.' },
       { type: 'h2', text: 'How do I scan documents to PDF with your phone?' },
       { type: 'p', text: 'Open a browser-based scanner such as Scan PDF on your phone and allow camera access. Hold the phone over the page: it finds the page edges and captures automatically when you hold steady. Turn to the next page and it captures again. Then review, tap Save PDF and download one multi-page PDF.' },
@@ -61,7 +61,7 @@ export const newPosts14: BlogPost[] = [
       ] },
       { type: 'p', text: 'Made a mistake? The undo button at the top steps back through your recent changes, and Revert puts one page back to how it was captured.' },
       { type: 'h2', text: 'Scan documents online from your computer' },
-      { type: 'p', text: 'You do not need a phone to scan documents online. Open the [Scan PDF](/tools/scan-pdf) tool on your computer and import the photos you already took — they get the same page detection, crop, filters and OCR as a camera capture — or use a webcam. That covers the common case the phone guide misses: a folder of receipt or contract photos that needs to become one clean, searchable PDF, with nothing uploaded anywhere.' },
+      { type: 'p', text: 'You do not need a phone to scan documents online. Open the [Scan PDF](/tools/scan-pdf) tool on your computer and import the photos you already took — they get the same page detection, crop, filters and OCR as a camera capture — or use a webcam. That covers the common case the phone guide misses: a folder of receipt or contract photos that needs to become one clean, searchable PDF, with nothing uploaded anywhere. Photos that start as JPGs work the same way: a JPG to PDF conversion turns each photo into a page, and the scanner then straightens and combines them.' },
       { type: 'h2', text: 'Choose the right save settings' },
       { type: 'h3', text: 'Page size, file size and OCR' },
       { type: 'list', items: [

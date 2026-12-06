@@ -13,8 +13,8 @@ export const newPosts: BlogPost[] = [
     tool: 'compress-pdf',
     experience: 'I compress scanned reports before emailing them, and the check I always run is zooming to 200% on one photo in the compressed file. If the detail holds at that zoom, the file is safe to send at the smaller size.',
     blocks: [
-      { type: 'p', text: 'Yes — you can shrink a PDF by 60–80% with no visible quality loss by down-sampling its images to 150 DPI and re-encoding them, which is what a browser compressor does. A ten-megabyte document typically comes out under two megabytes, with the text untouched. A PDF that is too large to email, upload to a portal, or store efficiently is a problem everyone hits eventually, and this guide explains exactly how to compress your file in a browser without installing anything.' },
-      { type: 'p', text: 'This guide explains what compression actually does to a PDF, why the quality usually survives, and exactly how to compress your file in a browser without installing anything.' },
+      { type: 'p', text: 'Yes — you can shrink a PDF by 60–80% with no visible quality loss by down-sampling its images to 150 DPI and re-encoding them, which is what a browser compressor does, and it is how you compress PDF online without handing your file to a server: the page that opens the tool does the shrinking on your device. A ten-megabyte document typically comes out under two megabytes, with the text untouched. A PDF that is too large to email, upload to a portal, or store efficiently is a problem everyone hits eventually, and this guide explains exactly how to compress your file in a browser without installing anything.' },
+      { type: 'p', text: 'This guide explains what compression actually does to a PDF, why the quality usually survives, and exactly how to compress your file in a browser without installing anything. The same browser-local approach works when you turn images into a document first: convert JPG to PDF, then compress the result.' },
       { type: 'h2', text: 'Can I compress a PDF online for free?' },
       { type: 'p', text: 'Yes. Open the [Compress PDF](/tools/compress-pdf) tool, drop your file in, pick a compression level and download the smaller file — no account, no watermark and no upload, because the work happens in your browser. Photo-heavy PDFs typically shrink 60-80% at the Recommended level with no visible quality loss; text-only files shrink less, because there is less to remove.' },
       { type: 'h2', text: 'Why PDFs get so large in the first place' },
@@ -79,6 +79,7 @@ export const newPosts: BlogPost[] = [
       { q: 'Does compression remove text or links?', a: 'It depends on the route. Lossless compression preserves everything — text, links, bookmarks and form fields. But if the file needs real shrinking, the compressor rebuilds each page as an image, which flattens form fields into pictures and drops links and bookmarks. Check the compressed file before sending it, and keep the original.' },
       { q: 'Is it possible to compress a PDF without re-saving it in a way that breaks form fields, links, or bookmarks?', a: 'Yes, if the compression is lossless: text, links, bookmarks and form fields all survive, because nothing is rebuilt. The breakage happens when a compressor rebuilds each page as an image to shrink the file — that flattens form fields into pictures and drops links and bookmarks. A browser compressor that re-encodes images rather than rebuilding pages keeps them intact. Check the compressed file before sending it: click a link, open a form field, and keep the original.' },
       { q: 'Can I compress many PDFs at once?', a: 'Not in the browser tool — it compresses one file at a time, in a few seconds each. For a hundred files, work through them one by one, or use a desktop batch tool such as Ghostscript, which can process a whole folder from the command line.' },
+      { q: 'How do I make a PDF smaller?', a: 'Open the Compress PDF tool, add the file and pick a target size or a compression level. Text stays untouched while images are down-sampled, so a 10 MB document often comes out under 2 MB. The work runs in your browser, so nothing is uploaded.' },
     ],
     related: ['how-to-compress-pdf-for-email-attachment', 'how-to-reduce-pdf-file-size-to-100kb', 'combine-pdf-files-without-losing-quality'],
   },
@@ -97,7 +98,7 @@ export const newPosts: BlogPost[] = [
     tool: 'jpg-to-pdf',
     experience: 'I convert JPGs to PDF when a form asks for one file instead of a dozen photos, and the mistake I made once was converting straight from thumbnails. Now I open the largest image first and check it is the full-resolution original, because a small preview converts into a small, blurry page.',
     blocks: [
-      { type: 'p', text: 'Converting a JPG to a PDF should not make your image look worse. If the result is blurrier, smaller, or oddly cropped, the tool compressed or re-sampled the image during conversion. A correct conversion wraps your image in a PDF container without touching the pixel data.' },
+      { type: 'p', text: 'Converting a JPG to a PDF should not make your image look worse. If the result is blurrier, smaller, or oddly cropped, the tool compressed or re-sampled the image during conversion. A correct conversion wraps your image in a PDF container without touching the pixel data. That is the whole point of a jpg to pdf conversion: the pixels stay exactly as they were, only the container changes.' },
       { type: 'p', text: 'Here is how to do it properly, what to check afterward, and how to handle multi-image conversions.' },
       { type: 'h2', text: 'Can I convert JPG to PDF for free online?' },
       { type: 'p', text: 'Yes. Open the [JPG to PDF](/tools/jpg-to-pdf) tool, drag in one or more JPG files and download the PDF — free, with no account and no upload, because the conversion runs in your browser. Each image becomes a page at its original resolution, so the PDF is pixel-identical to the photos you started with.' },
@@ -114,7 +115,7 @@ export const newPosts: BlogPost[] = [
       { type: 'p', text: 'This is the same principle as putting a photograph into a frame. The frame changes how you view it, not what the photograph looks like.' },
       { type: 'callout', title: 'The quality test', text: 'Open your original JPG and the resulting PDF side by side. Zoom to 200% on the same detail. If the PDF version is softer or blockier, the tool re-compressed your image. Use a different tool.' },
       { type: 'h2', text: 'Converting multiple JPGs into one PDF' },
-      { type: 'p', text: 'If you have several images — pages of a scanned document, photos of receipts, screenshots of a conversation — you can combine them into a single PDF in one step:' },
+      { type: 'p', text: 'If you have several images — pages of a scanned document, photos of receipts, screenshots of a conversation — you can combine them into a single PDF in one step: if you already have separate PDFs instead of images, merge PDF files with the Merge PDF tool and skip the conversion step.' },
       { type: 'h3', text: 'Combine several images in one pass' },
       { type: 'steps', items: [
         'Load all the JPGs into the converter at once.',

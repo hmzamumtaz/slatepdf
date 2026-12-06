@@ -12,7 +12,7 @@ export const mergingPosts: BlogPost[] = [
     tool: 'merge-pdf',
     experience: 'I merge CVs, invoices and signed forms into single files most weeks, and the mistake I made exactly once was merging in the order the files happened to be selected. Now I check the order in the list before I click merge, every time.',
     blocks: [
-      { type: 'p', text: 'To merge PDF files, open [Merge PDF](/tools/merge-pdf), add the files in the order you want them to appear, and download the combined document — free, in your browser, with nothing uploaded. It takes about fifteen seconds, and the pages run in the order you choose.' },
+      { type: 'p', text: 'To merge PDF files, open [Merge PDF](/tools/merge-pdf), add the files in the order you want them to appear, and download the combined document — merge PDF online free, in your browser, with nothing uploaded. It takes about fifteen seconds, and the pages run in the order you choose.' },
       { type: 'p', text: 'This guide covers the fastest way to do it, how to control the order the pages end up in, and what to check before you send the merged file to anyone.' },
       { type: 'h2', text: 'Merge PDF files in four steps' },
       { type: 'steps', items: [
@@ -180,7 +180,7 @@ export const mergingPosts: BlogPost[] = [
     experience: 'I split PDFs whenever a portal wants one page instead of the whole file, and I learned to write the ranges down before I type them. Page numbers mean position in the file, not the number printed on the page, and that distinction has caught me out before.',
     blocks: [
       { type: 'p', text: 'Splitting a PDF turns one file into several. You might need every page as its own file, or you might need three specific chunks — a cover letter, a report and an appendix — pulled out of a single scanned batch.' },
-      { type: 'p', text: 'Both are the same operation with different settings, and neither needs software installed.' },
+      { type: 'p', text: 'Both are the same operation with different settings, whether you split PDF pages one by one or in ranges, and neither needs software installed.' },
       { type: 'p', text: 'You can also download the [split PDF into separate pages data PDF](/resources/split-pdf-into-separate-pages-data.pdf) for this guide.' },
       { type: 'h2', text: 'Can you split a PDF online for free without uploading it?' },
       { type: 'p', text: 'Yes. Open the [Split PDF](/tools/split-pdf) tool, drop your file in, type the page ranges you want, and download the parts — the splitting happens in your browser, so the file is never uploaded, stored or seen by anyone else. There is no account, no watermark and no page cap; the practical limit is your device memory.' },
@@ -248,6 +248,7 @@ export const mergingPosts: BlogPost[] = [
       { q: 'Will the split files keep the original password?', a: 'No. Unlock the document first, split it, and apply protection to the resulting files if they need it.' },
       { q: 'Can I split a PDF by bookmarks or chapters?', a: 'Yes. Choose the By bookmark mode: every bookmark starts a new file, running from its page to the page before the next, and pages before the first bookmark become their own leading file. It needs a PDF with a real outline — if there are no bookmarks, split by page ranges instead.' },
       { q: 'Why is my split file bigger than a fair share of the original?', a: 'Because each new file embeds the fonts its pages need. Shared resources that were stored once in the original are now stored in every file that uses them.' },
+      { q: 'How do I split PDF pages and merge some back together?', a: 'Split the file into the pages you need, then merge PDF files with the Merge PDF tool in the order you want them. Both steps run in your browser, so nothing is uploaded at either step.' },
     ],
     related: ['how-to-merge-pdf-files', 'extract-pages-from-pdf', 'how-to-delete-pages-from-a-pdf', 'how-to-split-a-pdf-by-file-size', 'how-to-extract-odd-or-even-pages-from-a-pdf', 'split-pdf-into-separate-pages-methods'],
   },

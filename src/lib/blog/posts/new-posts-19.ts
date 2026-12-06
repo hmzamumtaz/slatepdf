@@ -9,11 +9,11 @@ export const newPosts19: BlogPost[] = [
     category: 'Converting',
     published: '2026-09-24',
     updated: '2026-12-06',
-    tool: 'pdf-to-jpg',
+    tool: 'pdf-to-png',
     experience: 'I render PDF pages to PNG for slides, and the choice I make first is the resolution. Standard is fine for a screen, but a chart that will be projected needs High, because a render cannot be sharpened afterwards.',
     blocks: [
       { type: 'p', text: 'A PDF page is drawn when it is displayed, so it is not stored as a picture you can drop into a slide, a design tool or a chat. To convert a PDF to a PNG image, you render each page to pixels — one PNG per page, in the same order as the document.' },
-      { type: 'h2', text: 'How do I convert a PDF to a PNG image?' },
+      { type: 'h2', text: 'How do I convert a PDF to PNG?' },
       { type: 'p', text: 'Open a PDF-to-image converter, add the PDF, choose PNG as the format and pick a resolution, then convert and download. Slate PDF renders every page in your browser at 144 or 216 DPI, so nothing is uploaded. One page gives one PNG; several pages download together as a ZIP.' },
       { type: 'h3', text: 'Pick PNG, pick a resolution, convert' },
       { type: 'steps', items: [
@@ -23,7 +23,7 @@ export const newPosts19: BlogPost[] = [
         'Click Convert to Images and download the PNGs.',
       ] },
       { type: 'h2', text: 'When PNG is the right output (and when JPG is better)' },
-      { type: 'p', text: 'PNG uses lossless compression, so text edges, line art and diagrams stay crisp with no softness around the letters. That makes it the format for anything with sharp detail you plan to zoom in on or edit further. The trade-off is file size: scans and photo-heavy pages come out much larger as PNG and look the same as JPG.' },
+      { type: 'p', text: 'PNG uses lossless compression, so text edges, line art and diagrams stay crisp with no softness around the letters. Going the other way, JPG to PDF turns photos into a document when the starting point is an image, not a PDF. That makes it the format for anything with sharp detail you plan to zoom in on or edit further. The trade-off is file size: scans and photo-heavy pages come out much larger as PNG and look the same as JPG.' },
       { type: 'table', head: ['Situation', 'Best format', 'Reason'], rows: [
         ['Diagrams, charts, text-heavy pages', 'PNG', 'Lossless edges and letterforms'],
         ['Photographs and photo-heavy scans', 'JPG', 'Much smaller, visually identical'],
