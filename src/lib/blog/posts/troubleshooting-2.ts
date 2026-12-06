@@ -11,9 +11,11 @@ export const troubleshootingPosts2: BlogPost[] = [
     published: '2026-07-25',
     updated: '2026-12-06',
     tool: 'compare-pdf',
+    experience: 'I compare contract drafts before signing, and the change I watch for is never a rewritten clause. It is a number moving, or shall becoming may, and the comparison catches what my eyes skip.',
     blocks: [
       { type: 'p', text: 'Someone returns a contract "with a few small changes". Reading forty pages twice to find them is a poor use of an afternoon, and it is exactly the kind of task where the eye reliably skips the one change that matters.' },
       { type: 'h2', text: 'How do I compare two PDFs and find what changed?' },
+      { type: 'h3', text: 'Add both files in the right order' },
       { type: 'steps', items: [
         'Open the [Compare PDF tool](/tools/compare-pdf) and add both versions.',
         'Put them in order — the original first, the revised second.',
@@ -24,6 +26,7 @@ export const troubleshootingPosts2: BlogPost[] = [
       { type: 'p', text: 'Slate PDF reads the text of every page in both files and compares them page against page. You get a verdict — identical or not — and a list of the pages whose text differs, plus the page count, file size and document properties (title, author, creating application) of each file side by side. It points you to the pages that changed; it does not highlight the individual words, so the reading is still yours to do.' },
       { type: 'p', text: 'The verdict ignores the filename and the exact byte size. A file that was renamed or re-saved without changing its content still comes out identical, which is usually the reassurance people are after.' },
       { type: 'h2', text: 'Two kinds of comparison' },
+      { type: 'h3', text: 'Text comparison or visual comparison' },
       { type: 'table', head: ['Type', 'Finds', 'Misses'], rows: [
         ['Text comparison', 'Added, removed and altered wording', 'Formatting and layout changes'],
         ['Visual comparison', 'Anything that looks different, including formatting', 'Reflows the whole page when one word changes'],
@@ -50,6 +53,7 @@ export const troubleshootingPosts2: BlogPost[] = [
       { type: 'p', text: 'Two scans of the same document are never pixel-identical — the paper sat differently, the exposure varied. Visual comparison reports differences everywhere. Run both through [OCR PDF](/tools/ocr-pdf) and compare the text instead, accepting that recognition errors will produce some false positives of their own.' },
       { type: 'callout', title: 'Two blank text layers look identical', text: 'A scan without OCR has no text for a text comparison to read. Compare two of them and every page holds the same nothing, so they can be reported as identical even when the pages differ completely. If either file is a scan, OCR it first.' },
       { type: 'h2', text: 'Doing it properly on an important document' },
+      { type: 'h3', text: 'A five-point check for important documents' },
       { type: 'steps', items: [
         'Compare the text and read every difference.',
         'Check the page count and the section numbering.',
@@ -79,10 +83,12 @@ export const troubleshootingPosts2: BlogPost[] = [
     published: '2026-08-06',
     updated: '2026-12-06',
     tool: 'ai-summarizer',
+    experience: 'I summarise long reports before deciding which sections deserve a full read, and the rule I follow is treating the summary as a map, not the territory. The numbers in tables never make it into the summary, so I read those pages myself.',
     blocks: [
       { type: 'p', text: 'Long documents arrive faster than anyone can read them. Knowing how to summarize a long PDF is less about skipping the reading and more about finding out which parts need reading. A summary is a map, not the territory.' },
       { type: 'h2', text: 'How do I summarize a long PDF?' },
       { type: 'p', text: 'Extract the text and pull out its most important sentences, then read the sections those sentences point to. Slate PDF\'s Summarizer does this on your device: it scores every sentence by the document\'s key terms and returns three to eight key points plus the top topics, without uploading the file. Scanned PDFs need OCR first.' },
+      { type: 'h3', text: 'Three steps to the key points' },
       { type: 'steps', items: [
         'Open the [Summarizer](/tools/ai-summarizer) and add your PDF.',
         'Click Generate Summary.',
@@ -93,6 +99,7 @@ export const troubleshootingPosts2: BlogPost[] = [
       { type: 'p', text: 'This is an extractive summary. The tool does not rewrite anything: it picks the author\'s own sentences that carry the most of the document\'s key terms, favours the opening and closing where theses usually sit, skips near-duplicates, and lists the chosen sentences in their original order. It also shows the ten most frequent topic words and how much shorter the summary is than the original.' },
       { type: 'p', text: 'That has a real advantage: every line in the summary appears word for word in the document, so it cannot invent a figure or a clause. The cost is that it cannot answer a question or join ideas from different chapters.' },
       { type: 'h2', text: 'On-device summary or AI chatbot?' },
+      { type: 'h3', text: 'On your device or on a server' },
       { type: 'table', head: ['', 'Slate PDF Summarizer', 'Hosted AI chatbot'], rows: [
         ['Where the document goes', 'Stays in your browser', 'Sent to the provider\'s servers'],
         ['Wording', 'The author\'s own sentences', 'A new paraphrase'],
@@ -119,6 +126,7 @@ export const troubleshootingPosts2: BlogPost[] = [
       ] },
       { type: 'callout', title: 'Run this check on every summary', text: 'Take the one point you are most likely to act on and press Ctrl+F in the original to find it. Read the paragraph before and after. If the surrounding text adds "except", "unless" or "subject to", the summary told you half the story — which is the usual way summaries mislead.' },
       { type: 'h2', text: 'A workflow for a long report' },
+      { type: 'h3', text: 'Read, summarise, extract, re-read' },
       { type: 'steps', items: [
         'Read the contents page and the executive summary — often the whole answer.',
         'Summarise to find where your topic is discussed.',
@@ -146,10 +154,12 @@ export const troubleshootingPosts2: BlogPost[] = [
     published: '2026-08-09',
     updated: '2026-10-13',
     tool: 'translate-pdf',
+    experience: 'I translate documents I receive in other languages, and the mistake I made once was trusting the first translation of a clause. Now I translate it back into the original language and compare, because a shifted meaning shows up immediately.',
     blocks: [
       { type: 'p', text: 'Translating a PDF is two problems: translating the words, and putting them back on a page where the text is now a different length. This guide covers how to translate a PDF quickly, what each approach does to the layout, and when machine translation is not good enough.' },
       { type: 'h2', text: 'How do I translate a PDF?' },
       { type: 'p', text: 'Open a PDF translator, add the file, choose the target language and translate. Slate PDF\'s Translate PDF extracts the text, translates it into any of 42 languages with automatic source detection, and gives you the result to copy or download as a new text-only PDF. The text goes to a translation service, so skip confidential files.' },
+      { type: 'h3', text: 'Translate in three steps' },
       { type: 'steps', items: [
         'Open [Translate PDF](/tools/translate-pdf) and add a PDF with real, selectable text.',
         'Leave the source on Auto-detect, or set it, and choose the language to translate to.',
@@ -161,6 +171,7 @@ export const troubleshootingPosts2: BlogPost[] = [
       { type: 'p', text: 'Slate PDF sidesteps the problem rather than faking a fix: you get the translated text on its own, not pasted back over the original page. Images and layout are not rebuilt, and paragraph breaks are not kept, so read it with the original open beside it. For languages in other scripts, such as Arabic, Russian or Chinese, the downloaded PDF draws the translation as an image of the text; copy it from the screen if you need to edit it.' },
       { type: 'callout', title: 'Translation sends your text somewhere', text: 'Machine translation runs on remote servers. Translate PDF is the one Slate PDF tool that sends data online: the extracted text goes to a free public translation service, in short chunks, and the tool warns you before you start. The PDF file itself is not sent. For a public report that is fine; for a contract or a medical record it is a disclosure decision.' },
       { type: 'h2', text: 'Which way should you translate?' },
+      { type: 'h3', text: 'Browser tool or upload service' },
       { type: 'table', head: ['Approach', 'Layout', 'What leaves your device', 'Best for'], rows: [
         ['Translate PDF in the browser', 'Text only', 'The extracted text', 'Understanding a document you received'],
         ['Upload to a document translator', 'Roughly kept', 'The whole file', 'Non-confidential files where the look matters'],
@@ -187,6 +198,7 @@ export const troubleshootingPosts2: BlogPost[] = [
       { type: 'h2', text: 'When it needs a human' },
       { type: 'p', text: 'Anything with legal effect, anything where a mistranslation carries safety consequences, and anything being published under your name. Machine translation is excellent for understanding a document you received; it is not a substitute for a professional translator on a document you are issuing.' },
       { type: 'h2', text: 'Getting a better result' },
+      { type: 'h3', text: 'Run OCR first, then translate in sections' },
       { type: 'list', items: [
         'Run [OCR PDF](/tools/ocr-pdf) on scans first — there is nothing to translate in an image.',
         'Translate section by section for a long document, so you can check as you go.',
@@ -214,6 +226,7 @@ export const troubleshootingPosts2: BlogPost[] = [
     published: '2026-07-27',
     updated: '2026-10-13',
     tool: 'rotate-pdf',
+    experience: 'I print forms that must come out at exact size, and the setting I check first is the scale. Fit to printable area is right for documents, but a form printed at anything other than actual size has boxes in the wrong places.',
     blocks: [
       { type: 'p', text: 'Most PDF printing problems come from four settings, and knowing which one to reach for saves the ritual of printing a test page, finding it wrong, and printing another. Here is how to print a PDF correctly the first time, and how to fix the file when the settings are not enough.' },
       { type: 'h2', text: 'How do I print a PDF correctly?' },

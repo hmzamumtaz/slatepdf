@@ -11,6 +11,7 @@ export const newPosts: BlogPost[] = [
     published: '2026-08-25',
     updated: '2026-12-06',
     tool: 'compress-pdf',
+    experience: 'I compress scanned reports before emailing them, and the check I always run is zooming to 200% on one photo in the compressed file. If the detail holds at that zoom, the file is safe to send at the smaller size.',
     blocks: [
       { type: 'p', text: 'Yes — you can shrink a PDF by 60–80% with no visible quality loss by down-sampling its images to 150 DPI and re-encoding them, which is what a browser compressor does. A ten-megabyte document typically comes out under two megabytes, with the text untouched. A PDF that is too large to email, upload to a portal, or store efficiently is a problem everyone hits eventually, and this guide explains exactly how to compress your file in a browser without installing anything.' },
       { type: 'p', text: 'This guide explains what compression actually does to a PDF, why the quality usually survives, and exactly how to compress your file in a browser without installing anything.' },
@@ -21,6 +22,7 @@ export const newPosts: BlogPost[] = [
       { type: 'p', text: 'Understanding this tells you where compression works best: anything image-heavy shrinks dramatically, while text-only files compress modestly.' },
       { type: 'h2', text: 'How compression preserves quality' },
       { type: 'p', text: 'Quality-preserving compression targets the parts of a PDF you will never miss:' },
+      { type: 'h3', text: 'What gets trimmed, and what stays' },
       { type: 'list', items: [
         'Down-sampling images from 300 DPI to 150 DPI — the threshold where human eyes stop noticing a difference on screen',
         'Re-encoding images at JPEG quality 70 — visually identical at normal viewing distances',
@@ -30,6 +32,7 @@ export const newPosts: BlogPost[] = [
       ] },
       { type: 'callout', title: 'The 150 DPI rule', text: 'For anything viewed on screen or printed on a standard office printer, 150 DPI is indistinguishable from 300 DPI. This single adjustment typically accounts for sixty to eighty percent of the file size reduction.' },
       { type: 'h2', text: 'Compress PDF without losing quality, step by step' },
+      { type: 'h3', text: 'Compress in four steps' },
       { type: 'steps', items: [
         'Open the Compress PDF tool. Everything runs on your machine — no upload happens.',
         'Drop your PDF into the tool or click to browse for it.',
@@ -38,6 +41,7 @@ export const newPosts: BlogPost[] = [
         'Download the compressed file. Compare it to the original before sending.',
       ] },
       { type: 'h2', text: 'What compression level should you choose?' },
+      { type: 'h3', text: 'Recommended, High or Low: pick by use' },
       { type: 'table', head: ['Level', 'Best for', 'Typical reduction', 'Quality impact'], rows: [
         ['Recommended', 'Screen viewing, email, general use', '60-80%', 'None visible'],
         ['High', 'Web uploads with size limits, archiving', '75-90%', 'Mild on photos at 100% zoom'],
@@ -61,7 +65,7 @@ export const newPosts: BlogPost[] = [
       ] },
       { type: 'h2', text: 'Why browser compression is better than upload-based tools' },
       { type: 'p', text: 'Traditional online compressors send your file to a server, compress it there, and return a download link. For a recipe PDF that is fine. For a financial statement, a medical record or a signed contract, it means someone else has a copy of your document for however long their servers retain it.' },
-      { type: 'p', text: 'A browser-based tool never transmits your file. The compression code runs in your tab, the compressed file appears in your downloads, and nothing crosses the network. You can verify this by opening your browser developer tools and watching for upload requests — there will be none.' },
+      { type: 'p', text: 'A browser-based tool never transmits your file. The compression code runs in your tab, the compressed file appears in your downloads, and nothing crosses the network. You can also keep a [downloadable PDF with compression data](/resources/compress-pdf-without-losing-quality-data.pdf) for reference. You can verify this by opening your browser developer tools and watching for upload requests — there will be none.' },
       { type: 'h2', text: 'How much can you compress a PDF without losing quality?' },
       { type: 'p', text: 'For a photo-heavy PDF, 60–80% smaller with no visible change is the normal result at the Recommended level, and that is where most files should stop. Pushing further — 85–90% — is possible, but the cost shows up first in photographs at full zoom and then in fine text. Text-only PDFs have less to give: 10–30% is typical, because the text was already compact. The practical rule is to compress to the largest size your destination accepts, not the smallest the tool can produce. A file that must fit under 5 MB should be compressed to 4.5 MB, not 1 MB — the extra squeeze buys nothing the recipient can see and costs quality they might.' },
     ],
@@ -91,23 +95,27 @@ export const newPosts: BlogPost[] = [
     published: '2026-08-25',
     updated: '2026-12-06',
     tool: 'jpg-to-pdf',
+    experience: 'I convert JPGs to PDF when a form asks for one file instead of a dozen photos, and the mistake I made once was converting straight from thumbnails. Now I open the largest image first and check it is the full-resolution original, because a small preview converts into a small, blurry page.',
     blocks: [
       { type: 'p', text: 'Converting a JPG to a PDF should not make your image look worse. If the result is blurrier, smaller, or oddly cropped, the tool compressed or re-sampled the image during conversion. A correct conversion wraps your image in a PDF container without touching the pixel data.' },
       { type: 'p', text: 'Here is how to do it properly, what to check afterward, and how to handle multi-image conversions.' },
       { type: 'h2', text: 'Can I convert JPG to PDF for free online?' },
       { type: 'p', text: 'Yes. Open the [JPG to PDF](/tools/jpg-to-pdf) tool, drag in one or more JPG files and download the PDF — free, with no account and no upload, because the conversion runs in your browser. Each image becomes a page at its original resolution, so the PDF is pixel-identical to the photos you started with.' },
       { type: 'h2', text: 'Convert JPG to PDF without losing quality in three steps' },
+      { type: 'h3', text: 'Three steps, no re-encoding' },
       { type: 'steps', items: [
         'Open the JPG to PDF tool. The conversion runs in your browser — no upload.',
         'Drag in one or more JPG files. Each image becomes a page in the resulting PDF.',
         'Download the PDF. Your images are embedded at their original resolution.',
       ] },
       { type: 'h2', text: 'Why quality is preserved during conversion' },
+      { type: 'h3', text: 'Why the image data stays untouched' },
       { type: 'p', text: 'A PDF is a container format. When a JPG goes into a PDF, the image data is copied as-is into a PDF page. No re-encoding happens unless the tool chooses to compress the image again — which a well-built tool does not do.' },
       { type: 'p', text: 'This is the same principle as putting a photograph into a frame. The frame changes how you view it, not what the photograph looks like.' },
       { type: 'callout', title: 'The quality test', text: 'Open your original JPG and the resulting PDF side by side. Zoom to 200% on the same detail. If the PDF version is softer or blockier, the tool re-compressed your image. Use a different tool.' },
       { type: 'h2', text: 'Converting multiple JPGs into one PDF' },
       { type: 'p', text: 'If you have several images — pages of a scanned document, photos of receipts, screenshots of a conversation — you can combine them into a single PDF in one step:' },
+      { type: 'h3', text: 'Combine several images in one pass' },
       { type: 'steps', items: [
         'Load all the JPGs into the converter at once.',
         'Drag them into the order you want. The first image becomes page one.',
@@ -154,6 +162,7 @@ export const newPosts: BlogPost[] = [
     published: '2026-08-25',
     updated: '2026-12-06',
     tool: 'protect-pdf',
+    experience: 'I password-protect tax returns and contracts before emailing them, and the step I never skip is opening the protected copy in a different app. If it asks for the password there, I know the protection actually took.',
     blocks: [
       { type: 'p', text: 'You have a PDF that should not be opened by just anyone — a tax return, a contract, a medical document. Adding a password takes seconds and requires no paid software. Here is how to password protect a PDF without Adobe, what kind of protection you actually get, and what to do if you forget the password later.' },
       { type: 'h2', text: 'How do I password protect PDF without Adobe?' },

@@ -10,10 +10,12 @@ export const securityPosts2: BlogPost[] = [
     published: '2026-05-24',
     updated: '2026-10-13',
     tool: 'add-watermark',
+    experience: 'I watermark drafts before circulating them, and the check I always run is opening the page with the densest table. A watermark that looks subtle on a title page can make a packed table unreadable, and that is the page the reader will notice.',
     blocks: [
       { type: 'p', text: 'A watermark states what a document is before anyone reads a word of it: a draft, a copy, confidential, issued to a named person. It is a labelling device, not a security control, and it is very good at the job it actually does.' },
       { type: 'h2', text: 'How to add a watermark to a PDF' },
       { type: 'p', text: 'To add a watermark to a PDF, open a watermark tool, type the text — DRAFT, CONFIDENTIAL or a recipient name — set the opacity and size, then apply it and download. Slate PDF stamps the text diagonally across the centre of every page in grey, in your browser, without uploading the file.' },
+      { type: 'h3', text: 'Type the text, set the look, apply' },
       { type: 'steps', items: [
         'Open [Add Watermark](/tools/add-watermark) and add your PDF — or several, if they all need the same label.',
         'Type the text: DRAFT, CONFIDENTIAL, a name, a date.',
@@ -21,6 +23,7 @@ export const securityPosts2: BlogPost[] = [
         'Apply, download, and open the result on the busiest page, not the title page.',
       ] },
       { type: 'h2', text: 'What the tool does — and does not — let you change' },
+      { type: 'h3', text: 'Text, opacity, size and position' },
       { type: 'table', head: ['Setting', 'In Slate PDF', 'What to pick'], rows: [
         ['Text', 'Any text you type', 'One or two words; a name and date for per-recipient copies'],
         ['Opacity', '5% to 100%', '15–30% — legible as a label, transparent enough to read through'],
@@ -39,6 +42,7 @@ export const securityPosts2: BlogPost[] = [
       { type: 'h2', text: 'Characters and languages' },
       { type: 'p', text: 'Watermark text is drawn in a bold sans-serif font. Latin, Cyrillic, Greek, Vietnamese and most accented languages render; scripts such as Chinese, Japanese or Arabic are not supported yet, and the tool tells you which characters it cannot draw rather than producing a broken watermark. If autocorrect turned your apostrophe or dash into a curly one in another app, retype it.' },
       { type: 'h2', text: 'What goes wrong' },
+      { type: 'h3', text: 'Three mistakes that ruin a watermark' },
       { type: 'list', items: [
         'Watermark too dark: the default 30% suits short words; long text at large sizes covers more of the page, so go lower.',
         'Text runs off the edge: a long phrase at size 150 is wider than an A4 page. Shorten it or reduce the size.',
@@ -66,10 +70,12 @@ export const securityPosts2: BlogPost[] = [
     published: '2026-06-21',
     updated: '2026-10-13',
     tool: 'protect-pdf',
+    experience: 'I send contracts by email with the password going by text, and the habit that saves me is checking the attachment is the protected copy before I send it. Sending the unprotected original by mistake is a one-click error with no undo.',
     blocks: [
       { type: 'p', text: 'Most confidential documents leak through ordinary carelessness rather than attack: sent to the wrong address, forwarded onward, left in an inbox for a decade, or handed to a website in order to be compressed. Knowing how to share a PDF securely is mostly about removing those openings before you press send.' },
       { type: 'h2', text: 'How to share a PDF securely' },
       { type: 'p', text: 'To share a PDF securely, send only the pages needed, redact what the recipient should not see, remove the metadata, protect the file with a password, and send that password by a different channel — or share a revocable link restricted to the named recipient. Prepare the file locally so it is never uploaded along the way.' },
+      { type: 'h3', text: 'Five steps before you hit send' },
       { type: 'steps', items: [
         'Send only what is needed — extract the relevant pages rather than the whole pack.',
         'Redact anything the recipient should not see, and verify it.',
@@ -79,6 +85,7 @@ export const securityPosts2: BlogPost[] = [
         'Send the password by text or phone, never in the same email.',
       ] },
       { type: 'h2', text: 'Choosing how to send it' },
+      { type: 'h3', text: 'Email, link or portal: pick by sensitivity' },
       { type: 'table', head: ['Method', 'Protection', 'Practicality'], rows: [
         ['Plain email attachment', 'Very little', 'Universal'],
         ['Password-protected PDF by email', 'Good, if the password goes separately', 'Universal'],
@@ -95,6 +102,7 @@ export const securityPosts2: BlogPost[] = [
       { type: 'p', text: 'The caveat is the "anyone with the link" setting, which turns the URL into the password and is regularly indexed, forwarded and pasted into tickets.' },
       { type: 'h2', text: 'Preparing the document itself' },
       { type: 'p', text: 'If you are compressing, converting or redacting before sending, do it locally. Uploading a confidential file to a third-party tool in order to prepare it for secure delivery undoes the point of the exercise — and it is easy to check whether a tool uploads, as [is it safe to use online PDF tools](/blog/is-it-safe-to-use-online-pdf-tools) explains.' },
+      { type: 'h3', text: 'Redact, strip metadata, then protect' },
       { type: 'list', items: [
         'Redaction: a black box drawn on top hides nothing. Use a tool that removes what is underneath, as in [redacting a PDF properly](/blog/how-to-redact-a-pdf-properly).',
         'Metadata: the Optimize tool has an option to remove the title, author and similar fields as it rebuilds the file.',
@@ -129,6 +137,7 @@ export const securityPosts2: BlogPost[] = [
     published: '2026-07-05',
     updated: '2026-12-06',
     tool: 'protect-pdf',
+    experience: 'I set permission flags on drafts I circulate, and the expectation I state plainly is that the flags stop accidental edits, not determined ones. Anyone who can read the file can photograph it, so the version footer matters more than the lock.',
     blocks: [
       { type: 'p', text: '"Make this uneditable" is a reasonable request with an awkward answer: PDF permission settings ask software not to allow editing, and any software may decline the request. Here is how to restrict editing in a PDF, and what each method genuinely buys you.' },
       { type: 'h2', text: 'How to restrict editing in PDF' },
@@ -189,10 +198,12 @@ export const securityPosts2: BlogPost[] = [
     published: '2026-07-19',
     updated: '2026-10-13',
     tool: 'compare-pdf',
+    experience: 'I have compared contract versions where the only change was a single figure, and the habit that saves me is running the comparison before I read anything. A changed number hides in plain sight, and my eyes alone would have missed it.',
     blocks: [
       { type: 'p', text: 'This comes up in disputes, in due diligence and in fraud checks: is this invoice, contract or certificate the document it claims to be? There is no single button that answers it, but five checks, done in order, tell you how to tell if a PDF has been edited and how much confidence to place in the answer.' },
       { type: 'h2', text: 'How to tell if a PDF has been edited' },
       { type: 'p', text: 'To tell if a PDF has been edited, compare it against a known original if you have one, check whether a digital signature still validates, then read the metadata for a later modification date or an unexpected producer, and zoom in on key figures for mismatched fonts and spacing. Only a signature or an original gives proof.' },
+      { type: 'h3', text: 'Three checks, in order of strength' },
       { type: 'list', items: [
         'Compare with the original — conclusive where it shows a difference.',
         'Validate a digital signature — conclusive where one exists.',
@@ -207,6 +218,7 @@ export const securityPosts2: BlogPost[] = [
       { type: 'p', text: 'This is the only conclusive test that needs no original. A certificate-signed PDF carries a cryptographic hash of its contents; any subsequent change breaks it, and every mainstream reader reports the signature as invalid. A valid signature is strong evidence the document is exactly as signed. A signature that is only a picture of handwriting proves nothing of the kind.' },
       { type: 'p', text: 'Most documents are not signed, which is why the other checks exist.' },
       { type: 'h2', text: 'Read the metadata' },
+      { type: 'h3', text: 'Read the dates and the producer field' },
       { type: 'steps', items: [
         'Open document properties in any reader.',
         'Compare the creation and modification dates. A modification date later than creation means the file was saved again.',
@@ -216,6 +228,7 @@ export const securityPosts2: BlogPost[] = [
       { type: 'p', text: 'None of this is proof. Metadata can be edited or stripped, and many legitimate workflows re-save a document — the [guide to PDF metadata](/blog/how-to-remove-metadata-from-a-pdf) shows how easily those fields change. It tells you where to look.' },
       { type: 'callout', title: 'Incremental saves leave a trail', text: 'PDFs can be saved by appending changes rather than rewriting. A file with several appended revisions has an edit history inside it, and forensic tools can recover earlier states — including text that was later covered over. A file rebuilt from scratch, by an optimiser or a print-to-PDF, loses that trail, so its absence proves nothing.' },
       { type: 'h2', text: 'What are the visual signs a PDF was altered?' },
+      { type: 'h3', text: 'Signs you can see at 400% zoom' },
       { type: 'list', items: [
         'A number or name in a slightly different font or weight from its neighbours.',
         'Text baselines that do not align across a line.',
@@ -247,10 +260,12 @@ export const securityPosts2: BlogPost[] = [
     published: '2026-08-13',
     updated: '2026-12-06',
     tool: 'protect-pdf',
+    experience: 'I protect reports from casual copying with permission flags, and the test I run is opening the protected file in two different readers. If one lets me copy and the other does not, I know the flags are working as well as they ever will.',
     blocks: [
       { type: 'p', text: 'To protect a PDF from copying, encrypt it with a password and switch off the copy-text and content-extraction permissions; compliant readers then block selecting and copying. That stops casual copying only. It does not stop a determined reader: anyone who can open the file can still extract the text with a tool that ignores the flag, screenshot the pages, or photograph the screen. For leaks that matter, add a per-recipient watermark so any copy is traceable, and send only the pages the recipient needs.' },
       { type: 'h2', text: 'How to protect PDF from copying' },
       { type: 'p', text: 'To protect a PDF from copying, encrypt it with a password and switch off the copy-text and content-extraction permissions; compliant readers then block selecting and copying. That stops casual copying only. For leaks that matter, add a per-recipient watermark so any copy is traceable, and send only the pages the recipient needs.' },
+      { type: 'h3', text: 'Set the password and switch off copying' },
       { type: 'steps', items: [
         'Open [Protect PDF](/tools/protect-pdf) and add your document.',
         'Set an open password for the recipient, and leave the owner password empty so a random one is generated.',
@@ -263,6 +278,7 @@ export const securityPosts2: BlogPost[] = [
       { type: 'h2', text: 'How to stop copying in Adobe Acrobat' },
       { type: 'p', text: 'In Acrobat Pro, open Tools, then Protect, then Encrypt, and choose Encrypt with Password. Under Permissions, untick "Enable copying of text, images, and other content", set an owner password and save. Readers that respect permissions will then refuse to copy text. It is the same flag the free browser method sets, so it has the same limit: any tool that ignores the flag can still extract the text.' },
       { type: 'h2', text: 'Ways around it, in ascending order of effort' },
+      { type: 'h3', text: 'From a different reader to a screenshot' },
       { type: 'list', items: [
         'Open the file in a reader that ignores permission flags.',
         'Remove the flag with any tool that rewrites the file — it takes seconds once the file is open.',
@@ -273,6 +289,7 @@ export const securityPosts2: BlogPost[] = [
       { type: 'p', text: 'The last option defeats every technical control that has ever existed, which is the fundamental limit here: a document a person can read is a document a person can copy.' },
       { type: 'callout', title: 'The honest framing', text: 'You cannot stop copying. You can raise the effort required, and you can make unauthorised copies traceable. Those are different goals from prevention and both are achievable.' },
       { type: 'h2', text: 'What actually helps' },
+      { type: 'h3', text: 'Flags, watermarks and wording: what each buys you' },
       { type: 'table', head: ['Approach', 'What it achieves'], rows: [
         ['Permission flags', 'Stops casual copying by ordinary readers'],
         ['Per-recipient watermarks', 'Makes a leaked copy traceable to who received it'],

@@ -11,11 +11,13 @@ export const newPosts6: BlogPost[] = [
     published: '2026-09-01',
     updated: '2026-12-06',
     tool: 'word-to-pdf',
+    experience: 'I convert Word files to PDF on my Mac in Pages most weeks, and the step I never skip is scrolling through the exported PDF before I send it. Tracked changes and an unusual font are the two things that shift, and catching them takes thirty seconds.',
     blocks: [
       { type: 'p', text: 'A résumé, a contract, or a report written in Microsoft Word needs to be sent as a PDF so the formatting holds up on every device. On a Mac you have a few good ways to convert a Word document to PDF, and only one of them needs Microsoft Word at all.' },
       { type: 'p', text: 'Here is how to convert Word to PDF on a Mac for free — with Pages, with Google Docs, or with a browser tool that needs no office software.' },
       { type: 'h2', text: 'Convert Word to PDF on Mac in Pages' },
       { type: 'p', text: 'Pages is the free word processor that comes with macOS, and it opens Word documents directly. This is often the fastest route because Pages is already on your Mac:' },
+      { type: 'h3', text: 'Open the file and check the layout first' },
       { type: 'steps', items: [
         'Open the .docx file in Pages, either by double-clicking or dragging it onto the Pages icon.',
         'Check that the layout looks right — headings, images, and tables should carry over from Word.',
@@ -23,6 +25,7 @@ export const newPosts6: BlogPost[] = [
         'Set the image quality and whether to include a password, then click Next.',
         'Name the file, choose where to save it, and click Export.',
       ] },
+      { type: 'h3', text: 'When Pages shifts a complex layout' },
       { type: 'p', text: 'Pages handles most Word documents cleanly, but complex layouts — tracked changes, macros, or unusual fonts — can shift. In that case, a dedicated converter is the safer choice; see [how to convert Word to PDF without losing formatting](/blog/how-to-convert-word-to-pdf-without-losing-formatting).' },
       { type: 'h2', text: 'Convert a Word file to PDF in Google Docs' },
       { type: 'p', text: 'If you use Google Drive, you can convert a Word file to PDF without any local software:' },
@@ -36,6 +39,7 @@ export const newPosts6: BlogPost[] = [
       { type: 'callout', title: 'The most reliable formatting route', text: 'When a document must look exactly as you designed it — in Word, with the fonts you used — a dedicated [Word to PDF converter](/tools/word-to-pdf) reproduces the layout more faithfully than Pages or Google Docs, and it works right in your browser with no office app installed.' },
       { type: 'h2', text: 'Convert a Word file to PDF in your browser' },
       { type: 'p', text: 'A browser-based converter needs no Microsoft Word, no Pages setup, and no Google account. It opens your .docx and builds the PDF to match the source layout:' },
+      { type: 'h3', text: 'Convert in Safari or Chrome in four steps' },
       { type: 'steps', items: [
         'Open the Word to PDF tool in Safari or Chrome on your Mac.',
         'Drag your .docx file from Finder into the tool, or click to browse and select it.',
