@@ -26,7 +26,7 @@ const toolSeo: Record<string, {
   'merge-pdf': {
     title: 'Merge PDF — Combine Multiple PDFs Into One (Free Online)',
     h1: 'Merge PDF Files Online Free',
-    description: 'Combine two or more PDF files into a single document. Free, no sign-up, no watermarks. Merging happens in your browser — files are never uploaded.',
+    description: 'Merge PDF free: combine two or more PDF files into a single document. No sign-up, no watermarks. Merging happens in your browser, files are never uploaded.',
     keywords: ['merge pdf', 'combine pdf', 'join pdf', 'merge pdf files free', 'combine pdf online'],
     faqs: [
       { q: 'How many PDFs can I merge at once?', a: 'Up to 20 files per merge, with no size cap beyond your device memory. For more, merge in batches of 20, then merge the results together.' },
@@ -37,7 +37,7 @@ const toolSeo: Record<string, {
   'split-pdf': {
     title: 'Split PDF — Separate a PDF Into Individual Pages',
     h1: 'Split PDF Into Separate Pages Free',
-    description: 'Break a PDF into single pages or custom page ranges. Free, browser-based, no upload required. Download individual pages or groups instantly.',
+    description: 'Split PDF free: break a PDF into single pages or custom page ranges. Browser-based, no upload required. Download individual pages or groups instantly.',
     keywords: ['split pdf', 'separate pdf', 'split pdf into pages', 'extract pdf pages', 'divide pdf'],
     faqs: [
       { q: 'How do I split a PDF into specific page ranges?', a: 'Enter ranges like 1-5, 10, 15-20. The tool splits the document into separate files for each range.' },
@@ -81,7 +81,7 @@ const toolSeo: Record<string, {
   'compress-pdf': {
     title: 'Compress PDF — Shrink a PDF to the Size You Need (Free)',
     h1: 'Compress PDF Online Free',
-    description: 'Shrink a PDF to a target size in MB or KB. A lossless rebuild is tried first; pages become images only when needed. Free, no upload, no sign-up.',
+    description: 'Compress PDF free: shrink a PDF to a target size in MB or KB. A lossless rebuild is tried first; pages become images only when needed. No upload, no sign-up.',
     keywords: ['compress pdf', 'reduce pdf size', 'shrink pdf', 'pdf compressor free', 'compress pdf without losing quality'],
     faqs: [
       { q: 'Will compressing a PDF reduce its quality?', a: 'It depends on the size you ask for. The tool first tries a lossless rebuild that changes nothing visible. If that is not small enough, it redraws each page as an image at the highest resolution that fits your target, with an invisible text layer so the text stays searchable. A generous target looks identical; a very small one looks softer.' },
@@ -114,7 +114,7 @@ const toolSeo: Record<string, {
   'ocr-pdf': {
     title: 'OCR PDF — Extract Text From Scanned Documents',
     h1: 'OCR PDF: Extract Text From Scanned PDFs Free',
-    description: 'Make scanned PDFs searchable with OCR: an invisible text layer you can search, select and copy. Pick up to 3 of 44 languages. Free, no upload.',
+    description: 'OCR PDF free: make scanned PDFs searchable with OCR, an invisible text layer you can search, select and copy. Pick up to 3 of 44 languages. No upload.',
     keywords: ['ocr pdf', 'extract text from scanned pdf', 'scanned pdf to text', 'pdf ocr free'],
     faqs: [
       { q: 'What is OCR?', a: 'Optical Character Recognition (OCR) analyzes images of text and converts them into actual text characters, making scanned documents searchable and selectable.' },
@@ -125,7 +125,7 @@ const toolSeo: Record<string, {
   'jpg-to-pdf': {
     title: 'JPG to PDF — Convert Images to PDF Documents Free',
     h1: 'JPG to PDF: Convert Images to PDF Free',
-    description: 'Convert JPG images to PDF documents. Maintain original image quality. Combine multiple images into one PDF. Free, no sign-up required.',
+    description: 'Convert JPG to PDF free: turn JPG images into PDF documents, keep original quality, and combine multiple images into one PDF. No sign-up required.',
     keywords: ['jpg to pdf', 'image to pdf', 'jpeg to pdf', 'photos to pdf', 'jpg to pdf converter'],
     faqs: [
       { q: 'Does converting JPG to PDF reduce image quality?', a: 'No. The image data is embedded into the PDF without re-compression. Your images remain pixel-identical to the originals.' },
@@ -136,7 +136,7 @@ const toolSeo: Record<string, {
   'scan-pdf': {
     title: 'Scan to PDF Online Free — Camera Scanner, No App',
     h1: 'Scan to PDF Online Free',
-    description: 'Scan documents to PDF online with your phone camera: auto edge detection, crop, filters, OCR, ID and book modes. Free, no app, no sign-up, no upload.',
+    description: 'Scan to PDF online free with your phone camera: auto edge detection, crop, filters, OCR, ID and book modes. No app, no sign-up, no upload.',
     keywords: ['scan to pdf online', 'scan document to pdf free', 'online camera scanner', 'scan to pdf no app', 'document scanner online', 'scan pdf'],
     faqs: [
       { q: 'Do I need an app or a scanner to make a PDF?', a: 'No. Open this page on your phone and point the camera at the page. It finds the edges, captures the page when you hold steady, straightens it and cleans up shadows. You can also import photos you already took.' },
@@ -151,7 +151,7 @@ const toolSeo: Record<string, {
   'word-to-pdf': {
     title: 'Word to PDF — Convert DOCX to PDF Free Online',
     h1: 'Word to PDF: Convert DOCX to PDF Free',
-    description: 'Convert Word documents (DOCX) to PDF in your browser. Keeps your text, headings, lists and tables. Free, no sign-up, and no upload.',
+    description: 'Word to PDF free: convert Word documents (DOCX) to PDF in your browser. Keeps your text, headings, lists and tables. No sign-up, no upload.',
     keywords: ['word to pdf', 'docx to pdf', 'convert word to pdf', 'word to pdf free'],
     faqs: [
       { q: 'Will my formatting be preserved?', a: 'Your text, headings, lists and tables come across, but the document is re-typeset rather than copied pixel for pixel, so custom fonts and complex page layouts will not match exactly. For a pixel-perfect copy, use File → Save as PDF in Word itself.' },
@@ -173,7 +173,7 @@ const toolSeo: Record<string, {
   'excel-to-pdf': {
     title: 'Excel to PDF — Convert Spreadsheets to PDF Free',
     h1: 'Excel to PDF: Convert Spreadsheets to PDF Free',
-    description: 'Convert Excel spreadsheets (XLSX or CSV) to PDF, each sheet fitted to the page width. Free, browser-based, no sign-up and no upload.',
+    description: 'Excel to PDF free: convert Excel spreadsheets (XLSX or CSV) to PDF, each sheet fitted to the page width. Browser-based, no sign-up, no upload.',
     keywords: ['excel to pdf', 'xlsx to pdf', 'spreadsheet to pdf', 'convert excel to pdf'],
     faqs: [
       { q: 'Will my formulas be preserved?', a: 'No. The PDF shows the last calculated value saved in the file for each formula; the formulas themselves are not kept. If a workbook was never recalculated (for example, one generated by a script), open and save it in Excel first.' },
@@ -195,7 +195,7 @@ const toolSeo: Record<string, {
   'pdf-to-jpg': {
     title: 'PDF to JPG — Convert PDF Pages to Images Free',
     h1: 'PDF to JPG: Convert PDF Pages to Images Free',
-    description: 'Convert every page of a PDF to a JPG or PNG image at 144 or 216 DPI. Free, no sign-up, no watermarks, and the PDF never leaves your browser.',
+    description: 'PDF to JPG free: convert every page of a PDF to a JPG or PNG image at 144 or 216 DPI. No sign-up, no watermarks, and the PDF never leaves your browser.',
     keywords: ['pdf to jpg', 'pdf to image', 'pdf to jpeg', 'convert pdf to jpg', 'pdf pages to images'],
     faqs: [
       { q: 'What resolution will the images be?', a: 'Pages are rendered at 144 DPI (Standard) or 216 DPI (High), whatever the source. High gives sharper text and larger files.' },
@@ -206,7 +206,7 @@ const toolSeo: Record<string, {
   'pdf-to-word': {
     title: 'PDF to Word — Convert PDF to Editable DOCX Free',
     h1: 'PDF to Word: Convert PDF to Editable DOCX Free',
-    description: 'Turn the text of a PDF into an editable Word file (DOCX), page by page. Free, runs in your browser, no sign-up and no upload.',
+    description: 'PDF to Word: turn the text of a PDF into an editable Word file (DOCX), page by page. Free, runs in your browser, no sign-up and no upload.',
     keywords: ['pdf to word', 'pdf to docx', 'convert pdf to word', 'pdf to editable'],
     faqs: [
       { q: 'Will the Word file keep the layout and images?', a: 'No. It carries the text across as editable headings and paragraphs, with a heading for each page; images and complex layouts are not rebuilt. It is built for reusing the words, not for a look-alike copy.' },
@@ -217,7 +217,7 @@ const toolSeo: Record<string, {
   'pdf-to-powerpoint': {
     title: 'PDF to PowerPoint — Convert PDF to Editable PPTX',
     h1: 'PDF to PowerPoint: Convert PDF to Editable PPTX Free',
-    description: 'Turn a PDF into editable PowerPoint slides (PPTX): headings become titles, paragraphs become bullets. Free, no sign-up, no upload.',
+    description: 'PDF to PowerPoint free: turn a PDF into editable PowerPoint slides (PPTX), headings become titles, paragraphs become bullets. No sign-up, no upload.',
     keywords: ['pdf to powerpoint', 'pdf to pptx', 'convert pdf to powerpoint', 'pdf to slides'],
     faqs: [
       { q: 'Will each PDF page become a slide?', a: 'Usually. Each page starts a new slide, and a text-heavy page continues onto extra slides so nothing is cut off. Headings become slide titles and paragraphs become bullets.' },
@@ -228,7 +228,7 @@ const toolSeo: Record<string, {
   'pdf-to-excel': {
     title: 'PDF to Excel — Export PDF Text to a Spreadsheet',
     h1: 'PDF to Excel: Convert PDF Tables to Spreadsheets Free',
-    description: 'Export the text of a PDF into an Excel workbook (XLSX): one sheet per page, one line of text per row. Free, in-browser, no sign-up.',
+    description: 'PDF to Excel free: export the text of a PDF into an Excel workbook (XLSX), one sheet per page, one line of text per row. In-browser, no sign-up.',
     keywords: ['pdf to excel', 'pdf table to excel', 'convert pdf to excel', 'pdf to spreadsheet'],
     faqs: [
       { q: 'Does it rebuild tables into columns?', a: 'No. Each line of text on a page goes into a single cell, so table rows land in one cell rather than separate columns. Use Excel\'s Text to Columns (or Power Query) to split them afterwards.' },
@@ -261,7 +261,7 @@ const toolSeo: Record<string, {
   'edit-pdf': {
     title: 'Edit PDF — Change Text, Headings & Numbers Free',
     h1: 'Edit PDF Online Free',
-    description: 'Edit text, headings, and numbers in a PDF directly in your browser. Fix typos, update dates, restyle with bold, italic, underline, strikethrough, colour and highlight, and add new text, images, shapes, whiteout and freehand drawings — without converting to Word.',
+    description: 'Edit PDF online: change text, headings and numbers in your browser, fix typos, restyle with bold and highlight, and add text, images and shapes. No upload.',
     keywords: ['edit pdf', 'pdf editor free', 'change pdf text', 'modify pdf', 'edit pdf online'],
     faqs: [
       { q: 'Can I edit any PDF?', a: 'Any digitally created PDF with selectable text can be edited. A scanned PDF is a picture of text, so there are no words to change in place.' },
@@ -272,7 +272,7 @@ const toolSeo: Record<string, {
   'rotate-pdf': {
     title: 'Rotate PDF — Rotate Pages 90°, 180° or 270° Free',
     h1: 'Rotate PDF Pages Online Free',
-    description: 'Rotate individual pages or all pages in a PDF. Fix sideways scans, correct orientation, and adjust page angles. Free, no sign-up.',
+    description: 'Rotate PDF free: rotate individual pages or all pages in a PDF. Fix sideways scans, correct orientation, and adjust page angles. No sign-up.',
     keywords: ['rotate pdf', 'rotate pdf pages', 'turn pdf', 'fix pdf orientation'],
     faqs: [
       { q: 'Can I rotate individual pages?', a: 'Yes. Each page can be rotated independently — 90°, 180°, or 270° — while leaving other pages unchanged.' },
@@ -316,7 +316,7 @@ const toolSeo: Record<string, {
   'sign-pdf': {
     title: 'Sign PDF — Add Electronic Signatures Free Online',
     h1: 'Sign PDF Online Free',
-    description: 'Sign a PDF online: draw, type or upload your signature and place it on any page. Free, no sign-up, and your signature is never uploaded.',
+    description: 'Sign PDF online free: draw, type or upload your signature and place it on any page. Free, no sign-up, and your signature is never uploaded.',
     keywords: ['sign pdf', 'electronic signature pdf', 'sign pdf online free', 'add signature to pdf'],
     faqs: [
       { q: 'Are electronic signatures legally valid?', a: 'For most everyday documents, yes: laws such as the US ESIGN Act and EU eIDAS accept simple electronic signatures. This tool places an image of your signature with no certificate or audit trail, so use a certified e-signature service when a qualified or certificate-based signature is required.' },
@@ -327,7 +327,7 @@ const toolSeo: Record<string, {
   'redact-pdf': {
     title: 'Redact PDF Free — Black Out Text, No Upload',
     h1: 'Redact PDF Online Free',
-    description: 'Redact a PDF free in your browser: black out or censor names, numbers and signatures so they are permanently removed. No upload, no account, no watermark.',
+    description: 'Redact PDF free in your browser: black out or censor names, numbers and signatures so they are permanently removed. No upload, no account, no watermark.',
     keywords: ['redact pdf', 'redact pdf free', 'black out pdf', 'censor pdf', 'pdf redaction tool', 'redact pdf without uploading'],
     faqs: [
       { q: 'Is redaction permanent?', a: 'Yes. Every page you mark is re-drawn as a flat image with your black boxes burned in, so the text, images and hidden layers underneath are not carried into the new file. Pages you do not mark are copied across untouched.' },
@@ -341,7 +341,7 @@ const toolSeo: Record<string, {
   'unlock-pdf': {
     title: 'Unlock PDF — Remove Password Protection Free',
     h1: 'Unlock PDF: Remove Password Protection Free',
-    description: 'Remove the password and the print, copy or edit restrictions from a PDF you have the right to unlock. Free, no sign-up, runs in your browser.',
+    description: 'Unlock PDF free: remove the password and the print, copy or edit restrictions from a PDF you have the right to unlock. No sign-up, runs in your browser.',
     keywords: ['unlock pdf', 'remove pdf password', 'decrypt pdf', 'unlock pdf free'],
     faqs: [
       { q: 'Do I need the password to unlock a PDF?', a: 'Only if the PDF asks for a password to open. Files that open freely but block printing, copying or editing are unlocked without one. An open password cannot be bypassed: without it, the file stays locked.' },
@@ -352,7 +352,7 @@ const toolSeo: Record<string, {
   'protect-pdf': {
     title: 'Protect PDF — Add Password Protection Free',
     h1: 'Protect PDF With a Password Free',
-    description: 'Add a password to a PDF so it can\'t be opened without it. Standard 128-bit PDF encryption, applied in your browser. Free, no sign-up, no upload required.',
+    description: 'Protect PDF free: add a password to a PDF so it can\'t be opened without it. Standard 128-bit PDF encryption, applied in your browser. No sign-up, no upload.',
     keywords: ['protect pdf', 'password protect pdf', 'encrypt pdf', 'lock pdf', 'pdf password protection'],
     faqs: [
       { q: 'How strong is PDF password protection?', a: 'Slate PDF applies standard 128-bit RC4 PDF encryption, which every PDF reader can open. It stops casual access, but RC4 is an older algorithm: for highly sensitive files use a long, unique password, or a tool that offers AES-256.' },
@@ -454,7 +454,7 @@ const toolSeo: Record<string, {
   'pdf-to-text': {
     title: 'PDF to Text — Extract Text from PDF Free',
     h1: 'PDF to Text: Extract Text From PDF Free',
-    description: 'Extract all the text from a PDF into a plain .txt file, with an optional heading per page. Free, no sign-up, no upload.',
+    description: 'PDF to Text free: extract all the text from a PDF into a plain .txt file, with an optional heading per page. No sign-up, no upload.',
     keywords: ['pdf to text', 'extract text from pdf', 'pdf to txt', 'convert pdf to text', 'pdf text extractor'],
     faqs: [
       { q: 'What does the .txt file contain?', a: 'The text of every page, in page order. Turn on page headings to get a "Page N" line before each page, which makes long documents easier to navigate.' },
@@ -598,7 +598,7 @@ const toolSeo: Record<string, {
   'pdf-to-png': {
     title: 'PDF to PNG — Convert PDF Pages to PNG Free',
     h1: 'PDF to PNG: Convert PDF Pages to PNG Free',
-    description: 'Convert every page of a PDF to a PNG image at 144 or 216 DPI. Free, no sign-up, no watermarks, and the PDF never leaves your browser.',
+    description: 'PDF to PNG free: convert every page of a PDF to a PNG image at 144 or 216 DPI. No sign-up, no watermarks, and the PDF never leaves your browser.',
     keywords: ['pdf to png', 'convert pdf to png', 'pdf to png free', 'pdf pages to png images'],
     faqs: [
       { q: 'What resolution will the PNGs be?', a: 'Pages are rendered at 144 DPI (Standard) or 216 DPI (High), whatever the source. High gives sharper text and larger files.' },
