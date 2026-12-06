@@ -69,7 +69,7 @@ export const editingPosts: BlogPost[] = [
       { q: 'Can I send a PDF for signature free?', a: 'You can sign it yourself in the browser and email the signed copy for free — that is what "send pdf for signature free" usually means in practice. Collecting someone else\'s signature is a different job: it needs a service that sends the document, tracks who signed and returns it, which Slate PDF does not do.' },
       { q: 'Can I sign a PDF electronically?', a: 'Yes. Open the Sign PDF tool in your browser, draw, type or upload your signature, place it on the page and download the signed copy — no Adobe, no account and no upload.' },
     ],
-    related: ['how-to-add-a-handwritten-signature-to-a-pdf', 'how-to-sign-a-pdf-without-printing-it', 'how-to-sign-a-pdf-on-iphone', 'how-to-fill-out-a-pdf-form', 'how-to-redact-a-pdf-properly'],
+    related: ['how-to-add-a-handwritten-signature-to-a-pdf', 'how-to-sign-a-pdf-without-printing-it', 'how-to-sign-a-pdf-on-iphone', 'how-to-fill-out-a-pdf-form', 'how-to-redact-a-pdf-properly', 'how-to-create-a-fillable-pdf-form'],
   },
 
   {
@@ -138,7 +138,7 @@ export const editingPosts: BlogPost[] = [
       { q: 'Is a typed handwriting-style signature acceptable?', a: 'For routine approvals, generally yes. For anything likely to be scrutinised, draw or photograph a real one.' },
       { q: 'Can I add a handwritten signature on my phone?', a: 'Yes. Open the signing tool in your phone\'s browser and draw with your finger; turning the phone sideways gives you more room.' },
     ],
-    related: ['how-to-sign-a-pdf-electronically', 'how-to-sign-a-pdf-on-iphone', 'how-to-sign-a-contract-and-send-it-back'],
+    related: ['how-to-sign-a-pdf-electronically', 'how-to-sign-a-pdf-on-iphone', 'how-to-sign-a-contract-and-send-it-back', 'how-to-remove-a-signature-from-a-pdf'],
   },
 
   {
@@ -287,6 +287,6 @@ export const editingPosts: BlogPost[] = [
       { q: 'Can I fill out a PDF form without Adobe?', a: 'Yes. Browser PDF viewers and Preview fill interactive forms, and a browser editor adds text to flat ones. Only dynamic XFA forms really need Adobe Acrobat Reader.' },
       { q: 'How do I fill a form on a phone?', a: 'Interactive forms work in most mobile PDF viewers. Flat forms are easier on a larger screen, where alignment is easier to judge.' },
     ],
-    related: ['how-to-flatten-a-pdf', 'how-to-add-text-to-a-pdf', 'how-to-sign-a-pdf-electronically'],
+    related: ['how-to-flatten-a-pdf', 'how-to-add-text-to-a-pdf', 'how-to-sign-a-pdf-electronically', 'how-to-create-a-fillable-pdf-form'],
   },
 ];

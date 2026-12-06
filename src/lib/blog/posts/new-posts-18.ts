@@ -53,7 +53,7 @@ export const newPosts18: BlogPost[] = [
       { q: 'How accurate is OCR on a scanned PDF?', a: 'Very good on a clean 300-dpi scan, weaker on blurred or low-contrast pages. Always proofread numbers, dates and IDs — zero/O and one/l are the classic misreads.' },
       { q: 'Can Word open the scanned PDF directly?', a: 'Word converts the text layer it finds, and unsensitized scans have none. OCR first is the reliable path; opening the scan straight in Word usually gives broken or empty output.' },
     ],
-    related: ['how-to-convert-pdf-to-word-without-losing-formatting', 'how-to-make-a-scanned-pdf-searchable', 'how-to-copy-text-from-a-scanned-pdf', 'how-to-convert-a-scanned-pdf-to-an-excel-spreadsheet'],
+    related: ['how-to-convert-pdf-to-word-without-losing-formatting', 'how-to-make-a-scanned-pdf-searchable', 'how-to-copy-text-from-a-scanned-pdf', 'how-to-convert-a-scanned-pdf-to-an-excel-spreadsheet', 'how-to-make-a-scanned-pdf-editable', 'how-to-convert-pdf-to-word-with-adobe-acrobat'],
   },
 
   {

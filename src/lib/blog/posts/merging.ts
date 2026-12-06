@@ -249,7 +249,7 @@ export const mergingPosts: BlogPost[] = [
       { q: 'Can I split a PDF by bookmarks or chapters?', a: 'Yes. Choose the By bookmark mode: every bookmark starts a new file, running from its page to the page before the next, and pages before the first bookmark become their own leading file. It needs a PDF with a real outline — if there are no bookmarks, split by page ranges instead.' },
       { q: 'Why is my split file bigger than a fair share of the original?', a: 'Because each new file embeds the fonts its pages need. Shared resources that were stored once in the original are now stored in every file that uses them.' },
     ],
-    related: ['how-to-merge-pdf-files', 'extract-pages-from-pdf', 'how-to-delete-pages-from-a-pdf', 'how-to-split-a-pdf-by-file-size', 'how-to-extract-odd-or-even-pages-from-a-pdf'],
+    related: ['how-to-merge-pdf-files', 'extract-pages-from-pdf', 'how-to-delete-pages-from-a-pdf', 'how-to-split-a-pdf-by-file-size', 'how-to-extract-odd-or-even-pages-from-a-pdf', 'split-pdf-into-separate-pages-methods'],
   },
 
   {

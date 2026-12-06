@@ -70,7 +70,7 @@ export const newPosts15: BlogPost[] = [
       { q: 'How do I scan a document on iPhone without an app?', a: 'Open Notes, start a note, tap the camera icon and choose Scan Documents, then hold the phone over the page. The scan saves inside the note; share it to Files to get a standalone PDF. The Files app has the same scanner under its three-dot menu.' },
       { q: 'Can I scan a document on my computer without a scanner?', a: 'Yes. Import photos of the pages or use the webcam, and the same edge detection, straightening and filters apply. For the best quality, open the page on your phone instead.' },
     ],
-    related: ['how-to-scan-documents-to-pdf-with-your-phone', 'how-to-scan-a-document-to-pdf-on-iphone', 'how-to-scan-multiple-pages-into-one-pdf', 'how-to-make-a-scanned-pdf-searchable'],
+    related: ['how-to-scan-documents-to-pdf-with-your-phone', 'how-to-scan-a-document-to-pdf-on-iphone', 'how-to-scan-multiple-pages-into-one-pdf', 'how-to-make-a-scanned-pdf-searchable', 'how-to-deskew-a-pdf', 'how-to-scan-a-whiteboard-to-pdf'],
   },
 
   {
@@ -134,7 +134,7 @@ export const newPosts15: BlogPost[] = [
       { q: 'Do I need an Adobe account to sign a PDF?', a: 'No. A browser-based signing tool works without an account, without an upload, and without any software install.' },
       { q: 'How do I add a signature to a PDF on my phone?', a: 'Open the Sign PDF tool in your phone’s browser, add the PDF, and draw the signature with your finger or a stylus. Tap where it goes, resize it, then download the signed document.' },
     ],
-    related: ['how-to-sign-a-pdf-electronically', 'how-to-add-a-handwritten-signature-to-a-pdf', 'how-to-edit-a-pdf-without-adobe'],
+    related: ['how-to-sign-a-pdf-electronically', 'how-to-add-a-handwritten-signature-to-a-pdf', 'how-to-edit-a-pdf-without-adobe', 'how-to-remove-a-signature-from-a-pdf'],
   },
 
   {
@@ -308,7 +308,7 @@ export const newPosts15: BlogPost[] = [
       { q: 'Can I make the text in a scanned PDF darker?', a: 'Yes, the text itself darkens when you raise contrast or apply a black-and-white filter so that faint halftones become solid strokes. Text that is already pasted-in images is harder to fix without a quality source.' },
       { q: 'Is there a way to darken a scanned PDF online without uploading?', a: 'A browser-based scan tool processes the pages on your device, so you can re-capture and darken without any upload to a server.' },
     ],
-    related: ['why-is-my-pdf-blurry', 'how-to-scan-documents-to-pdf-with-your-phone', 'how-to-make-a-scanned-pdf-searchable'],
+    related: ['why-is-my-pdf-blurry', 'how-to-scan-documents-to-pdf-with-your-phone', 'how-to-make-a-scanned-pdf-searchable', 'convert-pdf-to-grayscale', 'how-to-invert-a-pdf'],
   },
 
   {

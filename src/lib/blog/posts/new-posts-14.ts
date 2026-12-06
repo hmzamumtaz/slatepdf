@@ -85,7 +85,7 @@ export const newPosts14: BlogPost[] = [
       { q: 'Do I have to install a scanner app?', a: 'No. The scanner runs in your phone’s browser. The camera feed and images are processed on the device, so nothing is uploaded.' },
       { q: 'Why does the scanner sometimes not detect my page?', a: 'Low light, glare, or a page on a background of the same colour. Put the page on a darker surface in even light and hold still, or tap the shutter and adjust the corners on the crop screen.' },
     ],
-    related: ['how-to-scan-a-document-to-pdf-on-iphone', 'how-to-scan-multiple-pages-into-one-pdf', 'how-to-make-a-scanned-pdf-searchable', 'how-to-compress-a-scanned-pdf'],
+    related: ['how-to-scan-a-document-to-pdf-on-iphone', 'how-to-scan-multiple-pages-into-one-pdf', 'how-to-make-a-scanned-pdf-searchable', 'how-to-compress-a-scanned-pdf', 'how-to-scan-a-whiteboard-to-pdf'],
   },
 
   // Article 2: Scan a document to PDF on iPhone
@@ -160,7 +160,7 @@ export const newPosts14: BlogPost[] = [
       { q: 'Can I make a scanned PDF searchable on iPhone?', a: 'Yes. In the Safari scanner, switch on Recognize text (OCR) when saving and choose the document language. The text recognition runs on the iPhone.' },
       { q: 'Is my scan uploaded anywhere?', a: 'The Safari scanner processes everything on the iPhone with no upload. Scans saved with the Files or Notes app follow your iCloud settings for those apps.' },
     ],
-    related: ['how-to-scan-documents-to-pdf-with-your-phone', 'how-to-make-a-scanned-pdf-searchable', 'how-to-sign-a-pdf-on-iphone', 'how-to-compress-a-scanned-pdf'],
+    related: ['how-to-scan-documents-to-pdf-with-your-phone', 'how-to-make-a-scanned-pdf-searchable', 'how-to-sign-a-pdf-on-iphone', 'how-to-compress-a-scanned-pdf', 'how-to-make-a-pdf-on-iphone'],
   },
 
   // Article 3: Scan multiple pages into one PDF
@@ -227,7 +227,7 @@ export const newPosts14: BlogPost[] = [
       { q: 'How do I change the page order before saving?', a: 'Open Reorder on the review screen and drag pages by their handles, or tap a page and use the First, Earlier, Later and Last buttons.' },
       { q: 'Why is my multi-page PDF so large?', a: 'Each page is an image. Save with File size set to Small or Medium, use the B&W filter for text pages, and the file shrinks considerably while staying readable.' },
     ],
-    related: ['how-to-merge-pdf-files', 'how-to-combine-scanned-documents-into-one-pdf', 'how-to-scan-documents-to-pdf-with-your-phone', 'how-to-reverse-page-order-in-a-pdf'],
+    related: ['how-to-merge-pdf-files', 'how-to-combine-scanned-documents-into-one-pdf', 'how-to-scan-documents-to-pdf-with-your-phone', 'how-to-reverse-page-order-in-a-pdf', 'how-to-scan-a-book-into-a-pdf'],
   },
 
   // Article 4: Scan a receipt to PDF
@@ -358,6 +358,6 @@ export const newPosts14: BlogPost[] = [
       { q: 'Why does the detector sometimes not find the page?', a: 'Low light, low contrast against the desk, glare, or corners outside the frame. Even light, a darker background and a margin around the page fix most cases; otherwise set the corners by hand.' },
       { q: 'Does the B&W filter straighten my page?', a: 'No. Filters change tone and contrast only. Straightening comes from the corner positions, so fix the crop first and apply a filter afterwards.' },
     ],
-    related: ['how-to-rotate-a-pdf-and-save-it', 'how-to-scan-documents-to-pdf-with-your-phone', 'how-to-crop-a-pdf', 'how-to-tell-if-a-pdf-has-been-edited'],
+    related: ['how-to-rotate-a-pdf-and-save-it', 'how-to-scan-documents-to-pdf-with-your-phone', 'how-to-crop-a-pdf', 'how-to-tell-if-a-pdf-has-been-edited', 'how-to-deskew-a-pdf'],
   },
 ];
