@@ -25,6 +25,7 @@ function blockToMarkdown(b: Block): string {
       ...b.rows.map((r) => `| ${r.map(md).join(' | ')} |`),
     ].join('\n');
     case 'callout': return `> **${b.title}** ${md(b.text)}`;
+    case 'image': return `![${b.alt}](${SITE_URL}${b.src})`;
   }
 }
 
