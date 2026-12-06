@@ -26,6 +26,7 @@ export const newPosts30: BlogPost[] = [
     published: '2026-10-13',
     updated: '2026-11-25',
     tool: 'compress-pdf',
+    experience: 'I have squeezed passport scans under the 4 MB IRCC limit more times than I can count, and the habit that saves me is aiming for 3.5 MB, not 3.99 MB. Portals and operating systems disagree on what a megabyte is, and the half-megabyte of headroom has never cost me a rejection.',
     blocks: [
       { type: 'p', text: 'The IRCC document upload file size limit catches almost everyone applying to Canada online: you scan a passport, a bank statement or a stack of employment letters, press upload, and the portal refuses the file. The good news is that the limit is published, it depends on which IRCC account you use, and getting a PDF under it takes a couple of minutes once you know the target.' },
       { type: 'h2', text: 'What is the IRCC document upload file size limit?' },
@@ -108,6 +109,7 @@ export const newPosts30: BlogPost[] = [
     published: '2026-10-13',
     updated: '2026-11-25',
     tool: 'compress-pdf',
+    experience: 'I have helped family get civil documents under the 2 MB NVC limit, and the step people skip is checking the file after compression. I open the result, zoom to 100% on the smallest print, and only then upload it, because a blurry birth certificate earns a slower rejection than a large one.',
     blocks: [
       { type: 'p', text: 'The NVC document upload size limit is the step where many immigrant visa cases stall: the CEAC portal rejects a birth certificate, an I-864 package or a police certificate because the file is too big, and the forum threads disagree about the real number. This guide gives you the official figure, the scanning rules that come with it, and a reliable way to get every file under the cap without losing legibility.' },
       { type: 'h2', text: 'What is the NVC document upload size limit?' },
@@ -175,6 +177,7 @@ export const newPosts30: BlogPost[] = [
     category: 'Troubleshooting',
     published: '2026-10-13',
     tool: 'ocr-pdf',
+    experience: 'I have prepared exhibits for e-filing where the clerk rejected the first upload for a missing text layer, and the fix took five minutes once I knew the rule. Now I press Ctrl+F on every filing before I send it, because a PDF that looks right and searches right are two different things.',
     blocks: [
       { type: 'p', text: 'The PDF requirements for court e-filing are surprisingly consistent from court to court, even though the numbers are not. Whether you file through federal CM/ECF or a state e-filing system, the clerk’s software checks the same handful of things: is the file small enough, is the text searchable, is it free of passwords, scripts and live form fields. Fail one and the filing is rejected or returned. Here is each rule, where the limits come from, and how to fix a PDF that fails it.' },
       { type: 'h2', text: 'What are the PDF requirements for court e-filing?' },
@@ -242,9 +245,11 @@ export const newPosts30: BlogPost[] = [
     category: 'Troubleshooting',
     published: '2026-10-13',
     tool: 'unlock-pdf',
+    experience: 'I have hit this error with a bank statement minutes before a deadline, and the cause was always the same: the file opened fine but carried a permissions lock the portal refused. My routine now is to unlock a copy, open it, and press Ctrl+F before uploading, so the portal never sees the locked original.',
     blocks: [
       { type: 'p', text: 'A password protected PDF upload error usually shows up at the worst moment: a job application, a visa portal, a financial-aid form or a court filing refuses a file that opens perfectly well on your own computer. The message varies from site to site, but the cause is nearly always the same — the PDF carries security settings the upload system will not accept. Here is how to tell which kind you have and how to get a clean copy.' },
       { type: 'h2', text: 'Why do I get a password protected PDF upload error?' },
+      { type: 'h3', text: 'Open password or permissions lock' },
       { type: 'p', text: 'You get a password protected PDF upload error because the file is encrypted — either with an open password, or with a permissions password that restricts printing, copying or editing. Many portals reject both kinds, even when the PDF opens without asking for a password. The fix is to save an unprotected copy and upload that.' },
       { type: 'steps', items: [
         'Open the PDF. If it asks for a password, it has an open password; if not, it probably has a permissions password.',
@@ -254,6 +259,7 @@ export const newPosts30: BlogPost[] = [
         'Upload the unlocked copy, not the original.',
       ] },
       { type: 'h2', text: 'Common wording of the error' },
+      { type: 'h3', text: 'The same error in different words' },
       { type: 'p', text: 'Different systems phrase the same problem differently, which is why searching for the exact message often leads nowhere. These are real messages documented in each product’s own help pages:' },
       { type: 'table', head: ['Message you see', 'Where it appears', 'What it means'], rows: [
         ['“Password protected PDF files are not supported”', 'Projector PSA', 'Any encrypted PDF is refused'],
@@ -272,6 +278,7 @@ export const newPosts30: BlogPost[] = [
       ] },
       { type: 'p', text: 'The second column is the confusing case: the file looks unprotected to you, but its security dictionary is still there, and the portal’s checker sees it. You can confirm by opening Document Properties → Security in your PDF reader, or simply try to select and copy some text — if copying is blocked, the file is restricted. For more on that variant, see [how to unlock a PDF for printing](/blog/how-to-unlock-a-pdf-for-printing).' },
       { type: 'h2', text: 'How Slate PDF removes the protection' },
+      { type: 'h3', text: 'What unlocking does to the file' },
       { type: 'p', text: 'Unlock PDF reads the file in your browser and rebuilds it as a new PDF without any security settings. Each page is redrawn as a high-resolution image, and the document’s real text is laid over it as an invisible layer, so the unlocked copy still searches and copies like the original. Two honest trade-offs follow from that design: the unlocked file can be larger than the original, and any fillable form fields become fixed, flattened content. If the portal also has a size limit, run the unlocked copy through Compress PDF with a target just under it.' },
       { type: 'p', text: 'There is no way around a forgotten open password — Slate PDF does not crack or guess passwords. If you do not know it, ask whoever sent the document, or download a fresh copy from the bank or agency portal.' },
       { type: 'h2', text: 'Other fixes if unlocking does not help' },

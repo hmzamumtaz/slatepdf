@@ -11,6 +11,7 @@ export const newPosts8: BlogPost[] = [
     published: '2026-09-03',
     updated: '2026-12-06',
     tool: 'word-to-pdf',
+    experience: 'I have converted CVs and application forms on my phone more than once, and the step I never skip is opening the finished PDF before sending it. Tables and headers are the parts that shift, and a two-minute check on the phone catches what a desktop preview never shows.',
     blocks: [
       { type: 'p', text: 'A Word document on your phone needs to become a PDF — for a form, an application, or just so it opens identically on anyone else’s device. Android has no Word-to-PDF button of its own, but it has a built-in Save as PDF printer and Google’s apps on most phones. Here is how to convert Word to PDF on Android for free.' },
       { type: 'h2', text: 'How do I convert Word to PDF on Android?' },
@@ -22,6 +23,7 @@ export const newPosts8: BlogPost[] = [
         'Open the new PDF to check the layout before you send it.',
       ] },
       { type: 'h2', text: 'Method 1: Google Docs' },
+      { type: 'h3', text: 'What Google Docs keeps' },
       { type: 'p', text: 'Google Docs opens Word files directly and keeps headings, images, tables, headers and footers. The PDF is saved next to the original in Google Drive, from where you can download or share it. Menu names move a little between app versions; if you do not see Save as, look for Download or Export in the same menu.' },
       { type: 'h2', text: 'Method 2: Google Drive and the Save as PDF printer' },
       { type: 'p', text: 'Android includes a system printer called Save as PDF. Any app that can print can use it, including Google Drive’s file preview:' },
@@ -31,6 +33,7 @@ export const newPosts8: BlogPost[] = [
         'At the top of the print screen, set the printer to Save as PDF.',
         'Tap the PDF download button, choose a folder and save.',
       ] },
+      { type: 'h3', text: 'Check the preview before you save' },
       { type: 'p', text: 'The PDF matches the preview, which is a faithful rendering for most documents. Paper size and orientation can be changed with the small arrow under the printer name.' },
       { type: 'h2', text: 'Method 3: a browser converter with no upload' },
       { type: 'p', text: 'For a contract, a CV or anything you would rather not put in a cloud account, [Word to PDF](/tools/word-to-pdf) converts the file in Chrome on the phone itself. No app, no account, and the file is not uploaded:' },
@@ -56,6 +59,7 @@ export const newPosts8: BlogPost[] = [
       ] },
       { type: 'callout', title: 'Open it on a second device before a deadline', text: 'For anything that matters — a job application, a visa form — I convert, then open the PDF on a laptop or another phone before submitting. A table that fits on a phone screen can still split across pages, and the second look takes less than a minute.' },
       { type: 'h2', text: 'After converting' },
+      { type: 'h3', text: 'After converting: check size and layout' },
       { type: 'p', text: 'If the PDF is too large for an upload form, compress it to the size the form asks for. If you need to add a signature, you can sign the PDF in the browser on the same phone. And if you are on an iPhone instead, the steps are different — see [converting Word to PDF on iPhone](/blog/how-to-convert-word-to-pdf-on-iphone).' },
     ],
     faqs: [

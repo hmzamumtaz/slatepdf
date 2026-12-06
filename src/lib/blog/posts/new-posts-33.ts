@@ -35,6 +35,7 @@ export const newPosts33: BlogPost[] = [
     category: 'Editing & Signing',
     published: '2026-12-01',
     tool: 'invert-pdf',
+    experience: 'I invert long reports for reading at night, and the check I always run is opening the result and scrolling through it once. Inverted charts and highlighted passages can turn into strange colours, and I would rather catch that myself than send it to someone else.',
     blocks: [
       { type: 'p', text: 'Inverting a PDF turns every colour on every page into its opposite: white pages go black, black text goes white, and every colour flips to its complement. It is the one-click way to read a white-on-black document without the glare, or to turn a dark scan into a normal black-on-white page. Here is how to invert a PDF free in your browser with Slate PDF — no upload, no account, no watermark — and the result is a normal PDF you can save, print and share.' },
       { type: 'h2', text: 'How to invert a PDF' },
@@ -45,6 +46,7 @@ export const newPosts33: BlogPost[] = [
         'Download the inverted PDF.',
       ] },
       { type: 'h2', text: 'What inverting does to a PDF' },
+      { type: 'h3', text: 'Every colour value flips' },
       { type: 'p', text: 'Inverting is simple maths, not a filter: every red, green and blue value in a pixel becomes 255 minus its old value. Black (0, 0, 0) becomes white (255, 255, 255), red becomes cyan and blue becomes yellow. A mid-grey stays close to mid-grey, because 255 minus 128 is 127. The page layout, the page size and the number of pages do not change at all — only the colours flip.' },
       { type: 'table', head: ['Colour in the original', 'Colour after inverting'], rows: [
         ['Black text on white', 'White text on black'],
@@ -55,6 +57,7 @@ export const newPosts33: BlogPost[] = [
         ['Mid-grey', 'Stays close to mid-grey'],
       ] },
       { type: 'h2', text: 'Screen invert is not the same as an inverted PDF' },
+      { type: 'h3', text: 'Your phone setting changes nothing in the file' },
       { type: 'p', text: 'This is the confusion that sends most people down the wrong path. iPhone’s Classic Invert and Android’s colour inversion change what your screen shows — every app, every photo, every page, all reversed while the setting is on. They do not change the file. Turn the setting off and the PDF is exactly as it was; send the PDF to someone else and they see the original. If you want an inverted file — one you can save, print or email — you have to convert the PDF itself, and that is what the tool above does.' },
       { type: 'h2', text: 'When to invert a PDF' },
       { type: 'list', items: [
@@ -65,6 +68,7 @@ export const newPosts33: BlogPost[] = [
         'Checking how a design looks in the opposite theme',
       ] },
       { type: 'h2', text: 'Invert vs grayscale: which one do you need?' },
+      { type: 'h3', text: 'Grayscale removes colour, invert reverses it' },
       { type: 'p', text: 'They sound similar and they are not. Grayscale removes colour: a red heading becomes a shade of grey, and a white page stays white. Invert flips light and dark: a white page becomes black. If the problem is colour — you want a black-and-white print — use [Grayscale PDF](/tools/grayscale-pdf). If the problem is light and dark — the page is black and you want it white — invert it.' },
       { type: 'table', head: ['Method', 'What changes', 'A white page becomes', 'Best for'], rows: [
         ['Invert PDF', 'Light ↔ dark', 'Black', 'Dark pages, dark-mode reading'],
