@@ -50,9 +50,19 @@ export default async function ToolPageSEO({ slug, guide, locale = DEFAULT_LOCALE
   // the images guide belongs to repair-pdf, but it is also the right
   // next read from the other image-related tools.
   const EXTRA_GUIDES: Record<string, string[]> = {
+    'add-blank-page': ['how-to-insert-a-page-into-an-existing-pdf'],
+    'edit-metadata': ['how-to-remove-metadata-from-a-pdf'],
     'extract-images': ['why-are-my-pdf-images-not-showing'],
-    'pdf-to-jpg': ['why-are-my-pdf-images-not-showing'],
+    'fill-pdf-form': ['how-to-fill-out-a-pdf-form'],
+    'flatten-pdf': ['how-to-flatten-a-pdf'],
+    'header-footer': ['how-to-add-a-header-and-footer-to-a-pdf'],
+    'n-up-pdf': ['how-to-print-a-pdf-correctly'],
     'pdf-to-html': ['why-are-my-pdf-images-not-showing'],
+    'pdf-to-jpg': ['why-are-my-pdf-images-not-showing'],
+    'pdf-to-png': ['how-to-convert-a-pdf-to-a-png-image'],
+    'pdf-to-text': ['how-to-extract-text-from-a-pdf'],
+    'remove-blank-pages': ['how-to-remove-blank-pages-from-a-pdf'],
+    'resize-pdf': ['how-to-change-the-page-size-of-a-pdf'],
   };
   const guides = english
     ? posts.filter((p) => p.tool === slug || (EXTRA_GUIDES[slug] ?? []).includes(p.slug))
