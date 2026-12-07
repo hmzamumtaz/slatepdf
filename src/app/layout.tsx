@@ -77,13 +77,20 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default async function RootLayout({
+  children,
+  params,
+}: {
+  children: React.ReactNode;
+  params?: Promise<{ lang?: string }>;
+}) {
+  const { lang } = (await params) ?? {};
   const orgSchema = generateOrganizationSchema();
   const webSiteSchema = generateWebSiteSchema();
 
   return (
     <html
-      lang="en"
+      lang={lang ?? 'en'}
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <head>
