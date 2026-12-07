@@ -10,6 +10,11 @@ import { SITE_NAME, SITE_URL, pageTitle } from '@/lib/site';
 import { ORG_ID, WEBSITE_ID } from '@/lib/schema';
 import { postText } from '@/lib/blog/types';
 
+/** Strip a trailing parenthetical or colon suffix from a long title so the H1 differs from the bare <title>. */
+function stripTitleSuffix(title: string): string {
+  return title.replace(/\s*\([^)]*\)\s*$/, '').replace(/\s*:\s*[^:]*$/, '').trim();
+}
+
 export function generateStaticParams() {
   return posts.map((post) => ({ slug: post.slug }));
 }
@@ -49,6 +54,11 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
   const post = getPost(slug);
   if (!post) notFound();
 
+  // Long titles go out with a bare <title> (see pageTitle), so shorten the H1
+  // instead; short titles keep the H1 equal to the title.
+  const h1 =
+    post.h1 ?? (typeof pageTitle(post.title) === 'object' ? stripTitleSuffix(post.title) : post.title);
+
   const minutes = readingMinutes(post);
   const related = relatedPosts(post);
   const tool = post.tool ? getToolBySlug(post.tool) : undefined;
@@ -63,7 +73,6 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
     description: post.description,
     datePublished: post.published,
     dateModified: post.updated ?? post.published,
-    dateReviewed: post.reviewed,
     inLanguage: 'en',
     articleSection: post.category,
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
@@ -131,7 +140,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
 
         <header className="mb-8">
           <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground mb-3">{post.category}</p>
-          <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground leading-tight mb-4">{post.title}</h1>
+          <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground leading-tight mb-4">{h1}</h1>
           <p className="text-lg text-gray-600 leading-relaxed mb-5">{post.description}</p>
           <div className="flex items-center gap-3 mb-5">
             <div className="w-10 h-10 rounded-full bg-black text-white flex items-center justify-center font-bold text-base shrink-0">

@@ -302,6 +302,7 @@ export const newPosts14: BlogPost[] = [
   {
     slug: 'how-to-straighten-a-crooked-scan-or-photo',
     title: 'How to Straighten a Crooked Scan or Photo of a Document',
+    h1: 'How to Straighten a Crooked Scan or Photo',
     description: 'How to straighten a crooked scan or photo of a document for free: auto-detected edges and perspective correction flatten angled pages into clean, square PDFs.',
     keyword: 'how to straighten a crooked scan or photo',
     category: 'Troubleshooting',

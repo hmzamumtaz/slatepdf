@@ -14,6 +14,7 @@ export const newPosts29: BlogPost[] = [
   {
     slug: 'chatgpt-cant-read-pdf',
     title: 'ChatGPT Can\'t Read PDF? Why It Happens and 6 Fixes',
+    h1: 'Why ChatGPT Can\'t Read PDF',
     description: 'ChatGPT can\'t read PDF? Find the cause in 30 seconds: scan, password, size or layout. Fix it free with OCR or clean text, no upload needed.',
     keyword: 'chatgpt can\'t read pdf',
     category: 'Troubleshooting',
@@ -159,6 +160,7 @@ export const newPosts29: BlogPost[] = [
   {
     slug: 'pdf-to-excel-all-data-in-one-column',
     title: 'PDF to Excel All Data in One Column? How to Fix It',
+    h1: 'PDF to Excel All Data in One Column?',
     description: 'PDF to Excel all data in one column? Split it into real columns with Text to Columns, TEXTSPLIT or Power Query, then fix numbers stored as text.',
     keyword: 'pdf to excel all data in one column',
     category: 'Converting',

@@ -163,6 +163,7 @@ export const newPosts2: BlogPost[] = [
   {
     slug: 'how-to-extract-text-from-scanned-pdf-without-software',
     title: 'How to Extract Text from Scanned PDF Without Software',
+    h1: 'How to Extract Text from a Scanned PDF',
     description: 'How to extract text from scanned PDF without software: OCR in your browser turns page images into selectable, copyable text. No install, no upload, no account.',
     keyword: 'how to extract text from scanned pdf without software',
     category: 'Converting',

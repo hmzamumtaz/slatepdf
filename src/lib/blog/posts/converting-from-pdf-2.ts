@@ -68,6 +68,7 @@ export const convertingFromPdfPosts2: BlogPost[] = [
   {
     slug: 'how-to-convert-pdf-to-pdfa-for-archiving',
     title: 'How to Convert PDF to PDFa for Long-Term Archiving',
+    h1: 'How to Convert PDF to PDFa',
     description: 'Convert PDF to PDFa for archiving: what the format requires, which level to pick, what a browser converter can and cannot guarantee, and how to validate it.',
     keyword: 'convert pdf to pdfa',
     category: 'Converting',

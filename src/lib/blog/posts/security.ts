@@ -207,6 +207,7 @@ export const securityPosts: BlogPost[] = [
   {
     slug: 'how-to-black-out-text-in-a-pdf',
     title: 'How to Black Out Text in PDF So It Cannot Be Recovered',
+    h1: 'How to Black Out Text in a PDF',
     description: 'How to black out text in PDF so it cannot be copied or recovered: why black boxes fail, how real redaction works, and how to test it. Free, no upload.',
     keyword: 'black out text in pdf',
     category: 'Security & Privacy',

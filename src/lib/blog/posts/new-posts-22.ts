@@ -266,6 +266,7 @@ export const newPosts22: BlogPost[] = [
   {
     slug: 'how-to-keep-slides-from-getting-cut-off-when-converting-to-pdf',
     title: 'Keep Slides from Getting Cut Off When Converting to PDF',
+    h1: 'How to Keep Slides from Getting Cut Off When Converting to PDF',
     description: 'Keep slides from getting cut off when converting PowerPoint to PDF: render each slide to its own page instead of through the print pipeline. Free, no upload.',
     keyword: 'keep slides from getting cut off when converting powerpoint to pdf',
     category: 'Converting',

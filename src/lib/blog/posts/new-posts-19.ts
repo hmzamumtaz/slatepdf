@@ -188,6 +188,7 @@ export const newPosts19: BlogPost[] = [
   {
     slug: 'how-to-scan-both-sides-of-a-document-into-one-pdf',
     title: 'How to Scan Both Sides of a Document Into One PDF',
+    h1: 'How to Scan Both Sides of a Document',
     description: 'Scan both sides of a document into one PDF with your phone: flip each sheet, let it auto-capture, fix the page order, and save one file. Free, no upload.',
     keyword: 'scan both sides of a document into one pdf',
     category: 'Converting',

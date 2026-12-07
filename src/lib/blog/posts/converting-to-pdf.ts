@@ -63,6 +63,7 @@ export const convertingToPdfPosts: BlogPost[] = [
   {
     slug: 'how-to-convert-png-to-pdf',
     title: 'How to Convert PNG to PDF Without Losing Sharpness',
+    h1: 'Convert PNG to PDF Without Losing Sharpness',
     description: 'How to convert PNG to PDF and keep screenshots, diagrams and text edges sharp: lossless conversion in your browser, transparency handled, no upload.',
     keyword: 'how to convert png to pdf',
     category: 'Converting',
@@ -128,6 +129,7 @@ export const convertingToPdfPosts: BlogPost[] = [
   {
     slug: 'how-to-convert-word-to-pdf-without-losing-formatting',
     title: 'How to Convert Word to PDF Without Losing Formatting',
+    h1: 'Convert Word to PDF Without Losing Formatting',
     description: 'Convert Word to PDF without losing formatting: what shifts in conversion, why fonts cause it, which method keeps an exact layout, and how to check it.',
     keyword: 'convert word to pdf without losing formatting',
     category: 'Converting',
@@ -208,6 +210,7 @@ export const convertingToPdfPosts: BlogPost[] = [
   {
     slug: 'how-to-convert-excel-to-pdf-without-cutting-off-columns',
     title: 'How to Convert Excel to PDF Without Cutting Off Columns',
+    h1: 'Convert Excel to PDF Without Cutting Off Columns',
     description: 'Convert Excel to PDF without cutting off columns: fit every column on the page, keep it readable, and fix tiny or truncated tables. Free, no upload.',
     keyword: 'convert excel to pdf without cutting off columns',
     category: 'Converting',

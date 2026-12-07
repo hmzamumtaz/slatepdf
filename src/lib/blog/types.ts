@@ -49,6 +49,12 @@ export interface BlogPost {
   slug: string;
   /** The <h1> and the <title>. Lead with the search phrase. */
   title: string;
+  /**
+   * Optional H1 override, used when the title is long and would otherwise
+   * duplicate the H1. When set, the page H1 uses this while the <title>
+   * keeps `title`.
+   */
+  h1?: string;
   /** The meta description — aim for 140–160 characters. */
   description: string;
   /** The search phrase this article is written for. */

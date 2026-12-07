@@ -314,6 +314,7 @@ export const newPosts15: BlogPost[] = [
   {
     slug: 'why-does-my-pdf-open-in-word',
     title: 'Why Does My PDF Open in Word Instead of PDF Reader?',
+    h1: 'Why Does My PDF Open in Word?',
     description: 'Why does my PDF open in Word instead of PDF reader? Fix the default app on Windows, Mac, Android, or ChromeOS, and stop Word from mangling your layout.',
     keyword: 'why does my pdf open in word instead of pdf reader',
     category: 'Troubleshooting',

@@ -120,6 +120,7 @@ export const newPosts16: BlogPost[] = [
   {
     slug: 'how-to-change-the-page-size-of-a-pdf',
     title: 'How to Change the Page Size of a PDF from A4 to Letter',
+    h1: 'How to Change the Page Size of a PDF',
     description: 'How to change the page size of a PDF from A4 to Letter: set the paper size in your browser print dialog, or trim custom sizes with a crop tool.',
     keyword: 'how to change the page size of a pdf from a4 to letter',
     category: 'Editing & Signing',
