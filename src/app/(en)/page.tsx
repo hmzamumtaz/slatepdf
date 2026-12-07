@@ -205,7 +205,7 @@ export default function Home() {
 
           {/* Popular tools as cards */}
           <div className="mt-10 sm:mt-12">
-            <p className="eyebrow text-muted-foreground mb-5">Most used</p>
+            <h2 className="eyebrow text-muted-foreground mb-5">Most used</h2>
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 text-left">
               {popularTools.map((tool) => {
                 const IconComp = toolIcon(tool.icon);
