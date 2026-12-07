@@ -35,7 +35,7 @@ const toolSeo: Record<string, {
     ],
   },
   'split-pdf': {
-    title: 'Split PDF — Separate a PDF Into Individual Pages',
+    title: 'Split PDF — Separate a PDF Into Pages',
     h1: 'Split PDF Into Separate Pages Free',
     description: 'Split PDF free: break a PDF into single pages or custom page ranges. Browser-based, no upload required. Download individual pages or groups instantly.',
     keywords: ['split pdf', 'separate pdf', 'split pdf into pages', 'split pdf pages', 'extract pdf pages', 'divide pdf'],
@@ -204,7 +204,7 @@ const toolSeo: Record<string, {
     ],
   },
   'pdf-to-word': {
-    title: 'PDF to Word — Convert PDF to Editable DOCX Free',
+    title: 'PDF to Word — Convert PDF to DOCX Free',
     h1: 'PDF to Word: Convert PDF to Editable DOCX Free',
     description: 'PDF to Word: turn the text of a PDF into an editable Word file (DOCX), page by page. Free, runs in your browser, no sign-up and no upload.',
     keywords: ['pdf to word', 'pdf to docx', 'convert pdf to word', 'convert pdf to word free', 'pdf to editable'],
@@ -314,7 +314,7 @@ const toolSeo: Record<string, {
     ],
   },
   'sign-pdf': {
-    title: 'Sign PDF — Add Electronic Signatures Free Online',
+    title: 'Sign PDF — Add Electronic Signatures Free',
     h1: 'Sign PDF Online Free',
     description: 'Sign PDF online free: draw, type or upload your signature and place it on any page. Free, no sign-up, and your signature is never uploaded.',
     keywords: ['sign pdf', 'electronic signature pdf', 'sign pdf online free', 'add signature to pdf'],
