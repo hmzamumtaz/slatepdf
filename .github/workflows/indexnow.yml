@@ -1,6 +1,17 @@
-# Tell IndexNow search engines (Bing, Yandex, Seznam, Naver — Bing also feeds
-# ChatGPT search) which pages changed, right after Vercel deploys main.
-# The key is public by design: it is served at /fb2c758e27e6446daf01261d0a32ed1f.txt.
+# IndexNow: tell Bing and Yandex which SlatePDF pages changed, after every
+# push to main. This replaces the old workflow, which was broken in two ways:
+# it fetched /sitemap.xml (404 since the sitemap moved to sitemap-index.xml
+# with static/tools/guides/locales sub-sitemaps) and it used the retired key
+# fb2c758e27e6446daf01261d0a32ed1f. The current key is
+# 30b5f6453483f8b19c927e2580d03103 (public by design, served at
+# /30b5f6453483f8b19c927e2580d03103.txt).
+#
+# How changed URLs are decided is documented in scripts/indexnow-submit.mjs:
+# git-diff the push, map changed page files to their URLs, compare changed
+# guide/tool data files entry by entry (slug -> hash), submit only what
+# changed. Route templates and shared code submit nothing rather than
+# guessing. A push that changes nothing mappable exits 0 with "No changed
+# URLs to submit." — the normal outcome for code-only pushes.
 name: IndexNow
 
 on:
@@ -12,30 +23,16 @@ jobs:
   ping:
     runs-on: ubuntu-latest
     steps:
-      - name: Wait for the Vercel production deploy
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      # The site deploys to Cloudflare Workers Static Assets on push. Wait for
+      # the new deploy to be live so search engines fetch the new version when
+      # they follow a submission.
+      - name: Wait for the Cloudflare deploy
         run: sleep 240
-      - name: Submit recently changed URLs
+      - name: Submit changed URLs to Bing and Yandex
         env:
           SITE: https://slatepdf.space
-          KEY: fb2c758e27e6446daf01261d0a32ed1f
-        run: |
-          set -euo pipefail
-          curl -fsSL "$SITE/sitemap.xml" -o sitemap.xml
-          # Pages whose lastmod is within the last 3 days, plus the home page and blog index.
-          since=$(date -u -d '3 days ago' +%Y-%m-%d)
-          python3 - "$since" > urls.json <<'PY'
-          import json, re, sys
-          since = sys.argv[1]
-          xml = open('sitemap.xml').read()
-          urls = {'https://slatepdf.space', 'https://slatepdf.space/blog', 'https://slatepdf.space/llms.txt'}
-          for loc, mod in re.findall(r'<loc>([^<]+)</loc>\s*<lastmod>([^<]+)</lastmod>', xml):
-              if mod[:10] >= since:
-                  urls.add(loc)
-          print(json.dumps(sorted(urls)))
-          PY
-          echo "Submitting $(python3 -c 'import json;print(len(json.load(open("urls.json"))))') URLs"
-          body=$(python3 -c 'import json,os;print(json.dumps({"host":"slatepdf.space","key":os.environ["KEY"],"keyLocation":os.environ["SITE"]+"/"+os.environ["KEY"]+".txt","urlList":json.load(open("urls.json"))}))')
-          code=$(curl -s -o resp.txt -w '%{http_code}' -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' -d "$body")
-          echo "IndexNow responded $code"; cat resp.txt || true
-          # 200/202 = accepted. 422/403 usually means the key file is not live yet.
-          [ "$code" = 200 ] || [ "$code" = 202 ]
+          KEY: 30b5f6453483f8b19c927e2580d03103
+        run: node scripts/indexnow-submit.mjs "${{ github.event.before }}" "${{ github.sha }}"
