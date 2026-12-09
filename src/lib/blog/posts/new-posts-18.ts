@@ -216,18 +216,24 @@ export const newPosts18: BlogPost[] = [
 
   {
     slug: 'how-to-change-a-pdf-from-portrait-to-landscape',
-    title: 'How to Change a PDF From Portrait to Landscape (Free)',
-    description: 'How to change a PDF from portrait to landscape and save it: free in your browser, no upload. Plus Mac Preview and Acrobat. Keeps your text upright.',
+    title: 'Change a PDF From Portrait to Landscape Free, and Save It',
+    description: 'Change a PDF from portrait to landscape and save it free in your browser. Rotate pages permanently, or get a wider sheet without turning the text.',
     keyword: 'how to change a pdf from portrait to landscape',
     category: 'Editing & Signing',
     published: '2026-09-24',
-    updated: '2026-12-06',
+    updated: '2026-12-09',
     tool: 'rotate-pdf',
     experience: 'A presentation deck I inherited had wide slides forced onto portrait pages, cutting off the chart margins when anyone printed. The clean fix was a quarter-turn rotation so every page matched the wide layout it was made for. The distinction that trips people up is "landscape page" versus "text upright on a wider sheet" — one is a rotation, the other is a re-layout, and they are different operations.',
     blocks: [
       { type: 'p', text: 'Changing a PDF from portrait to landscape means turning the pages a quarter turn so they stand on their long edge — a 90-degree rotation written permanently into the file, not a temporary viewing tweak. This article covers the honest yes and no of it: rotation genuinely flips orientation, while "landscape without rotating the text" is a re-layout, not a rotation, and needs a different step. Both are explained so you use the right one.' },
       { type: 'h2', text: 'How do I change a PDF from portrait to landscape?' },
       { type: 'p', text: 'To change a PDF from portrait to landscape, rotate its pages 90 degrees and save the file. In a browser, open [Rotate PDF](/tools/rotate-pdf), pick all pages or just the ones to change, rotate a quarter turn and download. On a Mac, use Preview\'s Rotate button and save. A reader\'s "rotate view" alone does not save the change.' },
+      { type: 'steps', items: [
+        'Open [Rotate PDF](/tools/rotate-pdf) in your browser.',
+        'Upload the PDF and select the pages to turn, all of them or just some.',
+        'Rotate a quarter turn (90 degrees) in either direction.',
+        'Download the saved file and open it again to check the orientation stuck.',
+      ] },
       { type: 'list', items: [
         'Browser (any device): Rotate PDF tool → choose pages → rotate 90° → download.',
         'Mac: Preview → Tools → Rotate Left or Right → File → Save.',

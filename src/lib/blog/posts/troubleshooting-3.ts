@@ -162,12 +162,12 @@ export const troubleshootingPosts3: BlogPost[] = [
 
   {
     slug: 'why-are-my-pdf-images-not-showing',
-    title: 'PDF Images Not Showing? 8 Causes and How to Fix Each (2026)',
-    description: 'Why are my PDF images not showing? Open the file in a browser first. If the images appear there, the PDF is fine and the viewer is the problem.',
+    title: 'PDF Images Not Showing? 30-Second Test, 8 Fixes',
+    description: 'PDF images not showing? The 30-second test tells you whether the file or the viewer is at fault. 8 causes, from reader settings to missing embeds.',
     keyword: 'pdf images not showing',
     category: 'Troubleshooting',
     published: '2026-08-19',
-    updated: '2026-12-05',
+    updated: '2026-12-09',
     tool: 'repair-pdf',
     experience: 'I have watched people re-export a 40-page report three times because a preview pane showed blank boxes, when the file itself was fine. My first step is always to download the file and open it in a real browser or reader before I blame the document.',
     blocks: [
@@ -223,6 +223,13 @@ export const troubleshootingPosts3: BlogPost[] = [
       { type: 'p', text: 'If the bytes for a picture are corrupted or missing, no viewer can draw it and no tool can invent it. A repair may save the rest of the document; for the image itself you need the original source or a fresh copy from the sender.' },
       { type: 'h2', text: 'Cause 8: images show in one browser but not another' },
       { type: 'p', text: 'If the pictures appear in Chrome but not in Edge, or in Firefox but not in Chrome, the file is fine and the browser is the problem. Clear the browser cache, disable extensions one at a time — ad blockers and privacy extensions are the usual suspects — and check the site settings for image permissions: a blocked permission hides every picture on that site. Also check that JavaScript is allowed, since some viewers need it to draw images, and update the browser itself; an old build can fail on newer image formats.' },
+      { type: 'h2', text: 'Images not showing on a phone or tablet' },
+      { type: 'p', text: 'Phones and tablets are the most common place to meet this problem, because their built-in viewers are previews, not full readers. The Mail app on iPhone, the Gmail app and Drive previews all skip images that a desktop reader shows without trouble. Download the file first, then open it in a full reader: on iPhone, save it to Files and open it there; on Android, open it in a PDF reader app rather than the preview.' },
+      { type: 'list', items: [
+        'Download the file instead of judging it from a Mail, Gmail or chat preview.',
+        'Open it in a full reader: Files on iPhone, or a PDF reader app on Android.',
+        'If it still fails, run the 30-second test above on a computer.',
+      ] },
       { type: 'h2', text: 'PDF to HTML images missing — how to fix it' },
       { type: 'p', text: 'PDF to HTML conversion moves the words, not the pictures. If images are missing from a converted HTML page, it is usually because the pictures were linked rather than embedded in the original PDF, or the converter dropped them along with the fonts and exact formatting — [PDF to HTML](/tools/pdf-to-html) carries text over, not images. How to fix PDF to HTML images missing: open the original PDF first — if the pictures show there, the converter is at fault and you need the source file, re-exported with the images embedded. Fonts are the other casualty: a converted page with PDF to HTML fonts incorrect — the text replaced by a wrong font, or the layout shifted — means the converter dropped the embedded fonts along with the images, so check the original PDF for embedded fonts before converting again.' },
       { type: 'h2', text: 'How to fix HTML to PDF images not showing' },

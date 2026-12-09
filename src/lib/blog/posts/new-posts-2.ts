@@ -245,12 +245,12 @@ export const newPosts2: BlogPost[] = [
   // Article 5: How to Make a PDF on iPhone
   {
     slug: 'how-to-make-a-pdf-on-iphone',
-    title: 'How to Make a PDF on iPhone Free — 8 Ways, No App (2026)',
-    description: 'How to make a PDF on iPhone from photos, paper, web pages or notes: 8 free built-in ways using Files, Print, Notes and Preview. No app, no account, no upload.',
+    title: 'How to Make a PDF on iPhone: 8 Free Ways, No App Needed',
+    description: 'Make a PDF on iPhone free, with no app: turn photos, scans, web pages and notes into PDFs using the built-in Files, Print and Notes tricks. 8 ways.',
     keyword: 'how to make a pdf on iphone',
     category: 'Converting',
     published: '2026-08-26',
-    updated: '2026-12-06',
+    updated: '2026-12-09',
     tool: 'scan-pdf',
     experience: 'I make PDFs on my iPhone from photos, scans and web pages, and Files is where they all end up. The fastest route for photos is still Save to Files, then long-press and Create PDF.',
     blocks: [

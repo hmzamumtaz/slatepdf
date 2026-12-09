@@ -225,12 +225,12 @@ export const troubleshootingPosts: BlogPost[] = [
 
   {
     slug: 'how-to-fix-fonts-not-displaying-in-a-pdf',
-    title: 'PDF Font Problems? Why Your PDF Looks Different',
-    description: 'PDF font problems make your PDF look different on another device. Fonts, colours and screens: check what is behind it, fix at the source, or freeze the look.',
+    title: 'Why Does My PDF Look Different on Another Device?',
+    description: 'Your PDF looks different on another device because its fonts were never embedded. Check which fonts are missing, fix it at the source, or freeze the look.',
     keyword: 'pdf font problems',
     category: 'Troubleshooting',
     published: '2026-05-14',
-    updated: '2026-12-06',
+    updated: '2026-12-09',
     tool: 'ocr-pdf',
     experience: 'I have opened a document where every heading had changed into a different typeface, and the cause was a font the file named but never embedded. My fix now is to check the embedded fonts before I send anything important, because substitution changes line breaks and page counts, not just the look.',
     blocks: [
