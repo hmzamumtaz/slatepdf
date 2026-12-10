@@ -38,7 +38,7 @@ export default function PrivacyPage() {
       <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
         <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground mb-3">Legal</p>
         <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground mb-2">Privacy Policy</h1>
-        <p className="text-sm text-muted-foreground mb-8">Last updated: August 2026</p>
+        <p className="text-sm text-muted-foreground mb-8">Last updated: December 2026</p>
 
         <div className="space-y-8 text-[17px] leading-[1.75] text-gray-700">
           <section>
@@ -90,8 +90,21 @@ export default function PrivacyPage() {
           <section>
             <h2 className="text-xl font-bold text-foreground mb-2">Advertising</h2>
             <p>
-              We do not sell your data, and we have no advertising network sharing your
-              information with third parties.
+              We show ads through Google AdSense. Third-party vendors, including Google,
+              use cookies to serve ads based on your prior visits to this site or other
+              websites. Google&apos;s use of advertising cookies enables it and its
+              partners to serve ads to you based on your visit to this site and other
+              sites on the internet.
+            </p>
+            <p className="mt-3">
+              You may opt out of personalised advertising by visiting{' '}
+              <a href="https://www.google.com/settings/ads" className="font-medium underline underline-offset-2">Google Ads Settings</a>.
+              You can also opt out of a third-party vendor&apos;s use of cookies for
+              personalised advertising by visiting{' '}
+              <a href="https://www.aboutads.info/choices" className="font-medium underline underline-offset-2">www.aboutads.info/choices</a>.
+            </p>
+            <p className="mt-3">
+              We do not sell your data.
             </p>
           </section>
 
