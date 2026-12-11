@@ -24,7 +24,7 @@ const toolSeo: Record<string, {
     ],
   },
   'merge-pdf': {
-    title: 'Merge PDF — Combine Multiple PDFs Into One (Free Online)',
+    title: 'Merge PDF: Combine Multiple PDFs Into One Free Online',
     h1: 'Merge PDF Files Online Free',
     description: 'Merge PDF free: combine two or more PDF files into a single document. No sign-up, no watermarks. Merging happens in your browser, files are never uploaded.',
     keywords: ['merge pdf', 'combine pdf', 'join pdf', 'merge pdf files free', 'combine pdf online', 'merge pdf online free', 'merge pdf without uploading'],
@@ -35,10 +35,10 @@ const toolSeo: Record<string, {
     ],
   },
   'split-pdf': {
-    title: 'Split PDF — Separate a PDF Into Pages',
+    title: 'Split PDF: Separate PDF Pages Online Free',
     h1: 'Split PDF Into Separate Pages Free',
     description: 'Split PDF free: break a PDF into single pages or custom page ranges. Browser-based, no upload required. Download individual pages or groups instantly.',
-    keywords: ['split pdf', 'separate pdf', 'split pdf into pages', 'split pdf pages', 'extract pdf pages', 'divide pdf'],
+    keywords: ['split pdf', 'pdf split', 'separate pdf', 'split pdf into pages', 'split pdf pages', 'extract pdf pages', 'divide pdf', 'split pdf file into multiple files'],
     faqs: [
       { q: 'How do I split a PDF into specific page ranges?', a: 'Enter ranges like 1-5, 10, 15-20. The tool splits the document into separate files for each range.' },
       { q: 'Does splitting reduce quality?', a: 'No. Splitting copies whole page objects into new documents. Text stays selectable and images keep their original resolution.' },
@@ -79,10 +79,10 @@ const toolSeo: Record<string, {
     ],
   },
   'compress-pdf': {
-    title: 'Compress PDF — Shrink a PDF to the Size You Need (Free)',
+    title: 'Compress PDF File: Reduce PDF Size Online Free',
     h1: 'Compress PDF Online Free',
     description: 'Compress PDF free: shrink a PDF to a target size in MB or KB. A lossless rebuild is tried first; pages become images only when needed. No upload, no sign-up.',
-    keywords: ['compress pdf', 'reduce pdf size', 'shrink pdf', 'pdf compressor free', 'compress pdf without losing quality', 'compress pdf online'],
+    keywords: ['compress pdf', 'compress pdf file', 'reduce size of pdf', 'reduce pdf size', 'shrink pdf', 'pdf compressor free', 'compress pdf without losing quality', 'compress pdf online', 'how to make pdf smaller file size'],
     faqs: [
       { q: 'Will compressing a PDF reduce its quality?', a: 'It depends on the size you ask for. The tool first tries a lossless rebuild that changes nothing visible. If that is not small enough, it redraws each page as an image at the highest resolution that fits your target, with an invisible text layer so the text stays searchable. A generous target looks identical; a very small one looks softer.' },
       { q: 'How much smaller will my PDF get?', a: 'It depends on the file, so the tool promises no percentage: you set the target. If a lossless rebuild cannot reach it, pages are re-rendered as images at gradually lower quality until the file fits, and the result shows the size actually achieved.' },
@@ -123,10 +123,10 @@ const toolSeo: Record<string, {
     ],
   },
   'jpg-to-pdf': {
-    title: 'JPG to PDF — Convert Images to PDF Documents Free',
+    title: 'JPG to PDF Converter: Convert JPG, PNG and Images to PDF Free',
     h1: 'JPG to PDF: Convert Images to PDF Free',
-    description: 'Convert JPG to PDF free: turn JPG images into PDF documents, keep original quality, and combine multiple images into one PDF. No sign-up required.',
-    keywords: ['jpg to pdf', 'image to pdf', 'jpeg to pdf', 'photos to pdf', 'jpg to pdf converter'],
+    description: 'Convert JPG to PDF free: turn JPG, PNG, WebP, BMP and GIF images into PDF documents, keep original quality, and combine multiple images into one PDF. No sign-up required.',
+    keywords: ['jpg to pdf', 'image to pdf', 'jpeg to pdf', 'photos to pdf', 'jpg to pdf converter', 'convert png to pdf', 'png to pdf', 'image to pdf converter', 'combine jpg to pdf', 'picture to pdf'],
     faqs: [
       { q: 'Does converting JPG to PDF reduce image quality?', a: 'No. The image data is embedded into the PDF without re-compression. Your images remain pixel-identical to the originals.' },
       { q: 'Can I combine multiple images into one PDF?', a: 'Yes. Load all your JPGs, arrange them in order, and convert. Each image becomes one page in the resulting PDF.' },
@@ -134,10 +134,10 @@ const toolSeo: Record<string, {
     ],
   },
   'scan-pdf': {
-    title: 'Scan to PDF Online Free — Camera Scanner, No App',
+    title: 'Scan to PDF Online Free: Camera Scanner, No App',
     h1: 'Scan to PDF Online Free',
     description: 'Scan to PDF online free with your phone camera: auto edge detection, crop, filters, OCR, ID and book modes. No app, no sign-up, no upload.',
-    keywords: ['scan to pdf online', 'scan documents online', 'scan document to pdf free', 'online camera scanner', 'scan to pdf no app', 'document scanner online', 'scan pdf'],
+    keywords: ['scan to pdf online', 'how to scan documents to pdf', 'scan documents to pdf', 'scan documents online', 'scan document to pdf free', 'online camera scanner', 'scan to pdf no app', 'document scanner online', 'scan pdf'],
     faqs: [
       { q: 'Do I need an app or a scanner to make a PDF?', a: 'No. Open this page on your phone and point the camera at the page. It finds the edges, captures the page when you hold steady, straightens it and cleans up shadows. You can also import photos you already took.' },
       { q: 'Is my scanned document uploaded to a server?', a: 'No. The camera stream, page detection, filters and PDF creation all run in your browser. Pages are kept on this device so a reload does not lose them. The only download is the text-recognition language model, fetched once if you turn on OCR.' },
@@ -149,10 +149,10 @@ const toolSeo: Record<string, {
     ],
   },
   'word-to-pdf': {
-    title: 'Word to PDF — Convert DOCX to PDF Free Online',
+    title: 'Word to PDF Converter: Save a Word Document as PDF Free',
     h1: 'Word to PDF: Convert DOCX to PDF Free',
     description: 'Word to PDF free: convert Word documents (DOCX) to PDF in your browser. Keeps your text, headings, lists and tables. No sign-up, no upload.',
-    keywords: ['word to pdf', 'docx to pdf', 'convert word to pdf', 'word to pdf free'],
+    keywords: ['word to pdf', 'docx to pdf', 'convert word to pdf', 'word to pdf free', 'how to save a word document as a pdf', 'save word as pdf', 'docx to pdf converter'],
     faqs: [
       { q: 'Will my formatting be preserved?', a: 'Your text, headings, lists and tables come across, but the document is re-typeset rather than copied pixel for pixel, so custom fonts and complex page layouts will not match exactly. For a pixel-perfect copy, use File → Save as PDF in Word itself.' },
       { q: 'Do I need Microsoft Word installed?', a: 'No. The conversion happens in your browser. No software installation is required.' },
@@ -226,10 +226,10 @@ const toolSeo: Record<string, {
     ],
   },
   'pdf-to-excel': {
-    title: 'PDF to Excel — Export PDF Text to a Spreadsheet',
+    title: 'PDF to Excel Converter: Convert PDF to Excel Free',
     h1: 'PDF to Excel: Convert PDF Tables to Spreadsheets Free',
-    description: 'PDF to Excel free: export the text of a PDF into an Excel workbook (XLSX), one sheet per page, one line of text per row. In-browser, no sign-up.',
-    keywords: ['pdf to excel', 'pdf table to excel', 'convert pdf to excel', 'pdf to spreadsheet'],
+    description: 'PDF to Excel converter free: convert a PDF into an Excel workbook (XLSX), one sheet per page, one line of text per row. Works for bank statements and reports. In-browser, no sign-up.',
+    keywords: ['pdf to excel', 'pdf to excel converter', 'free pdf to excel converter', 'convert pdf to excel', 'convert pdf to xls', 'pdf to spreadsheet', 'bank statement pdf to excel'],
     faqs: [
       { q: 'Does it rebuild tables into columns?', a: 'No. Each line of text on a page goes into a single cell, so table rows land in one cell rather than separate columns. Use Excel\'s Text to Columns (or Power Query) to split them afterwards.' },
       { q: 'How is the workbook organized?', a: 'You get a Summary sheet with line and character counts per page, then one sheet per PDF page with each text line in its own row.' },
@@ -259,10 +259,10 @@ const toolSeo: Record<string, {
     ],
   },
   'edit-pdf': {
-    title: 'Edit PDF — Change Text, Headings & Numbers Free',
+    title: 'Free PDF Editor: Edit PDF Text and Images Online',
     h1: 'Edit PDF Online Free',
     description: 'Edit PDF online: change text, headings and numbers in your browser, fix typos, restyle with bold and highlight, and add text, images and shapes. No upload.',
-    keywords: ['edit pdf', 'pdf editor free', 'change pdf text', 'modify pdf', 'edit pdf online'],
+    keywords: ['edit pdf', 'pdf editor free', 'document pdf editor free', 'free pdf editor', 'change pdf text', 'modify pdf', 'edit pdf online'],
     faqs: [
       { q: 'Can I edit any PDF?', a: 'Any digitally created PDF with selectable text can be edited. A scanned PDF is a picture of text, so there are no words to change in place.' },
       { q: 'Will editing change the formatting?', a: 'Only the text you change is redrawn; the rest of the page is copied through untouched. Edited text reuses the font the PDF already embeds where it can; if that font lacks a character you type, a similar standard font is used, so check edited lines before sending.' },
