@@ -4,12 +4,12 @@ export const newPosts3: BlogPost[] = [
   // Article 1: How to Convert HEIC to PDF
   {
     slug: 'how-to-convert-heic-to-pdf',
-    title: 'How to Convert HEIC to PDF (Free, No App Needed)',
-    description: 'How to convert HEIC to PDF in your browser: no app, no account, no upload. Plus how to combine photos into one PDF and print them at a sane size.',
-    keyword: 'how to convert heic to pdf',
+    title: 'HEIC to PDF Converter: Convert HEIC to PDF Free',
+    description: 'HEIC to PDF converter, free in your browser: turn iPhone HEIC photos into PDFs with no app, no account and no upload, then combine them into one file.',
+    keyword: 'heic to pdf converter free',
     category: 'Converting',
     published: '2026-08-27',
-    updated: '2026-12-06',
+    updated: '2026-12-15',
     tool: 'heic-to-pdf',
     experience: 'Every photo on my iPhone is HEIC by default, and the first time a portal refused one I learned to convert before uploading. I check whether the photo is of paper first, because a document deserves a scanner, not a camera shot.',
     blocks: [

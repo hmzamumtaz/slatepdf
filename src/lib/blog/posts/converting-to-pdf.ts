@@ -287,12 +287,12 @@ export const convertingToPdfPosts: BlogPost[] = [
 
   {
     slug: 'how-to-convert-powerpoint-to-pdf',
-    title: 'How to Convert PowerPoint to PDF Free (PPT to PDF)',
-    description: 'Convert PowerPoint to PDF free in your browser — one slide per page, in order. What happens to animations, notes, fonts and charts. No upload, no signup.',
-    keyword: 'how to convert powerpoint to pdf',
+    title: 'PPTX to PDF Converter: Convert PowerPoint to PDF Free',
+    description: 'Convert PPTX to PDF free in your browser, one slide per page, with honest notes on animations, notes and fonts. Old PPT files need saving as PPTX first.',
+    keyword: 'pptx to pdf',
     category: 'Converting',
     published: '2026-04-15',
-    updated: '2026-11-30',
+    updated: '2026-12-15',
     tool: 'powerpoint-to-pdf',
     experience: 'I convert decks to PDF before sending them to clients who do not have PowerPoint, and the slide that always catches me out is the one with a build sequence. Now I split animated slides before converting and I check the longest title on every deck.',
     blocks: [
