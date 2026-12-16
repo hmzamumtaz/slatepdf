@@ -130,12 +130,12 @@ export const newPosts3: BlogPost[] = [
   // Article 3: How to Convert EPUB to PDF
   {
     slug: 'how-to-convert-epub-to-pdf',
-    title: 'How to Convert EPUB to PDF (Free, Preserves Your Layout)',
-    description: 'How to convert EPUB to PDF: turn an ebook into a print-ready PDF for free, in your browser with no upload. Fixed PDF pages you can print or share.',
-    keyword: 'how to convert epub to pdf',
+    title: 'EPUB to PDF Converter Online Free',
+    description: 'EPUB to PDF converter online free: turn an ebook into fixed, print-ready PDF pages in your browser, no upload and no sign-up. DRM books cannot convert.',
+    keyword: 'epub to pdf converter online free',
     category: 'Converting',
     published: '2026-08-27',
-    updated: '2026-12-06',
+    updated: '2026-12-16',
     tool: 'epub-to-pdf',
     experience: 'I convert EPUBs to PDF when I need fixed pages I can print or reference by page number. I only convert books I have the right to convert, and I check the chapter breaks survived before I share the file.',
     blocks: [
