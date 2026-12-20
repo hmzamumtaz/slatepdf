@@ -6,8 +6,17 @@ export interface ToolInfo {
   category: string;
   accept?: string;
   color: string;
-  /** Shown above everything else — the one tool that does the lot. */
+  /** Shown above everything else: the one tool that does the lot. */
   featured?: boolean;
+  /**
+   * ISO date this tool page last changed in a way a reader would notice
+   * (new capability, rewritten copy, fixed limit). Feeds the sitemap
+   * lastmod for the English and localised tool pages. Leave unset until
+   * the tool really changes; the sitemap then falls back to the last
+   * site-wide tool change date. Never bulk-fill this field: a shared
+   * fake date is exactly what search engines learn to ignore.
+   */
+  updated?: string;
 }
 
 export const tools: ToolInfo[] = [
@@ -71,18 +80,18 @@ export const tools: ToolInfo[] = [
   { slug: 'rotate-pdf', name: 'Rotate PDF', description: 'Rotate PDF pages by 90°, 180° or 270°', icon: 'RotateCw', category: 'Modify PDF', color: '#a855f7' },
   { slug: 'add-page-numbers', name: 'Add Page Numbers', description: 'Insert page numbers into your PDF', icon: 'Hash', category: 'Modify PDF', color: '#3b82f6' },
   { slug: 'add-watermark', name: 'Add Watermark', description: 'Stamp a text watermark on every page', icon: 'Droplets', category: 'Modify PDF', color: '#0891b2' },
-  { slug: 'crop-pdf', name: 'Crop PDF', description: 'Crop a PDF free — trim margins and white space, no upload, no account', icon: 'Crop', category: 'Modify PDF', color: '#65a30d' },
-  { slug: 'sign-pdf', name: 'Sign PDF', description: 'Place your drawn, typed or uploaded signature on a PDF — no account, no upload', icon: 'PenTool', category: 'Modify PDF', color: '#1d4ed8' },
+  { slug: 'crop-pdf', name: 'Crop PDF', description: 'Crop a PDF free, trim margins and white space, no upload, no account', icon: 'Crop', category: 'Modify PDF', color: '#65a30d' },
+  { slug: 'sign-pdf', name: 'Sign PDF', description: 'Place your drawn, typed or uploaded signature on a PDF, no account, no upload', icon: 'PenTool', category: 'Modify PDF', color: '#1d4ed8' },
   { slug: 'redact-pdf', name: 'Redact PDF', description: 'Black out text, images or pages permanently', icon: 'Eraser', category: 'Modify PDF', color: '#991b1b' },
   { slug: 'edit-metadata', name: 'Edit Metadata', description: 'Change a PDF title, author, subject and keywords', icon: 'Info', category: 'Modify PDF', color: '#0891b2' },
   { slug: 'flatten-pdf', name: 'Flatten PDF', description: 'Make form fields permanent and strip annotations', icon: 'Layers', category: 'Modify PDF', color: '#7c3aed' },
   { slug: 'fill-pdf-form', name: 'Fill PDF Form', description: 'Fill in a PDF form and save the completed copy', icon: 'ClipboardList', category: 'Modify PDF', color: '#16a34a' },
-  { slug: 'create-fillable-pdf', name: 'Create Fillable PDF', description: 'Add text fields, tick boxes, dropdowns and radio buttons to any PDF — free, no upload', icon: 'FileType', category: 'Modify PDF', color: '#b45309' },
-  { slug: 'annotate-pdf', name: 'Annotate PDF', description: 'Highlight, underline, comment and draw on a PDF — real, editable annotations, no upload', icon: 'Highlighter', category: 'Modify PDF', color: '#ca8a04' },
+  { slug: 'create-fillable-pdf', name: 'Create Fillable PDF', description: 'Add text fields, tick boxes, dropdowns and radio buttons to any PDF, free, no upload', icon: 'FileType', category: 'Modify PDF', color: '#b45309' },
+  { slug: 'annotate-pdf', name: 'Annotate PDF', description: 'Highlight, underline, comment and draw on a PDF, real, editable annotations, no upload', icon: 'Highlighter', category: 'Modify PDF', color: '#ca8a04' },
   { slug: 'header-footer', name: 'Header & Footer', description: 'Stamp a header and footer on every page', icon: 'Heading', category: 'Modify PDF', color: '#ea580c' },
   { slug: 'bates-numbering', name: 'Bates Numbering', description: 'Stamp sequential Bates numbers on every page', icon: 'Hash', category: 'Modify PDF', color: '#dc2626' },
   { slug: 'grayscale-pdf', name: 'Grayscale PDF', description: 'Turn a colour PDF black and white', icon: 'Contrast', category: 'Modify PDF', color: '#64748b' },
-  { slug: 'invert-pdf', name: 'Invert PDF', description: 'Invert PDF colours — turn dark pages light and light pages dark, free, no upload', icon: 'Contrast', category: 'Modify PDF', color: '#0f766e' },
+  { slug: 'invert-pdf', name: 'Invert PDF', description: 'Invert PDF colours, turn dark pages light and light pages dark, free, no upload', icon: 'Contrast', category: 'Modify PDF', color: '#0f766e' },
   { slug: 'resize-pdf', name: 'Resize PDF', description: 'Resize PDF pages to A4, Letter, A3 or a custom size, free, no upload', icon: 'Scaling', category: 'Modify PDF', color: '#0ea5e9' },
   { slug: 'deskew-pdf', name: 'Deskew PDF', description: 'Straighten tilted scanned pages', icon: 'RotateCcw', category: 'Modify PDF', color: '#8b5cf6' },
 

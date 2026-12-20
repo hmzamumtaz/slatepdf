@@ -3,7 +3,8 @@ import { SITE_NAME, SITE_URL } from '@/lib/site';
 import { SITE_EMAIL } from '@/lib/author';
 
 export const metadata: Metadata = {
-  title: `Terms of Service | ${SITE_NAME}`,
+  // Plain title: the root template appends "| Slate PDF".
+  title: 'Terms of Service',
   description:
     `The terms governing your use of ${SITE_NAME}, the free browser-based PDF toolkit.`,
   alternates: { canonical: '/terms' },

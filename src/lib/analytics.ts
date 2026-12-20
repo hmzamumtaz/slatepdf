@@ -1,10 +1,11 @@
 /**
  * GA4 event helper.
  *
- * The site loads GTM (see src/app/layout.tsx), which defines window.gtag as
- * a dataLayer push — so these calls work even though there is no standalone
- * GA4 snippet. Guarded so analytics can never break a tool (ad blockers,
- * GTM not loaded, gtag missing).
+ * The layouts define window.gtag eagerly as a dataLayer push, and GTM
+ * itself loads late (see src/components/DeferredThirdParty.tsx), so events
+ * fired before GTM arrives queue in dataLayer and are delivered when it
+ * loads. There is no standalone GA4 snippet. Guarded so analytics can
+ * never break a tool (ad blockers, GTM not loaded, gtag missing).
  *
  * Note: firing an event makes tool use VISIBLE in GA4. It does not by itself
  * raise the engagement rate — a session only counts as engaged if it lasts

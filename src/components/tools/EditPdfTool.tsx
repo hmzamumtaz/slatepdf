@@ -1,10 +1,17 @@
 'use client';
 
 import { useState, useCallback } from 'react';
+import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
 import FileUpload from '@/components/FileUpload';
-import PdfEditor from '@/components/PdfEditor';
+// The editor (the heaviest component on the site) is only needed after a
+// file is chosen, so it loads on file selection, not on page load. The
+// H1 and upload shell above stay server rendered.
+const PdfEditor = dynamic(() => import('@/components/PdfEditor'), {
+  ssr: false,
+  loading: () => <p className="text-sm text-muted-foreground">Loading editor...</p>,
+});
 import { downloadBlob, getOutputFilename } from '@/lib/pdf-engine';
 import { useT, useToolHref, useHomeHref } from '@/i18n/I18nProvider';
 import ToolTrustChips from '@/components/ToolTrustChips';

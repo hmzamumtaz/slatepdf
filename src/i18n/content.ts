@@ -2,6 +2,7 @@ import enContent from './content/en.json';
 import { DEFAULT_LOCALE, type AnyLocale } from './config';
 import { interpolate, type Messages, type Vars } from './format';
 import { SITE_NAME } from '@/lib/site';
+import { getToolH1 } from '@/lib/tool-seo';
 
 /**
  * Page content per language (titles, how-tos, FAQs, page chrome). Server
@@ -50,6 +51,10 @@ async function loadNamespace(locale: AnyLocale, ns: string): Promise<Messages> {
 /**
  * UI strings for one tool page: shared strings, the tool's own, and the
  * localized tool names (ToolPage shows t(tool.name)), keyed by English text.
+ * ToolPage also shows t(getToolH1(slug)), so map each English H1 to the
+ * localized descriptive title from the content dictionary. The dictionaries
+ * have no dedicated h1 field. If a localized title is ever missing, no entry
+ * is added and the provider falls back to the English H1.
  */
 export async function toolMessages(locale: AnyLocale, slug: string): Promise<Messages> {
   if (locale === DEFAULT_LOCALE) return {};
@@ -61,6 +66,10 @@ export async function toolMessages(locale: AnyLocale, slug: string): Promise<Mes
     const tr = toolContent(content, s);
     names[en.name] = tr.name;
     names[en.description] = tr.description;
+    const englishH1 = getToolH1(s);
+    if (englishH1 && tr.seoTitle) {
+      names[englishH1] = tr.seoTitle.replace(/\s+[\u2014\u2013]\s+/g, ': ');
+    }
   }
   return Object.assign({}, ...parts, names);
 }

@@ -8,7 +8,7 @@ import { categoryAnchor, getNextTools, getToolBySlug, tools } from '@/lib/tools-
 import { getToolFaqs } from '@/lib/tool-seo';
 import { getToolHowTo } from '@/lib/tool-howto';
 import { posts } from '@/lib/blog';
-import { generateBreadcrumbSchema, generateHowToSchema, generateToolRatingSchema, generateWebApplicationSchema } from '@/lib/schema';
+import { generateBreadcrumbSchema, generateHowToSchema, generateSoftwareApplicationSchema, generateToolRatingSchema } from '@/lib/schema';
 import { getPageRating, MIN_PUBLIC_VOTES } from '@/lib/ratings';
 import { SITE_URL } from '@/lib/site';
 import { DEFAULT_LOCALE, type AnyLocale } from '@/i18n/config';
@@ -18,7 +18,7 @@ import { homeHref, toolHref, toolsHubHref } from '@/i18n/paths';
 /**
  * Server-rendered SEO content for tool pages: breadcrumbs, a tool-specific
  * how-to, the visible FAQ, guides about this tool, and next-step tools.
- * A server component on purpose — it reads blog data, which must never be
+ * A server component on purpose. It reads blog data, which must never be
  * shipped to the browser. `guide` replaces the how-to with bespoke content.
  */
 export default async function ToolPageSEO({ slug, guide, locale = DEFAULT_LOCALE }: { slug: string; guide?: ReactNode; locale?: AnyLocale }) {
@@ -81,7 +81,7 @@ export default async function ToolPageSEO({ slug, guide, locale = DEFAULT_LOCALE
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ ...generateToolRatingSchema({ ...tool, name, description: local.description }, rating), url: pageUrl }) }} />
       )}
       {rating.count < MIN_PUBLIC_VOTES && (
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateWebApplicationSchema({ name, description: local.description, url: pageUrl })) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSoftwareApplicationSchema({ name, description: local.description, url: pageUrl })) }} />
       )}
       <RateTool slug={slug} toolName={name} initial={rating} />
       <div className="max-w-4xl mx-auto px-4 sm:px-6 pt-4">

@@ -11,7 +11,7 @@ import { languageAlternates } from '@/i18n/alternates';
 export const rootMetadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${SITE_NAME} — ${SITE_TAGLINE}`,
+    default: `${SITE_NAME} | ${SITE_TAGLINE}`,
     template: `%s | ${SITE_NAME}`,
   },
   description: SITE_DESCRIPTION,
@@ -36,7 +36,7 @@ export const rootMetadata: Metadata = {
     type: 'website',
     locale: 'en_US',
     siteName: SITE_NAME,
-    title: `${SITE_NAME} — ${SITE_TAGLINE}`,
+    title: `${SITE_NAME} | ${SITE_TAGLINE}`,
     description: SITE_DESCRIPTION,
     url: '/',
     images: [
@@ -44,13 +44,13 @@ export const rootMetadata: Metadata = {
         url: `${SITE_URL}/og-home.png`,
         width: 1200,
         height: 630,
-        alt: `${SITE_NAME} — Free PDF Toolkit`,
+        alt: `${SITE_NAME} | Free PDF Toolkit`,
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: `${SITE_NAME} — ${SITE_TAGLINE}`,
+    title: `${SITE_NAME} | ${SITE_TAGLINE}`,
     description: SITE_DESCRIPTION,
     images: [`${SITE_URL}/og-home.png`],
   },

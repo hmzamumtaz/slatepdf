@@ -9,6 +9,7 @@ import ToolGrid from '@/components/ToolGrid';
 import CategoryExplorer from '@/components/CategoryExplorer';
 import RecentlyUsedStrip from '@/components/RecentlyUsedStrip';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
+import { generateSoftwareApplicationSchema } from '@/lib/schema';
 import { SITE_AUTHOR } from '@/lib/author';
 
 /** Every tool as an ItemList, so the homepage's tool grid is explicit to crawlers. */
@@ -83,7 +84,7 @@ export default function Home() {
     : null;
 
   /** Typing in the hero search jumps the tools grid into view, so results
-      are visible as you type — the grid itself stays the single result list. */
+      are visible as you type. The grid itself stays the single result list. */
   const onHeroSearch = (value: string) => {
     if (!query && value.trim()) toolsRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
     setToolQuery(value);
@@ -95,10 +96,11 @@ export default function Home() {
 
   return (
     <div className="min-h-screen bg-white">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(generateSoftwareApplicationSchema()) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(toolListSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
 
-      {/* Hero — tools-first, built around the one claim competitors can't
+      {/* Hero. Tools-first, built around the one claim competitors can't
           make: the file never leaves the device. The "where does your file
           go?" strip shows that contrast instead of just asserting it. */}
       <section className="relative overflow-hidden pt-12 sm:pt-16 pb-14 sm:pb-20">
@@ -133,7 +135,7 @@ export default function Home() {
 
           <p className="mt-6 text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed text-pretty">
             Merge, split, compress, convert, edit and sign PDFs right in your browser.
-            Free, no sign up, no watermark — and your files never leave your device.
+            Free, no sign up, no watermark. And your files never leave your device.
           </p>
 
           {/* Search-first: the fastest way to a tool is to type its name.
@@ -163,7 +165,7 @@ export default function Home() {
             )}
           </div>
 
-          {/* Where does your file go? — the differentiator, shown not told. */}
+          {/* Where does your file go? The differentiator, shown not told. */}
           <div className="mt-8 max-w-3xl mx-auto text-left rounded-2xl border border-border bg-white/90 backdrop-blur shadow-[var(--shadow-card)] overflow-hidden">
             <div className="flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-6 px-5 py-4">
               <span className="sm:w-40 shrink-0 text-xs font-semibold uppercase tracking-wide text-muted-foreground">Typical PDF sites</span>
@@ -219,14 +221,14 @@ export default function Home() {
             </a>
           </div>
 
-          {/* Tools this visitor actually used, on this device — one click back
+          {/* Tools this visitor actually used, on this device. One click back
               to their last job instead of searching again. Renders nothing
               on a first visit. */}
           <RecentlyUsedStrip />
         </div>
       </section>
 
-      {/* Stats bar — only figures that are true in the HTML itself.
+      {/* Stats bar. Only figures that are true in the HTML itself.
           The old "Files Converted" counter was a per-visitor localStorage
           estimate that rendered as 0 to crawlers and to first paint, and the
           tool count was hardcoded to 38 while tools.length is 39. Both are
@@ -266,7 +268,7 @@ export default function Home() {
               <h2 className="text-2xl sm:text-3xl font-bold mb-3">{featuredTool.name}</h2>
               <p className="text-white/70 text-base leading-relaxed max-w-2xl">
                 Open one document and do everything to it in one sitting. Rewrite the text, black out what
-                should not be seen, reorder the pages, sign it, stamp it, then lock it — each step picks up
+                should not be seen, reorder the pages, sign it, stamp it, then lock it. Each step picks up
                 exactly where the last one left off, and you can download the file at any point.
               </p>
               <span className="inline-flex items-center gap-2 mt-6 font-semibold">
@@ -290,7 +292,7 @@ export default function Home() {
       </section>
 
       {/* Tools by Category */}
-      {/* The phone scanner — the other headline tool */}
+      {/* The phone scanner. The other headline tool */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-6">
         <Link
           href="/tools/scan-pdf"
@@ -303,7 +305,7 @@ export default function Home() {
             <span className="block text-xl sm:text-2xl font-bold text-foreground">Scan to PDF with your phone camera</span>
             <span className="block text-gray-600 mt-1.5 leading-relaxed">
               A full document scanner in your browser: it finds the page, captures it when you hold steady, straightens it
-              and removes shadows. Book, ID card, business card and whiteboard modes, signatures and searchable text — no app.
+              and removes shadows. Book, ID card, business card and whiteboard modes, signatures and searchable text. No app.
             </span>
           </span>
           <span className="inline-flex items-center gap-2 font-semibold text-foreground shrink-0">
@@ -332,21 +334,21 @@ export default function Home() {
         )}
       </section>
 
-      {/* The Free PDF Toolkit — descriptive section */}
+      {/* The Free PDF Toolkit. Descriptive section */}
       <section className="bg-gray-50 border-y border-border py-20 sm:py-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl sm:text-4xl font-bold mb-4 text-foreground">The Free PDF Toolkit That Runs in Your Browser</h2>
             <p className="text-muted-foreground text-lg max-w-3xl mx-auto leading-relaxed">
               Unlike traditional PDF software that requires installation and expensive subscriptions,
-              Slate PDF processes your files locally — meaning your documents never leave your device.
+              SlatePDF processes your files locally. Meaning your documents never leave your device.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {[
               { icon: Merge, title: `${tools.length} Free PDF Tools`, text: 'Merge multiple PDFs, split large files, compress to the size you need, convert between formats, add signatures, and password-protect documents.' },
-              { icon: Globe, title: 'Works Everywhere', text: 'Whether you are a student combining research papers, a professional preparing contracts, or anyone who works with PDFs regularly — it all runs in your browser.' },
+              { icon: Globe, title: 'Works Everywhere', text: 'Whether you are a student combining research papers, a professional preparing contracts, or anyone who works with PDFs regularly. It all runs in your browser.' },
               { icon: BadgeCheck, title: 'Truly Free. Forever.', text: 'No sign-up required, no watermarks added to your output, no upload size limits, and no hidden fees. Use every tool as many times as you want.' },
             ].map((item) => (
               <div key={item.title} className="p-6 rounded-2xl bg-white border border-border shadow-[var(--shadow-card)] hover:shadow-[var(--shadow-lift)] hover:-translate-y-0.5 transition-all">
@@ -371,8 +373,8 @@ export default function Home() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
-              { icon: ShieldCheck, title: 'Your Files Stay Private', text: 'All processing happens on your device. Your documents never touch our servers — not during processing, not after. Perfect for confidential and sensitive work.' },
-              { icon: Zap, title: 'Instant Processing', text: 'No waiting for uploads. No server queues. Your PDF is processed the moment you hit the button — even large files handle in seconds.' },
+              { icon: ShieldCheck, title: 'Your Files Stay Private', text: 'All processing happens on your device. Your documents never touch our servers. Not during processing, not after. Perfect for confidential and sensitive work.' },
+              { icon: Zap, title: 'Instant Processing', text: 'No waiting for uploads. No server queues. Your PDF is processed the moment you hit the button. Even large files handle in seconds.' },
               { icon: Infinity, title: 'No Limits. No Watermarks.', text: 'Use every tool as many times as you want. No file size restrictions. No watermarks added to your output. Completely free, forever.' },
             ].map((item) => (
               <div key={item.title} className="p-8 rounded-2xl border border-border bg-white shadow-[var(--shadow-card)] hover:shadow-[var(--shadow-lift)] hover:-translate-y-0.5 transition-all">
@@ -394,7 +396,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Comparison — SlatePDF vs Smallpdf vs iLovePDF */}
+      {/* Comparison. SlatePDF vs Smallpdf vs iLovePDF */}
       <section className="bg-gray-50 border-y border-border py-20 sm:py-24">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-14">
@@ -412,7 +414,7 @@ export default function Home() {
                   <th className="text-center py-4 px-4 font-semibold text-foreground w-1/5 bg-gray-50">
                     <span className="inline-flex items-center gap-1.5">
                       <span aria-hidden="true" className="w-5 h-5 rounded bg-foreground text-white text-[10px] font-bold flex items-center justify-center">S</span>
-                      Slate PDF
+                      SlatePDF
                     </span>
                   </th>
                   <th className="text-center py-4 px-4 font-semibold text-muted-foreground w-1/5">Smallpdf</th>
@@ -435,29 +437,29 @@ export default function Home() {
                     <td className="py-3.5 px-6 text-foreground font-medium">{row.feature}</td>
                     <td className="py-3.5 px-4 text-center bg-gray-50/70">
                       {row.slate ? (
-                        <span className="inline-flex w-6 h-6 items-center justify-center rounded-full bg-green-100">
-                          <CheckCircle2 className="w-4 h-4 text-green-600" />
+                        <span className="inline-flex items-center gap-1.5 font-medium text-green-700">
+                          <CheckCircle2 aria-hidden="true" className="w-4 h-4 text-green-600" /> Yes
                         </span>
                       ) : (
-                        <span className="inline-flex w-6 h-6 items-center justify-center rounded-full bg-red-50 text-red-400 text-xs font-bold">X</span>
+                        <span className="inline-flex items-center gap-1.5 font-medium text-gray-500"><span aria-hidden="true" className="inline-flex w-4 h-4 items-center justify-center rounded-full bg-red-50 text-red-400 text-[10px] font-bold">X</span> No</span>
                       )}
                     </td>
                     <td className="py-3.5 px-4 text-center">
                       {row.small ? (
-                        <span className="inline-flex w-6 h-6 items-center justify-center rounded-full bg-green-100">
-                          <CheckCircle2 className="w-4 h-4 text-green-600" />
+                        <span className="inline-flex items-center gap-1.5 font-medium text-green-700">
+                          <CheckCircle2 aria-hidden="true" className="w-4 h-4 text-green-600" /> Yes
                         </span>
                       ) : (
-                        <span className="inline-flex w-6 h-6 items-center justify-center rounded-full bg-red-50 text-red-400 text-xs font-bold">X</span>
+                        <span className="inline-flex items-center gap-1.5 font-medium text-gray-500"><span aria-hidden="true" className="inline-flex w-4 h-4 items-center justify-center rounded-full bg-red-50 text-red-400 text-[10px] font-bold">X</span> No</span>
                       )}
                     </td>
                     <td className="py-3.5 px-4 text-center">
                       {row.ilove ? (
-                        <span className="inline-flex w-6 h-6 items-center justify-center rounded-full bg-green-100">
-                          <CheckCircle2 className="w-4 h-4 text-green-600" />
+                        <span className="inline-flex items-center gap-1.5 font-medium text-green-700">
+                          <CheckCircle2 aria-hidden="true" className="w-4 h-4 text-green-600" /> Yes
                         </span>
                       ) : (
-                        <span className="inline-flex w-6 h-6 items-center justify-center rounded-full bg-red-50 text-red-400 text-xs font-bold">X</span>
+                        <span className="inline-flex items-center gap-1.5 font-medium text-gray-500"><span aria-hidden="true" className="inline-flex w-4 h-4 items-center justify-center rounded-full bg-red-50 text-red-400 text-[10px] font-bold">X</span> No</span>
                       )}
                     </td>
                   </tr>
@@ -472,7 +474,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Editorial credibility — E-E-A-T */}
+      {/* Editorial credibility. E-E-A-T */}
       <section className="bg-white py-10 sm:py-12 border-b border-border">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col sm:flex-row items-start sm:items-center gap-5 rounded-2xl border border-border bg-gray-50 p-6 sm:p-8">
@@ -484,8 +486,9 @@ export default function Home() {
                 Written and reviewed by {SITE_AUTHOR.name}, {SITE_AUTHOR.role}
               </p>
               <p className="text-sm text-muted-foreground leading-relaxed mt-1">
-                Every guide is written from hands-on experience and independently fact-checked.
-                Nothing here is auto-generated — see how we keep content accurate on the{' '}
+                Every guide is written from hands-on experience and re-tested against the
+                current tools when it is reviewed. See who writes them and how corrections
+                are handled on the{' '}
                 <Link href="/about" className="font-medium underline underline-offset-2 hover:opacity-70">About page</Link>.
               </p>
             </div>
@@ -493,14 +496,14 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Guides — crawl path from the homepage to the blog */}
+      {/* Guides. Crawl path from the homepage to the blog */}
       <section className="bg-gray-50 border-b border-border py-16 sm:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
             <div>
               <h2 className="text-3xl sm:text-4xl font-bold mb-3 text-foreground">PDF guides that get the job done</h2>
               <p className="text-muted-foreground text-lg max-w-2xl leading-relaxed">
-                Step-by-step tutorials for the most common PDF tasks — written from hands-on experience and regularly fact-checked.
+                Step-by-step tutorials for the most common PDF tasks, written from hands-on experience and re-tested when the tools change.
               </p>
             </div>
             <Link
@@ -518,9 +521,9 @@ export default function Home() {
               { href: '/blog/how-to-sign-a-pdf-electronically', title: 'Sign a PDF for free', desc: 'Add an electronic signature without signing up or paying.' },
               { href: '/blog/how-to-password-protect-a-pdf-without-adobe', title: 'Password-protect a PDF', desc: 'Lock your document with strong encryption, no Adobe needed.' },
               { href: '/blog/how-to-convert-pdf-to-word-without-losing-formatting', title: 'PDF to Word without losing formatting', desc: 'Turn a PDF into an editable document that keeps its layout.' },
-              { href: '/blog/how-to-compress-a-pdf-for-whatsapp', title: 'Compress a PDF for WhatsApp', desc: 'Shrink a file to WhatsApp’s 16 MB limit — free, in your browser.' },
+              { href: '/blog/how-to-compress-a-pdf-for-whatsapp', title: 'Compress a PDF for WhatsApp', desc: 'Shrink a file to WhatsApp’s 16 MB limit. Free, in your browser.' },
               { href: '/blog/how-to-reduce-pdf-file-size-to-100kb', title: 'Reduce a PDF to 100KB', desc: 'Hit an exact file size for a form or portal, without guessing.' },
-              { href: '/blog/ircc-document-upload-file-size-limit', title: 'IRCC document upload file size limit', desc: 'Get a Canada immigration PDF under the 4 MB limit — passport copies under 2 MB.' },
+              { href: '/blog/ircc-document-upload-file-size-limit', title: 'IRCC document upload file size limit', desc: 'Get a Canada immigration PDF under the 4 MB limit. Passport copies under 2 MB.' },
             ].map((guide) => (
               <Link
                 key={guide.href}

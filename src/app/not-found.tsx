@@ -11,6 +11,16 @@ export const metadata: Metadata = {
   robots: { index: false, follow: true },
 };
 
+// Guide links are hard-coded slugs on purpose: importing the blog index
+// here would pull every article body into the 404 page bundle. These
+// three guides exist on main (checked 2026-12-19); if one is ever
+// retired, its _redirects rule will carry this link to the replacement.
+const popularGuides = [
+  { slug: 'how-to-merge-pdf-files', title: 'How to merge PDF files' },
+  { slug: 'how-to-compress-a-pdf-without-losing-quality', title: 'How to compress a PDF without losing quality' },
+  { slug: 'how-to-convert-pdf-to-word-without-losing-formatting', title: 'How to convert PDF to Word without losing formatting' },
+];
+
 export default async function NotFound() {
   const nav = await getNav('en');
   const popularTools = tools.filter((t) =>
@@ -20,7 +30,7 @@ export default async function NotFound() {
   return (
     <>
     <Header nav={nav} />
-    <main className="flex-1 min-h-[60vh] flex items-center justify-center px-4">
+    <main className="flex-1 min-h-[60vh] flex items-center justify-center px-4 py-12">
       <div className="text-center max-w-lg">
         <p className="text-6xl font-bold text-gray-200 mb-4">404</p>
         <h1 className="text-2xl font-bold text-foreground mb-3">Page not found</h1>
@@ -40,12 +50,39 @@ export default async function NotFound() {
             </Link>
           ))}
         </div>
-        <Link
-          href="/"
-          className="inline-flex items-center gap-2 px-6 py-3 bg-foreground text-white font-semibold rounded-xl hover:shadow-lg transition-all"
-        >
-          Go to Homepage
-        </Link>
+        <p className="text-gray-600 mb-3">Or read one of these guides:</p>
+        <ul className="mb-8 space-y-2">
+          {popularGuides.map((guide) => (
+            <li key={guide.slug}>
+              <Link
+                href={`/blog/${guide.slug}`}
+                className="font-medium text-foreground underline underline-offset-4 hover:no-underline"
+              >
+                {guide.title}
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <div className="flex flex-wrap items-center justify-center gap-3">
+          <Link
+            href="/"
+            className="inline-flex items-center gap-2 px-6 py-3 bg-foreground text-white font-semibold rounded-xl hover:shadow-lg transition-all"
+          >
+            Go to Homepage
+          </Link>
+          <Link
+            href="/tools"
+            className="inline-flex items-center gap-2 px-6 py-3 border border-border bg-white text-foreground font-semibold rounded-xl hover:shadow-md transition-all"
+          >
+            All PDF Tools
+          </Link>
+          <Link
+            href="/blog"
+            className="inline-flex items-center gap-2 px-6 py-3 border border-border bg-white text-foreground font-semibold rounded-xl hover:shadow-md transition-all"
+          >
+            All Guides
+          </Link>
+        </div>
       </div>
     </main>
     <Footer nav={nav} />

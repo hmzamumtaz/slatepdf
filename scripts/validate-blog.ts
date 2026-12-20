@@ -27,7 +27,7 @@ for (const p of posts) {
   const linkable = [...p.blocks.flatMap(b => 'text' in b ? [b.text] : 'items' in b ? b.items : 'rows' in b ? b.rows.flat() : [])];
   for (const href of linkable.flatMap(inlineHrefs)) {
     const path = href.split('#')[0];
-    const ok = path === '/' || path === '/tools' || path === '/blog' || path === '/verify-no-upload' || path === '/about'
+    const ok = path === '/' || path === '/tools' || path === '/blog' || path === '/verify-no-upload' || path === '/about' || path === '/pricing' || path === '/contact' || path === '/embed' || path.startsWith('/resources/')
       || (path.startsWith('/tools/') && toolSlugs.has(path.slice(7)))
       || (path.startsWith('/blog/') && posts.some(q => q.slug === path.slice(6)));
     if (!ok) problems.push(`${p.slug}: broken inline link ${href}`);

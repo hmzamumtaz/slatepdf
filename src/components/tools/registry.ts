@@ -1,125 +1,75 @@
 import type { ComponentType } from 'react';
-import AddPageNumbersTool from './AddPageNumbersTool';
-import AddBlankPageTool from './AddBlankPageTool';
-import AddWatermarkTool from './AddWatermarkTool';
-import AiSummarizerTool from './AiSummarizerTool';
-import AlternateMixTool from './AlternateMixTool';
-import BatesNumberingTool from './BatesNumberingTool';
-import ComparePdfTool from './ComparePdfTool';
-import CompressPdfTool from './CompressPdfTool';
-import CreateFillablePdfTool from './CreateFillablePdfTool';
-import AnnotatePdfTool from './AnnotatePdfTool';
-import CropPdfTool from './CropPdfTool';
-import DeskewPdfTool from './DeskewPdfTool';
-import EditPdfTool from './EditPdfTool';
-import EditMetadataTool from './EditMetadataTool';
-import EpubToPdfTool from './EpubToPdfTool';
-import ExcelToPdfTool from './ExcelToPdfTool';
-import ExtractPagesTool from './ExtractPagesTool';
-import ExtractImagesTool from './ExtractImagesTool';
-import FillPdfFormTool from './FillPdfFormTool';
-import FlattenPdfTool from './FlattenPdfTool';
-import GrayscalePdfTool from './GrayscalePdfTool';
-import HeicToPdfTool from './HeicToPdfTool';
-import HtmlToPdfTool from './HtmlToPdfTool';
-import HeaderFooterTool from './HeaderFooterTool';
-import InvertPdfTool from './InvertPdfTool';
-import JpgToPdfTool from './JpgToPdfTool';
-import MergePdfTool from './MergePdfTool';
-import NUpPdfTool from './NUpPdfTool';
-import OcrPdfTool from './OcrPdfTool';
-import OptimizePdfTool from './OptimizePdfTool';
-import OrganizePdfTool from './OrganizePdfTool';
-import PdfToExcelTool from './PdfToExcelTool';
-import PdfToEpubTool from './PdfToEpubTool';
-import PdfToJpgTool from './PdfToJpgTool';
-import PdfToHtmlTool from './PdfToHtmlTool';
-import PdfToMarkdownTool from './PdfToMarkdownTool';
-import PdfToPdfATool from './PdfToPdfATool';
-import PdfToPngTool from './PdfToPngTool';
-import PdfToPowerPointTool from './PdfToPowerPointTool';
-import PdfToWordTool from './PdfToWordTool';
-import PdfToTextTool from './PdfToTextTool';
-import PdfWorkspaceTool from './PdfWorkspaceTool';
-import PowerPointToPdfTool from './PowerPointToPdfTool';
-import ProtectPdfTool from './ProtectPdfTool';
-import RedactPdfTool from './RedactPdfTool';
-import RemovePagesTool from './RemovePagesTool';
-import RemoveBlankPagesTool from './RemoveBlankPagesTool';
-import RepairPdfTool from './RepairPdfTool';
-import ResizePdfTool from './ResizePdfTool';
-import RotatePdfTool from './RotatePdfTool';
-import ScanPdfTool from './ScanPdfTool';
-import SignPdfTool from './SignPdfTool';
-import SplitPdfTool from './SplitPdfTool';
-import SvgToPdfTool from './SvgToPdfTool';
-import TiffToPdfTool from './TiffToPdfTool';
-import TextToPdfTool from './TextToPdfTool';
-import TranslatePdfTool from './TranslatePdfTool';
-import UnlockPdfTool from './UnlockPdfTool';
-import WebpToPdfTool from './WebpToPdfTool';
-import WordToPdfTool from './WordToPdfTool';
+import dynamic from 'next/dynamic';
 
-/** Every tool's interface by slug, for pages that render a tool from a URL parameter. */
+/**
+ * Every tool's interface by slug, for pages that render a tool from a URL
+ * parameter (the localised /[lang]/[tool] route).
+ *
+ * Each tool is a next/dynamic import with SSR left on (the default), so:
+ * - the server HTML still contains the tool shell and its H1, as before;
+ * - the browser only downloads the selected tool's chunk for hydration,
+ *   not all 60 tools plus the editor and scan screens, as the previous
+ *   static imports forced on every localised tool page.
+ */
 export const toolComponents: Record<string, ComponentType> = {
-  'add-page-numbers': AddPageNumbersTool,
-  'add-blank-page': AddBlankPageTool,
-  'add-watermark': AddWatermarkTool,
-  'ai-summarizer': AiSummarizerTool,
-  'alternate-mix': AlternateMixTool,
-  'bates-numbering': BatesNumberingTool,
-  'compare-pdf': ComparePdfTool,
-  'compress-pdf': CompressPdfTool,
-  'create-fillable-pdf': CreateFillablePdfTool,
-  'annotate-pdf': AnnotatePdfTool,
-  'crop-pdf': CropPdfTool,
-  'deskew-pdf': DeskewPdfTool,
-  'edit-pdf': EditPdfTool,
-  'edit-metadata': EditMetadataTool,
-  'epub-to-pdf': EpubToPdfTool,
-  'excel-to-pdf': ExcelToPdfTool,
-  'extract-pages': ExtractPagesTool,
-  'extract-images': ExtractImagesTool,
-  'fill-pdf-form': FillPdfFormTool,
-  'flatten-pdf': FlattenPdfTool,
-  'grayscale-pdf': GrayscalePdfTool,
-  'heic-to-pdf': HeicToPdfTool,
-  'header-footer': HeaderFooterTool,
-  'html-to-pdf': HtmlToPdfTool,
-  'invert-pdf': InvertPdfTool,
-  'jpg-to-pdf': JpgToPdfTool,
-  'merge-pdf': MergePdfTool,
-  'n-up-pdf': NUpPdfTool,
-  'ocr-pdf': OcrPdfTool,
-  'optimize-pdf': OptimizePdfTool,
-  'organize-pdf': OrganizePdfTool,
-  'pdf-to-excel': PdfToExcelTool,
-  'pdf-to-epub': PdfToEpubTool,
-  'pdf-to-jpg': PdfToJpgTool,
-  'pdf-to-html': PdfToHtmlTool,
-  'pdf-to-markdown': PdfToMarkdownTool,
-  'pdf-to-pdfa': PdfToPdfATool,
-  'pdf-to-png': PdfToPngTool,
-  'pdf-to-powerpoint': PdfToPowerPointTool,
-  'pdf-to-text': PdfToTextTool,
-  'pdf-to-word': PdfToWordTool,
-  'pdf-workspace': PdfWorkspaceTool,
-  'powerpoint-to-pdf': PowerPointToPdfTool,
-  'protect-pdf': ProtectPdfTool,
-  'redact-pdf': RedactPdfTool,
-  'remove-blank-pages': RemoveBlankPagesTool,
-  'remove-pages': RemovePagesTool,
-  'repair-pdf': RepairPdfTool,
-  'resize-pdf': ResizePdfTool,
-  'rotate-pdf': RotatePdfTool,
-  'scan-pdf': ScanPdfTool,
-  'sign-pdf': SignPdfTool,
-  'split-pdf': SplitPdfTool,
-  'svg-to-pdf': SvgToPdfTool,
-  'text-to-pdf': TextToPdfTool,
-  'tiff-to-pdf': TiffToPdfTool,
-  'translate-pdf': TranslatePdfTool,
-  'unlock-pdf': UnlockPdfTool,
-  'webp-to-pdf': WebpToPdfTool,
-  'word-to-pdf': WordToPdfTool,
+  'add-page-numbers': dynamic(() => import('./AddPageNumbersTool')),
+  'add-blank-page': dynamic(() => import('./AddBlankPageTool')),
+  'add-watermark': dynamic(() => import('./AddWatermarkTool')),
+  'ai-summarizer': dynamic(() => import('./AiSummarizerTool')),
+  'alternate-mix': dynamic(() => import('./AlternateMixTool')),
+  'bates-numbering': dynamic(() => import('./BatesNumberingTool')),
+  'compare-pdf': dynamic(() => import('./ComparePdfTool')),
+  'compress-pdf': dynamic(() => import('./CompressPdfTool')),
+  'create-fillable-pdf': dynamic(() => import('./CreateFillablePdfTool')),
+  'annotate-pdf': dynamic(() => import('./AnnotatePdfTool')),
+  'crop-pdf': dynamic(() => import('./CropPdfTool')),
+  'deskew-pdf': dynamic(() => import('./DeskewPdfTool')),
+  'edit-pdf': dynamic(() => import('./EditPdfTool')),
+  'edit-metadata': dynamic(() => import('./EditMetadataTool')),
+  'epub-to-pdf': dynamic(() => import('./EpubToPdfTool')),
+  'excel-to-pdf': dynamic(() => import('./ExcelToPdfTool')),
+  'extract-pages': dynamic(() => import('./ExtractPagesTool')),
+  'extract-images': dynamic(() => import('./ExtractImagesTool')),
+  'fill-pdf-form': dynamic(() => import('./FillPdfFormTool')),
+  'flatten-pdf': dynamic(() => import('./FlattenPdfTool')),
+  'grayscale-pdf': dynamic(() => import('./GrayscalePdfTool')),
+  'heic-to-pdf': dynamic(() => import('./HeicToPdfTool')),
+  'header-footer': dynamic(() => import('./HeaderFooterTool')),
+  'html-to-pdf': dynamic(() => import('./HtmlToPdfTool')),
+  'invert-pdf': dynamic(() => import('./InvertPdfTool')),
+  'jpg-to-pdf': dynamic(() => import('./JpgToPdfTool')),
+  'merge-pdf': dynamic(() => import('./MergePdfTool')),
+  'n-up-pdf': dynamic(() => import('./NUpPdfTool')),
+  'ocr-pdf': dynamic(() => import('./OcrPdfTool')),
+  'optimize-pdf': dynamic(() => import('./OptimizePdfTool')),
+  'organize-pdf': dynamic(() => import('./OrganizePdfTool')),
+  'pdf-to-excel': dynamic(() => import('./PdfToExcelTool')),
+  'pdf-to-epub': dynamic(() => import('./PdfToEpubTool')),
+  'pdf-to-jpg': dynamic(() => import('./PdfToJpgTool')),
+  'pdf-to-html': dynamic(() => import('./PdfToHtmlTool')),
+  'pdf-to-markdown': dynamic(() => import('./PdfToMarkdownTool')),
+  'pdf-to-pdfa': dynamic(() => import('./PdfToPdfATool')),
+  'pdf-to-png': dynamic(() => import('./PdfToPngTool')),
+  'pdf-to-powerpoint': dynamic(() => import('./PdfToPowerPointTool')),
+  'pdf-to-text': dynamic(() => import('./PdfToTextTool')),
+  'pdf-to-word': dynamic(() => import('./PdfToWordTool')),
+  'pdf-workspace': dynamic(() => import('./PdfWorkspaceTool')),
+  'powerpoint-to-pdf': dynamic(() => import('./PowerPointToPdfTool')),
+  'protect-pdf': dynamic(() => import('./ProtectPdfTool')),
+  'redact-pdf': dynamic(() => import('./RedactPdfTool')),
+  'remove-blank-pages': dynamic(() => import('./RemoveBlankPagesTool')),
+  'remove-pages': dynamic(() => import('./RemovePagesTool')),
+  'repair-pdf': dynamic(() => import('./RepairPdfTool')),
+  'resize-pdf': dynamic(() => import('./ResizePdfTool')),
+  'rotate-pdf': dynamic(() => import('./RotatePdfTool')),
+  'scan-pdf': dynamic(() => import('./ScanPdfTool')),
+  'sign-pdf': dynamic(() => import('./SignPdfTool')),
+  'split-pdf': dynamic(() => import('./SplitPdfTool')),
+  'svg-to-pdf': dynamic(() => import('./SvgToPdfTool')),
+  'text-to-pdf': dynamic(() => import('./TextToPdfTool')),
+  'tiff-to-pdf': dynamic(() => import('./TiffToPdfTool')),
+  'translate-pdf': dynamic(() => import('./TranslatePdfTool')),
+  'unlock-pdf': dynamic(() => import('./UnlockPdfTool')),
+  'webp-to-pdf': dynamic(() => import('./WebpToPdfTool')),
+  'word-to-pdf': dynamic(() => import('./WordToPdfTool')),
 };

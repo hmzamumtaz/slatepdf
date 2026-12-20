@@ -52,8 +52,10 @@ import { newPosts29 } from './new-posts-29';
 import { newPosts28 } from './new-posts-28';
 import { newPosts27 } from './new-posts-27';
 import { aiVisibilityTables } from './ai-visibility-tables';
+import { aeoGuides20261219 } from './aeo-guides-2026-12-19';
 
 export const allPosts: BlogPost[] = [
+  ...aeoGuides20261219,
   ...aiVisibilityTables,
   ...newPosts41,
   ...newPosts40,

@@ -4,7 +4,7 @@ import type { Metadata } from 'next';
 import { ArrowLeft, ArrowRight, Clock, Calendar } from 'lucide-react';
 import BlogBody, { slugifyHeading } from '@/components/BlogBody';
 import { getPost, posts, relatedPosts, readingMinutes, formatDate } from '@/lib/blog';
-import { SITE_AUTHOR, postAuthor } from '@/lib/author';
+import { SITE_AUTHOR, PERSON_ID, postAuthor } from '@/lib/author';
 import { getToolBySlug } from '@/lib/tools-data';
 import { SITE_NAME, SITE_URL, pageTitle } from '@/lib/site';
 import { ORG_ID, WEBSITE_ID } from '@/lib/schema';
@@ -81,7 +81,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
     keywords: post.keyword,
     wordCount: postText(post).split(/\s+/).filter(Boolean).length,
     ...(tool ? { about: { '@type': 'Thing', name: tool.name, url: `${SITE_URL}/tools/${tool.slug}` } } : {}),
-    author: { '@type': 'Person', name: author.name, url: author.url ?? SITE_URL },
+    author: { '@type': 'Person', '@id': PERSON_ID, name: author.name, url: author.url ?? SITE_URL },
     publisher: { '@id': ORG_ID },
   };
 
@@ -110,10 +110,12 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
   const personSchema = {
     '@context': 'https://schema.org',
     '@type': 'Person',
+    '@id': PERSON_ID,
     name: author.name,
     jobTitle: author.role,
     description: author.bio,
     url: author.url ?? SITE_URL,
+    ...(author.sameAs ? { sameAs: author.sameAs } : {}),
     knowsAbout: ['PDF', 'Document management', 'File formats', 'Digital signatures'],
     worksFor: { '@id': ORG_ID },
   };
@@ -157,7 +159,7 @@ export default async function BlogArticlePage({ params }: { params: Promise<{ sl
               {post.updated ? `Updated ${formatDate(post.updated)}` : formatDate(post.published)}
             </span>
             <span className="inline-flex items-center gap-1.5"><Clock className="w-4 h-4" />{minutes} min read</span>
-            <span className="inline-flex items-center gap-1.5" title="Last independently reviewed for accuracy">
+            <span className="inline-flex items-center gap-1.5" title="Date the author last re-tested these steps against the current tools">
               <span className="inline-flex items-center gap-1 rounded-full bg-green-50 px-2.5 py-0.5 text-xs font-medium text-green-700">
                 Reviewed {formatDate(post.reviewed)}
               </span>

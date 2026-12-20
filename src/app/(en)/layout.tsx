@@ -1,10 +1,10 @@
 import type { Metadata } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
-import Script from 'next/script';
 import { Analytics } from '@vercel/analytics/next';
 import { SpeedInsights } from '@vercel/speed-insights/next';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import DeferredThirdParty from '@/components/DeferredThirdParty';
 import { getNav } from '@/i18n/nav';
 import { generateOrganizationSchema, generateWebSiteSchema } from '@/lib/schema';
 import { rootMetadata } from '@/lib/root-metadata';
@@ -40,23 +40,19 @@ export default async function EnglishLayout({ children }: { children: React.Reac
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
         <link rel="manifest" href="/manifest.json" />
         <meta name="theme-color" content="#ffffff" />
-        {/* Google AdSense verification (pub-9961398183326941) */}
+        {/* AdSense publisher verification stays in the static HTML, together
+            with /ads.txt. The adsbygoogle.js and gtm.js scripts themselves
+            load late, from DeferredThirdParty (idle or first interaction),
+            so they no longer compete with first paint. */}
+        <meta name="google-adsense-account" content="ca-pub-9961398183326941" />
+        {/* Tiny eager stub only: queues gtag/dataLayer events fired before
+            GTM arrives, so tool events are not lost while GTM is deferred. */}
         <script
-          async
-          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9961398183326941"
-          crossOrigin="anonymous"
+          dangerouslySetInnerHTML={{
+            __html:
+              "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());",
+          }}
         />
-        <Script
-          src="https://www.googletagmanager.com/gtm.js?id=GTM-WNBP3XSD"
-          strategy="afterInteractive"
-        />
-        <Script id="google-tag-manager" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-          `}
-        </Script>
       </head>
       <body className="min-h-full flex flex-col">
         <script
@@ -70,6 +66,7 @@ export default async function EnglishLayout({ children }: { children: React.Reac
         <Header nav={nav} />
         <main className="flex-1">{children}</main>
         <Footer nav={nav} />
+        <DeferredThirdParty />
         <Analytics />
         <SpeedInsights />
       </body>

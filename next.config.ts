@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 // Deployment (2026-12-05): the site is a fully static export served by
 // Cloudflare Workers Static Assets (see wrangler.jsonc). `next build` with
-// STATIC_EXPORT=1 writes plain files to out/ — no Worker code runs at
+// STATIC_EXPORT=1 writes plain files to out/, no Worker code runs at
 // request time, so there is no startup limit to hit. Vercel builds a normal
 // Next.js app: every page is still prerendered at build time, but server
 // routes such as /api/rating can run. The Electron desktop app also needs
@@ -16,7 +16,7 @@ import type { NextConfig } from "next";
 // vercel.json (Vercel-only config). They are reproduced here in headers()
 // and redirects() so they apply on Vercel. They do NOT apply to a static
 // export: on Cloudflare they are carried by public/_headers and
-// public/_redirects instead (generated from these same lists — keep them
+// public/_redirects instead (generated from these same lists, keep them
 // in sync). vercel.json is kept as-is for the Vercel fallback deployment.
 const staticExport = process.env.STATIC_EXPORT === '1';
 
@@ -35,6 +35,14 @@ const nextConfig: NextConfig = {
           { key: 'X-Frame-Options', value: 'DENY' },
           { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
           { key: 'Permissions-Policy', value: 'camera=(self), microphone=(), geolocation=()' },
+          // Report-only CSP, mirrored in public/_headers for Cloudflare.
+          // Nothing is blocked yet. See public/_headers for the origin
+          // inventory and the steps before enforcing it.
+          { key: 'Content-Security-Policy-Report-Only', value: "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.doubleclick.net https://www.google.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' blob: https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://pagead2.googlesyndication.com https://cdn.jsdelivr.net https://translate.googleapis.com https://api.mymemory.translated.net https://lt.vern.cc https://libretranslate.com https://translate.fortytwo-it.com; worker-src 'self' blob: https://cdn.jsdelivr.net; child-src blob:; frame-src https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://www.google.com; media-src 'self' blob: data:; manifest-src 'self'" },
+          // HOLD: HSTS stays off until the Cloudflare http to https and
+          // www to apex 301 rules are live and verified. Then enable in
+          // public/_headers and here, starting with a short max-age.
+          // { key: 'Strict-Transport-Security', value: 'max-age=86400' },
         ],
       },
       {
@@ -45,6 +53,8 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Conventional sitemap path (mirrored in public/_redirects for Cloudflare).
+      { source: '/sitemap.xml', destination: '/sitemap-index.xml', permanent: true },
       { source: '/blog/are-electronic-signatures-legally-binding', destination: '/blog/how-to-sign-a-pdf-electronically', permanent: true },
       { source: '/blog/best-free-pdf-tools-without-sign-up', destination: '/', permanent: true },
       { source: '/blog/electronic-signature-vs-digital-signature', destination: '/blog/how-to-sign-a-pdf-electronically', permanent: true },

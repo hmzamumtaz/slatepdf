@@ -1,25 +1,24 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { Shield, Lock, BookOpenText, Mail } from 'lucide-react';
-import { SITE_NAME, SITE_URL } from '@/lib/site';
-import { SITE_AUTHOR, SITE_EMAIL } from '@/lib/author';
+import { SITE_NAME, SITE_STANDARD_DESCRIPTION, SITE_URL } from '@/lib/site';
+import { SITE_AUTHOR, PERSON_ID } from '@/lib/author';
 import { ORG_ID, WEBSITE_ID } from '@/lib/schema';
 
 export const metadata: Metadata = {
-  title: `About ${SITE_NAME}`,
-  description:
-    `${SITE_NAME} is a free, private PDF toolkit that runs entirely in your browser. Learn who writes our guides and how we keep your files secure.`,
+  // Plain title: the root template appends the brand.
+  title: 'About',
+  description: SITE_STANDARD_DESCRIPTION,
   alternates: { canonical: '/about' },
   openGraph: {
     type: 'website',
     title: `About ${SITE_NAME}`,
-    description:
-      `${SITE_NAME} is a free, private PDF toolkit that runs in your browser. Learn who's behind it and how your files stay secure.`,
+    description: SITE_STANDARD_DESCRIPTION,
     url: '/about',
     siteName: SITE_NAME,
     images: [{ url: `${SITE_URL}/og-home.png`, width: 1200, height: 630, alt: SITE_NAME }],
   },
-  twitter: { card: 'summary', title: `About ${SITE_NAME}`, description: "Who's behind Slate PDF and how your files stay secure." },
+  twitter: { card: 'summary', title: `About ${SITE_NAME}`, description: SITE_STANDARD_DESCRIPTION },
 };
 
 export default function AboutPage() {
@@ -35,10 +34,12 @@ export default function AboutPage() {
   const personSchema = {
     '@context': 'https://schema.org',
     '@type': 'Person',
+    '@id': PERSON_ID,
     name: SITE_AUTHOR.name,
     jobTitle: SITE_AUTHOR.role,
     description: SITE_AUTHOR.bio,
     url: `${SITE_URL}/about`,
+    sameAs: SITE_AUTHOR.sameAs,
     knowsAbout: ['PDF', 'Document management', 'File formats', 'Digital signatures', 'Prepress'],
     worksFor: { '@id': ORG_ID },
   };
@@ -53,16 +54,30 @@ export default function AboutPage() {
         <h1 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground mb-4">
           A free PDF toolkit that never touches your files
         </h1>
-        <p className="text-lg text-gray-600 leading-relaxed mb-10">
-          {SITE_NAME} is a set of free, browser-based PDF tools — merging, splitting, compressing,
-          converting, signing and editing — designed around one principle: your documents should
-          stay on your device. Nothing is uploaded, nothing is stored, and no account is ever needed.
-          If you run a website of your own, you can{' '}
+        <p className="text-lg text-gray-600 leading-relaxed mb-6">
+          {SITE_STANDARD_DESCRIPTION} Merge, split, compress, convert, sign, redact, OCR and
+          edit PDFs without an account, a watermark or a paid tier. See{' '}
+          <Link href="/pricing" className="font-medium underline underline-offset-2">pricing</Link>{' '}
+          for the full answer on cost. If you run a website of your own, you can{' '}
           <Link href="/embed" className="font-medium underline underline-offset-2">add SlatePDF to your site</Link>{' '}
           with a free badge that gives your visitors the same tools.
         </p>
 
-        <div className="mb-12">
+        <div className="mb-12 rounded-2xl border border-border bg-gray-50 p-6 sm:p-8">
+          <h2 className="text-2xl font-bold text-foreground mb-3">Which SlatePDF is this?</h2>
+          <p className="text-[17px] leading-[1.75] text-gray-700 mb-4">
+            SlatePDF at slatepdf.space is a free web toolkit that runs in your browser. It is
+            not the iOS scanner app sold under a similar name by another publisher, and it has
+            no subscription, premium pass or in-app purchase. If a price is quoted for
+            SlatePDF, it is not describing this site: every tool here costs 0 USD.
+          </p>
+          <p className="text-[17px] leading-[1.75] text-gray-700">
+            The name is written SlatePDF, one word. You may also see the spaced spelling
+            Slate PDF in older mentions; both refer to this site, slatepdf.space.
+          </p>
+        </div>
+
+        <div className="mb-12" id="hamza-m">
           <h2 className="text-2xl font-bold text-foreground mb-4">Who writes our guides</h2>
           <div className="rounded-2xl border border-border bg-gray-50 p-6 sm:p-8">
             <div className="flex items-center gap-4 mb-4">
@@ -77,9 +92,16 @@ export default function AboutPage() {
             <p className="text-[17px] leading-[1.75] text-gray-700">{SITE_AUTHOR.bio}</p>
             <p className="text-[17px] leading-[1.75] text-gray-700 mt-4">
               Every guide on this site is written from direct experience with the tools and
-              workflows described. Where a method has real trade-offs — file size limits,
-              quality loss, when a document will not compress as hoped — we say so plainly
-              instead of pretending there is a magic fix.
+              workflows described. Where a method has real trade-offs, such as file size
+              limits, quality loss, or when a document will not compress as hoped, we say
+              so plainly instead of pretending there is a magic fix.
+            </p>
+            <p className="text-[17px] leading-[1.75] text-gray-700 mt-4">
+              You can verify Hamza M. on{' '}
+              <a href="https://www.linkedin.com/in/m-hamza-mumtaz" target="_blank" rel="noopener" className="font-medium underline underline-offset-2">LinkedIn</a>.
+              Guides are written and reviewed by the same person, so a Reviewed date means
+              the steps were re-tested against the current tools. It does not mean a
+              separate fact-checker was involved.
             </p>
           </div>
         </div>
@@ -99,8 +121,8 @@ export default function AboutPage() {
               <Shield className="w-5 h-5 text-foreground mb-3" />
               <h3 className="font-semibold text-foreground mb-1">Reviewed, not copied</h3>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                Articles carry a "Reviewed" date and are fact-checked when formats, tools or
-                best practices change.
+                Articles carry a Reviewed date. That is when the author last re-tested the
+                steps against the current tools and corrected anything that had changed.
               </p>
             </div>
             <div className="p-6 rounded-2xl border border-border bg-white">
@@ -112,6 +134,18 @@ export default function AboutPage() {
               </p>
             </div>
           </div>
+        </div>
+
+        <div className="mb-12">
+          <h2 className="text-2xl font-bold text-foreground mb-4">Corrections policy</h2>
+          <p className="text-[17px] leading-[1.75] text-gray-700 mb-4">
+            If a guide or tool page is wrong, out of date or unclear, tell us through the{' '}
+            <Link href="/contact" className="font-medium underline underline-offset-2">contact page</Link>{' '}
+            with the page address and the claim you are querying. We check the claim against
+            the live tool, fix the page if it is wrong, and update its Reviewed date. Where
+            a correction changes the advice in a guide, the guide itself says what changed.
+            We do not quietly rewrite a claim and leave the old date on it.
+          </p>
         </div>
 
         <div className="mb-12">
@@ -130,9 +164,11 @@ export default function AboutPage() {
             <div>
               <h3 className="text-lg font-bold mb-1">Questions or corrections?</h3>
               <p className="text-gray-300 leading-relaxed">
-                If you spot something inaccurate or want to suggest a guide, email us at
-                <span className="text-white font-medium"> {SITE_EMAIL}</span>. We read
-                every message and correct errors quickly.
+                If you spot something inaccurate or want to suggest a guide, use the{' '}
+                <Link href="/contact" className="text-white font-medium underline underline-offset-2">contact page</Link>{' '}
+                or email <a href="mailto:danielwilson6171@gmail.com" className="text-white font-medium underline underline-offset-2">danielwilson6171@gmail.com</a>.
+                Messages are read by a person. We aim to reply within three working days,
+                although that is a target rather than a guarantee.
               </p>
             </div>
           </div>

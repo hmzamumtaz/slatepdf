@@ -4,7 +4,8 @@ import { SITE_NAME, SITE_URL } from '@/lib/site';
 import { SITE_EMAIL } from '@/lib/author';
 
 export const metadata: Metadata = {
-  title: `Privacy Policy | ${SITE_NAME}`,
+  // Plain title: the root template appends "| Slate PDF".
+  title: 'Privacy Policy',
   description:
     `How ${SITE_NAME} handles your data. Files are processed locally in your browser and never uploaded.`,
   alternates: { canonical: '/privacy' },

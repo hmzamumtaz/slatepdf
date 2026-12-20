@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next';
-import { tools } from '@/lib/tools-data';
+import { tools, type ToolInfo } from '@/lib/tools-data';
 import { posts } from '@/lib/blog';
 import { SITE_URL } from '@/lib/site';
 import { LOCALES } from '@/i18n/config';
@@ -7,115 +7,146 @@ import { languageAlternates } from '@/i18n/alternates';
 import { hrefFor, type PageKey } from '@/i18n/paths';
 
 /**
- * Comprehensive sitemap for all pages. Tool pages are money pages with highest priority.
- * Blog articles feed authority to tool pages via internal links.
+ * Comprehensive sitemap for all pages.
  *
- * Static pages (home, about, legal) use a fixed date rather than `new Date()`, so the
- * sitemap stops advertising every URL as freshly-updated on each build. Google uses
- * lastmod to prioritise crawling; constant "today" dates dilute it for genuinely new content.
+ * lastmod policy (2026-12-19 audit, medium 5): every date below is a
+ * real change date from data or from a noted site change, never the
+ * build date. changeFrequency and priority are deliberately omitted:
+ * Google ignores both, and emitting them only adds noise.
+ *
+ * Guide dates come from each post's own published and updated fields.
+ * Many posts still share an updated date because they really were bulk
+ * edited on that day; the fix going forward is editorial, not code:
+ * set updated only when that article's content changes, one article at
+ * a time, and never bulk-fill it. The reviewed date is not used here,
+ * because re-testing steps does not always change the page.
+ *
+ * Tool dates come from the optional updated field in tools-data. Until
+ * a tool sets it, the fallback is the last site-wide tool change noted
+ * below. Set updated on a tool when its page really changes.
  */
 export const dynamic = 'force-static';
 
-const SITE_LAUNCH = new Date('2025-11-01');
 // Last real change to the /tools hub and the no-upload proof page:
 // the 2026-11-25 redesign restyled both (de-indigoed links, ToolGrid).
 const HUB_DATE = new Date('2026-11-25');
 // Last real change to every tool page, in every language: the 2026-11-25
 // site-wide redesign (new headers, trust chips on every tool page) and
 // the Edit PDF annotate set (shapes, whiteout, freehand, undo).
+// When the localised tool H1 fix ships, that changes every localised
+// tool page: give those URLs that deploy date instead of this one.
 const TOOL_DATE = new Date('2026-11-30');
 // Translated home and hub pages first published.
 const I18N_DATE = new Date('2026-10-12');
 // Homepage redesigned 2026-11-25 (search-first hero, category tabs,
 // trust chips) and the hero redone the same day.
 const HOME_DATE = new Date('2026-11-25');
+// About rewritten, /pricing and /contact added in the 2026-12-19 batch.
+const ENTITY_DATE = new Date('2026-12-19');
 
-/** A post's newest real date: publication, content update or editorial review. */
+/** A post's newest real content date: publication or content update. */
 function postDate(post: (typeof posts)[number]): Date {
-  return new Date([post.published, post.updated, post.reviewed].filter((d): d is string => !!d).sort().at(-1)!);
+  return new Date([post.published, post.updated].filter((d): d is string => !!d).sort().at(-1)!);
+}
+
+/** A tool page's real change date, in English and every locale. */
+function toolDate(tool: ToolInfo): Date {
+  return tool.updated ? new Date(tool.updated) : TOOL_DATE;
 }
 
 /** The same page in every translated language, each listing all its alternates. */
-function translated(page: PageKey, priority: number, lastModified = I18N_DATE): MetadataRoute.Sitemap {
+function translated(page: PageKey, lastModified = I18N_DATE): MetadataRoute.Sitemap {
   const languages = languageAlternates(page);
   return LOCALES.map(locale => ({
     url: `${SITE_URL}${hrefFor(locale, page)}`,
     lastModified,
-    changeFrequency: 'monthly' as const,
-    priority,
     alternates: { languages },
   }));
 }
 
+function staticSitemap(): MetadataRoute.Sitemap {
+  const newestGuide = posts.reduce<Date | undefined>((newest, post) => {
+    const date = postDate(post);
+    return !newest || date > newest ? date : newest;
+  }, undefined);
+  return [
+    {
+      url: SITE_URL,
+      lastModified: HOME_DATE,
+      alternates: { languages: languageAlternates({ kind: 'home' }) },
+    },
+    {
+      url: `${SITE_URL}/blog`,
+      lastModified: newestGuide,
+    },
+    {
+      url: `${SITE_URL}/tools`,
+      lastModified: HUB_DATE,
+      alternates: { languages: languageAlternates({ kind: 'hub' }) },
+    },
+    { url: `${SITE_URL}/about`, lastModified: ENTITY_DATE },
+    { url: `${SITE_URL}/pricing`, lastModified: ENTITY_DATE },
+    { url: `${SITE_URL}/contact`, lastModified: ENTITY_DATE },
+    { url: `${SITE_URL}/verify-no-upload`, lastModified: HUB_DATE },
+    // No lastModified for the legal and embed pages: there is no
+    // recorded real change date for them, and an invented one is
+    // worse than none. Add a date here when one of them is edited.
+    { url: `${SITE_URL}/privacy` },
+    { url: `${SITE_URL}/terms` },
+    { url: `${SITE_URL}/embed` },
+  ];
+}
+
+function toolsSitemap(): MetadataRoute.Sitemap {
+  return tools.map((tool) => ({
+    url: `${SITE_URL}/tools/${tool.slug}`,
+    lastModified: toolDate(tool),
+    alternates: { languages: languageAlternates({ kind: 'tool', slug: tool.slug }) },
+  }));
+}
+
+function guidesSitemap(): MetadataRoute.Sitemap {
+  return posts.map((post) => ({
+    url: `${SITE_URL}/blog/${post.slug}`,
+    lastModified: postDate(post),
+  }));
+}
+
+function localesSitemap(): MetadataRoute.Sitemap {
+  return [
+    ...translated({ kind: 'home' }),
+    ...translated({ kind: 'hub' }),
+    ...tools.flatMap(tool => translated({ kind: 'tool', slug: tool.slug }, toolDate(tool))),
+  ];
+}
+
+const SECTIONS: Record<string, () => MetadataRoute.Sitemap> = {
+  static: staticSitemap,
+  tools: toolsSitemap,
+  guides: guidesSitemap,
+  locales: localesSitemap,
+};
+
 export async function generateSitemaps() {
-  return [{ id: 'static' }, { id: 'tools' }, { id: 'guides' }, { id: 'locales' }];
+  return Object.keys(SECTIONS).map(id => ({ id }));
+}
+
+/**
+ * Newest lastmod inside one section, for the sitemap index. The index
+ * used to carry no dates at all, so crawlers had no signal for which
+ * section changed. Returns undefined for an unknown section.
+ */
+export function sitemapSectionLastModified(id: string): Date | undefined {
+  const build = SECTIONS[id];
+  if (!build) return undefined;
+  return build().reduce<Date | undefined>((newest, entry) => {
+    if (!entry.lastModified) return newest;
+    const date = new Date(entry.lastModified);
+    return !newest || date > newest ? date : newest;
+  }, undefined);
 }
 
 export default async function sitemap({ id }: { id: Promise<string> }): Promise<MetadataRoute.Sitemap> {
-  const sitemapId = await id;
-  const newest = posts[0]?.updated ?? posts[0]?.published;
-  switch (sitemapId) {
-    case 'static':
-      return [
-        // Homepage - highest priority
-        {
-          url: SITE_URL,
-          lastModified: HOME_DATE,
-          changeFrequency: 'weekly',
-          priority: 1,
-          alternates: { languages: languageAlternates({ kind: 'home' }) },
-        },
-        // Blog index
-        {
-          url: `${SITE_URL}/blog`,
-          lastModified: newest ? new Date(newest) : SITE_LAUNCH,
-          changeFrequency: 'weekly',
-          priority: 0.8,
-        },
-        // All-tools hub
-        {
-          url: `${SITE_URL}/tools`,
-          lastModified: HUB_DATE,
-          changeFrequency: 'monthly',
-          priority: 0.9,
-          alternates: { languages: languageAlternates({ kind: 'hub' }) },
-        },
-        // Trust / entity pages
-        { url: `${SITE_URL}/about`, lastModified: SITE_LAUNCH, changeFrequency: 'monthly', priority: 0.6 },
-        { url: `${SITE_URL}/verify-no-upload`, lastModified: HUB_DATE, changeFrequency: 'monthly', priority: 0.7 },
-        { url: `${SITE_URL}/privacy`, lastModified: SITE_LAUNCH, changeFrequency: 'yearly', priority: 0.3 },
-        { url: `${SITE_URL}/terms`, lastModified: SITE_LAUNCH, changeFrequency: 'yearly', priority: 0.3 },
-        { url: `${SITE_URL}/embed`, lastModified: SITE_LAUNCH, changeFrequency: 'yearly', priority: 0.3 },
-      ];
-    case 'tools':
-      return [
-        // Tool pages - these are the money pages
-        ...tools.map((tool) => ({
-          url: `${SITE_URL}/tools/${tool.slug}`,
-          lastModified: TOOL_DATE,
-          changeFrequency: 'monthly' as const,
-          priority: tool.featured ? 1 : 0.9,
-          alternates: { languages: languageAlternates({ kind: 'tool', slug: tool.slug }) },
-        })),
-      ];
-    case 'guides':
-      return [
-        // Blog articles
-        ...posts.map((post) => ({
-          url: `${SITE_URL}/blog/${post.slug}`,
-          lastModified: postDate(post),
-          changeFrequency: 'monthly' as const,
-          priority: 0.7,
-        })),
-      ];
-    case 'locales':
-      return [
-        // Translated home, hub and tool pages
-        ...translated({ kind: 'home' }, 0.8),
-        ...translated({ kind: 'hub' }, 0.7),
-        ...tools.flatMap(tool => translated({ kind: 'tool', slug: tool.slug }, 0.8, TOOL_DATE)),
-      ];
-    default:
-      return [];
-  }
+  const build = SECTIONS[await id];
+  return build ? build() : [];
 }

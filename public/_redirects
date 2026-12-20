@@ -1,4 +1,4 @@
-# SlatePDF redirects — generated from next.config.ts redirects() (2026-12-05).
+# SlatePDF redirects: generated from next.config.ts redirects() (2026-12-05).
 # next.config.ts redirects() do NOT apply to a static export, so this file
 # carries them on Cloudflare (Workers Static Assets reads _redirects).
 # Keep in sync with next.config.ts (Vercel fallback still uses redirects()).
@@ -96,8 +96,72 @@
 /blog/how-to-sign-a-pdf-electronically-for-free /blog/how-to-sign-a-pdf-electronically 301
 /blog/how-to-edit-pdf-text-without-acrobat /blog/how-to-edit-a-pdf-without-adobe 301
 
+# Conventional sitemap path: tools and crawlers try /sitemap.xml first.
+/sitemap.xml /sitemap-index.xml 301
+
+# Canonical URL form, part 1: root level .html variants. These are listed
+# one by one instead of a generic /:page.html rule so the Yandex
+# verification file and /404.html keep their current behaviour.
+/about.html /about 301
+/blog.html /blog 301
+/tools.html /tools 301
+/privacy.html /privacy 301
+/terms.html /terms 301
+/embed.html /embed 301
+/verify-no-upload.html /verify-no-upload 301
+/pricing.html /pricing 301
+/contact.html /contact 301
+/es.html /es 301
+/pt.html /pt 301
+/fr.html /fr 301
+/de.html /de 301
+/it.html /it 301
+/id.html /id 301
+/ru.html /ru 301
+/ar.html /ar 301
+/zh.html /zh 301
+/ja.html /ja 301
+/ko.html /ko 301
+/hi.html /hi 301
+/tr.html /tr 301
+/nl.html /nl 301
+/pl.html /pl 301
+/vi.html /vi 301
+/th.html /th 301
+/uk.html /uk 301
+/sv.html /sv 301
+/cs.html /cs 301
+/ro.html /ro 301
+/hu.html /hu 301
+/el.html /el 301
+/he.html /he 301
+/ms.html /ms 301
+/bn.html /bn 301
+/da.html /da 301
+/fi.html /fi 301
+/nb.html /nb 301
+
 # OG images: the static export emits the og route output without the .png
 # suffix, so /og/<lang>/<slug>.png 404s. Redirect it to the extensionless
 # URL that serves the image. Dynamic rule (placeholders), so it sits after
 # the static rules above, per Cloudflare's ordering guidance.
 /og/:lang/:slug.png /og/:lang/:slug 301
+
+# Canonical URL form, part 2: trailing slash and .html variants at depth
+# two and three (tools, guides, locale pages, OG images). Placeholders
+# match one path segment, so one rule per depth is needed. These rules
+# run before the static asset html_handling layer, which is what answers
+# these variants with a 307 today. They turn that into a 301 to the
+# slashless canonical form used by internal links, canonicals and
+# sitemaps. Query strings are carried over by Cloudflare.
+# A retired guide URL with a trailing slash takes two hops: slash rule
+# first, then its static rule above. Both hops are 301.
+# Double-slash variants (//tools/merge-pdf, /tools//merge-pdf) cannot be
+# fixed here: the asset router normalises the path before _redirects
+# matching, so a rule containing // never sees the request. Those stay
+# 307 unless a zone level rule is added in Cloudflare. See CHANGES.md.
+/:a/:b.html /:a/:b 301
+/:a/:b/:c.html /:a/:b/:c 301
+/:a/ /:a 301
+/:a/:b/ /:a/:b 301
+/:a/:b/:c/ /:a/:b/:c 301

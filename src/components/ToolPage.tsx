@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useCallback, useEffect } from 'react';
+import dynamic from 'next/dynamic';
 import { ArrowLeft, Download, Loader2, Check, AlertCircle, FileText, Trash2, FileDown, List, LayoutGrid, ChevronLeft, ChevronRight, Eye } from 'lucide-react';
 import { toolIcon } from '@/components/tool-icons';
 import Link from 'next/link';
@@ -10,7 +11,9 @@ import { trackGaEvent } from '@/lib/analytics';
 import { recordRecentTool } from '@/lib/recent-tools';
 import FileUpload from './FileUpload';
 import ToolTrustChips from './ToolTrustChips';
-import LivePreviewModal from './LivePreviewModal';
+// Only needed after the Live preview click, so it is split out of the
+// initial tool bundle and mounted on first open (see below).
+const LivePreviewModal = dynamic(() => import('./LivePreviewModal'));
 import { downloadBlob, downloadBlobsAsZip, renderPdfPages, getOutputFilename } from '@/lib/pdf-engine';
 import { friendlyError } from '@/lib/errors';
 import { trackConversion } from '@/lib/stats';
@@ -592,6 +595,7 @@ export default function ToolPage({
 
       </div>
 
+      {previewOpen && (
       <LivePreviewModal
         open={previewOpen}
         onClose={() => setPreviewOpen(false)}
@@ -599,6 +603,7 @@ export default function ToolPage({
         run={runPreview}
         version={optionsVersion}
       />
+      )}
     </div>
   );
 }

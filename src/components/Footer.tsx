@@ -29,6 +29,8 @@ export default function Footer({ nav }: { nav: NavData }) {
               <li><Link href={nav.hubHref} prefetch={false} className="font-medium text-white hover:text-gray-200 transition-colors">{nav.labels.footerAllTools}</Link></li>
               <li><Link href={nav.workspace.href} prefetch={false} className="hover:text-white transition-colors">{nav.categories[0].tools[0].name}</Link></li>
               {english && <li><Link href="/verify-no-upload" prefetch={false} className="hover:text-white transition-colors">Verify we never upload your files</Link></li>}
+              {english && <li><Link href="/pricing" prefetch={false} className="hover:text-white transition-colors">Pricing: free, no account</Link></li>}
+              {english && <li><Link href="/about" prefetch={false} className="hover:text-white transition-colors">About SlatePDF</Link></li>}
               {english && <li><Link href="/embed" prefetch={false} className="hover:text-white transition-colors">Add SlatePDF to your site</Link></li>}
               {english && <li><a href="https://buymeacoffee.com/slatepdf" target="_blank" rel="noopener" className="hover:text-white transition-colors">Support SlatePDF on Buy Me a Coffee</a></li>}
             </ul>
@@ -54,7 +56,7 @@ export default function Footer({ nav }: { nav: NavData }) {
             </div>
           ))}
 
-          {/* Learn — the guides are in English, so only English pages list them */}
+          {/* Learn. The guides are in English, so only English pages list them */}
           {english && (
           <div>
             <h3 className="text-sm font-semibold text-white mb-3">Learn</h3>
@@ -70,7 +72,7 @@ export default function Footer({ nav }: { nav: NavData }) {
           )}
         </div>
 
-        {/* Languages — static cross-locale links so crawlers can reach every locale homepage from any page */}
+        {/* Languages. Static cross-locale links so crawlers can reach every locale homepage from any page */}
         <div className="border-t border-gray-800 pt-6 mb-8">
           <p className="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-3">
             {nav.labels.footerLanguages}
@@ -86,7 +88,7 @@ export default function Footer({ nav }: { nav: NavData }) {
           </ul>
         </div>
 
-        {/* Listed on — directory badges (reciprocal links) */}
+        {/* Listed on. Directory badges (reciprocal links) */}
         <div className="border-t border-gray-800 pt-6 mb-8">
           <p className="text-xs font-semibold uppercase tracking-wider text-gray-500 mb-3">
             {nav.labels.listedOn}
@@ -119,17 +121,17 @@ export default function Footer({ nav }: { nav: NavData }) {
             </li>
             <li>
               <a href="https://tools.cafe" target="_blank" rel="noopener noreferrer" aria-label="Listed on tools.cafe">
-                <img src="https://tools.cafe/b/light.svg" alt="Listed on tools.cafe" width={220} height={54} className="h-7 w-auto" />
+                <img src="https://tools.cafe/b/light.svg" alt="Listed on tools.cafe" width={256} height={80} loading="lazy" decoding="async" fetchPriority="low" className="h-7 w-auto" />
               </a>
             </li>
             <li>
               <a href="https://thesaasdir.com/product/slatepdf?ref=badge" target="_blank" rel="dofollow" aria-label="Featured on TheSaaSDir">
-                <img src="https://thesaasdir.com/badge/slatepdf.svg" alt="Featured on TheSaaSDir" width={160} height={44} className="h-7 w-auto" />
+                <img src="https://thesaasdir.com/badge/slatepdf.svg" alt="Featured on TheSaaSDir" width={182} height={46} loading="lazy" decoding="async" fetchPriority="low" className="h-7 w-auto" />
               </a>
             </li>
             <li>
               <a href="https://saascity.io" target="_blank" rel="noopener nofollow" aria-label="Featured on SaaSCity">
-                <img src="https://saascity.io/badges/featured-dark.svg" alt="Featured on SaaSCity" width={150} height={54} className="h-7 w-auto" />
+                <img src="https://saascity.io/badges/featured-dark.svg" alt="Featured on SaaSCity" width={210} height={80} loading="lazy" decoding="async" fetchPriority="low" className="h-7 w-auto" />
               </a>
             </li>
           </ul>
@@ -138,7 +140,7 @@ export default function Footer({ nav }: { nav: NavData }) {
         {/* Bottom bar */}
         <div className="border-t border-gray-800 pt-6 flex flex-col items-center gap-3">
           <p className="text-xs text-center lg:whitespace-nowrap">
-            &copy; {new Date().getFullYear()} {SITE_NAME}.{english && ' Files are processed locally in your browser — only the optional Translate tool contacts an online service.'}
+            &copy; {new Date().getFullYear()} {SITE_NAME}.{english && ' Files are processed locally in your browser. Only the optional Translate tool contacts an online service.'}
           </p>
           <div className="flex flex-wrap lg:flex-nowrap items-center justify-center gap-x-3 gap-y-2 text-xs">
             {english && <><span>No file size limits</span><span aria-hidden="true" className="hidden sm:inline text-gray-600">|</span></>}
@@ -147,6 +149,8 @@ export default function Footer({ nav }: { nav: NavData }) {
             <span>{nav.labels.noSignup}</span>
             <span aria-hidden="true" className="hidden sm:inline text-gray-600">|</span>
             <Link href="/about" prefetch={false} className="hover:text-white transition-colors">{nav.labels.about}</Link>
+            {english && <><span aria-hidden="true" className="hidden sm:inline text-gray-600">|</span>
+            <Link href="/contact" prefetch={false} className="hover:text-white transition-colors">Contact</Link></>}
             <span aria-hidden="true" className="hidden sm:inline text-gray-600">|</span>
             <Link href="/privacy" prefetch={false} className="hover:text-white transition-colors">{nav.labels.privacy}</Link>
             <span aria-hidden="true" className="hidden sm:inline text-gray-600">|</span>

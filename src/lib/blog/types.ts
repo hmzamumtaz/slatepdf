@@ -31,6 +31,8 @@ export interface Author {
   bio: string;
   /** Link to the author's About page or profile. */
   url?: string;
+  /** Verifiable public profiles for the same person (schema sameAs). */
+  sameAs?: string[];
 }
 
 export const BLOG_CATEGORIES = [

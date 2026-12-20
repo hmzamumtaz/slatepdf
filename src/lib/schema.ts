@@ -1,14 +1,32 @@
-import { SITE_NAME, SITE_SLUG, SITE_TAGLINE, SITE_URL } from './site';
-import { SITE_AUTHOR, SITE_EMAIL } from './author';
+import { SITE_NAME, SITE_STANDARD_DESCRIPTION, SITE_TAGLINE, SITE_URL } from './site';
+import { SITE_AUTHOR, SITE_EMAIL, PERSON_ID } from './author';
 import { ALL_LOCALES } from '@/i18n/config';
 
 /**
  * Stable node ids. Every page's structured data points at the same
  * Organization and WebSite nodes, so search and answer engines resolve
- * "Slate PDF" to one entity rather than a loose name on each page.
+ * "SlatePDF" to one entity rather than a loose name on each page.
  */
 export const ORG_ID = `${SITE_URL}/#organization`;
 export const WEBSITE_ID = `${SITE_URL}/#website`;
+export const APP_ID = `${SITE_URL}/#softwareapplication`;
+
+/**
+ * Verifiable profiles that publish as, or for, SlatePDF. Only profiles
+ * confirmed in workspace records are listed; nothing is guessed. The
+ * spaced spelling "Slate PDF" is kept as an alternateName below, not as
+ * the brand, so older mentions still resolve to this entity.
+ */
+export const SITE_SAME_AS = [
+  'https://www.facebook.com/slatepdf',
+  'https://www.pinterest.com/slatepdf/',
+  'https://github.com/hmzamumtaz/slatepdf',
+  'https://slate-pdf.hashnode.dev',
+  'https://dev.to/daniel_wilson_b13115108c6',
+  'https://slatepdf.wordpress.com',
+  'https://medium.com/@danielwilson6171',
+  'https://mywordtopdfconverter.blogspot.com',
+];
 
 /** Organization schema, emitted on every page by the root layout. */
 export function generateOrganizationSchema() {
@@ -17,15 +35,15 @@ export function generateOrganizationSchema() {
     '@type': 'Organization',
     '@id': ORG_ID,
     name: SITE_NAME,
-    alternateName: [SITE_SLUG, 'slatepdf.space'],
+    alternateName: ['Slate PDF', 'slatepdf.space'],
     url: SITE_URL,
     logo: { '@type': 'ImageObject', url: `${SITE_URL}/icon-512.png`, width: 512, height: 512 },
     slogan: SITE_TAGLINE,
-    description: 'Free PDF toolkit that runs in your browser. Edit, convert, merge, compress, OCR, sign and secure PDFs without uploading them, with no account and no watermark.',
+    description: SITE_STANDARD_DESCRIPTION,
     knowsAbout: ['PDF', 'PDF editing', 'PDF conversion', 'PDF compression', 'OCR', 'Electronic signatures', 'Document privacy', 'Client-side file processing'],
-    sameAs: ['https://github.com/hmzamumtaz/slatepdf'],
-    founder: { '@type': 'Person', name: SITE_AUTHOR.name, jobTitle: SITE_AUTHOR.role, url: `${SITE_URL}/about` },
-    employee: { '@type': 'Person', name: SITE_AUTHOR.name, jobTitle: SITE_AUTHOR.role, url: `${SITE_URL}/about` },
+    sameAs: SITE_SAME_AS,
+    founder: { '@type': 'Person', '@id': PERSON_ID, name: SITE_AUTHOR.name, jobTitle: SITE_AUTHOR.role, url: `${SITE_URL}/about`, sameAs: SITE_AUTHOR.sameAs },
+    employee: { '@id': PERSON_ID },
     contactPoint: {
       '@type': 'ContactPoint',
       contactType: 'customer support',
@@ -42,9 +60,9 @@ export function generateWebSiteSchema() {
     '@type': 'WebSite',
     '@id': WEBSITE_ID,
     name: SITE_NAME,
-    alternateName: SITE_SLUG,
+    alternateName: 'Slate PDF',
     url: SITE_URL,
-    description: 'Free PDF tools that run in your browser: merge, split, compress, convert, edit, sign and protect PDFs without uploading them.',
+    description: SITE_STANDARD_DESCRIPTION,
     inLanguage: ALL_LOCALES,
     publisher: { '@id': ORG_ID },
   };
@@ -84,11 +102,9 @@ export function generateHowToSchema(howTo: { title: string; intro: string; steps
 }
 
 /**
- * WebPage schema for a tool page.
- *
- * Deliberately not SoftwareApplication: Google requires aggregateRating or
- * review for that type and reports every page without one as an invalid item
- * in Search Console. We have no genuine ratings and will not invent them.
+ * WebPage schema for a tool page. The application node itself is emitted by
+ * ToolPageSEO via generateSoftwareApplicationSchema (or the rating variant
+ * once a tool has enough genuine votes).
  */
 export function generateToolPageSchema(tool: {
   name: string;
@@ -97,7 +113,7 @@ export function generateToolPageSchema(tool: {
   category: string;
 }) {
   return generateWebPageSchema({
-    name: `${tool.name} — ${SITE_NAME}`,
+    name: `${tool.name} | ${SITE_NAME}`,
     description: tool.description,
     url: `${SITE_URL}/tools/${tool.slug}`,
     inLanguage: 'en',
@@ -123,7 +139,8 @@ export function generateToolRatingSchema(
     applicationCategory: 'UtilitiesApplication',
     publisher: { '@id': ORG_ID },
     operatingSystem: 'Any (runs in a web browser)',
-    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+    isAccessibleForFree: true,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', availability: 'https://schema.org/InStock' },
     aggregateRating: {
       '@type': 'AggregateRating',
       ratingValue: rating.average.toFixed(1),
@@ -135,29 +152,46 @@ export function generateToolRatingSchema(
 }
 
 /**
- * WebApplication schema for tool pages. No aggregateRating here: Google
- * requires the figure to be genuine user-sourced, and we have no public
- * votes yet. Once a tool reaches MIN_PUBLIC_VOTES, ToolPageSEO emits
- * generateToolRatingSchema (SoftwareApplication + genuine rating) instead,
- * so each tool page carries exactly one application node.
+ * SoftwareApplication schema: the homepage toolkit node and, via
+ * ToolPageSEO, one node per tool page. Price is 0 USD in offers, matching
+ * the visible pricing page. No aggregateRating is added here: ratings are
+ * only emitted by generateToolRatingSchema once a tool has enough genuine
+ * votes, and inventing a figure would be dishonest. Note Google may still
+ * flag SoftwareApplication items without a rating in Search Console; that
+ * is a rich-result eligibility warning, not a page error, and the explicit
+ * price 0 node is what answer engines need to quote the cost correctly.
  */
+export function generateSoftwareApplicationSchema(app?: {
+  name: string;
+  description: string;
+  url: string;
+}) {
+  const isToolkit = !app;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    ...(isToolkit ? { '@id': APP_ID } : {}),
+    name: app?.name ?? SITE_NAME,
+    ...(isToolkit ? { alternateName: 'Slate PDF' } : {}),
+    description: app?.description ?? SITE_STANDARD_DESCRIPTION,
+    url: app?.url ?? SITE_URL,
+    applicationCategory: 'UtilitiesApplication',
+    operatingSystem: 'Any (runs in a web browser)',
+    browserRequirements: 'Requires JavaScript',
+    isAccessibleForFree: true,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', availability: 'https://schema.org/InStock' },
+    publisher: { '@id': ORG_ID },
+    ...(isToolkit ? { sameAs: SITE_SAME_AS } : {}),
+  };
+}
+
+/** Backwards-compatible alias: tool pages now emit SoftwareApplication. */
 export function generateWebApplicationSchema(tool: {
   name: string;
   description: string;
   url: string;
 }) {
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'WebApplication',
-    name: tool.name,
-    description: tool.description,
-    url: tool.url,
-    applicationCategory: 'UtilitiesApplication',
-    operatingSystem: 'Any (runs in a web browser)',
-    browserRequirements: 'Requires JavaScript',
-    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-    publisher: { '@id': ORG_ID },
-  };
+  return generateSoftwareApplicationSchema(tool);
 }
 
 /** FAQPage schema for tool pages. */

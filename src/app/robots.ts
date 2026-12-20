@@ -24,16 +24,16 @@ export default function robots(): MetadataRoute.Robots {
           'MistralAI-User', 'cohere-ai', 'Bytespider', 'CCBot',
         ],
         allow: '/',
-        disallow: ['/api/'],
+        disallow: ['/api/', '/admin/'],
       },
       // Block aggressive crawlers from non-essential paths
       {
         userAgent: ['SemrushBot', 'AhrefsBot', 'MJ12bot'],
-        disallow: ['/api/'],
+        disallow: ['/api/', '/admin/'],
         allow: '/',
       },
     ],
     sitemap: `${SITE_URL}/sitemap-index.xml`,
-    host: SITE_URL,
+    // No Host line: it is a Yandex-only directive and was ignored elsewhere.
   };
 }

@@ -1,1 +1,30 @@
-{"$schema":"node_modules/wrangler/config-schema.json","assets":{"directory":"./out"},"compatibility_date":"2026-12-05","compatibility_flags":["nodejs_compat"],"name":"slatepdf"}
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "slatepdf",
+  "compatibility_date": "2026-12-05",
+  "compatibility_flags": ["nodejs_compat"],
+  // Static assets only. There is deliberately no "main" Worker script
+  // and no "routes" here, so no Worker code runs at request time and
+  // asset requests stay free and unlimited. That also means http to
+  // https and www to apex redirects cannot be done in this repo: they
+  // need Cloudflare zone rules, or a Worker script that would run on
+  // every request. See CHANGES.md in the batch 2 technical folder.
+  "assets": {
+    "directory": "./out",
+    // Canonical URLs are slashless (internal links, canonicals and
+    // sitemaps all use that form). drop-trailing-slash makes the asset
+    // router agree: /about serves about.html and /about/ redirects to
+    // /about. The _redirects rules answer the slash and .html variants
+    // first with a 301, so this 307 is only a fallback for paths the
+    // rules do not cover. Before deploying, check the build output for
+    // any folder index.html files besides the root one; if a page only
+    // exists in that form, keep auto-trailing-slash instead.
+    "html_handling": "drop-trailing-slash",
+    // Serve the branded 404 page that the static export already builds
+    // from src/app/not-found.tsx (out/404.html) for unknown paths, with
+    // a real 404 status. Without this the default is "none", which is
+    // why unknown URLs return a 404 with an empty body today even
+    // though /404 itself serves the branded page with a 200.
+    "not_found_handling": "404-page"
+  }
+}

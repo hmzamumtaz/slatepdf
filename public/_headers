@@ -1,4 +1,4 @@
-# SlatePDF headers — generated from next.config.ts headers() (2026-12-05).
+# SlatePDF headers, generated from next.config.ts headers() (2026-12-05).
 # next.config.ts headers() do NOT apply to a static export, so this file
 # carries them on Cloudflare (Workers Static Assets reads _headers).
 # Keep in sync with next.config.ts (Vercel fallback still uses headers()).
@@ -8,6 +8,34 @@
   X-Frame-Options: DENY
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(self), microphone=(), geolocation=()
+  # Content-Security-Policy in report-only mode first (2026-12-19 audit,
+  # medium 3). Nothing is blocked by this header. Origins below come from
+  # the code: GTM and AdSense in the English layout, badge images in the
+  # footer, OCR engine and language data from jsDelivr, and the Translate
+  # PDF services. Inline scripts and styles are allowed because the
+  # static export ships inline React payloads; that weakens the policy,
+  # so treat this as an inventory step, not the final policy.
+  # There is no report endpoint yet, so violations only show in the
+  # browser console. Before switching to an enforcing
+  # Content-Security-Policy header: use the site with the console open
+  # (home, one tool, OCR PDF, Translate PDF), fix or allow every
+  # violation, try dropping 'unsafe-eval' (keep 'wasm-unsafe-eval' if
+  # the PDF and OCR engines need it), and narrow img-src from https:
+  # to the badge and ad origins actually seen.
+  Content-Security-Policy-Report-Only: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' https://www.googletagmanager.com https://www.google-analytics.com https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.doubleclick.net https://www.google.com https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' blob: https://www.google-analytics.com https://*.google-analytics.com https://www.googletagmanager.com https://pagead2.googlesyndication.com https://cdn.jsdelivr.net https://translate.googleapis.com https://api.mymemory.translated.net https://lt.vern.cc https://libretranslate.com https://translate.fortytwo-it.com; worker-src 'self' blob: https://cdn.jsdelivr.net; child-src blob:; frame-src https://www.googletagmanager.com https://*.googlesyndication.com https://*.doubleclick.net https://www.google.com; media-src 'self' blob: data:; manifest-src 'self'
+  # HOLD, do not enable yet: HSTS.
+  # Strict-Transport-Security tells browsers to only ever use https for
+  # this host. That is only safe once the Cloudflare http to https and
+  # www to apex 301 rules are live and verified, because a browser that
+  # has stored HSTS will refuse plain http even if the redirect setup
+  # is rolled back. Order: ship the zone redirect rules first, verify
+  # http://slatepdf.space/ and both www variants 301 to
+  # https://slatepdf.space/ with path and query preserved, then
+  # uncomment the line below starting with a short max-age, watch for
+  # a few days, and raise it in steps (86400, then 31536000). Add
+  # includeSubDomains only when every subdomain is https ready. Do not
+  # add preload without a separate decision; it is hard to undo.
+  # Strict-Transport-Security: max-age=86400
 
 /_next/static/*
   Cache-Control: public, max-age=31536000, immutable
