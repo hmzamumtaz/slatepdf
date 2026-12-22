@@ -71,7 +71,7 @@ const faqSchema = {
   mainEntity: homeFaqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
 };
 
-const POPULAR_SLUGS = new Set(['merge-pdf', 'compress-pdf', 'jpg-to-pdf', 'pdf-to-word', 'sign-pdf', 'edit-pdf']);
+const POPULAR_SLUGS = new Set(['merge-pdf', 'compress-pdf', 'jpg-to-pdf', 'pdf-to-word', 'sign-pdf', 'edit-pdf', 'excel-to-pdf']);
 /** Popular tools carry a "Popular" badge in the grid, like Smallpdf's featured row. */
 const withBadges = (list: typeof tools) => list.map((t) => (POPULAR_SLUGS.has(t.slug) ? { ...t, badge: 'Popular' } : t));
 
