@@ -169,7 +169,7 @@ export function generateSoftwareApplicationSchema(app?: {
   const isToolkit = !app;
   return {
     '@context': 'https://schema.org',
-    '@type': 'SoftwareApplication',
+    '@type': ['SoftwareApplication', 'WebApplication'],
     ...(isToolkit ? { '@id': APP_ID } : {}),
     name: app?.name ?? SITE_NAME,
     ...(isToolkit ? { alternateName: 'Slate PDF' } : {}),
