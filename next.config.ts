@@ -49,6 +49,13 @@ const nextConfig: NextConfig = {
         source: '/_next/static/:path*',
         headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }],
       },
+      {
+        // The plain-text duplicate of every page must stay out of web search.
+        // The route sets this header too, but a static export drops route
+        // headers, so Cloudflare gets it from public/_headers and Vercel from here.
+        source: '/llms-full.txt',
+        headers: [{ key: 'X-Robots-Tag', value: 'noindex' }],
+      },
     ];
   },
   async redirects() {

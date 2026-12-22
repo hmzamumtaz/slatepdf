@@ -5,7 +5,7 @@ export const newPosts14: BlogPost[] = [
   {
     slug: 'how-to-scan-documents-to-pdf-with-your-phone',
     title: 'How to Scan Documents to PDF With Your Phone (Free)',
-    description: 'How to scan documents to PDF with your phone for free, right in your browser: auto-detects each page, straightens it, and saves a multi-page PDF on your device.',
+    description: 'How to scan documents to PDF with your phone for free in your browser: it finds each page, straightens it, and saves a multi-page PDF on your device.',
     keyword: 'how to scan documents to pdf with your phone',
     category: 'Converting',
     published: '2026-09-19',

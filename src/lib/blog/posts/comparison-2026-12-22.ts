@@ -6,8 +6,8 @@ import type { BlogPost } from '../types';
 export const comparison20261222Posts: BlogPost[] = [
   {
     slug: 'slatepdf-vs-ilovepdf-vs-smallpdf',
-    title: 'SlatePDF vs iLovePDF vs Smallpdf vs Sejda: Upload, Limits and Price Compared',
-    description: 'A sourced head-to-head of four PDF toolkits, checked 22 December 2026. SlatePDF runs most tools in your browser for free. iLovePDF, Smallpdf and Sejda upload files and sell paid tiers to lift free limits.',
+    title: 'SlatePDF vs iLovePDF vs Smallpdf vs Sejda (2026)',
+    description: 'SlatePDF vs iLovePDF, Smallpdf and Sejda, checked 22 December 2026: which upload your files, which sell paid tiers, and what the free plans limit.',
     keyword: 'slatepdf vs ilovepdf vs smallpdf',
     category: 'Security & Privacy',
     published: '2026-12-22',

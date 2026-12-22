@@ -2,9 +2,11 @@ import { posts } from '../src/lib/blog';
 import { postText } from '../src/lib/blog/types';
 import { tools } from '../src/lib/tools-data';
 import { getToolSeo } from '../src/lib/tool-seo';
+import { SITE_NAME } from '../src/lib/site';
 
 const out: string[] = [];
-const rendered = (t: string) => (`${t} | Slate PDF`.length <= 60 ? `${t} | Slate PDF` : t);
+// Match the live title rule: append the brand suffix only when it fits in 60 characters.
+const rendered = (t: string) => (`${t} | ${SITE_NAME}`.length <= 60 ? `${t} | ${SITE_NAME}` : t);
 for (const t of tools) {
   const s = getToolSeo(t.slug);
   if (!s) { out.push(`TOOL ${t.slug}: no SEO record`); continue; }

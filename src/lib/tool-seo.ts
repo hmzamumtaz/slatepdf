@@ -24,7 +24,7 @@ const toolSeo: Record<string, {
     ],
   },
   'merge-pdf': {
-    title: 'Merge PDF: Combine Multiple PDFs Into One Free Online | SlatePDF',
+    title: 'Merge PDF: Combine Multiple PDFs Free Online | SlatePDF',
     h1: 'Merge PDF Files Online Free',
     description: 'Merge PDF free: combine two or more PDF files into a single document. No sign-up, no watermarks. Merging happens in your browser, files are never uploaded.',
     keywords: ['merge pdf', 'combine pdf', 'join pdf', 'merge pdf files free', 'combine pdf online', 'merge pdf online free', 'merge pdf without uploading'],
@@ -123,9 +123,9 @@ const toolSeo: Record<string, {
     ],
   },
   'jpg-to-pdf': {
-    title: 'JPG to PDF Converter: Convert JPG, PNG and Images to PDF Free',
+    title: 'JPG to PDF Converter: Convert JPG, PNG and Images Free',
     h1: 'JPG to PDF: Convert Images to PDF Free',
-    description: 'Convert JPG to PDF free: turn JPG, PNG, WebP, BMP and GIF images into PDF documents, keep original quality, and combine multiple images into one PDF. No sign-up required.',
+    description: 'Convert JPG to PDF free: turn JPG, PNG, WebP and GIF images into PDF files, keep original quality, and combine many images into one PDF. No sign-up.',
     keywords: ['jpg to pdf', 'image to pdf', 'jpeg to pdf', 'photos to pdf', 'jpg to pdf converter', 'convert png to pdf', 'png to pdf', 'image to pdf converter', 'combine jpg to pdf', 'picture to pdf'],
     faqs: [
       { q: 'Does converting JPG to PDF reduce image quality?', a: 'No. The image data is embedded into the PDF without re-compression. Your images remain pixel-identical to the originals.' },
@@ -171,7 +171,7 @@ const toolSeo: Record<string, {
     ],
   },
   'excel-to-pdf': {
-    title: 'Best Excel to PDF Converter Free - XLSX & CSV to PDF | SlatePDF',
+    title: 'Excel to PDF Converter: XLSX and CSV Free | SlatePDF',
     h1: 'Excel to PDF: Convert Spreadsheets to PDF Free',
     description: 'Best Excel to PDF converter free: convert XLSX or CSV spreadsheets to PDF, each sheet fitted to the page width. Browser-based, no sign-up, no upload.',
     keywords: ['excel to pdf', 'xlsx to pdf', 'convert xls to pdf', 'spreadsheet to pdf', 'convert excel to pdf', 'how to convert excel to pdf', 'save excel as pdf'],
@@ -228,7 +228,7 @@ const toolSeo: Record<string, {
   'pdf-to-excel': {
     title: 'PDF to Excel Converter: Convert PDF to Excel Free',
     h1: 'PDF to Excel: Convert PDF Tables to Spreadsheets Free',
-    description: 'PDF to Excel converter free: convert a PDF into an Excel workbook (XLSX), one sheet per page, one line of text per row. Works for bank statements and reports. In-browser, no sign-up.',
+    description: 'PDF to Excel free: convert a PDF into an XLSX workbook, one sheet per page and one text line per row. Good for bank statements and reports, in your browser.',
     keywords: ['pdf to excel', 'pdf to excel converter', 'free pdf to excel converter', 'convert pdf to excel', 'convert pdf to xls', 'pdf to spreadsheet', 'bank statement pdf to excel'],
     faqs: [
       { q: 'Does it rebuild tables into columns?', a: 'No. Each line of text on a page goes into a single cell, so table rows land in one cell rather than separate columns. Use Excel\'s Text to Columns (or Power Query) to split them afterwards.' },
@@ -565,7 +565,7 @@ const toolSeo: Record<string, {
   'header-footer': {
     title: 'Add Header & Footer to PDF Free, No Upload',
     h1: 'Add Header and Footer to PDF Free',
-    description: 'Stamp a header and footer line — with optional page numbers — on every page of a PDF. Free, no sign-up, no upload.',
+    description: 'Stamp a header and footer line — with optional page numbers — on every page of a PDF. Choose left, centre or right. Free, no sign-up, no upload.',
     keywords: ['add header footer pdf', 'header footer pdf', 'add footer to pdf', 'stamp header pdf'],
     faqs: [
       { q: 'Can I add only a header, or only a footer?', a: 'Yes. Leave the other field empty and only the one you filled in is stamped.' },
@@ -620,7 +620,7 @@ const toolSeo: Record<string, {
   'invert-pdf': {
     title: 'Invert PDF Online Free — Invert PDF Colours, No Upload',
     h1: 'Invert PDF Colours Online Free',
-    description: 'Invert a PDF online free: flip every page’s colours — dark pages turn light, light pages turn dark. Your file never leaves your browser — no upload, no account.',
+    description: 'Invert a PDF online free: flip every page’s colours — dark pages turn light, light pages turn dark. Your file stays in your browser — no upload, no account.',
     keywords: ['invert pdf', 'invert pdf colours', 'invert pdf colors', 'reverse pdf colours'],
     faqs: [
       { q: 'Will the text still be selectable?', a: 'No. Pages are rebuilt as inverted images, so the text becomes part of the image. Use it for reading on dark screens or printing, not for editing text afterwards.' },
@@ -664,7 +664,7 @@ const toolSeo: Record<string, {
   'n-up-pdf': {
     title: 'N-up PDF — Put Multiple Pages on One Sheet Free',
     h1: 'N-up PDF: Multiple Pages on One Sheet Free',
-    description: 'Put 2, 4, 6 or 9 PDF pages on each sheet, for booklets and handouts. Free, no sign-up, no upload.',
+    description: 'Put 2, 4, 6 or 9 PDF pages on each sheet, for booklets and handouts. Free, no sign-up, no upload, and your file stays on your device.',
     keywords: ['n-up pdf', '2-up pdf', '4-up pdf', 'multiple pages per sheet pdf', 'pdf booklet'],
     faqs: [
       { q: 'What size are the sheets?', a: 'Each sheet stays the size of the first page of your PDF — usually A4 or Letter. Source pages are scaled to fit their cell.' },
