@@ -5,7 +5,7 @@ export const newPosts: BlogPost[] = [
   {
     slug: 'how-to-compress-a-pdf-without-losing-quality',
     title: 'How to Compress PDF Without Losing Quality (2026)',
-    description: 'Compress PDF without losing quality: reduce file size by up to 80% with no visible loss. Free, browser-based compression that keeps text crisp and images sharp.',
+    description: 'Compress PDF without losing quality: cut file size by up to 80% with no visible loss. Free compression in your browser keeps text crisp and images sharp.',
     keyword: 'compress pdf without losing quality',
     category: 'Compressing',
     published: '2026-08-25',

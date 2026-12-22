@@ -75,7 +75,7 @@ export const newPosts4: BlogPost[] = [
   {
     slug: 'how-to-insert-a-page-into-an-existing-pdf',
     title: 'How to Insert a Page into an Existing PDF (Free)',
-    description: 'How to insert a page into an existing PDF: at the start, the end or the middle, from another PDF, a photo or a scan. Free in your browser, lossless, no upload.',
+    description: 'How to insert a page into an existing PDF: at the start, end or middle, from another PDF, a photo or a scan. Free in your browser, no upload.',
     keyword: 'how to insert a page into an existing pdf',
     category: 'Merging & Organizing',
     published: '2026-08-28',

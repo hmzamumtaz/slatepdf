@@ -4,7 +4,7 @@ export const troubleshootingPosts: BlogPost[] = [
   {
     slug: 'how-to-repair-a-corrupted-pdf',
     title: 'How to Repair a Corrupted PDF',
-    description: 'How to repair a corrupted PDF: what "the file is damaged" actually means, which kinds of damage are recoverable, and the steps that get a broken PDF open again.',
+    description: 'How to repair a corrupted PDF: what "the file is damaged" means, which damage is recoverable, and the steps that get a broken PDF open again.',
     keyword: 'how to repair a corrupted pdf',
     category: 'Troubleshooting',
     published: '2026-03-01',

@@ -243,7 +243,7 @@ export const convertingFromPdfPosts: BlogPost[] = [
   {
     slug: 'how-to-convert-pdf-to-jpg-high-quality',
     title: 'How to Convert PDF to JPG High Quality (Free)',
-    description: 'Convert PDF to JPG high quality: turn pages into images at the resolution you actually need, for print, for the web, or for a thumbnail. Includes the DPI maths.',
+    description: 'Convert PDF to JPG high quality: turn pages into images at the resolution you need, for print, for the web, or for a thumbnail. Includes the DPI maths.',
     keyword: 'convert pdf to jpg high quality',
     category: 'Converting',
     published: '2026-04-24',

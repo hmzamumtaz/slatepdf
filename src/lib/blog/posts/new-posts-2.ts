@@ -5,7 +5,7 @@ export const newPosts2: BlogPost[] = [
   {
     slug: 'how-to-convert-google-docs-to-pdf',
     title: 'How to Convert Google Docs to PDF (Free, No Software Needed)',
-    description: 'How to convert Google Docs to PDF: export any Google Doc as a perfectly formatted PDF in seconds. Free browser method that preserves fonts, images, and layout.',
+    description: 'How to convert Google Docs to PDF: export any Google Doc as a formatted PDF in seconds. Free browser method that keeps fonts, images and layout intact.',
     keyword: 'how to convert google docs to pdf',
     category: 'Converting',
     published: '2026-08-26',
@@ -164,7 +164,7 @@ export const newPosts2: BlogPost[] = [
     slug: 'how-to-extract-text-from-scanned-pdf-without-software',
     title: 'How to Extract Text from Scanned PDF Without Software',
     h1: 'How to Extract Text from a Scanned PDF',
-    description: 'How to extract text from scanned PDF without software: OCR in your browser turns page images into selectable, copyable text. No install, no upload, no account.',
+    description: 'How to extract text from scanned PDF without software: OCR in your browser turns page images into selectable, copyable text. No install or upload.',
     keyword: 'how to extract text from scanned pdf without software',
     category: 'Converting',
     published: '2026-08-26',

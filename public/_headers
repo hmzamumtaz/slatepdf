@@ -45,6 +45,10 @@
 
 /llms-full.txt
   Content-Type: text/plain; charset=utf-8
+  # Keep the plain-text duplicate out of web search results. The route sets
+  # this header itself, but a static export drops route headers, so it must
+  # also be here for Cloudflare.
+  X-Robots-Tag: noindex
 
 /robots.txt
   Content-Type: text/plain; charset=utf-8
