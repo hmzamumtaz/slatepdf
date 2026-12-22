@@ -1,6 +1,6 @@
-# Slate PDF
+# SlatePDF
 
-**Free PDF tools that run in your browser — [slatepdf.space](https://slatepdf.space)**
+**Free PDF tools that run in your browser, [slatepdf.space](https://slatepdf.space)**
 
 Merge, split, compress, convert, sign, redact, OCR and edit PDFs without
 uploading them. Every operation runs on the user's own device, so files never
@@ -11,7 +11,7 @@ leave it. No account, no watermark.
 
 ### Highlights
 
-- **[Scan to PDF](https://slatepdf.space/tools/scan-pdf)** — a full document
+- **[Scan to PDF](https://slatepdf.space/tools/scan-pdf)**, a full document
   scanner in the browser: live edge detection with auto-capture, perspective
   correction, Document / Book / ID card / Business card / Whiteboard modes,
   shadow-removing filters, markup and signatures, and on-device OCR for
@@ -23,7 +23,7 @@ leave it. No account, no watermark.
 - **[Edit PDF](https://slatepdf.space/tools/edit-pdf)**,
   **[sign](https://slatepdf.space/tools/sign-pdf)** and
   **[redact](https://slatepdf.space/tools/redact-pdf)**.
-- **[OCR PDF](https://slatepdf.space/tools/ocr-pdf)** — make scanned PDFs searchable.
+- **[OCR PDF](https://slatepdf.space/tools/ocr-pdf)**, make scanned PDFs searchable.
 - Converters between PDF and Word, Excel, PowerPoint, JPG, HEIC, WebP, TIFF,
   SVG, EPUB, HTML and Markdown.
 
@@ -68,7 +68,7 @@ build produces plain HTML that can be served from any host.
 | `src/lib/site.ts` | Brand name, description and canonical origin |
 | `src/components/` | Shared UI, including the tool page shell |
 
-Renaming the product means editing `src/lib/site.ts` — the name flows from
+Renaming the product means editing `src/lib/site.ts`, the name flows from
 there into the header, the footer, page metadata, the document properties
 written into every export, and the filename of every download.
 

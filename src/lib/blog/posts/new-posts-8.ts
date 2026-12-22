@@ -5,7 +5,7 @@ export const newPosts8: BlogPost[] = [
   {
     slug: 'how-to-convert-word-to-pdf-on-android',
     title: 'How to Convert Word to PDF on Android (Free, No App)',
-    description: 'Convert Word to PDF on Android for free — with Google Docs, Drive’s built-in Save as PDF printer, or a browser tool that never uploads the file.',
+    description: 'Convert Word to PDF on Android for free, with Google Docs, Drive’s built-in Save as PDF printer, or a browser tool that never uploads the file.',
     keyword: 'how to convert word to pdf on android',
     category: 'Converting',
     published: '2026-09-03',
@@ -13,7 +13,7 @@ export const newPosts8: BlogPost[] = [
     tool: 'word-to-pdf',
     experience: 'I have converted CVs and application forms on my phone more than once, and the step I never skip is opening the finished PDF before sending it. Tables and headers are the parts that shift, and a two-minute check on the phone catches what a desktop preview never shows.',
     blocks: [
-      { type: 'p', text: 'A Word document on your phone needs to become a PDF — for a form, an application, or just so it opens identically on anyone else’s device. Android has no Word-to-PDF button of its own, but it has a built-in Save as PDF printer and Google’s apps on most phones. Here is how to convert Word to PDF on Android for free.' },
+      { type: 'p', text: 'A Word document on your phone needs to become a PDF, for a form, an application, or just so it opens identically on anyone else’s device. Android has no Word-to-PDF button of its own, but it has a built-in Save as PDF printer and Google’s apps on most phones. Here is how to convert Word to PDF on Android for free.' },
       { type: 'h2', text: 'How do I convert Word to PDF on Android?' },
       { type: 'p', text: 'The easiest free way to convert Word to PDF on Android is Google Docs: open the .docx, tap the three-dot menu, choose Share & export, then Save as, and pick PDF. If you would rather not use Google’s apps, a browser converter in Chrome turns the .docx into a PDF on the phone without uploading it.' },
       { type: 'steps', items: [
@@ -46,9 +46,9 @@ export const newPosts8: BlogPost[] = [
       { type: 'callout', title: 'Know what the browser converter changes', text: 'It keeps text, headings, lists, tables and images, but it re-typesets them onto A4 pages in standard fonts rather than copying Word’s exact layout, and it does not carry over headers, footers or page numbers. It reads .docx only, not older .doc files. That suits letters, essays and CVs; for a designed layout, use Google Docs. More in [Word to PDF without losing formatting](/blog/how-to-convert-word-to-pdf-without-losing-formatting).' },
       { type: 'h2', text: 'Which method should you use?' },
       { type: 'table', head: ['Method', 'Best for', 'Needs account', 'Keeps exact layout'], rows: [
-        ['Google Docs', 'Most documents', 'Google account', 'Mostly — fonts may be substituted'],
+        ['Google Docs', 'Most documents', 'Google account', 'Mostly, fonts may be substituted'],
         ['Drive print to PDF', 'A quick copy of what the preview shows', 'Google account', 'As shown in the preview'],
-        ['Browser converter', 'Sensitive, text-heavy documents', 'No', 'No — content is re-typeset'],
+        ['Browser converter', 'Sensitive, text-heavy documents', 'No', 'No, content is re-typeset'],
       ] },
       { type: 'h2', text: 'What goes wrong, and the fix' },
       { type: 'list', items: [
@@ -57,13 +57,13 @@ export const newPosts8: BlogPost[] = [
         'A wide table is cut off → change the page to landscape in the print options, or narrow the table in the document.',
         'You cannot find the PDF → check Downloads in the Files app, or the Drive folder holding the original.',
       ] },
-      { type: 'callout', title: 'Open it on a second device before a deadline', text: 'For anything that matters — a job application, a visa form — I convert, then open the PDF on a laptop or another phone before submitting. A table that fits on a phone screen can still split across pages, and the second look takes less than a minute.' },
+      { type: 'callout', title: 'Open it on a second device before a deadline', text: 'For anything that matters, a job application, a visa form, I convert, then open the PDF on a laptop or another phone before submitting. A table that fits on a phone screen can still split across pages, and the second look takes less than a minute.' },
       { type: 'h2', text: 'After converting' },
       { type: 'h3', text: 'After converting: check size and layout' },
-      { type: 'p', text: 'If the PDF is too large for an upload form, compress it to the size the form asks for. If you need to add a signature, you can sign the PDF in the browser on the same phone. And if you are on an iPhone instead, the steps are different — see [converting Word to PDF on iPhone](/blog/how-to-convert-word-to-pdf-on-iphone).' },
+      { type: 'p', text: 'If the PDF is too large for an upload form, compress it to the size the form asks for. If you need to add a signature, you can sign the PDF in the browser on the same phone. And if you are on an iPhone instead, the steps are different, see [converting Word to PDF on iPhone](/blog/how-to-convert-word-to-pdf-on-iphone).' },
     ],
     faqs: [
-      { q: 'Can I convert Word to PDF on Android for free?', a: 'Yes. Google Docs can save a Word file as a PDF, Google Drive can print it to the built-in Save as PDF printer, and a browser converter does it in Chrome — all free.' },
+      { q: 'Can I convert Word to PDF on Android for free?', a: 'Yes. Google Docs can save a Word file as a PDF, Google Drive can print it to the built-in Save as PDF printer, and a browser converter does it in Chrome, all free.' },
       { q: 'Does Android have a built-in PDF converter?', a: 'It has a system Save as PDF printer. Any app that can print a document, such as Google Drive’s preview, can save it as a PDF.' },
       { q: 'Does converting change my Word document?', a: 'No. Conversion creates a new PDF and leaves the original .docx untouched.' },
       { q: 'Why does my Word document look different as a PDF?', a: 'Usually a missing font or a converter that re-typesets the text. Google Docs keeps the layout closest; a simple browser converter keeps the content but simplifies the layout.' },

@@ -4,7 +4,7 @@ export const newPosts25: BlogPost[] = [
   {
     slug: 'how-to-add-an-image-to-a-pdf',
     title: 'Add Image to PDF and Drag It Anywhere (Free)',
-    description: 'Add an image to a PDF free — insert a photo, logo or picture, then drag it anywhere on the page and resize it. In your browser, nothing uploaded.',
+    description: 'Add an image to a PDF free, insert a photo, logo or picture, then drag it anywhere on the page and resize it. In your browser, nothing uploaded.',
     keyword: 'add image to pdf',
     category: 'Editing & Signing',
     published: '2026-09-30',
@@ -12,7 +12,7 @@ export const newPosts25: BlogPost[] = [
     tool: 'edit-pdf',
     experience: 'I add logos to letters and invoices before sending them, and the habit I keep is using a PNG for anything with text or sharp edges. A JPEG logo looks fine in the gallery and soft on the page, and that is the difference between crisp and careless.',
     blocks: [
-      { type: 'p', text: 'The request arrives in a few guises — "add image to pdf", "insert picture into pdf", "put a photo on a pdf", the German "bild in pdf einfügen" or the Spanish "agregar imagen a pdf". All of them mean the same useful thing: place a picture on a page of a PDF and be able to move it where it belongs. The [Edit PDF tool](/tools/edit-pdf) does exactly that in the browser, with nothing uploaded.' },
+      { type: 'p', text: 'The request arrives in a few guises, "add image to pdf", "insert picture into pdf", "put a photo on a pdf", the German "bild in pdf einfügen" or the Spanish "agregar imagen a pdf". All of them mean the same useful thing: place a picture on a page of a PDF and be able to move it where it belongs. The [Edit PDF tool](/tools/edit-pdf) does exactly that in the browser, with nothing uploaded.' },
       { type: 'h2', text: 'How do I add image to PDF?' },
       { type: 'h3', text: 'Logos, screenshots and photos' },
       { type: 'list', items: [
@@ -38,15 +38,15 @@ export const newPosts25: BlogPost[] = [
       { type: 'h2', text: 'Pictures and text on the same page' },
       { type: 'p', text: 'The editor stacks its capabilities: click any line of the document to edit that text, [add text](/blog/how-to-add-text-to-a-pdf) to write new lines, and add or move images on the same page. A letter that needs a logo, body copy and a signature line can be finished in one pass and downloaded as one PDF.' },
       { type: 'h2', text: 'Free, private and everywhere' },
-      { type: 'p', text: 'Everything runs in your browser, so the PDF and the picture never leave your device. It is free, requires no account, and works from Windows, Mac, iPhone and Android — the German "bild in pdf einfügen" search reaches the same tool as the English one. For the full editing walkthrough, see [how to edit a PDF without Adobe](/blog/how-to-edit-a-pdf-without-adobe).' },
+      { type: 'p', text: 'Everything runs in your browser, so the PDF and the picture never leave your device. It is free, requires no account, and works from Windows, Mac, iPhone and Android, the German "bild in pdf einfügen" search reaches the same tool as the English one. For the full editing walkthrough, see [how to edit a PDF without Adobe](/blog/how-to-edit-a-pdf-without-adobe).' },
     ],
     faqs: [
       { q: 'Can I move a picture anywhere on the PDF page?', a: 'Yes. After adding the image it is live: drag it to any position on the page, and alignment guides help it sit neatly against the edges or next to text.' },
       { q: 'How do I resize the image I added?', a: 'Select the picture and drag the corner handle to grow or shrink it, or use the arrow keys for fine positioning. The size you leave it at is the size that downloads.' },
       { q: 'Which image files can I add?', a: 'PNG and JPEG pictures are accepted. PNG suits logos, stamps and graphics with sharp edges; JPEG suits photographs.' },
-      { q: 'Will the image stay sharp in the finished PDF?', a: 'Yes — the picture is embedded as it is, without re-compression, so its quality is preserved in the file you download.' },
+      { q: 'Will the image stay sharp in the finished PDF?', a: 'Yes, the picture is embedded as it is, without re-compression, so its quality is preserved in the file you download.' },
       { q: 'Can I swap the picture after placing it?', a: 'Select the image and choose Replace to drop in a different PNG or JPEG in the same position and size, without redoing the rest of the page.' },
-      { q: 'What does "bild in pdf einfügen" mean?', a: 'It is the German phrase for adding an image to a PDF — the same operation as "add image to pdf". The tool is language-neutral and handles documents in any language identically.' },
+      { q: 'What does "bild in pdf einfügen" mean?', a: 'It is the German phrase for adding an image to a PDF, the same operation as "add image to pdf". The tool is language-neutral and handles documents in any language identically.' },
     ],
     related: ['how-to-edit-a-pdf-without-adobe', 'how-to-add-text-to-a-pdf', 'how-to-add-a-seal-or-stamp-image-to-a-pdf', 'how-to-add-initials-to-a-pdf', 'how-to-replace-an-image-in-a-pdf'],
   },

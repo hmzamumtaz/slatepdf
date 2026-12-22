@@ -14,10 +14,10 @@ export const convertingToPdfPosts2: BlogPost[] = [
     blocks: [
       { type: 'p', text: 'Photographing a document and sending the picture is fine between friends and unacceptable almost everywhere else. Landlords, employers, banks and schools all want a PDF, and a photo of a page is not one. The good news: you can convert a photo to PDF on your phone in under a minute, without installing anything.' },
       { type: 'h2', text: 'How do I convert photo to PDF on phone?' },
-      { type: 'p', text: 'Open a browser-based converter such as Slate PDF\'s JPG to PDF on your phone, pick the photos from your gallery in page order, tap Convert to PDF and save the file. Each photo becomes one page of a single PDF. Nothing is uploaded, and it works the same on iPhone and Android with no app.' },
+      { type: 'p', text: 'Open a browser-based converter such as SlatePDF\'s JPG to PDF on your phone, pick the photos from your gallery in page order, tap Convert to PDF and save the file. Each photo becomes one page of a single PDF. Nothing is uploaded, and it works the same on iPhone and Android with no app.' },
       { type: 'steps', items: [
         'Open [JPG to PDF](/tools/jpg-to-pdf) in Safari, Chrome or any phone browser.',
-        'Tap the upload area and choose the photos from your camera roll — up to 20 at a time.',
+        'Tap the upload area and choose the photos from your camera roll, up to 20 at a time.',
         'Check the order: the pages follow the order the photos were added.',
         'Tap Convert to PDF. The file saves to Files on iPhone, or to Downloads on Android.',
       ] },
@@ -152,11 +152,11 @@ export const convertingToPdfPosts2: BlogPost[] = [
     tool: 'excel-to-pdf',
     experience: 'I have turned CSV exports into PDFs for people who only needed to read the numbers, and the step I never skip is dropping the columns the reader does not need first. A twenty-column export squeezed onto a portrait page is unreadable, and a trimmed one is not.',
     blocks: [
-      { type: 'p', text: 'A CSV is data with no opinions about presentation. Knowing how to convert a CSV to PDF properly means knowing who decides the column widths, the page breaks and where the header goes — and if nobody decides deliberately, the defaults decide for you.' },
+      { type: 'p', text: 'A CSV is data with no opinions about presentation. Knowing how to convert a CSV to PDF properly means knowing who decides the column widths, the page breaks and where the header goes, and if nobody decides deliberately, the defaults decide for you.' },
       { type: 'h2', text: 'How do I convert CSV to PDF?' },
-      { type: 'p', text: 'Open Slate PDF\'s Excel to PDF tool, add the .csv file and click Convert to PDF. The rows become a bordered table on A4 pages, with the first row in bold as a header. It runs in your browser, so the data is never uploaded, and the first 3,000 rows convert in one go.' },
+      { type: 'p', text: 'Open SlatePDF\'s Excel to PDF tool, add the .csv file and click Convert to PDF. The rows become a bordered table on A4 pages, with the first row in bold as a header. It runs in your browser, so the data is never uploaded, and the first 3,000 rows convert in one go.' },
       { type: 'steps', items: [
-        'Open [Excel to PDF](/tools/excel-to-pdf) — it reads .csv as well as .xlsx.',
+        'Open [Excel to PDF](/tools/excel-to-pdf), it reads .csv as well as .xlsx.',
         'Add your file and check the preview of the table.',
         'Click Convert to PDF.',
         'Open the result and check the last column and the last row both made it.',
@@ -165,7 +165,7 @@ export const convertingToPdfPosts2: BlogPost[] = [
       { type: 'table', head: ['Part of the file', 'What happens'], rows: [
         ['Separator', 'Commas only. Quoted fields with commas or line breaks inside them are handled correctly'],
         ['First row', 'Shown in bold on a shaded background as the header'],
-        ['Values', 'Printed exactly as they appear in the file — no number formatting, and leading zeros are kept'],
+        ['Values', 'Printed exactly as they appear in the file, no number formatting, and leading zeros are kept'],
         ['Empty rows and empty trailing columns', 'Dropped, so stray commas do not add blank space'],
         ['Long cell values', 'Wrapped inside the cell rather than cut off'],
         ['Page', 'A4 portrait, with the table stretched to the page width'],
@@ -174,12 +174,12 @@ export const convertingToPdfPosts2: BlogPost[] = [
       { type: 'h3', text: 'The result is a picture of each page' },
       { type: 'p', text: 'One thing to know before you rely on the result: the table is drawn as a picture of each page. It looks exactly like the preview, but the text cannot be selected or searched until you run [OCR PDF](/tools/ocr-pdf) on it. For a printout or an attachment that is fine; for an archive people will search, add the OCR step.' },
       { type: 'h2', text: 'Why do leading zeros disappear?' },
-      { type: 'p', text: 'Usually not because of the conversion. A CSV stores 00441 as plain text, and converting the raw file keeps it that way. The zeros vanish when the CSV is opened in a spreadsheet first: Excel reads 00441 as the number 441, and saving it again writes 441 back into the file. Dates suffer the same fate — 03/04 can be silently rewritten as a full date in your local format. If the values matter, convert the original export, not a copy that has been through a spreadsheet.' },
+      { type: 'p', text: 'Usually not because of the conversion. A CSV stores 00441 as plain text, and converting the raw file keeps it that way. The zeros vanish when the CSV is opened in a spreadsheet first: Excel reads 00441 as the number 441, and saving it again writes 441 back into the file. Dates suffer the same fate, 03/04 can be silently rewritten as a full date in your local format. If the values matter, convert the original export, not a copy that has been through a spreadsheet.' },
       { type: 'h2', text: 'Wide CSV files' },
       { type: 'p', text: 'A CSV always comes out in portrait, so twenty columns get very narrow. Before converting:' },
       { type: 'h3', text: 'Four ways to fit a wide CSV on the page' },
       { type: 'list', items: [
-        'Drop columns the reader does not need — an export usually carries internal IDs nobody wants.',
+        'Drop columns the reader does not need, an export usually carries internal IDs nobody wants.',
         'Shorten the header names; the column name is often longer than any value beneath it.',
         'If it is still too wide, open it in a spreadsheet and save it as .xlsx. The spreadsheet route switches to landscape on its own when a sheet is too wide for portrait. The details are in [our guide to converting Excel without cutting off columns](/blog/how-to-convert-excel-to-pdf-without-cutting-off-columns).',
         'As a last resort, split it into two logical tables rather than shrinking the type until nobody can read it.',
@@ -219,7 +219,7 @@ export const convertingToPdfPosts2: BlogPost[] = [
     tool: 'merge-pdf',
     experience: 'I save important emails as PDFs with their attachments merged in, because a filename in the body proves nothing on its own. The check I run every time is opening the finished file and confirming the attachment pages are actually there, not just listed.',
     blocks: [
-      { type: 'p', text: 'Emails get saved as PDFs for a reason: a record of what was agreed, a receipt for an expense claim, evidence for a dispute. So when you convert an email to PDF, the details around the message — who sent it, to whom, and exactly when — matter as much as the message itself.' },
+      { type: 'p', text: 'Emails get saved as PDFs for a reason: a record of what was agreed, a receipt for an expense claim, evidence for a dispute. So when you convert an email to PDF, the details around the message, who sent it, to whom, and exactly when, matter as much as the message itself.' },
       { type: 'h2', text: 'How do I convert email to PDF?' },
       { type: 'p', text: 'Open the email, press Ctrl+P (Cmd+P on a Mac) and choose Save as PDF as the destination. Gmail, Outlook and Apple Mail all print the sender, recipients, subject and date along with the message. Attachments are not included, so save them separately, convert them to PDF and merge them onto the end.' },
       { type: 'steps', items: [
@@ -247,14 +247,14 @@ export const convertingToPdfPosts2: BlogPost[] = [
         'CC recipients, where they are relevant to who knew what.',
         'The quoted thread beneath, if the context depends on it.',
       ] },
-      { type: 'callout', title: 'Expand the thread first', text: 'Mail clients collapse quoted replies to a "..." button. Printed, that is what you get — a dash where the history should be. Expand every collapsed section before printing, and click "display images" if the message has pictures that matter.' },
+      { type: 'callout', title: 'Expand the thread first', text: 'Mail clients collapse quoted replies to a "..." button. Printed, that is what you get, a dash where the history should be. Expand every collapsed section before printing, and click "display images" if the message has pictures that matter.' },
       { type: 'h2', text: 'Attachments: turn them into pages' },
       { type: 'p', text: 'Printing an email does not include what was attached to it; you get a filename at best. To produce one complete record:' },
       { type: 'h3', text: 'Turn attachments into pages in four steps' },
       { type: 'steps', items: [
         'Save every attachment to your device.',
         'Convert any that are not PDFs: a .docx with [Word to PDF](/tools/word-to-pdf), photos and screenshots with JPG to PDF.',
-        'Open [Merge PDF](/tools/merge-pdf) and add the email PDF first, then the attachments in the order they were sent — up to 20 files at a time.',
+        'Open [Merge PDF](/tools/merge-pdf) and add the email PDF first, then the attachments in the order they were sent, up to 20 files at a time.',
         'Merge, download, and add page numbers so anyone can refer to "page 6".',
       ] },
       { type: 'p', text: 'The result is one file containing the message and everything it carried, which is what an auditor or a solicitor actually wants. Merging and converting both run in your browser, so a sensitive thread is not uploaded anywhere along the way. The same method works for any mixed bundle, as explained in [how to create one PDF from multiple file types](/blog/how-to-create-a-pdf-from-multiple-file-types).' },
@@ -270,7 +270,7 @@ export const convertingToPdfPosts2: BlogPost[] = [
       ] },
       { type: 'callout', title: 'Keep the original message as well', text: 'For anything that might end up in a dispute, never annotate or trim the PDF, and save the original message too: Gmail\'s three-dot menu has Download message, which saves an .eml file with the full technical headers. The PDF is the readable copy; the .eml is the one that can be checked.' },
       { type: 'h2', text: 'On a phone' },
-      { type: 'p', text: 'In the iPhone Mail app, use the reply arrow, choose Print, then pinch outwards on the print preview — that gesture turns the preview into a PDF you can save to Files or share. On Android, Gmail\'s three-dot menu has a Print option that offers Save as PDF.' },
+      { type: 'p', text: 'In the iPhone Mail app, use the reply arrow, choose Print, then pinch outwards on the print preview, that gesture turns the preview into a PDF you can save to Files or share. On Android, Gmail\'s three-dot menu has a Print option that offers Save as PDF.' },
     ],
     faqs: [
       { q: 'Does printing an email to PDF include the attachments?', a: 'No. Save and convert them separately, then merge them onto the end of the email PDF.' },
@@ -294,10 +294,10 @@ export const convertingToPdfPosts2: BlogPost[] = [
     blocks: [
       { type: 'p', text: 'Application packs, tender submissions and case files are always a mix: a Word cover letter, a spreadsheet of figures, a scanned certificate, a few photos, a deck. The recipient wants one PDF. Here is how to create a PDF from multiple file types without redoing work halfway through.' },
       { type: 'h2', text: 'How do I create PDF from multiple file types?' },
-      { type: 'p', text: 'Convert each file to PDF on its own first, using the matching converter, then merge the PDFs in the order you want and add page numbers. No tool merges a .docx and a .jpg directly; merging only works between PDFs. In Slate PDF every one of those steps runs in your browser, so nothing is uploaded.' },
+      { type: 'p', text: 'Convert each file to PDF on its own first, using the matching converter, then merge the PDFs in the order you want and add page numbers. No tool merges a .docx and a .jpg directly; merging only works between PDFs. In SlatePDF every one of those steps runs in your browser, so nothing is uploaded.' },
       { type: 'steps', items: [
         'Convert every non-PDF file to PDF individually, so everything is the same format.',
-        'Fix each converted file before merging — rotate, remove blanks, check nothing was cut off.',
+        'Fix each converted file before merging, rotate, remove blanks, check nothing was cut off.',
         'Decide the reading order and rename the files with a numeric prefix so the order is obvious.',
         'Merge them all in that order with [Merge PDF](/tools/merge-pdf).',
         'Add page numbers across the combined document.',
@@ -328,7 +328,7 @@ export const convertingToPdfPosts2: BlogPost[] = [
         'Password-protected PDFs cannot be merged until the password is removed.',
       ] },
       { type: 'h2', text: 'Making the pack navigable' },
-      { type: 'p', text: 'A 90-page combined document with no signposts is hard to use. Two additions do most of the work. First, page numbers running across the whole pack, so anyone can refer to "page 47" — [add them after merging](/blog/how-to-add-page-numbers-to-a-pdf) in the "1", "Page 1" or "1 of N" style. Second, a contents page listing each section and where it starts, created after the merge when you know the real page numbers, then merged onto the front.' },
+      { type: 'p', text: 'A 90-page combined document with no signposts is hard to use. Two additions do most of the work. First, page numbers running across the whole pack, so anyone can refer to "page 47", [add them after merging](/blog/how-to-add-page-numbers-to-a-pdf) in the "1", "Page 1" or "1 of N" style. Second, a contents page listing each section and where it starts, created after the merge when you know the real page numbers, then merged onto the front.' },
       { type: 'h3', text: 'Check the page count before you send it' },
       { type: 'callout', title: 'Run this check every time', text: 'Write down the page count of every part before merging, and add them up. Then open the merged file and compare. If the numbers differ, a file was skipped or added twice. It is a thirty-second test, and it catches the mistake that most often gets a submission rejected.' },
       { type: 'h2', text: 'What goes wrong' },

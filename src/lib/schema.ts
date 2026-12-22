@@ -132,7 +132,7 @@ export function generateToolRatingSchema(
 ) {
   return {
     '@context': 'https://schema.org',
-    '@type': 'SoftwareApplication',
+    '@type': ['SoftwareApplication', 'WebApplication'],
     name: tool.name,
     description: tool.description,
     url: `${SITE_URL}/tools/${tool.slug}`,

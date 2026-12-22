@@ -22,7 +22,7 @@ export function GET() {
     '',
     // Static date, bumped when this file's facts change. A build date would
     // claim freshness on every deploy even when nothing here changed.
-    'Last updated: 2026-12-19',
+    'Last updated: 2026-12-22',
     '',
     `> ${SITE_DESCRIPTION}`,
     '',

@@ -14,7 +14,7 @@ export const mobilePdfGuidesPosts: BlogPost[] = [
     tool: 'word-to-pdf',
     experience: 'I convert Word files to PDF on my iPhone when a document arrives by email and needs to go out again in minutes. The print trick in the Files app is the one I reach for first, and I always scroll to the last page before sending, because that is where a stray blank page hides.',
     blocks: [
-      { type: 'p', text: 'You wrote a document — a résumé, a report, a final essay — and now you need to send it as a PDF because PDFs open with the layout intact on any device. On an iPhone you have several quick, free ways to convert a Word document to PDF, and the first one needs no app at all.' },
+      { type: 'p', text: 'You wrote a document, a résumé, a report, a final essay, and now you need to send it as a PDF because PDFs open with the layout intact on any device. On an iPhone you have several quick, free ways to convert a Word document to PDF, and the first one needs no app at all.' },
       { type: 'h2', text: 'How do I convert Word to PDF on iPhone?' },
       { type: 'p', text: 'To convert Word to PDF on an iPhone without an app, open the .docx in the Files app, tap Share, choose Print, then tap the Share button on the Print Options screen and Save to Files. The saved copy is a PDF. Apple’s free Pages app or a browser converter in Safari also work.' },
       { type: 'steps', items: [
@@ -34,7 +34,7 @@ export const mobilePdfGuidesPosts: BlogPost[] = [
         'Save the PDF to Files, or share it by email or message.',
       ] },
       { type: 'h3', text: 'What Pages keeps, and what it changes' },
-      { type: 'p', text: 'Pages preserves headings, images and most formatting well. Fonts it does not have are replaced, so a document set in an unusual typeface may shift slightly — check the first page.' },
+      { type: 'p', text: 'Pages preserves headings, images and most formatting well. Fonts it does not have are replaced, so a document set in an unusual typeface may shift slightly, check the first page.' },
       { type: 'h2', text: 'Method 3: Safari, with no upload' },
       { type: 'p', text: 'If you would rather not install anything, [Word to PDF](/tools/word-to-pdf) converts the file in Safari on the iPhone itself. The document is processed on the phone, not uploaded, and no account is needed:' },
       { type: 'steps', items: [
@@ -63,10 +63,10 @@ export const mobilePdfGuidesPosts: BlogPost[] = [
       ] },
       { type: 'callout', title: 'Look at the last page before sending', text: 'The page most likely to be wrong is the last one: a stray blank page, a signature line pushed onto its own sheet. I scroll to the end of every converted PDF before attaching it. It is the quickest check there is.' },
       { type: 'h2', text: 'Other file types on iPhone' },
-      { type: 'p', text: 'The same print trick works for anything you can preview, and there are dedicated browser converters for Excel and PowerPoint files. For every way of creating a PDF on the phone — photos, web pages, scans — see [how to make a PDF on iPhone](/blog/how-to-make-a-pdf-on-iphone). On Android? Follow [the Android guide](/blog/how-to-convert-word-to-pdf-on-android) instead.' },
+      { type: 'p', text: 'The same print trick works for anything you can preview, and there are dedicated browser converters for Excel and PowerPoint files. For every way of creating a PDF on the phone, photos, web pages, scans, see [how to make a PDF on iPhone](/blog/how-to-make-a-pdf-on-iphone). On Android? Follow [the Android guide](/blog/how-to-convert-word-to-pdf-on-android) instead.' },
     ],
     faqs: [
-      { q: 'Can I convert a Word document to PDF on my iPhone for free?', a: 'Yes. The Files app can print a .docx to PDF, Apple’s free Pages app exports to PDF, and a browser converter in Safari handles it too — none of them cost anything.' },
+      { q: 'Can I convert a Word document to PDF on my iPhone for free?', a: 'Yes. The Files app can print a .docx to PDF, Apple’s free Pages app exports to PDF, and a browser converter in Safari handles it too, none of them cost anything.' },
       { q: 'Does the iPhone have a built-in Word to PDF converter?', a: 'Not as a button, but the print screen can save any previewable document as a PDF through Share → Save to Files.' },
       { q: 'Can I convert a Word file that arrived as an email attachment?', a: 'Yes. Save the attachment to the Files app first, then use the print trick, Pages or a browser converter.' },
       { q: 'Is my Word document uploaded when I convert it?', a: 'Not with the print trick, Pages or an on-device browser converter. Cloud services such as Google Docs keep a copy in your account.' },
