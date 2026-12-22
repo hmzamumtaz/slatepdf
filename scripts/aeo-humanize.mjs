@@ -150,3 +150,11 @@ edit('src/lib/blog/posts/index.ts', (text) => {
 
 console.log('files changed:', filesChanged);
 console.log('copy replacements:', replacements);
+// Correct the comparison article to match the live privacy model:
+// tools run on the device, Translate PDF sends extracted text out,
+// and OCR runs locally after its one-time model download.
+edit('src/lib/blog/posts/comparison-2026-12-22.ts', (text) => text
+  .replace('No, most tools run in your browser. PDF to Word, PDF to Excel, PDF to PowerPoint, Word to PDF, Excel to PDF and OCR use a server.', 'No. Tools run in your browser. Translate PDF is the exception: it sends extracted text to an online translation service. OCR downloads its language model once, then runs on the device.')
+  .replace('On SlatePDF, PDF to Word, PDF to Excel, PDF to PowerPoint, Word to PDF, Excel to PDF and OCR are the exceptions that use a server.', 'On SlatePDF, Translate PDF is the exception: it sends extracted text to an online translation service. OCR downloads its language model once, then runs on the device.')
+  .replace('https://slatepdf.space/verify ', 'https://slatepdf.space/verify-no-upload '));
+console.log('files changed after corrections:', filesChanged);
