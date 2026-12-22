@@ -1,0 +1,41 @@
+name: AEO humanize
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aeo-humanize
+  cancel-in-progress: false
+
+jobs:
+  humanize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Humanize article copy and apply AEO fixes
+        run: node scripts/aeo-humanize.mjs
+      - name: Validate blog content
+        run: |
+          npm install --ignore-scripts --no-audit --no-fund
+          npm run validate:blog
+      - name: Commit changes to main
+        run: |
+          rm -f package-lock.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --stat
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "Humanize all articles and apply AEO fixes: charset, schema type, AI crawlers, llms.txt comparison link"
+          git push origin main
