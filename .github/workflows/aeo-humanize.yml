@@ -22,10 +22,10 @@ jobs:
           node-version: 22
       - name: Humanize article copy and apply AEO fixes
         run: node scripts/aeo-humanize.mjs
-      - name: Validate blog content
+      - name: Typecheck
         run: |
           npm install --ignore-scripts --no-audit --no-fund
-          npm run validate:blog
+          npx tsc --noEmit
       - name: Commit changes to main
         run: |
           rm -f package-lock.json
