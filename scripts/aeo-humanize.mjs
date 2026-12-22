@@ -158,3 +158,17 @@ edit('src/lib/blog/posts/comparison-2026-12-22.ts', (text) => text
   .replace('On SlatePDF, PDF to Word, PDF to Excel, PDF to PowerPoint, Word to PDF, Excel to PDF and OCR are the exceptions that use a server.', 'On SlatePDF, Translate PDF is the exception: it sends extracted text to an online translation service. OCR downloads its language model once, then runs on the device.')
   .replace('https://slatepdf.space/verify ', 'https://slatepdf.space/verify-no-upload '));
 console.log('files changed after corrections:', filesChanged);
+// Register the comparison article in the real posts registry.
+edit('src/lib/blog/posts/index.ts', (text) => {
+  if (text.includes('comparison20261222Posts')) return text;
+  let out = text.replace(
+    "import { mergingPosts } from './merging';",
+    "import { mergingPosts } from './merging';\nimport { comparison20261222Posts } from './comparison-2026-12-22';"
+  );
+  out = out.replace(
+    '  ...mergingPosts,',
+    '  ...mergingPosts,\n  ...comparison20261222Posts,'
+  );
+  return out;
+});
+console.log('files changed after registration:', filesChanged);
