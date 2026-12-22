@@ -1,5 +1,6 @@
 import type { BlogPost } from '../types';
 import { mergingPosts } from './merging';
+import { comparison20261222Posts } from './comparison-2026-12-22';
 import { organizingPosts } from './organizing';
 import { convertingToPdfPosts } from './converting-to-pdf';
 import { convertingToPdfPosts2 } from './converting-to-pdf-2';
@@ -94,6 +95,7 @@ export const allPosts: BlogPost[] = [
   ...newPosts,
   ...newPosts2,
   ...mergingPosts,
+  ...comparison20261222Posts,
   ...organizingPosts,
   ...convertingToPdfPosts,
   ...convertingToPdfPosts2,
