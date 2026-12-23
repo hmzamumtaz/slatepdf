@@ -56,7 +56,7 @@ export const newPosts24: BlogPost[] = [
   },
   {
     slug: 'how-to-convert-an-excel-spreadsheet-to-pdf',
-    title: 'Best Excel to PDF Converter Free: 
+    title: 'Best Excel to PDF Converter Free - XLSX to PDF No Upload', 
     description: 'Best Excel to PDF converter free, compared honestly: turn an .xlsx or .csv into a PDF with readable, fitted columns in your browser. No install, no upload, no sign-up.',
     keyword: 'best excel to pdf converter free',
     category: 'Converting',
